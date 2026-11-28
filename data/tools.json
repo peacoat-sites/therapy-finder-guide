@@ -16,7 +16,6 @@
     "icon": "🧮",
     "match": [
       "first",
-      "therapy",
       "session"
     ],
     "desc": "Know what to expect and what to ask in your first therapy session."
@@ -27,7 +26,6 @@
     "icon": "🧭",
     "match": [
       "which",
-      "therapy",
       "type"
     ],
     "desc": "Answer a few questions to find the therapy approach that fits you."
@@ -37,8 +35,7 @@
     "url": "/types-of-therapy-compared/",
     "icon": "🧮",
     "match": [
-      "types",
-      "therapy"
+      "types"
     ],
     "desc": "Compare CBT, DBT, and other therapy types side by side."
   }
