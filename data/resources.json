@@ -1,0 +1,159 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "988 Suicide & Crisis Lifeline",
+   "url": "https://988lifeline.org/",
+   "note": "Call or text 988 any time for free, confidential crisis support.",
+   "match": [],
+   "pin": true
+  },
+  {
+   "name": "FindTreatment.gov (SAMHSA)",
+   "url": "https://findtreatment.gov/",
+   "note": "Search licensed mental health and substance use treatment near you.",
+   "match": [
+    "find",
+    "finding",
+    "substance",
+    "addiction",
+    "access",
+    "near me",
+    "getting started",
+    "where to"
+   ],
+   "default": true
+  },
+  {
+   "name": "Find a low-cost health center (HRSA)",
+   "url": "https://findahealthcenter.hrsa.gov/",
+   "note": "Federally funded centers that charge on a sliding scale by income.",
+   "match": [
+    "cost",
+    "afford",
+    "free",
+    "low cost",
+    "sliding",
+    "uninsured",
+    "insurance",
+    "access",
+    "price"
+   ]
+  },
+  {
+   "name": "SAMHSA National Helpline",
+   "url": "https://www.samhsa.gov/find-help/helplines/national-helpline",
+   "note": "Free 24/7 treatment referral line for mental health and substance use.",
+   "match": [
+    "substance",
+    "addiction",
+    "alcohol",
+    "drug",
+    "recovery",
+    "helpline"
+   ]
+  },
+  {
+   "name": "NIMH: depression",
+   "url": "https://www.nimh.nih.gov/health/topics/depression",
+   "note": "Federal research summary on depression symptoms and treatments.",
+   "match": [
+    "depression",
+    "depressive",
+    "mood",
+    "sad"
+   ]
+  },
+  {
+   "name": "NIMH: anxiety disorders",
+   "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+   "note": "Federal research summary on anxiety disorders and treatments.",
+   "match": [
+    "anxiety",
+    "panic",
+    "phobia",
+    "worry",
+    "ocd",
+    "social anxiety"
+   ]
+  },
+  {
+   "name": "VA National Center for PTSD",
+   "url": "https://www.ptsd.va.gov/",
+   "note": "PTSD treatment guides, self-help apps and a provider decision aid.",
+   "match": [
+    "ptsd",
+    "trauma",
+    "veteran",
+    "emdr",
+    "prolonged exposure"
+   ]
+  },
+  {
+   "name": "Mental Health America screening tools",
+   "url": "https://screening.mhanational.org/screening-tools/",
+   "note": "Free, anonymous screens for depression, anxiety and more.",
+   "match": [
+    "screening",
+    "signs",
+    "test",
+    "quiz",
+    "symptom",
+    "do i need"
+   ]
+  },
+  {
+   "name": "APA Psychologist Locator",
+   "url": "https://locator.apa.org/",
+   "note": "Search licensed psychologists by location and specialty.",
+   "match": [
+    "psychologist",
+    "therapist",
+    "find",
+    "right",
+    "choose",
+    "specialized"
+   ]
+  },
+  {
+   "name": "TherapistLocator (AAMFT)",
+   "url": "https://www.therapistlocator.net/",
+   "note": "Find a licensed marriage and family therapist near you.",
+   "match": [
+    "couples",
+    "marriage",
+    "relationship",
+    "family",
+    "partner",
+    "divorce"
+   ]
+  },
+  {
+   "name": "Mental health parity rights (U.S. Department of Labor)",
+   "url": "https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity",
+   "note": "Your right to mental health coverage on par with medical coverage.",
+   "match": [
+    "insurance",
+    "coverage",
+    "covered",
+    "denied",
+    "parity",
+    "out of network"
+   ]
+  },
+  {
+   "name": "NAMI HelpLine",
+   "url": "https://www.nami.org/nami-helpline/",
+   "note": "Free peer support and referrals for people and families.",
+   "match": [
+    "family",
+    "loved one",
+    "support group",
+    "peer",
+    "caregiver"
+   ],
+   "default": true
+  }
+ ]
+}
