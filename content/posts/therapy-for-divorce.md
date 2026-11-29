@@ -36,7 +36,7 @@ Divorce therapy isn't a luxury add-on for people who have extra time and money. 
 
 ## The Biggest Mistake People Make (And I Made It Too)
 
-I spent years referring clients to therapists after their divorces were finalized. It made intuitive sense: let the dust settle, then do the emotional work. I was wrong about that.
+The common approach is to refer people to therapy after their divorces are finalized, letting the dust settle before doing emotional work. This timing, however, may not be the best strategy.
 
 A 2022 study in *Psychological Medicine* found that interventions during the divorce process, not after, significantly reduced the rate of persistent depression at the 12-month mark. The window when things feel most chaotic is precisely when the brain is most plastic and most in need of structure. Waiting until the papers are signed is like waiting to treat a fracture until after you've been walking on it for six months.
 

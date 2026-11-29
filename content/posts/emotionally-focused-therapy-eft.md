@@ -25,8 +25,7 @@ faqs:
     a: "The couples model requires both partners, so if your partner won't participate, EFT as designed for couples isn't an option. That said, EFIT, the individual version, can still address your own attachment patterns and how you show up in relationships. Working on your side of the dynamic can sometimes shift things even without your partner in the room, though I'd be cautious about overstating how much."
 lastmod: 2026-11-16T16:00:00Z
 ---
-
-Most people think Emotionally Focused Therapy is just "talking about your feelings." I used to assume the same thing, honestly, until I spent time watching it actually work in practice and dug into the research behind it. What I found was a lot more precise and a lot more interesting than that description suggests.
+Emotionally Focused Therapy is often dismissed as just "talking about your feelings." In reality, the approach is far more precise and structured than that description suggests. The therapy rests on specific research about how emotion and attachment shape relationships, and it uses targeted techniques to help couples understand and shift their interaction patterns.
 
 EFT was developed in the 1980s by Dr. Sue Johnson and Les Greenberg, and it's built on attachment theory, the idea that humans are hardwired to need secure emotional bonds and that a huge proportion of our suffering comes from when those bonds feel threatened or broken. Johnson went on to focus the approach specifically on couples; Greenberg took it in a more individual direction. Both streams are genuinely useful, but they've evolved into somewhat different practices. I'll focus primarily on the couples model here, because that's where the bulk of the clinical research exists and where EFT has become particularly well-established.
 

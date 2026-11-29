@@ -25,8 +25,7 @@ faqs:
    a: "For most therapeutic work, the degree matters far less than the clinician's training quality, experience with your specific concerns, and whether the two of you can build a working alliance. Both PhDs and PsyDs are licensed, accountable, and trained to doctoral standards. Ask about their clinical approach and experience rather than spending too much energy on the letters."
 lastmod: 2026-11-16T16:00:00Z
 ---
-
-Most people assume a psychologist is a psychologist, and that the letters after the name are basically interchangeable administrative trivia. I held that assumption for an embarrassingly long time. Then I spent a few months talking with clinicians on both sides of the credential divide, sitting in on graduate admissions panels, and reading more program outcome data than anyone should voluntarily absorb, and I'll be honest: the difference is real, it matters for some people, and it's almost never explained clearly.
+Most people assume a psychologist is a psychologist, and that the letters after the name are basically interchangeable administrative trivia. The difference is real, it matters for some people, and it's almost never explained clearly.
 
 So let me try to actually explain it.
 
