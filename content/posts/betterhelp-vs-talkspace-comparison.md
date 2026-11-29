@@ -61,7 +61,7 @@ Here's where most comparisons mislead you. They quote a weekly rate and leave ou
 
 [Check your insurance first](/does-insurance-cover-therapy/). Log into your benefits portal or call the member services number on your card. Ask specifically whether Talkspace is in-network. If it is, the price comparison between the two platforms collapses. Talkspace wins on cost.
 
-If you have no insurance or [your plan doesn't cover telehealth](/finding-a-therapist-that-takes-insurance/), the gap between the two narrows and other factors matter more.
+If you have no insurance or [your plan doesn't cover telehealth](/insurance-network-therapy-providers/), the gap between the two narrows and other factors matter more.
 
 ---
 

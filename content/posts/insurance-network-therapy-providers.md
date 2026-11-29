@@ -106,6 +106,21 @@ The system has real structural obstacles to navigation. Understanding where the 
 
 ---
 
+## Step-by-Step: From Zero to First Appointment
+
+Here's a concrete process you can follow this week.
+
+| Step | Action | Time Estimate |
+|------|--------|---------------|
+| 1 | Call your insurer's behavioral health line; confirm deductible, copay, and ask for currently-accepting providers | 20 min |
+| 2 | Search Psychology Today filtered by your insurance, your zip code, and your concern | 15 min |
+| 3 | Make a shortlist of 4 to 6 therapists; prioritize those who list your specific concern as a specialty | 10 min |
+| 4 | Email or call all 4 to 6 simultaneously; don't wait for one response before contacting others | 30 min |
+| 5 | Schedule consultation calls with whoever responds; come prepared with 2 to 3 questions | Ongoing |
+| 6 | Book with the best fit; check EAP options while waiting if there's a delay | As needed |
+
+Contacting several therapists at once is the most practical step in the whole process. Therapists are busy. Response times vary. If you contact one, wait, don't hear back, contact another, and repeat, the whole process can stretch out by weeks. Send multiple outreach messages on the same day.
+
 ## Sources & References
 
 - [Senate Finance Committee, Mental Health Provider Directories Report](https://www.finance.senate.gov/), supports ghost network/directory accuracy statistics cited

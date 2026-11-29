@@ -75,7 +75,7 @@ This is where a lot of people get stuck.
 
 **Step 2: Use the right directories.** Start with the IOCDF's "Find a Therapist" tool at iocdf.org. Then cross-reference with Psychology Today's therapist directory to read provider bios and check insurance. Our guide to [how to find the right therapist](/how-to-find-a-therapist/) walks through the vetting process in more detail.
 
-**Step 3: Sort out the insurance question early.** Don't wait until you've found someone you like to check coverage. Call your insurance company and ask: "Does my plan cover outpatient mental health services? Do I need a referral? Does [therapist's name] accept my plan?" Our article on [finding a therapist that takes insurance](/finding-a-therapist-that-takes-insurance/) can help you prepare for that conversation.
+**Step 3: Sort out the insurance question early.** Don't wait until you've found someone you like to check coverage. Call your insurance company and ask: "Does my plan cover outpatient mental health services? Do I need a referral? Does [therapist's name] accept my plan?" Our article on [finding a therapist that takes insurance](/insurance-network-therapy-providers/) can help you prepare for that conversation.
 
 **Step 4: Ask about telehealth options.** Many OCD specialists now work fully online, which can open up access to better-trained therapists outside your immediate geographic area. Some research suggests online ERP is comparably effective to in-person delivery.
 

@@ -112,7 +112,7 @@ Barriers to trauma therapy are rarely about motivation. Usually it's cost, acces
 
 **Cost and Insurance**
 
-Trauma therapy isn't cheap. But there are more options than people realize. Community mental health centers, university training clinics, and sliding-scale practices can significantly reduce costs. Understanding your insurance benefits before you start is worth the phone call. Our article on [whether insurance covers therapy](/does-insurance-cover-therapy/) explains what to ask your insurer, and our guide to [finding a therapist that takes insurance](/finding-a-therapist-that-takes-insurance/) covers practical next steps.
+Trauma therapy isn't cheap. But there are more options than people realize. Community mental health centers, university training clinics, and sliding-scale practices can significantly reduce costs. Understanding your insurance benefits before you start is worth the phone call. Our article on [whether insurance covers therapy](/does-insurance-cover-therapy/) explains what to ask your insurer, and our guide to [finding a therapist that takes insurance](/insurance-network-therapy-providers/) covers practical next steps.
 
 **Online vs. In-Person**
 

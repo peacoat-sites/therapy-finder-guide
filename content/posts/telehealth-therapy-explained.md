@@ -102,7 +102,7 @@ Confidentiality works exactly the same online. Your therapist is legally and eth
 
 Cost stops a lot of people from getting therapy entirely. Telehealth doesn't automatically cost less, but it opens up options.
 
-Many private plans now cover telehealth mental health services at parity with in-person sessions, especially after pandemic-era legislation. Medicaid coverage for telehealth varies by state. Medicare covers telehealth therapy for its beneficiaries. For a detailed breakdown of what different insurance types cover and what to ask your insurer, our guide on [finding a therapist that takes insurance](/finding-a-therapist-that-takes-insurance/) is practical and concrete.
+Many private plans now cover telehealth mental health services at parity with in-person sessions, especially after pandemic-era legislation. Medicaid coverage for telehealth varies by state. Medicare covers telehealth therapy for its beneficiaries. For a detailed breakdown of what different insurance types cover and what to ask your insurer, our guide on [finding a therapist that takes insurance](/insurance-network-therapy-providers/) is practical and concrete.
 
 If you're uninsured or underinsured, community mental health centers often offer telehealth on a sliding scale. Some university training clinics now run telehealth with lower-cost sessions supervised by experienced clinicians. Open Path Collective is a nonprofit network offering reduced fees specifically for underinsured people.
 

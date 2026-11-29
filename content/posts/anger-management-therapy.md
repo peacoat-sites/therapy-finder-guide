@@ -127,7 +127,7 @@ Sometimes when anger is mostly confined to one relationship, couples therapy can
 
 Finding someone you click with matters a lot. Therapists who specialize in anger typically hold licensure as LCSWs, LPCs, or Psychologists, and many specifically focus on anger, emotional regulation, or men's mental health. Psychology Today's directory at [psychologytoday.com/us/therapists](https://www.psychologytoday.com/us/therapists) lets you narrow by specialty, insurance, and where you live, making it a solid first step.
 
-If money's tight (and it is for most people), check what your insurance actually covers for outpatient therapy. Our piece on [finding a therapist who takes insurance](/finding-a-therapist-that-takes-insurance/) walks you through the system without the headaches.
+If money's tight (and it is for most people), check what your insurance actually covers for outpatient therapy. Our piece on [finding a therapist who takes insurance](/insurance-network-therapy-providers/) walks you through the system without the headaches.
 
 When you call a potential therapist, ask directly: "How do you work with anger, and what does treatment actually look like?" A specific, straightforward answer is a good sign.
 

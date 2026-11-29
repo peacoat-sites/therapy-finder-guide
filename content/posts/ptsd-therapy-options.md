@@ -95,7 +95,7 @@ Knowing which therapy works is step one. Actually finding someone qualified who 
 
 **Step 2: Check their training.** EMDR requires specific training through EMDRIA (EMDR International Association). CPT and PE have formal certifications. Ask directly: "What specific training have you completed in trauma treatment?"
 
-**Step 3: Sort out your insurance.** Coverage for PTSD therapy swings wildly depending on the plan. Our guide on [finding a therapist that takes insurance](/finding-a-therapist-that-takes-insurance/) walks you through using your benefits without wasting hours on hold. NAMI also runs a helpline at 1-800-950-NAMI that can connect you with local options and answer coverage questions.
+**Step 3: Sort out your insurance.** Coverage for PTSD therapy swings wildly depending on the plan. Our guide on [finding a therapist that takes insurance](/insurance-network-therapy-providers/) walks you through using your benefits without wasting hours on hold. NAMI also runs a helpline at 1-800-950-NAMI that can connect you with local options and answer coverage questions.
 
 **Step 4: Ask how they approach safety.** A solid trauma therapist won't push you to spill details before you're ready. They'll check your stability, your coping skills, your readiness before diving into trauma work. If a therapist shoves you into deep trauma processing on session one, walk out.
 
