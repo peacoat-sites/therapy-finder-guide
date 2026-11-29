@@ -1,6 +1,7 @@
 ---
 title: "How One Therapy Treats Depression And Anxiety Together"
 date: 2026-06-03T14:09:57.887566+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover effective therapy options for treating depression and anxiety together. Learn how combined approaches can help you manage symptoms and improve your men"
 image: "/img/heroes/7699423.jpg"

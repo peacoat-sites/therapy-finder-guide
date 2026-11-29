@@ -1,6 +1,7 @@
 ---
 title: "How Wilderness Therapy Transforms Troubled Teens"
 date: 2026-06-23T16:11:14.213874+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover how adventure therapy helps teens build confidence, resilience, and emotional skills through outdoor challenges, group activities, and hands-on experie"
 image: "/img/heroes/9292798.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "How Family Therapy Heals Relationships and Strengthens Bonds"
 date: 2026-05-24T09:17:52.643899+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover the key benefits of family therapy, including improved communication, stronger bonds, and effective conflict resolution to help your family heal and th"
 image: "/img/heroes/7447263.jpg"

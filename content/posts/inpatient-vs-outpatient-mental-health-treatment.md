@@ -1,6 +1,7 @@
 ---
 title: "When To Choose Inpatient vs Outpatient Mental Health Care"
 date: 2026-06-03T14:12:07.100960+00:00
+googlebot_noindex: true
 draft: false
 description: "Explore the key differences between inpatient and outpatient mental health treatment to help you choose the right level of care for your needs and recovery goal"
 image: "/img/heroes/6129211.jpg"

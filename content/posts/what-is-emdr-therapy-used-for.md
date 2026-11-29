@@ -1,6 +1,7 @@
 ---
 title: "EMDR Therapy: Which Conditions It Actually Treats"
 date: 2026-06-02T12:55:51.580973+00:00
+googlebot_noindex: true
 draft: false
 description: "EMDR therapy helps treat trauma, PTSD, anxiety, phobias, and more. Discover how this powerful eye movement technique works and what conditions it can effectivel"
 image: "/img/heroes/37719875.jpg"

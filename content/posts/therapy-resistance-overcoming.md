@@ -1,6 +1,7 @@
 ---
 title: "Overcoming Therapy Resistance When It Isn't Working"
 date: 2026-06-18T16:48:50.036962+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover proven strategies to overcome therapy resistance and make real progress in mental health treatment with expert-backed techniques."
 image: "/img/heroes/271639.jpg"

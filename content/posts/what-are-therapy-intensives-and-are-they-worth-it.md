@@ -1,6 +1,7 @@
 ---
 title: "What Are Therapy Intensives and Are They Worth It"
 date: 2026-08-03T16:04:57.225225+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover what therapy intensives are, how they work, and whether they're worth the investment for your mental health and personal growth goals."
 image: "/img/heroes/9064691.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "How ADHD Adults Can Find The Right Therapist"
 date: 2026-05-18T03:52:24.372505+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover effective therapy options for ADHD adults, including cognitive behavioral therapy, coaching, and medication management strategies to improve focus and "
 image: "/img/heroes/7176057.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "What an Intensive Outpatient Program Can Do for You"
 date: 2026-06-19T16:22:44.214458+00:00
+googlebot_noindex: true
 draft: false
 description: "Learn how intensive outpatient programs work, what to expect during sessions, who qualifies, and how IOP compares to other levels of mental health care."
 image: "/img/heroes/5711129.jpg"

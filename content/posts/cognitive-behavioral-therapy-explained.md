@@ -1,6 +1,7 @@
 ---
 title: "How Cognitive Behavioral Therapy Rewires Your Brain"
 date: 2026-05-26T16:12:49.624660+00:00
+googlebot_noindex: true
 draft: false
 description: "Learn how cognitive behavioral therapy works, what to expect from CBT sessions, and how this evidence-based treatment can help manage anxiety, depression, and m"
 image: "/img/heroes/9064691.jpg"

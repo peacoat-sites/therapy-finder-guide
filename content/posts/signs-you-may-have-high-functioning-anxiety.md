@@ -1,6 +1,7 @@
 ---
 title: "6 Hidden Signs of High-Functioning Anxiety"
 date: 2026-06-08T16:59:51.059991+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover the subtle signs of high functioning anxiety, from overthinking and perfectionism to hidden stress, and learn how to recognise and manage this conditio"
 image: "/img/heroes/4458263.jpg"

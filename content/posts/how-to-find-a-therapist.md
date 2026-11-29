@@ -1,6 +1,7 @@
 ---
 title: "Finding Your Right Therapist: A Practical Guide"
 date: 2026-05-27T22:04:54.082156+00:00
+googlebot_noindex: true
 draft: false
 description: "Find the right therapist for your needs with our step-by-step guide. Learn how to search, compare, and choose a mental health professional with confidence."
 image: "/img/heroes/8430313.jpg"

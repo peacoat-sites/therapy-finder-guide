@@ -1,6 +1,7 @@
 ---
 title: "What the New VA-HHS Psychedelic Therapy MOU Means for Therapists"
 date: 2026-07-18T14:38:21.699744+00:00
+googlebot_noindex: true
 draft: false
 description: "Explore how the new VA-HHS psychedelic therapy MOU impacts mental health professionals, from training requirements to clinical practice opportunities and career"
 image: "/img/heroes/7467927.jpg"

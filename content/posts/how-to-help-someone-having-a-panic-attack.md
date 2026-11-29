@@ -1,6 +1,7 @@
 ---
 title: "5 Ways To Ground Someone In A Panic Attack"
 date: 2026-06-04T12:24:46.132245+00:00
+googlebot_noindex: true
 draft: false
 description: "Learn how to help someone having a panic attack with calm, practical steps. Discover what to say, what to avoid, and when to seek professional help."
 image: "/img/heroes/37494324.jpg"

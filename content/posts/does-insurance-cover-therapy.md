@@ -1,6 +1,7 @@
 ---
 title: "Your Insurance Plan's Therapy Coverage Explained"
 date: 2026-05-26T04:43:25.906951+00:00
+googlebot_noindex: true
 draft: false
 description: "Find out if insurance covers therapy, what mental health benefits are included in your plan, and how to navigate copays, deductibles, and in-network providers."
 image: "/img/heroes/7735632.jpg"

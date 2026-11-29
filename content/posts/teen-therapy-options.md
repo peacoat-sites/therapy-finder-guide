@@ -1,6 +1,7 @@
 ---
 title: "Which Teen Therapy Option Works Best for You"
 date: 2026-05-25T12:48:33.503757+00:00
+googlebot_noindex: true
 draft: false
 description: "Explore the best teen therapy options available, from cognitive behavioral therapy to group counseling. Find the right mental health support for your teenager t"
 image: "/img/heroes/4100425.jpg"

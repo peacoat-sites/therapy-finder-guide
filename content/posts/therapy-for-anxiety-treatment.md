@@ -1,6 +1,7 @@
 ---
 title: "Anxiety Treatment Options Beyond Talk Therapy"
 date: 2026-05-19T11:31:16.564145+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover effective therapy options for anxiety treatment. Learn how CBT, mindfulness, and other proven approaches can help you manage symptoms and reclaim your "
 image: "/img/heroes/36729381.jpg"

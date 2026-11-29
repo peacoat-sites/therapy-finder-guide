@@ -1,6 +1,7 @@
 ---
 title: "Therapy for Adult Children of Alcoholics: A Practical Guide"
 date: 2026-06-21T15:30:58.100585+00:00
+googlebot_noindex: true
 draft: false
 description: "Discover effective therapy options for adult children of alcoholics to heal childhood trauma, break unhealthy patterns, and build healthier relationships."
 image: "/img/heroes/7176305.jpg"

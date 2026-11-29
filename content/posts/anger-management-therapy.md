@@ -1,6 +1,7 @@
 ---
 title: "Anger Management Therapy: How It Works and Who It Helps"
 date: 2026-05-25T22:13:59.812462+00:00
+googlebot_noindex: true
 draft: false
 description: "Anger management therapy helps you understand and control anger triggers. Learn effective techniques to reduce stress, improve relationships, and achieve emotio"
 image: "/img/heroes/783941.jpg"

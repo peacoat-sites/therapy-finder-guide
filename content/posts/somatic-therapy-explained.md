@@ -1,6 +1,7 @@
 ---
 title: "How Your Body Holds Onto Stress: A Somatic Therapy Guide"
 date: 2026-05-20T04:50:24.472596+00:00
+googlebot_noindex: true
 draft: false
 description: "Somatic therapy explained: Learn how this body-focused healing approach treats trauma and emotional pain by reconnecting mind and body for lasting wellness."
 image: "/img/heroes/9064779.jpg"
