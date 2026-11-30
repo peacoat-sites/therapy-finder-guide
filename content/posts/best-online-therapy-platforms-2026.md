@@ -3,7 +3,7 @@ title: "Best Online Therapy Platforms"
 date: 2026-06-06T14:59:55.763821+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Discover the best online therapy platforms of 2026. Compare top-rated services by cost, features, and therapist quality to find the right mental health support "
+description: "The best online therapy depends on fit, not advertising. See how platforms differ on matching, insurance, cost and the type of therapy you get."
 image: "/img/heroes/17485350.jpg"
 categories: ["Finding Help"]
 tags: ["best", "online", "therapy", "platforms", "2026"]

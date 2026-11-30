@@ -1,9 +1,9 @@
 ---
-title: "Counseling for Divorce and Separation: Finding Support Through Transition"
+title: "Therapy for Divorce and Separation: Finding Support"
 date: 2026-07-13T16:08:56.633039+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Explore how counseling helps during divorce and separation. Learn what to expect, types of therapy, and how professional support eases emotional transitions."
+description: "Therapy for divorce works best when it fits your situation. Read what divorce counseling is, which therapy types help, what it costs and how to help kids."
 image: "/img/heroes/3958379.jpg"
 categories: ["Life Events"]
 tags: ["counseling", "divorce", "separation"]
