@@ -42,6 +42,7 @@
   {
     "label": "Therapist Shortage by State",
     "url": "/therapist-shortage-by-state/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "find a therapist",
