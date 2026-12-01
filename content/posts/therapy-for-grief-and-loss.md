@@ -100,9 +100,9 @@ Mindfulness-based tools are genuinely useful here, not because grief needs to be
 
 ## Sources
 
-- Shear, M.K. et al. (2016): "Optimizing Treatment of Complicated Grief: A Randomized Clinical Trial," *JAMA Psychiatry*. Foundational trial comparing CGT to standard interpersonal therapy.
-- Johannsen, M. et al. (2019): "Efficacy of Psychological Interventions for Grief After Bereavement," *PLOS ONE*. Systematic review of 54 studies on grief intervention outcomes.
-- American Psychological Association: Grief resource overview, including definitions of prolonged grief disorder and evidence-based treatments.
+- [Shear et al. (2016), JAMA Psychiatry: Optimizing Treatment of Complicated Grief](https://doi.org/10.1001/jamapsychiatry.2016.0892): Randomized clinical trial on treatment of complicated grief.
+- [Johannsen et al. (2019), Journal of Affective Disorders: Psychological interventions for grief in adults: A systematic review and meta-analysis of randomized controlled trials](https://doi.org/10.1016/j.jad.2019.04.065): Systematic review and meta-analysis of grief interventions
+- [American Psychological Association](https://www.apa.org/): Professional organization offering psychology resources, including guidance on grief.
 - [SAMHSA's treatment locator](https://findtreatment.gov/): Free database for finding licensed mental health professionals, including those with sliding scale or Medicaid access.
 - [988 Suicide and Crisis Lifeline](https://988lifeline.org/): 24/7 support for acute distress, available by call or text.
 

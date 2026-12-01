@@ -112,10 +112,9 @@ If one or both partners are working on their own reactivity or stress, a structu
 
 ## Sources
 
-- Patricia Papernow (2013): *Surviving and Thriving in Stepfamily Relationships*, foundational research on stepfamily development stages and therapeutic approaches.
-- *Journal of Family Psychology* (2015): Study on couple alliance as a predictor of stepfamily cohesion and child adjustment outcomes.
-- National Stepfamily Resource Center: Practitioner training standards and stepfamily statistics, maintained through Auburn University's Center for Children, Youth and Families.
-- Ron Deal, *The Smart Stepfamily* (updated edition): Research-informed guidance on stepfamily integration with practical application.
+- [Papernow (2013), Surviving and Thriving in Stepfamily Relationships: What Works and What Doesn't](https://www.taylorfrancis.com/books/mono/10.4324/9780203813645/surviving-thriving-stepfamily-relationships-patricia-papernow): Routledge book on stepfamily clinical work and research
+- [National Stepfamily Resource Center](https://www.stepfamilies.info/about/): Auburn University Center for Children, Youth and Families division offering stepfamily resources
+- [Ron L. Deal, The Smart Stepfamily: Seven Steps to a Healthy Family](https://store.focusonthefamily.com/the-smart-stepfamily/): revised and expanded edition with updated research on stepfamily integration
 - National Alliance on Mental Illness (NAMI), [nami.org](https://www.nami.org/): Resources on family transitions, child behavioral changes, and mental health support access.
 
 ---

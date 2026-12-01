@@ -109,11 +109,11 @@ A client referred after two hospitalizations for self-harm connected to borderli
 
 ## Sources
 
-- Young, J.E., Klosko, J.S., & Weishaar, M.E. (2003). *Schema Therapy: A Practitioner's Guide.* Guilford Press. The foundational clinical text.
-- Giesen-Bloo, J., van Dyck, R., Spinhoven, P., et al. (2006). Outpatient Psychotherapy for Borderline Personality Disorder. *Archives of General Psychiatry*, 63(6), 649-658. The major RCT establishing schema therapy's efficacy for BPD.
-- Morina, N., Lancee, J., & Arntz, A. (2017). Imagery rescripting as a clinical intervention for aversive memories: A meta-analysis. *Journal of Behavior Therapy and Experimental Psychiatry*, 55, 6-15. Meta-analysis supporting the imagery rescripting component.
-- International Society of Schema Therapy (ISST): Official body for schema therapy training and certification. isst-online.com.
-- Young Schema Questionnaire (YSQ): The primary validated assessment tool for identifying early maladaptive schemas, widely used in schema therapy research and clinical practice.
+- [Young, Klosko & Weishaar (2003), Schema Therapy: A Practitioner's Guide](https://www.routledge.com/Schema-Therapy-A-Practitioners-Guide/Young-Klosko-Weishaar/p/book/9781593853723): foundational clinical text on schema therapy, Guilford Press
+- [Giesen-Bloo et al. (2006), Archives of General Psychiatry: Outpatient Psychotherapy for Borderline Personality Disorder](https://doi.org/10.1001/archpsyc.63.6.649): randomized trial of schema therapy for BPD
+- [Morina, Lancee & Arntz (2017), Journal of Behavior Therapy and Experimental Psychiatry: Imagery rescripting as a clinical intervention for aversive memories: A meta-analysis](https://doi.org/10.1016/j.jbtep.2016.11.003): meta-analysis
+- [Schema Therapy Society (ISST)](https://schematherapysociety.org/): international society for schema therapy
+- [Young Schema Questionnaire, Long Form (YSQ-L3)](https://www.schematherapy.com/id53.htm): instrument for assessing early maladaptive schemas, from the Schema Therapy Institute
 
 ---
 

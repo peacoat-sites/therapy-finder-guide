@@ -114,11 +114,9 @@ That's normal. People sometimes try CBT, feel like something's missing, then add
 
 ## Sources
 
-- JAMA Psychiatry (2022): Meta-analysis on cognitive-behavioral therapy efficacy for anxiety disorders and depression, demonstrating short-term effectiveness across panic disorder, GAD, and social anxiety.
-- Leichsenring, F., & Rabung, S. (2011): "Effectiveness of long-term psychodynamic psychotherapy," *JAMA*, examining longitudinal outcomes and quality-of-life improvements with extended treatment.
-- Barlow, D.H., et al. (2017): Comparative effectiveness research on psychotherapy modalities, highlighting outcome variability based on disorder specificity and treatment alignment.
-- Psychology Today Therapist Directory: Searchable resource for mental health providers filtered by approach, location, insurance, and specialization.
-- SAMHSA National Helpline Treatment Locator: Comprehensive referral service for mental health and substance use treatment providers nationwide.
+- [Leichsenring & Rabung (2011), Psychodynamic Psychotherapy Research: Effectiveness of Long-Term Psychodynamic Psychotherapy: First Meta-Analytic Evidence and Its Discussion](https://doi.org/10.1007/978-1-60761-792-1_3): Discussion of meta-analytic evidence on long-term psychodynamic therapy
+- [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): searchable directory for finding therapists, psychologists and counselors
+- [FindTreatment.gov](https://findtreatment.gov/): SAMHSA locator for mental health and substance use treatment providers
 
 ---
 

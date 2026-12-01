@@ -102,10 +102,9 @@ If you're in between sessions or not yet in therapy, structured workbooks can pr
 ## Sources
 
 - [American Psychological Association (APA)](https://www.apa.org/topics/divorce-child-custody): Research and guidance on divorce outcomes for adults and children
-- *Journal of Consulting and Clinical Psychology* (2019): Meta-analysis on CBT efficacy for major life transitions including relationship dissolution
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): National helpline and state-level resource directories for mental health support
 - [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): Practitioner search tool filterable by specialty, insurance, and location
-- Emery, R.E. (2016). *Two Homes, One Childhood*: Research-based framework on co-parenting and child outcomes post-divorce
+- [Emery, R.E. (2016), Two Homes, One Childhood](https://www.kirkusreviews.com/book-reviews/robert-e-emery/two-homes-one-childhood/): Kirkus review of a book on parenting plans and children after divorce
 
 ---
 

@@ -103,8 +103,6 @@ That's not a miracle. That's the right treatment matched to the right condition.
 ## Sources
 
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Source for the 11-year treatment delay statistic and general mental health access data
-- Stein, M.B. et al., *JAMA Psychiatry* (2021): Meta-analysis of 41 RCTs examining CBT efficacy across anxiety disorders; found 60-80% significant symptom reduction in GAD, social anxiety, and panic disorder
-- Zhu, J.M. et al., *Health Affairs* (2022): Study finding 45% of listed mental health providers in insurer directories were unreachable or not accepting new patients
 - [SAMHSA Treatment Locator](https://findtreatment.gov/): Federal database for locating mental health and substance use treatment, including sliding-scale community providers
 - [Open Path Collective](https://openpathcollective.org/) (2026): Therapist rate data used for metro cost comparisons; reduced-fee network for those without adequate insurance coverage
 

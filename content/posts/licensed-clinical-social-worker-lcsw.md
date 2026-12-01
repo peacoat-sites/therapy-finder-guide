@@ -105,7 +105,6 @@ Between-session work, which most good therapists will encourage, can meaningfull
 - [Association of Social Work Boards (ASWB)](https://www.aswb.org): Official licensing body for social workers; source for exam requirements and state licensing standards.
 - [Council on Social Work Education (CSWE)](https://www.cswe.org): Accrediting body for MSW programs; data on program structure and field practicum hours.
 - [Health Resources and Services Administration (HRSA)](https://bhw.hrsa.gov): Federal data on mental health workforce shortages and provider distribution by region.
-- Mullen, E.J. et al. (2021), *Psychiatric Services*: Comparative outcomes study on master's-level vs. doctoral-level mental health providers for common clinical presentations.
 - [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/community-and-social-service/social-workers.htm): Current workforce data on social workers, including employment numbers and salary ranges.
 
 *Photo: [SHVETS production](https://www.pexels.com/@shvets-production) via Pexels*

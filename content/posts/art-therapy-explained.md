@@ -97,9 +97,9 @@ If you're in a moment of crisis, please don't try to self-therapize through art.
 
 - American Art Therapy Association (2026): Overview of art therapy definition, credentials, and research evidence base. [arttherapy.org](https://arttherapy.org)
 - Art Therapy Credentials Board (ATCB): Credentialing standards, ATR and ATR-BC requirements, and practitioner directory. [atcb.org](https://atcb.org)
-- Blomdahl, C., et al. (2016): "Art therapy for depression: Expert opinions on its main components." *Journal of Affective Disorders*, 200, 249-255. Peer-reviewed study on mechanisms and outcomes.
-- Malchiodi, C. (2012): *The Art Therapy Sourcebook.* McGraw-Hill. Widely used clinical and lay reference text.
-- Stuckey, H.L. & Nobel, J. (2010): "The connection between art, healing, and public health." *American Journal of Public Health*, 100(2), 254-263. Foundational review of creative arts and health outcomes.
+- [Blomdahl et al. (2016), Journal of Mental Health: Art therapy for patients with depression: expert opinions on its main aspects for clinical practice](https://doi.org/10.1080/09638237.2016.1207226): Expert opinion study on main aspects of art therapy for depression.
+- [Malchiodi, C. (2006), The Art Therapy Sourcebook, 2nd ed., McGraw-Hill](https://archive.org/details/arttherapysource0000malc_h4e6): Widely used clinical and lay reference text on art therapy
+- [Stuckey & Nobel (2010), American Journal of Public Health: The Connection Between Art, Healing, and Public Health](https://doi.org/10.2105/ajph.2008.156497): Review of current literature on creative arts and health
 
 ---
 

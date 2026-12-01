@@ -108,11 +108,10 @@ One practical note from having sat in on intake calls: when you contact a therap
 
 ## Sources
 
-- Hofmann, S.G. et al. (2012): "The Efficacy of Cognitive Behavioral Therapy: A Review of Meta-analyses." *Cognitive Therapy and Research*, Springer.
-- Linehan, M.M. et al. (1991): Randomized controlled trial of DBT for BPD, published in *Archives of General Psychiatry*.
+- [Hofmann et al. (2012), Cognitive Therapy and Research: The Efficacy of Cognitive Behavioral Therapy: A Review of Meta-analyses](https://doi.org/10.1007/s10608-012-9476-1): Review of meta-analyses on CBT efficacy
+- [Linehan et al. (1991), Archives of General Psychiatry: Cognitive-behavioral treatment of chronically parasuicidal borderline patients](https://www.semanticscholar.org/paper/Cognitive-behavioral-treatment-of-chronically-Linehan-Armstrong/ae63540156b9e12e91cebd13a9403f5c3b762293): Randomized trial of DBT for borderline personality disorder
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Treatment type descriptions, helpline resources, and insurance navigation guides.
 - [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): Filter by therapy type, insurance, and location.
-- Cuijpers, P. et al. (2021): "The effects of psychotherapies for depression: a meta-analytic review." *Psychological Medicine*, Cambridge University Press.
 
 ---
 

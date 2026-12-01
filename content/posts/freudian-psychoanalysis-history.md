@@ -90,8 +90,8 @@ For readers curious about understanding their own relational patterns before or 
 - [American Psychoanalytic Association](https://www.apsa.org/): resources on psychoanalytic theory, training, and finding practitioners
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): overview of psychotherapy types including psychodynamic approaches
 - [Society of Clinical Psychology (APA Division 12)](https://www.div12.org/): research summaries on evidence-based psychological treatments
-- Freud, S. & Breuer, J., *Studies on Hysteria* (1895): foundational text; primary source for early psychoanalytic theory
-- Freud, S., *The Ego and the Id* (1923): source of the structural model (id, ego, superego)
+- [Breuer & Freud (1895), Studies on Hysteria](https://victorianweb.org/science/freud/hysteria.html): Foundational early psychoanalytic text
+- [Freud (1923), The Ego and the Id](https://www.cambridge.org/core/books/abs/what-freud-really-meant/new-architecture-of-the-mind-the-ego-and-the-id-1923/0AD4457BB32F602F1BD872E5E6973FF7): Cambridge chapter on the work that introduced the id, ego, superego model
 
 ---
 

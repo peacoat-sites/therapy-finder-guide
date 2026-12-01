@@ -98,11 +98,9 @@ One thing I'd skip: most anxiety apps that aren't built on CBT or ACT principles
 
 ## Sources
 
-- *Psychological Medicine* (2021): Meta-analysis of CBT outcomes across anxiety disorders, 11,000+ participants
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Helpline resources, condition information, treatment-finder tools
 - [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): Filter-based directory for finding specialty-trained therapists by location and insurance
-- Cochrane Database of Systematic Reviews (2020): Review of video vs. in-person CBT delivery outcomes
-- International OCD Foundation (IOCDF): Clinician training standards and directory for ERP-trained therapists
+- [International OCD Foundation](https://iocdf.org/): Organization offering OCD information and resources, including finding treatment providers.
 
 ---
 

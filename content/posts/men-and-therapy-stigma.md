@@ -88,11 +88,9 @@ One more thing, and this is the part that's easy to skip: don't disappear after 
 
 ## Sources
 
-- American Psychological Association (2023): "Men and Mental Health" report on treatment gaps and barriers by gender
-- SAMHSA National Survey on Drug Use and Health (2025): Annual data on mental health service utilization by gender
-- *Journal of Counseling Psychology* (2021): Study on men's anticipated vs. actual peer stigma around mental health help-seeking
-- Centers for Disease Control and Prevention (2024): Suicide mortality data by gender, ages 25 to 64
-- Addis, M.E. & Mahalik, J.R. (2003): "Men, masculinity, and the contexts of help seeking," *American Psychologist* 58(1), a foundational paper that still holds up
+- [SAMHSA (2025), Key Substance Use and Mental Health Indicators in the US: Results from the 2024 NSDUH](https://www.samhsa.gov/data/sites/default/files/reports/rpt56287/2024-nsduh-annual-national/2024-nsduh-annual-national-html-071425-edited/2024-nsduh-annual-national.htm): Annual national report covering mental health treatment
+- [CDC NCHS, Data Brief 572: Changes in Suicide Rates in the United States From 2023 to 2024](https://www.cdc.gov/nchs/products/databriefs/db572.htm): Official suicide mortality data by sex and age groups
+- [Addis & Mahalik (2003), American Psychologist: Men, masculinity, and the contexts of help seeking](https://doi.org/10.1037/0003-066x.58.1.5): foundational paper on men's help seeking
 
 ---
 

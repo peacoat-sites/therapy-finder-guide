@@ -64,7 +64,7 @@ Simtriyo isn't a cure, and it won't be right for everyone. But for a population 
 ## Sources
 
 - [Otsuka US – Official FDA Approval Press Release](https://www.otsuka-us.com/otsuka-shares-fda-review-update-for-centanafadine) (July 24, 2026)
-- [Psychiatric Times – A New Mechanism for ADHD: Centanafadine's FDA Approval](https://www.psychiatrictimes.com/view/a-new-mechanism-for-adhd-raman-baweja-md-on-centanafadinefda-approval) (Late July 2026)
+- [Psychiatric Times: A New Mechanism for ADHD: Raman Baweja, MD, on Centanafadine's FDA Approval](https://www.psychiatrictimes.com/view/a-new-mechanism-for-adhd-raman-baweja-md-on-centanafadine-s-fda-approval): article on the approval
 - [Healthline – FDA Approves New CNS Drug Simtriyo for Adults and Children](https://www.healthline.com/health-news/fda-approves-ndsri-simtriyo-adhd-adults-children) (July 29, 2026)
 - [Fierce Pharma – FDA Approves Otsuka's ADHD Drug Simtriyo](https://www.fiercepharma.com/pharma/fda-approves-otsuka-adhd-drug-simtriyo-teeing-its-next-major-cns-launch) (Late July 2026)
 - [Psychology Today – A New ADHD Medication Is Here. Read the Fine Print.](https://www.psychologytoday.com/us/blog/talking-scientifically-about-mental-health/202608/a-new-adhd-medication-is-here-read-the-fine) (August 2026)

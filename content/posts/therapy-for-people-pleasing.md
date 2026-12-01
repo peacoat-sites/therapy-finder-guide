@@ -85,11 +85,10 @@ One honest caveat: I don't have strong data on digital-only therapy platforms fo
 
 ## Sources
 
-- Walker, Pete (2013): *Complex PTSD: From Surviving to Thriving*, foundational text on fawn response as a trauma adaptation.
-- Muris, P. et al. (2017): Meta-analysis in *Behaviour Research and Therapy* on CBT outcomes for submissive and socially anxious behavior patterns.
-- Young, J.E., Klosko, J.S., & Weishaar, M.E. (2003): *Schema Therapy: A Practitioner's Guide*, the clinical foundation for schema-based treatment of people pleasing and subjugation schemas.
+- [Walker (2013), Complex PTSD: From Surviving to Thriving](https://openlibrary.org/books/OL27167959M/Complex_PTSD): Book that popularized the fawn response as a trauma adaptation.
+- [Young, Klosko & Weishaar (2003), Schema Therapy: A Practitioner's Guide](https://www.guilford.com/books/Schema-Therapy/Young-Klosko-Weishaar/9781593853723): Guilford Press clinical foundation text for schema therapy.
 - [SAMHSA National Helpline and Treatment Locator](https://findtreatment.gov/): U.S. government resource for finding licensed mental health providers by location and specialty.
-- Shapiro, F. (2018): *Eye Movement Desensitization and Reprocessing: Basic Principles, Protocols, and Procedures*, primary clinical reference for EMDR practice and indications.
+- [Shapiro (2018), Eye Movement Desensitization and Reprocessing (EMDR) Therapy, 3rd ed.](https://www.guilford.com/books/Eye-Movement-Desensitization-and-Reprocessing-EMDR-Therapy/Francine-Shapiro/9781462532766): Guilford Press clinical reference for EMDR.
 
 ---
 

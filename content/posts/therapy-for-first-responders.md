@@ -104,9 +104,8 @@ Check whether your department has a certified peer support team and introduce yo
 
 ## Sources
 
-- Kirschman, E. (2018). *I Love a Cop: What Police Families Need to Know* (4th ed.). Guilford Press. Foundational text on law enforcement psychological culture and family impact.
-- Ho, F.Y.Y. et al. (2021). "The efficacy of EMDR for PTSD: A meta-analysis of randomized controlled trials." *Journal of Anxiety Disorders*. 26-trial meta-analysis showing significant symptom reduction.
-- Resick, P.A. & Schnicke, M.K. (1993). *Cognitive Processing Therapy for Rape Victims*. Sage Publications. Original CPT framework, since extended to trauma in occupational settings.
+- [Kirschman (2018), I Love a Cop: What Police Families Need to Know (3rd ed.)](https://www.guilford.com/books/I-Love-a-Cop/Ellen-Kirschman/9781462533855): Guilford Press book on police families
+- [Resick & Schnicke (1993), Cognitive Processing Therapy for Rape Victims: A Treatment Manual](https://books.google.co.uk/books/about/Cognitive_Processing_Therapy_for_Rape_Vi.html?id=6vp7vedC3Y4C): SAGE book presenting the original CPT framework.
 - [National Fallen Firefighters Foundation](https://www.firehero.org): Firefighter behavioral health programming and peer support resources.
 - [Safe Call Now](https://safecallnow.org): 24/7 confidential crisis line specifically for public safety personnel and families.
 

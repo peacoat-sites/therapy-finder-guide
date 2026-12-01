@@ -104,11 +104,9 @@ For example, consider someone who has done talk therapy for a decade and knows t
 
 ## Sources
 
-- Young, J.E., Klosko, J.S., & Weishaar, M.E. (2003): *Schema Therapy: A Practitioner's Guide* (Guilford Press), foundational text on schema modes and child work
+- [Young, Klosko & Weishaar (2003), Schema Therapy: A Practitioner's Guide](https://www.routledge.com/Schema-Therapy-A-Practitioners-Guide/Young-Klosko-Weishaar/p/book/9781593853723): foundational text on schema therapy, published by Guilford Press
 - [SAMHSA National Helpline and Treatment Locator](https://findtreatment.gov/): official U.S. resource for locating mental health and substance use services
-- Bakos, D.S., et al. (2021): Meta-analysis in *Psychological Medicine* on schema therapy outcomes for personality disorders and chronic depression
-- Schwartz, R.C. & Sweezy, M. (2020): *Internal Family Systems Therapy, Second Edition*, clinical manual for IFS practice
-- Haeyen, S. et al. (2022): Group schema therapy pilot study, *Journal of Behavior Therapy and Experimental Psychiatry*, Vol. 74
+- [Schwartz & Sweezy (2020), Internal Family Systems Therapy, Second Edition](https://www.guilford.com/books/Internal-Family-Systems-Therapy/Schwartz-Sweezy/9781462541461): clinical manual for IFS practice, Guilford Press
 
 ---
 

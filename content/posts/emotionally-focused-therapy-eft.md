@@ -89,9 +89,9 @@ If you're in EFT or considering it, some people find it helpful to work with str
 
 ## Sources
 
-- Johnson, S.M. (2004). *The Practice of Emotionally Focused Couple Therapy: Creating Connection*. Brunner-Routledge. The foundational clinical text for EFT couples work.
-- Wiebe, S.A. & Johnson, S.M. (2016). A review of the research in emotionally focused therapy for couples. *Family Process*, 55(3), 390-407. Comprehensive review of outcome studies.
-- Lebow, J.L., Chambers, A.L., Christensen, A., & Johnson, S.M. (2012). Research on the treatment of couple distress. *Journal of Marital and Family Therapy*, 38(1), 145-168.
+- [Johnson, S.M. (2004), The Practice of Emotionally Focused Couple Therapy: Creating Connection, Brunner-Routledge](https://books.google.com/books/about/The_Practice_of_Emotionally_Focused_Coup.html?id=GhY-WvLcxuoC): Clinical text on EFT for couples
+- [Wiebe & Johnson (2016), Family Process: A Review of the Research in Emotionally Focused Therapy for Couples](https://doi.org/10.1111/famp.12229): Review of outcome research on EFT
+- [Lebow et al. (2011), Journal of Marital and Family Therapy: Research on the Treatment of Couple Distress](https://doi.org/10.1111/j.1752-0606.2011.00249.x): Review of research on couple distress treatment
 - [International Centre for Excellence in Emotionally Focused Therapy (ICEEFT)](https://iceeft.com): The certifying body for EFT therapists; maintains a public therapist directory.
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org): General mental health resources and crisis support, including guidance on safety planning.
 

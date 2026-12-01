@@ -80,7 +80,7 @@ For readers who want to deepen their own skill work between sessions, CBT-based 
 - [988 Suicide and Crisis Lifeline](https://988lifeline.org/): Federal crisis line; call or text 988 for immediate support
 - [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): Searchable database of licensed U.S. therapists with filter options
 - [American Psychological Association (APA)](https://www.apa.org/topics/telehealth): Resources on telehealth therapy standards and effectiveness
-- [National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov/health/topics/mental-health-apps): Overview of digital mental health tools and considerations
+- [National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov/): Federal agency homepage on understanding and treating mental illnesses
 - [Substance Abuse and Mental Health Services Administration (SAMHSA)](https://www.samhsa.gov/find-help/national-helpline): National helpline and treatment locator
 
 ---

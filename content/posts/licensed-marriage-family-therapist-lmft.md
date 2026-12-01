@@ -109,7 +109,7 @@ These aren't replacements for treatment. They're practice tools. There's a diffe
 ## Sources
 
 - [AMFTRB (Association of Marital and Family Therapy Regulatory Boards)](https://www.amftrb.org/): Official body for LMFT licensure standards and examination requirements across U.S. states.
-- Flückiger, C., Del Re, A.C., Wampold, B.E., & Horvath, A.O. (2018): "The alliance in adult psychotherapy: A meta-analytic synthesis." *Psychotherapy*, 55(4), 316-340.
+- [Flückiger et al. (2018), Psychotherapy: The alliance in adult psychotherapy: A meta-analytic synthesis](https://doi.org/10.1037/pst0000172): meta-analysis of the therapeutic alliance in adult psychotherapy
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Helpline, resource directory, and policy information for mental health care access.
 - [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): Searchable national database with credential and specialty filters.
 - [American Association for Marriage and Family Therapy (AAMFT)](https://www.aamft.org/): Professional organization defining LMFT scope of practice and training standards.

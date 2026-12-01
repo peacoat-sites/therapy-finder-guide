@@ -74,11 +74,11 @@ Also: if you're in crisis right now, not a "my child is difficult" crisis but a 
 
 ## Sources
 
-- Eyberg, S.M., Nelson, M.M., & Boggs, S.R. (2008): "Evidence-based psychosocial treatments for children and adolescents with disruptive behavior," *Journal of Clinical Child & Adolescent Psychology*. Foundational review establishing PCIT's evidence base.
-- Thomas, R., & Zimmer-Gembeck, M.J. (2007): Meta-analysis of PCIT outcomes published in *Journal of Abnormal Child Psychology*, covering 13 studies and demonstrating consistent reductions in child behavior problems.
+- [Eyberg, Nelson & Boggs (2008), Journal of Clinical Child & Adolescent Psychology: Evidence-Based Psychosocial Treatments for Children and Adolescents With Disruptive Behavior](https://doi.org/10.1080/15374410701820117): review of evidence-based treatments
+- [Thomas & Zimmer-Gembeck (2007), Journal of Abnormal Child Psychology: Behavioral Outcomes of PCIT and Triple P: Review and Meta-Analysis](https://link.springer.com/article/10.1007/s10802-007-9104-9): Meta-analysis covering PCIT and Triple P outcomes
 - [PCIT International](https://www.pcit.org/): Official certifying and training organization; maintains the therapist locator database and treatment protocol standards.
-- Niec, L.N. (Ed.) (2018): *Handbook of Parent-Child Interaction Therapy*, Springer. Comprehensive clinical and research overview including special population adaptations.
-- McNeil, C.B., & Hembree-Kigin, T.L. (2010): *Parent-Child Interaction Therapy*, 2nd ed., Springer. The primary clinical manual used in therapist training programs.
+- [Niec (Ed.) (2018), Handbook of Parent-Child Interaction Therapy: Innovations and Applications for Research and Practice](https://link.springer.com/chapter/10.1007/978-3-319-97698-3_1): Springer handbook on PCIT research and practice
+- [McNeil & Hembree-Kigin (2010), Parent-Child Interaction Therapy, 2nd ed.](https://books.google.co.id/books?id=JwELgvbc9-UC): Springer clinical manual for PCIT
 
 ---
 

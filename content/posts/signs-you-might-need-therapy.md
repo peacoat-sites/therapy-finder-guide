@@ -107,10 +107,8 @@ The research on untreated depression and anxiety is not ambiguous: duration matt
 ## Sources
 
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Data on the average delay between symptom onset and treatment-seeking in mental health conditions.
-- American Psychological Association (2023): Survey data on therapy utilization, barriers to access, and treatment effectiveness across anxiety and depressive disorders.
 - [988 Suicide and Crisis Lifeline](https://988lifeline.org/): Federal crisis resource for individuals experiencing suicidal ideation or acute mental health emergencies.
-- JAMA Psychiatry (2022): Research on treatment outcomes for CBT and EMDR across anxiety, depression, and trauma-spectrum conditions.
-- National Institute of Mental Health (NIMH): Overview of evidence-based therapy types and their recommended applications by condition category.
+- [National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov/): Federal agency homepage on understanding and treating mental illnesses
 
 ---
 

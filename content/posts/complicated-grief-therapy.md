@@ -89,10 +89,8 @@ Third, don't assume your primary care doctor will recognize this. Many won't. If
 
 ## Sources
 
-- Shear MK et al. (2016): "Optimizing Treatment of Complicated Grief: A Randomized Clinical Trial." *JAMA Psychiatry*. Primary efficacy data for CGT versus IPT.
-- Eisma MC & Boelen PA (2021): Meta-analysis on prevalence of prolonged grief disorder. *World Psychiatry*.
-- Simon NM (2020): "Treating Complicated Grief." CGT telehealth delivery study, *Depression and Anxiety*.
-- DSM-5-TR (2022): Prolonged Grief Disorder (F43.8) diagnostic criteria, American Psychiatric Association.
+- [Shear et al. (2016), JAMA Psychiatry: Optimizing Treatment of Complicated Grief](https://doi.org/10.1001/jamapsychiatry.2016.0892): Randomized clinical trial of complicated grief treatment
+- [American Psychiatric Association (2022), DSM-5-TR: Prolonged Grief Disorder](https://psychiatryonline.org/doi/10.1176/appi.pn.2023.12.12.28): Psychiatric News coverage of the Prolonged Grief Disorder diagnosis and criteria
 - [Columbia University Center for Complicated Grief](https://complicatedgrief.columbia.edu/): Training programs and clinician registry, active as of August 2026.
 
 ---

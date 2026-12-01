@@ -62,4 +62,3 @@ Rules move quickly in this space. Two states joined the compact in the two month
 - [Psychology.org: PSYPACT states guide](https://www.psychology.org/resources/psypact-states/) (2026)
 - [Counseling Compact: member states and implementation status](https://counselingcompact.org/) (2026)
 - [Social Work Licensure Compact: enactment tracker](https://swcompact.org/) (2026)
-- Published therapist fee surveys and directory rate listings for self-pay ranges (2025-2026)

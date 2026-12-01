@@ -105,7 +105,7 @@ SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) ca
 ## Sources
 
 - [American College of Physicians (2016): Clinical Practice Guideline recommending CBT-I as first-line treatment for chronic insomnia disorder in adults.](https://www.acpjournals.org/doi/10.7326/M15-2175)
-- [van Straten et al., *Sleep Medicine Reviews* (2018): Meta-analysis of 87 studies on CBT-I efficacy, supporting 70-80% responder rates across formats.](https://www.sciencedirect.com/science/article/pii/S1087079216301216)
+- [van Straten et al. (2018), Sleep Medicine Reviews: CBT-I meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28392168/): Meta-analysis of 87 randomized trials of cognitive behavioral therapy for insomnia, reporting effect sizes
 - [Somryst (Pear Therapeutics): FDA-cleared prescription digital therapeutic for chronic insomnia, with independent RCT validation.](https://somryst.com/)
 - [SAMHSA National Helpline and treatment locator (findtreatment.gov): Free, confidential referral service for mental health and behavioral health providers.](https://findtreatment.gov/)
 

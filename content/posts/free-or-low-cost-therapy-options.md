@@ -106,8 +106,8 @@ And if you're managing anxiety or depression alongside therapy, or waiting for y
 - [SAMHSA National Survey on Drug Use and Health (2023)](https://www.samhsa.gov/data/): Annual federal data on mental health service use and barriers to access, including cost and wait time data
 - [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): Searchable directory of licensed therapists with filters for sliding scale fees, insurance, and specialty
 - [Health Resources & Services Administration, HRSA](https://findahealthcenter.hrsa.gov/): Federal locator for Federally Qualified Health Centers with integrated behavioral health services
-- Wang, P.S. et al. (2005), "Twelve-month use of mental health services in the United States," *Archives of General Psychiatry*: Foundational research on the gap between onset of mental illness and first treatment contact (median 11 years)
-- Bishop, T.F. et al. (2022), "Acceptance of insurance by psychiatrists," *JAMA Internal Medicine*: Study documenting the high rate of inaccurate or unreachable in-network mental health provider listings
+- [Wang et al. (2005), Archives of General Psychiatry: Twelve-Month Use of Mental Health Services in the United States](https://doi.org/10.1001/archpsyc.62.6.629): Research on mental health service use in the US
+- [Bishop et al. (2014), JAMA Psychiatry: Acceptance of Insurance by Psychiatrists and the Implications for Access to Mental Health Care](https://doi.org/10.1001/jamapsychiatry.2013.2862): Study of psychiatrist insurance acceptance and access to care
 
 ---
 

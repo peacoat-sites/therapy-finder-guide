@@ -120,11 +120,11 @@ SAMHSA's treatment locator at findtreatment.gov is free, takes about 90 seconds 
 
 ## Sources
 
-- Pennebaker, J.W. & Smyth, J.M. (2016): *Opening Up by Writing It Down*, third edition. Summary of three decades of expressive writing research, including symptom reduction outcomes.
+- [Pennebaker & Smyth (2016), Opening Up by Writing It Down, 3rd ed. (Guilford Press)](https://www.guilford.com/books/Opening-Up-by-Writing-It-Down/Pennebaker-Smyth/9781462524921): Book on expressive writing research and its effects on health and emotional well-being
 - [SAMHSA National Helpline and Treatment Locator](https://findtreatment.gov/): Federal resource for finding mental health and substance use treatment services.
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Guides for finding therapy, understanding diagnoses, and accessing peer support.
-- Clark, D.A. & Beck, A.T.: *The Anxiety and Worry Workbook* (Guilford Press). CBT-based structured workbook with validated exercises.
-- Smyth, J.M. (1998): Meta-analysis in *Journal of Consulting and Clinical Psychology* on written emotional expression effects: effect sizes ranged from d=0.47 for psychological outcomes.
+- [Clark & Beck, The Anxiety and Worry Workbook (Guilford Press)](https://www.guilford.com/books/The-Anxiety-and-Worry-Workbook/Clark-Beck/9781462546169): CBT-based structured workbook for anxiety and worry
+- [Smyth (1998), Journal of Consulting and Clinical Psychology: Written emotional expression: Effect sizes, outcome types, and moderating variables](https://doi.org/10.1037/0022-006x.66.1.174): Meta-analysis of written emotional expression effects
 
 ---
 

@@ -102,7 +102,7 @@ If you're doing EMDR work and your therapist has recommended [journaling between
 ## Sources
 
 - [EMDR International Association (EMDRIA)](https://www.emdria.org): Professional organization for EMDR practitioners; publishes training standards and research guidelines
-- Shapiro, F. (2018). *Eye Movement Desensitization and Reprocessing (EMDR) Therapy: Basic Principles, Protocols, and Procedures* (3rd ed.). Guilford Press: The definitive clinical text on EMDR protocol
+- [Shapiro, F. (2018), EMDR Therapy: Basic Principles, Protocols, and Procedures, 3rd ed., Guilford Press](https://www.guilford.com/books/Eye-Movement-Desensitization-and-Reprocessing-EMDR-Therapy/Francine-Shapiro/9781462532766): Clinical text on EMDR protocol
 - [World Health Organization (2013). Guidelines for the Management of Conditions Specifically Related to Stress](https://www.who.int/publications/i/item/9789241505406): Recommends EMDR as a first-line treatment for PTSD in adults
 - [VA/DoD Clinical Practice Guideline for PTSD (2023)](https://www.healthquality.va.gov/guidelines/mh/ptsd/): Lists EMDR among strongly recommended treatments for PTSD
 

@@ -91,11 +91,10 @@ If you're working through anxiety between sessions, a structured workbook can he
 
 ## Sources
 
-- JAMA Psychiatry (2020): Study on racial/ethnic match in therapeutic relationships and treatment retention among Black and Latinx patients.
 - [SAMHSA Treatment Locator](https://findtreatment.gov/): Official federal resource for locating mental health and substance use treatment by location.
 - [988 Suicide and Crisis Lifeline](https://988lifeline.org/): National crisis support network with expanded multilingual access.
-- Therapy for Black Girls Directory (Joy Harden Bradford, Ph.D.): Curated therapist directory specifically serving Black women and girls, with ongoing vetting standards.
-- Asian Mental Health Collective: Community-sourced directory of Asian-identified therapists with sliding-scale filter.
+- [Therapy for Black Girls](https://therapyforblackgirls.com/): Therapist directory and mental health resource serving Black women and girls
+- [Asian Mental Health Collective](https://www.asianmhc.org/): Community organization building support for Asian mental health, with a therapist directory
 
 ---
 
