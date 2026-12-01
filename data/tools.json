@@ -38,5 +38,19 @@
       "types"
     ],
     "desc": "Compare CBT, DBT, and other therapy types side by side."
+  },
+  {
+    "label": "Therapist Shortage by State",
+    "url": "/therapist-shortage-by-state/",
+    "icon": "📊",
+    "match": [
+      "find a therapist",
+      "finding a therapist",
+      "shortage",
+      "rural",
+      "waitlist",
+      "access"
+    ],
+    "desc": "See how hard it is to find a therapist in your state."
   }
 ]
