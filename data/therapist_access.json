@@ -1,0 +1,572 @@
+{
+ "title": "Mental Health Professional Shortages and Therapist Supply by State",
+ "as_of": "HRSA shortage designations retrieved 2026-11-30; BLS employment for May 2025; Census 2025 population estimates",
+ "source": "HRSA shortage areas, BLS Occupational Employment and Wage Statistics, Census Bureau",
+ "source_url": "https://data.hrsa.gov/topics/health-workforce/shortage-areas",
+ "findings": [
+  "About 31.0% of Americans, roughly 108 million people, live in a federally designated mental health professional shortage area (or belong to a designated shortage population).",
+  "Closing every current mental health shortage designation would take about 5,145 more full-time practitioners, by HRSA's count.",
+  "Largest share of residents in shortage areas: Wyoming (96.1%), Montana (92.4%), South Carolina (74.6%).",
+  "Smallest share: Vermont (0.0%), Pennsylvania (5.4%), Massachusetts (6.0%).",
+  "Mental health counselors per 100,000 residents range from Nevada (55.1) to New Hampshire (260.7)."
+ ],
+ "bars": {
+  "title": "Share of residents in mental health shortage areas",
+  "items": [
+   {
+    "label": "Wyoming",
+    "value": 96.1,
+    "display": "96.1%"
+   },
+   {
+    "label": "Montana",
+    "value": 92.4,
+    "display": "92.4%"
+   },
+   {
+    "label": "South Carolina",
+    "value": 74.6,
+    "display": "74.6%"
+   },
+   {
+    "label": "Mississippi",
+    "value": 70.9,
+    "display": "70.9%"
+   },
+   {
+    "label": "South Dakota",
+    "value": 70.0,
+    "display": "70.0%"
+   },
+   {
+    "label": "New Mexico",
+    "value": 66.5,
+    "display": "66.5%"
+   },
+   {
+    "label": "Idaho",
+    "value": 62.8,
+    "display": "62.8%"
+   },
+   {
+    "label": "Indiana",
+    "value": 62.4,
+    "display": "62.4%"
+   },
+   {
+    "label": "Alaska",
+    "value": 62.4,
+    "display": "62.4%"
+   },
+   {
+    "label": "Nebraska",
+    "value": 52.8,
+    "display": "52.8%"
+   },
+   {
+    "label": "Louisiana",
+    "value": 51.8,
+    "display": "51.8%"
+   },
+   {
+    "label": "North Dakota",
+    "value": 51.6,
+    "display": "51.6%"
+   }
+  ]
+ },
+ "note": "Shortage share = population covered by currently designated geographic and population mental health HPSAs (facility designations such as clinics and prisons are excluded), divided by Census population. Practitioners needed = HRSA's count of full-time practitioners required to remove those designations. Workforce columns are BLS employment per 100,000 residents; \"n/a\" means BLS did not publish an estimate. Counselors = substance abuse, behavioral disorder and mental health counselors; social workers = mental health and substance abuse social workers.",
+ "search_placeholder": "Search your state\u2026",
+ "columns": [
+  {
+   "key": "state",
+   "label": "State",
+   "primary": true
+  },
+  {
+   "key": "share",
+   "label": "Residents in shortage areas"
+  },
+  {
+   "key": "needed",
+   "label": "Practitioners needed"
+  },
+  {
+   "key": "c",
+   "label": "Counselors per 100k"
+  },
+  {
+   "key": "p",
+   "label": "Psychologists per 100k"
+  },
+  {
+   "key": "m",
+   "label": "Family therapists per 100k"
+  },
+  {
+   "key": "s",
+   "label": "MH social workers per 100k"
+  }
+ ],
+ "rows": [
+  {
+   "state": "Wyoming",
+   "share": "96.1%",
+   "needed": "22",
+   "c": "154.6",
+   "p": "8.5",
+   "m": "n/a",
+   "s": "34.0"
+  },
+  {
+   "state": "Montana",
+   "share": "92.4%",
+   "needed": "44",
+   "c": "159.0",
+   "p": "13.1",
+   "m": "8.7",
+   "s": "64.6"
+  },
+  {
+   "state": "South Carolina",
+   "share": "74.6%",
+   "needed": "168",
+   "c": "113.1",
+   "p": "n/a",
+   "m": "6.8",
+   "s": "12.9"
+  },
+  {
+   "state": "Mississippi",
+   "share": "70.9%",
+   "needed": "91",
+   "c": "70.7",
+   "p": "7.1",
+   "m": "4.7",
+   "s": "31.1"
+  },
+  {
+   "state": "South Dakota",
+   "share": "70.0%",
+   "needed": "34",
+   "c": "182.9",
+   "p": "12.8",
+   "m": "8.6",
+   "s": "24.6"
+  },
+  {
+   "state": "New Mexico",
+   "share": "66.5%",
+   "needed": "67",
+   "c": "113.9",
+   "p": "n/a",
+   "m": "7.5",
+   "s": "37.6"
+  },
+  {
+   "state": "Idaho",
+   "share": "62.8%",
+   "needed": "55",
+   "c": "147.3",
+   "p": "14.8",
+   "m": "6.9",
+   "s": "25.1"
+  },
+  {
+   "state": "Indiana",
+   "share": "62.4%",
+   "needed": "154",
+   "c": "170.5",
+   "p": "26.5",
+   "m": "7.3",
+   "s": "35.7"
+  },
+  {
+   "state": "Alaska",
+   "share": "62.4%",
+   "needed": "18",
+   "c": "175.0",
+   "p": "5.4",
+   "m": "8.1",
+   "s": "33.9"
+  },
+  {
+   "state": "Nebraska",
+   "share": "52.8%",
+   "needed": "29",
+   "c": "107.5",
+   "p": "38.2",
+   "m": "12.9",
+   "s": "44.6"
+  },
+  {
+   "state": "Louisiana",
+   "share": "51.8%",
+   "needed": "110",
+   "c": "139.0",
+   "p": "6.9",
+   "m": "n/a",
+   "s": "21.0"
+  },
+  {
+   "state": "North Dakota",
+   "share": "51.6%",
+   "needed": "15",
+   "c": "161.4",
+   "p": "21.3",
+   "m": "n/a",
+   "s": "30.0"
+  },
+  {
+   "state": "Kentucky",
+   "share": "50.4%",
+   "needed": "128",
+   "c": "166.9",
+   "p": "15.4",
+   "m": "7.2",
+   "s": "29.5"
+  },
+  {
+   "state": "Oklahoma",
+   "share": "49.2%",
+   "needed": "92",
+   "c": "124.9",
+   "p": "23.0",
+   "m": "n/a",
+   "s": "43.2"
+  },
+  {
+   "state": "Iowa",
+   "share": "48.1%",
+   "needed": "64",
+   "c": "109.0",
+   "p": "13.6",
+   "m": "7.4",
+   "s": "37.1"
+  },
+  {
+   "state": "Colorado",
+   "share": "45.9%",
+   "needed": "83",
+   "c": "248.1",
+   "p": "19.5",
+   "m": "15.0",
+   "s": "27.3"
+  },
+  {
+   "state": "Washington",
+   "share": "44.7%",
+   "needed": "158",
+   "c": "178.1",
+   "p": "15.9",
+   "m": "n/a",
+   "s": "43.6"
+  },
+  {
+   "state": "Ohio",
+   "share": "40.9%",
+   "needed": "195",
+   "c": "151.4",
+   "p": "17.5",
+   "m": "3.9",
+   "s": "50.8"
+  },
+  {
+   "state": "Texas",
+   "share": "40.7%",
+   "needed": "558",
+   "c": "67.5",
+   "p": "11.5",
+   "m": "4.4",
+   "s": "25.9"
+  },
+  {
+   "state": "West Virginia",
+   "share": "37.9%",
+   "needed": "84",
+   "c": "118.9",
+   "p": "52.1",
+   "m": "5.1",
+   "s": "23.8"
+  },
+  {
+   "state": "Georgia",
+   "share": "37.8%",
+   "needed": "149",
+   "c": "84.9",
+   "p": "9.9",
+   "m": "n/a",
+   "s": "11.8"
+  },
+  {
+   "state": "Rhode Island",
+   "share": "37.0%",
+   "needed": "15",
+   "c": "194.7",
+   "p": "37.7",
+   "m": "n/a",
+   "s": "71.8"
+  },
+  {
+   "state": "Minnesota",
+   "share": "36.8%",
+   "needed": "97",
+   "c": "121.9",
+   "p": "22.1",
+   "m": "83.5",
+   "s": "61.6"
+  },
+  {
+   "state": "Kansas",
+   "share": "36.5%",
+   "needed": "47",
+   "c": "87.3",
+   "p": "13.4",
+   "m": "6.4",
+   "s": "54.4"
+  },
+  {
+   "state": "Utah",
+   "share": "34.7%",
+   "needed": "53",
+   "c": "178.6",
+   "p": "28.8",
+   "m": "67.5",
+   "s": "35.0"
+  },
+  {
+   "state": "Oregon",
+   "share": "34.5%",
+   "needed": "71",
+   "c": "190.9",
+   "p": "12.6",
+   "m": "19.9",
+   "s": "52.2"
+  },
+  {
+   "state": "Missouri",
+   "share": "34.5%",
+   "needed": "113",
+   "c": "129.7",
+   "p": "13.4",
+   "m": "6.2",
+   "s": "26.2"
+  },
+  {
+   "state": "Hawaii",
+   "share": "34.5%",
+   "needed": "19",
+   "c": "147.3",
+   "p": "17.4",
+   "m": "15.4",
+   "s": "n/a"
+  },
+  {
+   "state": "Florida",
+   "share": "31.4%",
+   "needed": "379",
+   "c": "126.8",
+   "p": "13.0",
+   "m": "4.0",
+   "s": "21.9"
+  },
+  {
+   "state": "North Carolina",
+   "share": "29.2%",
+   "needed": "177",
+   "c": "92.0",
+   "p": "24.7",
+   "m": "12.5",
+   "s": "33.0"
+  },
+  {
+   "state": "Alabama",
+   "share": "27.4%",
+   "needed": "162",
+   "c": "n/a",
+   "p": "5.0",
+   "m": "3.7",
+   "s": "14.2"
+  },
+  {
+   "state": "Delaware",
+   "share": "27.1%",
+   "needed": "19",
+   "c": "160.4",
+   "p": "26.4",
+   "m": "37.7",
+   "s": "48.1"
+  },
+  {
+   "state": "Michigan",
+   "share": "26.9%",
+   "needed": "119",
+   "c": "99.7",
+   "p": "21.4",
+   "m": "5.8",
+   "s": "45.6"
+  },
+  {
+   "state": "Arizona",
+   "share": "26.6%",
+   "needed": "90",
+   "c": "131.0",
+   "p": "9.6",
+   "m": "n/a",
+   "s": "48.4"
+  },
+  {
+   "state": "Virginia",
+   "share": "23.7%",
+   "needed": "123",
+   "c": "202.0",
+   "p": "24.1",
+   "m": "10.5",
+   "s": "41.3"
+  },
+  {
+   "state": "Maryland",
+   "share": "23.5%",
+   "needed": "76",
+   "c": "155.3",
+   "p": "34.2",
+   "m": "7.3",
+   "s": "35.9"
+  },
+  {
+   "state": "Nevada",
+   "share": "23.1%",
+   "needed": "33",
+   "c": "55.1",
+   "p": "20.7",
+   "m": "n/a",
+   "s": "33.5"
+  },
+  {
+   "state": "Arkansas",
+   "share": "21.9%",
+   "needed": "34",
+   "c": "82.5",
+   "p": "11.9",
+   "m": "2.6",
+   "s": "33.4"
+  },
+  {
+   "state": "Tennessee",
+   "share": "21.4%",
+   "needed": "147",
+   "c": "123.6",
+   "p": "16.1",
+   "m": "19.7",
+   "s": "30.3"
+  },
+  {
+   "state": "Connecticut",
+   "share": "21.0%",
+   "needed": "49",
+   "c": "204.4",
+   "p": "17.9",
+   "m": "7.0",
+   "s": "41.8"
+  },
+  {
+   "state": "California",
+   "share": "20.2%",
+   "needed": "381",
+   "c": "192.1",
+   "p": "32.6",
+   "m": "88.9",
+   "s": "50.5"
+  },
+  {
+   "state": "Wisconsin",
+   "share": "19.6%",
+   "needed": "49",
+   "c": "139.6",
+   "p": "19.3",
+   "m": "3.0",
+   "s": "31.5"
+  },
+  {
+   "state": "Illinois",
+   "share": "19.4%",
+   "needed": "122",
+   "c": "159.2",
+   "p": "45.7",
+   "m": "6.8",
+   "s": "27.2"
+  },
+  {
+   "state": "District of Columbia",
+   "share": "18.2%",
+   "needed": "8",
+   "c": "181.6",
+   "p": "31.7",
+   "m": "n/a",
+   "s": "73.5"
+  },
+  {
+   "state": "New York",
+   "share": "18.2%",
+   "needed": "226",
+   "c": "133.8",
+   "p": "42.1",
+   "m": "3.8",
+   "s": "74.1"
+  },
+  {
+   "state": "Maine",
+   "share": "14.3%",
+   "needed": "11",
+   "c": "136.4",
+   "p": "n/a",
+   "m": "12.7",
+   "s": "131.5"
+  },
+  {
+   "state": "New Jersey",
+   "share": "10.6%",
+   "needed": "34",
+   "c": "148.8",
+   "p": "28.3",
+   "m": "42.3",
+   "s": "25.3"
+  },
+  {
+   "state": "New Hampshire",
+   "share": "6.5%",
+   "needed": "4",
+   "c": "260.7",
+   "p": "23.3",
+   "m": "4.9",
+   "s": "22.6"
+  },
+  {
+   "state": "Massachusetts",
+   "share": "6.0%",
+   "needed": "21",
+   "c": "254.3",
+   "p": "40.0",
+   "m": "8.4",
+   "s": "104.0"
+  },
+  {
+   "state": "Pennsylvania",
+   "share": "5.4%",
+   "needed": "28",
+   "c": "234.5",
+   "p": "24.0",
+   "m": "18.0",
+   "s": "26.8"
+  },
+  {
+   "state": "Vermont",
+   "share": "0.0%",
+   "needed": "0",
+   "c": "173.7",
+   "p": "29.5",
+   "m": "n/a",
+   "s": "49.6"
+  }
+ ]
+}
