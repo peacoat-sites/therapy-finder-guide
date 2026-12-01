@@ -234,3 +234,10 @@ input[type=range]{flex:1;accent-color:var(--accent,#059669)}
   renderPast();
 })();
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .tr-disclaimer { background: color-mix(in srgb, #fef2f2 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .tr-toast { background: color-mix(in srgb, #d1fae5 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .tr-past-del { background: color-mix(in srgb, #fee2e2 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>
