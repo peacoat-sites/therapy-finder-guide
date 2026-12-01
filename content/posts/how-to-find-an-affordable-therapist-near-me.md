@@ -29,7 +29,7 @@ Most people spend more time researching a new laptop than they spend researching
 
 ## Why Therapy Feels Unaffordable (And Why That Perception Is Partly Wrong)
 
-The sticker price is real. A standard therapy session with a licensed private-practice clinician runs anywhere from $100 to $300 per hour in most U.S. cities, and that number genuinely excludes a lot of people. But "private-practice, full fee" is only one option on a much longer list, and it's usually the only one people see because it's the most visible.
+The sticker price is real. A standard therapy session with a licensed private-practice clinician runs anywhere from $100 to $300 per hour in most U.S. cities, and that number genuinely excludes a lot of people. But "private-practice, full fee" is only one option on a much longer list, and it's usually the only one people see because it's the most visible. If openings are scarce where you live, our [therapist shortage by state](/therapist-shortage-by-state/) table shows how your state compares, using federal shortage-area data.
 
 What most coverage misses: the mental health care system is layered. Community mental health centers operate on sliding-scale fees. University training clinics charge $0 to $30 per session. Employer assistance programs cover sessions most employees never touch. Online platforms undercut traditional costs significantly. None of these are secret. They're just not marketed the way private therapists are.
 
