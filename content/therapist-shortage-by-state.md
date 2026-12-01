@@ -4,7 +4,7 @@ slug: "therapist-shortage-by-state"
 date: 2026-11-30
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
-author_title: "Therapy Access"
+author_title: "Finding a Therapist"
 description: "Which states have the most residents in federal mental health shortage areas, and how many counselors, psychologists and family therapists each state has per 100,000 people."
 categories: ["Cost & Access"]
 featured_depth: true

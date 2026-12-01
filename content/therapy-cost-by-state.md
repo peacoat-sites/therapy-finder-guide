@@ -4,7 +4,7 @@ slug: "therapy-cost-by-state"
 date: 2026-07-18
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
-author_title: "Therapy Navigator"
+author_title: "Finding a Therapist"
 description: "Typical self-pay therapy session costs in all 50 states plus DC, and every state's PSYPACT status, so you know whether an online psychologist in another state can legally see you."
 categories: ["Cost & Access"]
 featured_depth: true
