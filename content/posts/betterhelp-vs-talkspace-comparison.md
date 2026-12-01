@@ -59,7 +59,7 @@ Here's where most comparisons mislead you. They quote a weekly rate and leave ou
 
 **Talkspace** has a tiered structure. Messaging-only plans are cheaper; plans that include live video sessions cost more. The important differentiator: Talkspace accepts many insurance plans, including some major commercial carriers and, depending on your state, Medicaid. If you have coverage that includes mental health benefits, Talkspace could cost you far less out of pocket than BetterHelp. Some users pay only their copay.
 
-[Check your insurance first](/does-insurance-cover-therapy/). Log into your benefits portal or call the member services number on your card. Ask specifically whether Talkspace is in-network. If it is, the price comparison between the two platforms collapses. Talkspace wins on cost.
+Check your insurance first. Log into your benefits portal or call the member services number on your card. Ask specifically whether Talkspace is in-network. If it is, the price comparison between the two platforms collapses. Talkspace wins on cost.
 
 If you have no insurance or [your plan doesn't cover telehealth](/insurance-network-therapy-providers/), the gap between the two narrows and other factors matter more.
 

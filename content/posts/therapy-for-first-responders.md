@@ -56,7 +56,7 @@ Not all therapy modalities are equal for trauma, and the research on this is pre
 
 **EMDR (Eye Movement Desensitization and Reprocessing)** consistently shows up as one of the most effective treatments for first responder PTSD. A 2021 meta-analysis published in the *Journal of Anxiety Disorders* reviewed 26 randomized controlled trials and found EMDR produced significant reductions in PTSD symptom severity, often in fewer sessions than traditional talk therapy. For someone who can't take six months off the job to do deep therapeutic work, that matters.
 
-**CPT (Cognitive Processing Therapy)** was originally developed for [combat veterans](/therapy-for-veterans-with-combat-trauma/) and sexual assault survivors, but the research on its effectiveness with law enforcement and firefighters is solid. Dr. Patricia Resick, who developed CPT at the University of Missouri, has described the therapy's core goal as helping people "get unstuck" from thoughts like "I should have done more" or "I'm broken." That particular thought pattern is epidemic among first responders, especially after line-of-duty deaths or pediatric calls.
+**CPT (Cognitive Processing Therapy)** was originally developed for combat veterans and sexual assault survivors, but the research on its effectiveness with law enforcement and firefighters is solid. Dr. Patricia Resick, who developed CPT at the University of Missouri, has described the therapy's core goal as helping people "get unstuck" from thoughts like "I should have done more" or "I'm broken." That particular thought pattern is epidemic among first responders, especially after line-of-duty deaths or pediatric calls.
 
 **Prolonged Exposure (PE)** is another well-supported option, though it tends to feel more intense in the short term because it involves deliberately revisiting traumatic memories in a controlled setting. Some first responders find it the most effective precisely because it doesn't feel like "just talking." Others find it too much while still on active duty. Honest answer: it depends on the person and the timing.
 
@@ -64,7 +64,7 @@ What about medication? It can help, especially for acute symptoms like hyperarou
 
 For example, if a firefighter begins EMDR with a clinician trained in first responder trauma after a fatal structure fire, a PCL-5 score might drop from a severe range into a moderate range over roughly 12 sessions, with nightly nightmares becoming occasional ones while the person remains on the job.
 
-Learn more about [trauma-focused therapy types](/how-to-find-a-trauma-informed-therapist/) from your department's Employee Assistance Program, or ask a potential therapist directly which modalities they use and why.
+Learn more from your department's Employee Assistance Program, or ask a potential therapist directly which modalities they use and why.
 
 ---
 

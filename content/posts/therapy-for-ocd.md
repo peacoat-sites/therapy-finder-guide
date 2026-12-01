@@ -45,7 +45,7 @@ One more thing worth saying clearly: having intrusive thoughts does not make som
 
 If you take one thing away from this article, make it this: **Exposure and Response Prevention (ERP)** is the most evidence-supported therapy for OCD available today. Every major clinical guideline names it as first-line psychological treatment.
 
-ERP is a specialized form of cognitive behavioral therapy. You can read more about CBT's broader applications in our [cognitive behavioral therapy explained](/cognitive-behavioral-therapy-explained/) guide, but ERP takes the principles in a specific direction. The basic idea: you gradually, deliberately expose yourself to the situations or thoughts that trigger obsessions, and then you resist performing the compulsion. You sit with the anxiety instead of escaping it.
+ERP is a specialized form of cognitive behavioral therapy that takes the principles in a specific direction. The basic idea: you gradually, deliberately expose yourself to the situations or thoughts that trigger obsessions, and then you resist performing the compulsion. You sit with the anxiety instead of escaping it.
 
 That sounds brutal on paper. In practice, a well-trained therapist builds this carefully. You don't start with your worst fear. You work with your therapist to build what's called an "exposure hierarchy," a ranked list of triggers from least distressing to most. You start at the bottom and work your way up over weeks or months.
 
@@ -63,7 +63,7 @@ ERP is the cornerstone, but it's not the only tool in the room.
 
 **Inference-Based CBT (I-CBT)** is a newer approach showing real promise. It specifically targets the reasoning process behind obsessions, the tendency to distrust one's own senses and rely instead on "what ifs." If you've ever known intellectually that the stove is off and still couldn't shake the doubt, that gap between knowing and feeling is exactly what I-CBT addresses.
 
-**Dialectical Behavior Therapy (DBT)** doesn't treat OCD directly, but some of its skills, particularly distress tolerance and mindfulness, are used as supplements when emotional dysregulation makes engaging with ERP difficult. Our overview of [what DBT therapy is](/dbt-therapy-what-is-it/) covers those core skills in more detail.
+**Dialectical Behavior Therapy (DBT)** doesn't treat OCD directly, but some of its skills, particularly distress tolerance and mindfulness, are used as supplements when emotional dysregulation makes engaging with ERP difficult.
 
 **Medication** also plays a role. SSRIs (selective serotonin reuptake inhibitors) are FDA-approved for OCD treatment and work for many people, often in combination with therapy. Higher doses are sometimes used than for depression treatment. This is a conversation to have with a psychiatrist or prescribing physician, not a decision to make alone.
 
@@ -73,7 +73,7 @@ This is where a lot of people get stuck.
 
 **Step 1: Understand what you're looking for.** You want a licensed therapist (LCSW, LPC, psychologist, or similar) with specific training in ERP for OCD. General CBT training is not the same thing. Ask directly: "Have you been trained in ERP for OCD specifically? Do you regularly treat OCD clients?"
 
-**Step 2: Use the right directories.** Start with the IOCDF's "Find a Therapist" tool at iocdf.org. Then cross-reference with Psychology Today's therapist directory to read provider bios and check insurance. Our guide to [how to find the right therapist](/how-to-find-a-therapist/) walks through the vetting process in more detail.
+**Step 2: Use the right directories.** Start with the IOCDF's "Find a Therapist" tool at iocdf.org. Then cross-reference with Psychology Today's therapist directory to read provider bios and check insurance.
 
 **Step 3: Sort out the insurance question early.** Don't wait until you've found someone you like to check coverage. Call your insurance company and ask: "Does my plan cover outpatient mental health services? Do I need a referral? Does [therapist's name] accept my plan?" Our article on [finding a therapist that takes insurance](/insurance-network-therapy-providers/) can help you prepare for that conversation.
 

@@ -2,7 +2,7 @@
 title: "How to Find the Right Therapist for Depression"
 date: 2026-05-25T10:41:52.016680+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover effective therapy options for depression, including CBT, talk therapy, and more. Learn how professional treatment can help you reclaim your well-being "
 image: "/img/heroes/8560213.jpg"
 categories: ["Conditions"]

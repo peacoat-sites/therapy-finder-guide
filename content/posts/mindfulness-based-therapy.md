@@ -31,7 +31,7 @@ Your heart's pounding in the waiting room. Anxiety about the anxiety itself, spi
 
 Let's get this straight: mindfulness-based therapy isn't meditation with a clinical label, and it's not one technique. It's a family of structured, evidence-supported treatments that fold mindfulness into therapy itself. The big two are Mindfulness-Based Stress Reduction (MBSR), which Jon Kabat-Zinn created at the University of Massachusetts in 1979, and Mindfulness-Based Cognitive Therapy (MBCT), built on MBSR specifically to stop depression from coming back.
 
-MBCT mixes the attention-training part of mindfulness with thought-restructuring from cognitive behavioral therapy. Want to understand how that CBT foundation works? Our [complete breakdown of Cognitive Behavioral Therapy](/cognitive-behavioral-therapy-explained/) gets into it. There's also Dialectical Behavior Therapy (DBT), which treats mindfulness as one of four core skill modules, and Acceptance and Commitment Therapy (ACT), where you watch your thoughts rather than battle them.
+MBCT mixes the attention-training part of mindfulness with thought-restructuring from cognitive behavioral therapy. There's also Dialectical Behavior Therapy (DBT), which treats mindfulness as one of four core skill modules, and Acceptance and Commitment Therapy (ACT), where you watch your thoughts rather than battle them.
 
 What mindfulness-based therapy isn't: a spiritual belief system you have to adopt, a substitute for medication when medication's actually needed, or a way to feel good constantly. Any therapist promising that is lying.
 
@@ -60,7 +60,7 @@ Strongest evidence for:
 
 Grief often responds well to mindfulness-based work. It helps you sit with pain instead of constantly running from it. Our [grief counseling guide](/grief-counseling-guide/) covers how different therapy types, including mindfulness ones, support loss.
 
-Where it's less effective alone: acute crises, active psychosis, or serious trauma without a [trauma-informed therapist](/types-of-therapy-explained/). Trauma needs special care. Unguided mindfulness can sometimes intensify flashbacks or dissociation. This is why a licensed professional matters, not just a meditation app.
+Where it's less effective alone: acute crises, active psychosis, or serious trauma without a trauma-informed therapist. Trauma needs special care. Unguided mindfulness can sometimes intensify flashbacks or dissociation. This is why a licensed professional matters, not just a meditation app.
 
 ## What to Expect in an Actual Session
 
@@ -112,9 +112,9 @@ Now the practical part: a treatment that sounds good only helps if you can actua
 
 Not every therapist saying "I use mindfulness" has formal training in MBCT or MBSR. Those are structured programs with specific protocols. Ask directly: "Do you have training in MBCT or MBSR specifically, and have you completed a supervised training program?" Look for certification from the Center for Mindfulness at UMass Medical School, the Oxford Mindfulness Centre, or similar organizations.
 
-[SAMHSA's treatment locator](https://findtreatment.gov/) helps you search for licensed mental health providers in your area, many with specialty information listed. Our [how to find a therapist](/how-to-find-a-therapist/) guide walks through the full process.
+[SAMHSA's treatment locator](https://findtreatment.gov/) helps you search for licensed mental health providers in your area, many with specialty information listed. Our how to find a therapist guide walks through the full process.
 
-Insurance coverage is inconsistent. MBCT from a licensed professional is often billable under standard outpatient mental health benefits. Group MBSR through hospitals or wellness centers may not be. Our article on [whether insurance covers therapy](/does-insurance-cover-therapy/) explains what to ask your insurer first.
+Insurance coverage is inconsistent. MBCT from a licensed professional is often billable under standard outpatient mental health benefits. Group MBSR through hospitals or wellness centers may not be. Contact your insurer to ask what mental health services they cover.
 
 Cost barriers aren't always final. Community mental health centers, university training clinics, and sliding-scale therapists exist. Don't assume it's out of reach before you've checked those options.
 

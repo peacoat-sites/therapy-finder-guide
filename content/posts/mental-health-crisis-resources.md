@@ -2,7 +2,7 @@
 title: "Finding Help Fast: Your Mental Health Crisis Toolkit"
 date: 2026-05-29T08:47:39.819971+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Not sure if what you are feeling is an emergency? Find 24/7 crisis lines including 988, text and chat options, and how to get help right now."
 image: "/img/heroes/23496453.jpg"
 categories: ["Crisis"]

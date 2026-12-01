@@ -2,7 +2,7 @@
 title: "Healing From Trauma: Evidence-Based Therapy Approaches"
 date: 2026-05-27T02:34:29.839682+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover effective trauma therapy approaches, evidence-based treatments, and coping strategies to help survivors heal from PTSD and emotional wounds."
 image: "/img/heroes/8964945.jpg"
 categories: ["Conditions"]

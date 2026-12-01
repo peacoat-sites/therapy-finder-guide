@@ -64,7 +64,7 @@ This is where I see people go wrong most often. They search "therapist near me,"
 
 - Have you worked with clients experiencing prolonged or complicated grief, not just acute loss?
 - Are you familiar with Complicated Grief Treatment (CGT) or Prolonged Grief Disorder treatment protocols?
-- How do you think about the difference between [grief and depression](/therapy-for-depression-and-anxiety-together/)?
+- How do you think about the difference between grief and depression?
 
 That last question is genuinely diagnostic of a therapist's sophistication on this topic. Grief and depression overlap, but they're different, and treatment differs accordingly. A therapist who blurs them together without nuance is going to treat the wrong thing.
 

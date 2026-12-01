@@ -47,7 +47,7 @@ The individual version, officially called Emotionally Focused Individual Therapy
 
 The research base for EFIT is thinner than for EFT couples work. I don't want to overstate it. There are promising studies, particularly around depression and trauma, but this is an area where more controlled trials are still needed. If you're drawn to attachment-based individual work, ask any prospective therapist directly about their training and what the evidence currently shows. A good therapist won't be defensive about that question.
 
-Emotionally Focused Family Therapy (EFFT) extends the model to [parent-child relationships](/family-therapy-benefits/). It's particularly used when adolescents are struggling and family communication has broken down. The same principles apply: find the cycle, access the underlying attachment needs, create new bonding moments.
+Emotionally Focused Family Therapy (EFFT) extends the model to parent-child relationships. It's particularly used when adolescents are struggling and family communication has broken down. The same principles apply: find the cycle, access the underlying attachment needs, create new bonding moments.
 
 ## What EFT Is Not Good For
 

@@ -33,7 +33,7 @@ Most people write it off before they've tried it. They picture a church basement
 
 Group therapy isn't a support group, though both matter. Support groups are peer-led, open-ended, and centered on shared experience. Group therapy is run by a licensed mental health professional, structured toward specific therapeutic goals, and usually time-limited. Sessions run 60 to 90 minutes with groups ranging from five to fifteen people.
 
-Several formats exist. Process groups focus on interpersonal dynamics, using what happens between members as the therapeutic material. Psychoeducational groups teach specific skills, like anxiety management or conflict communication techniques. Skills-based groups, often rooted in Dialectical Behavior Therapy (DBT), follow a curriculum and stay closed, meaning the same members show up the whole time. If you want to understand how skills-based groups actually work, our guide on [what DBT therapy is](/dbt-therapy-what-is-it/) spells it out.
+Several formats exist. Process groups focus on interpersonal dynamics, using what happens between members as the therapeutic material. Psychoeducational groups teach specific skills, like anxiety management or conflict communication techniques. Skills-based groups, often rooted in Dialectical Behavior Therapy (DBT), follow a curriculum and stay closed, meaning the same members show up the whole time.
 
 The therapist's role shifts by format. In a process group, they often step back, letting group interaction generate the therapeutic work. In a psychoeducational or skills group, they're more active, more like a teacher or coach. Both work. What's right depends on what you're addressing.
 

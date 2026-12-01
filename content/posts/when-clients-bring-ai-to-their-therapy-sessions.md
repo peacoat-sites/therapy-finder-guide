@@ -15,7 +15,7 @@ slug: "when-clients-bring-ai-to-their-therapy-sessions"
 affiliate_disclosure: true
 ---
 
-Picture this: a client walks into your office, sits down, and within the first five minutes says, "Well, my AI told me I probably have borderline personality disorder." The therapist across from them pauses. The client has spent two weeks in deep conversation with a chatbot, arrived with a diagnosis in hand, and now the entire [first session](/questions-to-ask-a-therapist-before-first-session/) is spent unpacking an AI-generated narrative rather than building the therapeutic relationship from the ground up.
+Picture this: a client walks into your office, sits down, and within the first five minutes says, "Well, my AI told me I probably have borderline personality disorder." The therapist across from them pauses. The client has spent two weeks in deep conversation with a chatbot, arrived with a diagnosis in hand, and now the entire first session is spent unpacking an AI-generated narrative rather than building the therapeutic relationship from the ground up.
 
 This isn't a rare edge case anymore. It's Tuesday. It's every week. And a landmark survey released in June 2026 has finally put hard numbers to what clinicians have been whispering about in supervision rooms and professional Slack channels for months.
 

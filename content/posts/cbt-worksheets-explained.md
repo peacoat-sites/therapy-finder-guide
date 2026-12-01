@@ -29,7 +29,7 @@ Most people who pick up a CBT worksheet for the first time stare at it for a sol
 
 That's not a motivation problem. It's a context problem. Nobody told them what the worksheet is actually for, or why filling in a box about "evidence against this thought" is supposed to help with anything. So let's fix that.
 
-[Cognitive Behavioral Therapy worksheets](/cognitive-behavioral-therapy-explained/) are structured writing exercises built around one central idea: your thoughts, feelings, and behaviors are connected, and you can learn to interrupt unhelpful patterns by examining them on paper. That's the whole thing. Everything else flows from that.
+Cognitive Behavioral Therapy worksheets are structured writing exercises built around one central idea: your thoughts, feelings, and behaviors are connected, and you can learn to interrupt unhelpful patterns by examining them on paper. That's the whole thing. Everything else flows from that.
 
 Some people turn that abstract idea into something genuinely useful for themselves, while others spend months filling out worksheets mechanically without getting much out of them. The difference almost always comes down to whether they understood what they were doing and why.
 

@@ -85,7 +85,7 @@ Some of the most studied uses:
 - **PTSD:** Sometimes paired with or used instead of trauma-focused approaches like [EMDR therapy](/emdr-phases-explained/).
 - **Eating disorders and substance use:** Acceptance-based work can interrupt the shame spirals that trigger relapse.
 
-If anger's a big part of what you're navigating, note that ACT principles show up in some [anger management therapy](/anger-management-therapy/) programs too, since a lot of anger comes from trying to avoid the pain underneath.
+If anger's a big part of what you're navigating, note that ACT principles show up in some anger management therapy programs too, since a lot of anger comes from trying to avoid the pain underneath.
 
 ---
 
@@ -121,9 +121,9 @@ If you want structured exercises to do between sessions, *The Happiness Trap* by
 
 Not every therapist listing ACT on their profile actually knows it well. The Association for Contextual Behavioral Science (ACBS) keeps a therapist directory at contextualscience.org, which is a solid starting point for someone genuinely trained.
 
-More broadly, our guide on [how to find the right therapist](/how-to-find-a-therapist/) walks you through the whole vetting process, including what to ask on that first call. You might ask directly: "How do you typically use ACT in your work?" A good answer names specific processes like defusion or values clarification instead of just calling it "mindfulness-based."
+You might ask directly: "How do you typically use ACT in your work?" A good answer names specific processes like defusion or values clarification instead of just calling it "mindfulness-based."
 
-Cost can be a real barrier. Before you assume ACT is out of reach, check our breakdown of [does insurance cover therapy](/does-insurance-cover-therapy/). Many insurers cover ACT since it's considered evidence-based. For other options, SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) can help you find lower-cost or sliding-scale providers near you.
+Cost can be a real barrier. Many insurers cover ACT since it's considered evidence-based. For other options, SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) can help you find lower-cost or sliding-scale providers near you.
 
 If you're in crisis right now with thoughts of suicide or self-harm, contact the [988 Suicide and Crisis Lifeline](https://988lifeline.org/) by calling or texting 988. ACT is powerful, but it's not a crisis tool. Crisis support is.
 

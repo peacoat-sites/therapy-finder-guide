@@ -47,7 +47,7 @@ One concrete thing: breathing. Specifically, making your exhale longer than your
 
 Cold water helps too. Splashing it on your face, or holding ice, triggers what's called the dive reflex, which slows heart rate. Blunt, physical, and it actually works.
 
-If you're [supporting someone else in crisis](/how-to-help-someone-having-a-panic-attack/), the instinct to fix or reason them out of it is almost always wrong in the first few minutes. Presence and a calm voice matter more than words. "I'm here, I'm not going anywhere" is more useful than any explanation.
+If you're supporting someone else in crisis, the instinct to fix or reason them out of it is almost always wrong in the first few minutes. Presence and a calm voice matter more than words. "I'm here, I'm not going anywhere" is more useful than any explanation.
 
 ## Who to Call (and When to Call Them)
 
@@ -57,7 +57,7 @@ This is where most crisis guides fall apart, because they list resources without
 
 **Crisis Text Line:** Text HOME to 741741. Good option if speaking out loud feels impossible, or if you're in a place where you can't talk privately. Response times vary, but trained crisis counselors are on the other end.
 
-**[Mobile Crisis Teams](/mental-health-crisis-resources/):** Many cities now have these. They're mental health professionals who respond to crises in the community, without police involvement, which matters for a lot of people. You can find out if your county has one by calling 988 and asking, or searching "[your county] mobile crisis team."
+**Mobile Crisis Teams:** Many cities now have these. They're mental health professionals who respond to crises in the community, without police involvement, which matters for a lot of people. You can find out if your county has one by calling 988 and asking, or searching "[your county] mobile crisis team."
 
 **Emergency Room:** Use this for psychiatric emergencies you genuinely can't manage otherwise: active psychosis, a suicide attempt, inability to keep yourself safe. ERs aren't ideal mental health environments, and waiting times can be brutal, but they're equipped for medical stabilization. If you or someone you know has ingested something harmful or injured themselves, go immediately.
 

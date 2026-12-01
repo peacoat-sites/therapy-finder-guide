@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most articles about intensive outpatient programs describe what the acronym stands for and then pad the rest with reassurances. That's not useful. Here's what you actually need to know.
 
-An IOP sits between two other levels of care: full [inpatient hospitalization](/inpatient-vs-outpatient-mental-health-treatment/) (where you sleep at the facility) and standard weekly outpatient therapy (one 50-minute session, see you next Tuesday). It's structured treatment, multiple times a week, for several hours at a stretch, but you go home at night. That's the whole structural difference. What matters more is when it fits and when it doesn't.
+An IOP sits between two other levels of care: full inpatient hospitalization (where you sleep at the facility) and standard weekly outpatient therapy (one 50-minute session, see you next Tuesday). It's structured treatment, multiple times a week, for several hours at a stretch, but you go home at night. That's the whole structural difference. What matters more is when it fits and when it doesn't.
 
 ## Who Actually Belongs in an IOP
 

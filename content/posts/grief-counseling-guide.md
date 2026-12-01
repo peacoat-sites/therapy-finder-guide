@@ -56,7 +56,7 @@ If you're having thoughts of suicide or self-harm, please don't wait to talk to 
 
 Grief counseling isn't one-size-fits-all. Different therapeutic approaches work depending on the type of loss, what you actually need, and whether there's an underlying condition like depression, anxiety, or trauma involved.
 
-**Cognitive Behavioral Therapy (CBT):** This is one of the most well-researched approaches for grief. CBT helps you identify thought patterns that are keeping you stuck, things like believing you could have prevented the loss, or that happiness is no longer possible. If you want to understand how this works in detail, our [explanation of Cognitive Behavioral Therapy](/cognitive-behavioral-therapy-explained/) covers it thoroughly.
+**Cognitive Behavioral Therapy (CBT):** This is one of the most well-researched approaches for grief. CBT helps you identify thought patterns that are keeping you stuck, things like believing you could have prevented the loss, or that happiness is no longer possible. If you want to understand how this works in detail, our explanation of Cognitive Behavioral Therapy covers it thoroughly.
 
 **Complicated Grief Treatment (CGT):** Developed specifically for PGD, this is a structured, evidence-based protocol running about 16 sessions. It borrows from both CBT and interpersonal therapy. Research from Columbia University found it outperformed standard CBT for complicated grief specifically.
 
@@ -74,7 +74,7 @@ Finding a therapist when you're already exhausted by grief is genuinely hard. He
 
 **Step 1: Clarify what you're looking for.** Do you want someone who specializes in death and bereavement specifically? Or are you dealing with a non-death loss like divorce or job loss? This filters your search considerably.
 
-**Step 2: Check your insurance.** Therapy is often more affordable than people assume when insurance is involved. Our guide on [whether insurance covers therapy](/does-insurance-cover-therapy/) breaks down what to expect. Call the member services number on the back of your card and ask specifically for therapists with a bereavement or grief specialty.
+**Step 2: Check your insurance.** Therapy is often more affordable than people assume when insurance is involved. Call the member services number on the back of your card and ask specifically for therapists with a bereavement or grief specialty.
 
 **Step 3: Use a verified directory.** Psychology Today's therapist finder, ADEC's directory at adec.org, and [SAMHSA's treatment locator](https://findtreatment.gov/) are all legitimate starting points. Look for therapists who list grief, bereavement, or loss as a specialty area.
 
@@ -82,19 +82,19 @@ Finding a therapist when you're already exhausted by grief is genuinely hard. He
 
 **Step 5: Ask one or two key questions in the first call.** You don't need to grill someone like you're hiring a CEO, but it's reasonable to ask: "What's your approach to working with grief?" and "Have you worked with losses similar to mine?" Trust your gut on how they respond.
 
-**Step 6: Give it at least three sessions before deciding it's not working.** The first session is mostly information gathering. The second and third are when you start to get a real sense of the fit. Our guide to [finding the right therapist](/how-to-find-a-therapist/) has more on evaluating fit over time.
+**Step 6: Give it at least three sessions before deciding it's not working.** The first session is mostly information gathering. The second and third are when you start to get a real sense of the fit.
 
 ## Grief Counseling for Specific Situations
 
 Loss isn't uniform. A few situations deserve specific mention.
 
-**Losing a child or losing a parent when you're a child:** These are among the most painful and complex grief experiences. For parents who have experienced the death of a child, organizations like The Compassionate Friends offer peer support specifically designed for that kind of loss. For children who've lost a parent or sibling, our [child therapy guide for parents](/child-therapy-guide-for-parents/) covers how to find age-appropriate support.
+**Losing a child or losing a parent when you're a child:** These are among the most painful and complex grief experiences. For parents who have experienced the death of a child, organizations like The Compassionate Friends offer peer support specifically designed for that kind of loss. For children who've lost a parent or sibling, our child therapy guide for parents covers how to find age-appropriate support.
 
 **Traumatic or sudden loss:** If someone died by suicide, homicide, accident, or disaster, grief often intersects with trauma. Standard grief counseling may not be enough on its own. Look specifically for therapists trained in both trauma and bereavement, and ask about trauma-focused protocols.
 
 **Anticipatory grief:** This is the grief that happens before a loss, when someone is dying or when a diagnosis carries a terminal prognosis. Grief counseling can help here too. Many hospice programs offer counseling for both the patient and the family members before and after death.
 
-**Grief in the context of a relationship:** Sometimes loss strains the relationship between partners or family members because people grieve very differently. One person wants to talk constantly; the other goes quiet. Couples counseling or family therapy can hold space for that, alongside individual work. If that's your situation, our article on [how couples therapy works](/couples-therapy-how-it-works/) addresses exactly how that process can support both partners simultaneously.
+**Grief in the context of a relationship:** Sometimes loss strains the relationship between partners or family members because people grieve very differently. One person wants to talk constantly; the other goes quiet. Couples counseling or family therapy can hold space for that, alongside individual work.
 
 ## What to Expect in Your First Few Sessions
 

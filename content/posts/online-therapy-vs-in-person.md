@@ -2,7 +2,7 @@
 title: "Online Therapy vs In Person: How to Choose What Works"
 date: 2026-05-22T04:57:50.458519+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the key differences between online therapy and in-person therapy to help you choose the best option for your mental health needs and lifestyle."
 image: "/img/heroes/5905961.jpg"
 categories: ["Therapy Types"]

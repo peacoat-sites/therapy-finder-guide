@@ -2,7 +2,7 @@
 title: "Starting Therapy as an Adult: A Practical First-Timer's Guide"
 date: 2026-05-22T07:31:43.242288+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Thinking about starting therapy as an adult? Discover practical tips on finding the right therapist, what to expect, and how to make the most of every session."
 image: "/img/heroes/9064338.jpg"
 categories: ["Getting Started"]

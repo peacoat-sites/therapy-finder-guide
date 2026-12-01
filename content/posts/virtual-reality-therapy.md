@@ -33,7 +33,7 @@ The short answer: VR therapy works best for specific phobias, PTSD, anxiety diso
 
 ## What VR Therapy Actually Is (and Isn't)
 
-The clinical term is "virtual reality exposure therapy" (VRET) when used for anxiety and trauma, though VR is also deployed for pain distraction, social skills training, and mindfulness. The core mechanism for [anxiety treatment](/therapy-for-anxiety-treatment/) is the same as traditional exposure therapy: you face a feared situation repeatedly, in a controlled way, until your nervous system recalibrates its threat response. VR just makes that exposure more controllable, repeatable, and measurable than real-world exposure.
+The clinical term is "virtual reality exposure therapy" (VRET) when used for anxiety and trauma, though VR is also deployed for pain distraction, social skills training, and mindfulness. The core mechanism for anxiety treatment is the same as traditional exposure therapy: you face a feared situation repeatedly, in a controlled way, until your nervous system recalibrates its threat response. VR just makes that exposure more controllable, repeatable, and measurable than real-world exposure.
 
 A therapist can pause the scenario, adjust intensity, replay a moment, and monitor your physiological responses, all without you having to book a flight to get on a plane or find an actual spider. That control matters enormously. One common misconception is that VR therapy works because it's "not real," so the brain doesn't react. The opposite is true: VR works because the brain *does* react. The fear response fires, and the therapeutic work happens inside that activation.
 

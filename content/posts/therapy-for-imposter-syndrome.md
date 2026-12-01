@@ -2,7 +2,7 @@
 title: "Therapy for Imposter Syndrome: What Helps"
 date: 2026-06-21T15:28:31.112921+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover effective therapy options for imposter syndrome to build confidence, silence self-doubt, and embrace your true abilities and accomplishments."
 image: "/img/heroes/6255629.jpg"
 categories: ["Conditions"]

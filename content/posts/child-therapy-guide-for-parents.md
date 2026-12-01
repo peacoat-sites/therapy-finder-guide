@@ -2,7 +2,7 @@
 title: "How Parents Can Support Their Child's Therapy"
 date: 2026-05-23T22:56:42.793692+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how child therapy works, what to expect, and how to support your child's mental health journey with this practical guide for parents."
 image: "/img/heroes/23495765.jpg"
 categories: ["Specialized"]

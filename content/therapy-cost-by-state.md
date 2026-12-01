@@ -52,7 +52,7 @@ If you want to translate a range into your actual annual number for weekly, biwe
 
 ## Deciding between local and cross-state care
 
-Having done this search both ways, my honest take: if your state is in the compact and you live outside a major metro, searching the whole compact usually finds a better fit faster, and often cheaper, because you are no longer limited to whoever has openings within driving distance. The tradeoffs are real, though. Crisis support is harder when your clinician is three states away, some issues genuinely benefit from in-person work, and [video versus in-person](/online-therapy-vs-in-person/) is not a tie for everyone.
+Having done this search both ways, my honest take: if your state is in the compact and you live outside a major metro, searching the whole compact usually finds a better fit faster, and often cheaper, because you are no longer limited to whoever has openings within driving distance. The tradeoffs are real, though. Crisis support is harder when your clinician is three states away, some issues genuinely benefit from in-person work, and video versus in-person is not a tie for everyone.
 
 Rules move quickly in this space. Two states joined the compact in the two months before this page was written, and the counselor and social worker compacts will change the picture for master's-level therapists over the next couple of years. I update this table when a state's status changes.
 

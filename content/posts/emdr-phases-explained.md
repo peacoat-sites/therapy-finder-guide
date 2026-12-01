@@ -40,7 +40,7 @@ A common misconception about EMDR is that the bilateral stimulation (the back-an
 
 **Phase 1: History and Treatment Planning.** Your therapist is doing a lot of work here that isn't immediately visible. They're asking about your history, your current symptoms, your relationships, your physical health. But underneath that, they're assessing what clinicians call your "window of tolerance." That's the range within which you can process difficult emotional material without either shutting down completely or flooding. They're also identifying what EMDR calls "targets," the specific memories or experiences that will become the focus of processing. Not every distressing memory is a target, and a good EMDR therapist will prioritize carefully.
 
-One thing only someone inside this process would notice: the [first session](/questions-to-ask-a-therapist-before-first-session/) often ends and you think, "we didn't do anything yet." That feeling is normal and it's actually a good sign. It means your therapist isn't rushing.
+One thing only someone inside this process would notice: the first session often ends and you think, "we didn't do anything yet." That feeling is normal and it's actually a good sign. It means your therapist isn't rushing.
 
 **Phase 2: Preparation.** This is where your therapist teaches you stabilization skills, things like the "Safe Place" exercise (building a mental image of somewhere you feel completely at ease), container techniques for tucking difficult material away between sessions, and whatever grounding methods work for your nervous system. Good EMDR therapists won't move to active processing until they're confident you can tolerate distress without falling apart afterward. That confidence has to be earned, not assumed.
 

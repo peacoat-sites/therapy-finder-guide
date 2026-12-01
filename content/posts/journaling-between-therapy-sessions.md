@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-If you've [recently started therapy](/starting-therapy-as-adult-guide/), or you're thinking about it, there's a good chance you've wondered what to do with the six days between sessions. An hour a week is genuinely not a lot of time. You and your therapist can only get so far before the session ends and you're back in your car, half-processed, sitting with things that didn't quite get resolved. That gap is real, and it matters.
+If you've recently started therapy, or you're thinking about it, there's a good chance you've wondered what to do with the six days between sessions. An hour a week is genuinely not a lot of time. You and your therapist can only get so far before the session ends and you're back in your car, half-processed, sitting with things that didn't quite get resolved. That gap is real, and it matters.
 
 Journaling between sessions can extend therapy's benefits beyond the session. It keeps the work going when your therapist isn't in the room.
 

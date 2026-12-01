@@ -2,7 +2,7 @@
 title: "Finding a Trauma Informed Therapist: What to Look For"
 date: 2026-06-05T12:21:36.164696+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Find a trauma-informed therapist who truly understands your needs. Learn what to look for, questions to ask, and where to search for the right specialist."
 image: "/img/heroes/5699500.jpg"
 categories: ["Specialized"]

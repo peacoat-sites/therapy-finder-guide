@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most [couples therapy articles](/couples-therapy-how-it-works/) act like every approach is roughly the same: two people, one therapist, talk it out. Gottman method is nothing like that. It's research-backed, highly specific about what you're looking for, and honestly, it works or it doesn't pretty fast. You'll know within six to eight sessions whether your therapist is doing real Gottman work or just calling it that.
+Most couples therapy articles act like every approach is roughly the same: two people, one therapist, talk it out. Gottman method is nothing like that. It's research-backed, highly specific about what you're looking for, and honestly, it works or it doesn't pretty fast. You'll know within six to eight sessions whether your therapist is doing real Gottman work or just calling it that.
 
 Here's what I mean by "specific." John and Julie Gottman spent decades in their lab at the University of Washington filming couples, measuring their heart rates, analyzing their language patterns down to individual words. They didn't guess. They watched what actually predicts divorce and what keeps relationships stable, then built a method around that data. The approach isn't "express your feelings more" or "listen better." It's "here are the four patterns destroying your marriage, here's how we measure them, and here's exactly how we interrupt them."
 

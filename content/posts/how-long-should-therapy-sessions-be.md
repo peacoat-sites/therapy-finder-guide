@@ -50,7 +50,7 @@ One thing worth knowing: when a therapist bills for a "90806" or "90837" CPT cod
 
 ## Why 50 Minutes Is Usually Enough (But Not Always)
 
-Fifty minutes is enough time to surface a problem, work through a piece of it, and land somewhere that isn't just raw and open-ended. That's not nothing. For approaches like [Cognitive Behavioral Therapy](/cognitive-behavioral-therapy-explained/), the structure of a 50-minute session actually fits the model: check-in, agenda-setting, skill work, homework assignment. Tidy.
+Fifty minutes is enough time to surface a problem, work through a piece of it, and land somewhere that isn't just raw and open-ended. That's not nothing. For approaches like Cognitive Behavioral Therapy, the structure of a 50-minute session actually fits the model: check-in, agenda-setting, skill work, homework assignment. Tidy.
 
 But some therapy types don't fit that mold.
 

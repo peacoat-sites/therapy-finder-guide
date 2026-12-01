@@ -38,7 +38,7 @@ Here's something that trips people up constantly: you don't have to be married, 
 
 LMFTs are trained through a systemic lens. What that means in plain language is that they're taught to look at a person's problems not just as individual symptoms, but as things that exist within relationships and family systems. Even if you're coming in alone to work on anxiety or grief, an LMFT is going to ask about your family of origin, your attachment patterns, your current relationships. That's not nosiness. That's the model.
 
-The training pipeline is rigorous. A master's degree in marriage and [family therapy](/family-therapy-benefits/) typically takes two to three years, after which the therapist must complete between 3,000 and 4,000 supervised clinical hours before sitting for the licensure exam (the exact number varies by state; California, where LMFT licensing originated, requires 3,000 hours). They also pass a national written exam through the Association of Marital and Family Therapy Regulatory Boards, the AMFTRB. This is not a weekend certification.
+The training pipeline is rigorous. A master's degree in marriage and family therapy typically takes two to three years, after which the therapist must complete between 3,000 and 4,000 supervised clinical hours before sitting for the licensure exam (the exact number varies by state; California, where LMFT licensing originated, requires 3,000 hours). They also pass a national written exam through the Association of Marital and Family Therapy Regulatory Boards, the AMFTRB. This is not a weekend certification.
 
 ## How LMFTs Compare to Other Therapists
 

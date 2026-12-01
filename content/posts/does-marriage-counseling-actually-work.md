@@ -25,7 +25,7 @@ author_title: "Therapy Research"
 author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-The honest answer is: sometimes. That's not the hedge you'll find in most articles about marriage counseling, which tend to land somewhere between cautious optimism and outright cheerleading. But vague encouragement doesn't help you decide whether to spend $150 per session on [couples therapy](/couples-therapy-how-it-works/) or have a harder conversation about whether your relationship is actually salvageable.
+The honest answer is: sometimes. That's not the hedge you'll find in most articles about marriage counseling, which tend to land somewhere between cautious optimism and outright cheerleading. But vague encouragement doesn't help you decide whether to spend $150 per session on couples therapy or have a harder conversation about whether your relationship is actually salvageable.
 
 So let's be specific about what the research says, where counseling tends to fail, and what actually predicts whether it'll work for you.
 

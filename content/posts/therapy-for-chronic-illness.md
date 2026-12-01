@@ -2,7 +2,7 @@
 title: "How Therapy Helps Manage Chronic Illness Symptoms"
 date: 2026-06-27T15:05:33.896459+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how therapy helps people with chronic illness manage pain, reduce stress, and improve quality of life through proven mental health strategies."
 image: "/img/heroes/7176317.jpg"
 categories: ["Conditions"]

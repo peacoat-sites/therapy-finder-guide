@@ -2,7 +2,7 @@
 title: "PhD vs PsyD: Which Therapy Degree Fits You"
 date: 2026-06-27T15:03:19.835119+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Compare psychologist PhD vs PsyD degrees including training, career paths, salary, and which doctoral program fits your goals in psychology."
 image: "/img/heroes/7972966.jpg"
 categories: ["Finding Help"]

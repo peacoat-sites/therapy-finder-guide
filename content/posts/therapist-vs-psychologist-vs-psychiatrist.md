@@ -2,7 +2,7 @@
 title: "Therapist vs Psychologist vs Psychiatrist: Who Do You Need?"
 date: 2026-05-18T06:57:23.565941+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Confused about therapist vs psychologist vs psychiatrist? Learn the key differences in training, treatment approaches, and when to see each mental health profes"
 image: "/img/heroes/23496502.jpg"
 categories: ["Finding Help"]
