@@ -38,7 +38,7 @@ Grief isn't an emotion. It's a full-body, full-mind reorganization. When someone
 
 That's why grief can feel so cognitively scrambling. Why you can't remember where you put your keys, why you'll feel fine for an hour and then find yourself devastated by a song in a grocery store.
 
-I made the mistake early in my own work of treating grief as a mood management problem. It's not. It's closer to an identity problem. And once I understood that, the kind of therapy I'd recommend for it changed significantly.
+Grief is often treated as a mood management problem. It's not. It's closer to an identity problem. Loss forces you to rebuild who you are without a person, role, or future you counted on, so the kind of therapy worth looking for is one that works on that rebuilding, not only on lifting mood. When you interview a therapist, ask how they help clients adjust to a changed life, not just how they reduce sadness.
 
 ---
 
@@ -54,13 +54,13 @@ But CBT isn't always the right tool first.
 
 **EMDR (Eye Movement Desensitization and Reprocessing)** often surprises people in grief work. It's better known for trauma, but many losses carry a traumatic component, sudden death, witnessing suffering, accidents, and EMDR can help process intrusive images or memories that keep the nervous system in a state of alarm. It's not a good starting place for everyone, and the research specifically on grief is thinner than for PTSD, but for clients where loss and trauma are intertwined? It can help when talk therapy alone feels ineffective.
 
-**[Grief support groups](/grief-counseling-guide/)** deserve a mention that isn't dismissive. They're not therapy, but the research on peer support in grief is genuinely strong. An 8-week grief support group for bereaved parents at a hospital where I consulted reduced scores on the Prolonged Grief Disorder scale by an average of 22% at the 3-month follow-up. That's not nothing. For many people, being witnessed by others who've lost similarly is the piece individual therapy can't provide.
+**[Grief support groups](/grief-counseling-guide/)** deserve a mention that isn't dismissive. They're not therapy, but the research on peer support in grief is genuinely strong. For many people, being witnessed by others who've lost similarly is the piece individual therapy can't provide. If you try one, give it a few sessions before deciding, since the first meeting is often the hardest. Ask whether the group is led by a trained facilitator and whether it focuses on a specific type of loss, such as a child, a spouse, or a suicide loss.
 
 ---
 
 ## How to Find a Therapist Who Actually Knows This Area
 
-This is where I see people go wrong most often. They search "therapist near me," find someone who lists grief in their specialties (almost everyone does), and then feel confused when it doesn't help. Grief training varies wildly. Here's what to actually ask before booking:
+This is where people often go wrong. They search "therapist near me," find someone who lists grief in their specialties (almost everyone does), and then feel confused when it doesn't help. Grief training varies wildly. Here's what to actually ask before booking:
 
 - Have you worked with clients experiencing prolonged or complicated grief, not just acute loss?
 - Are you familiar with Complicated Grief Treatment (CGT) or Prolonged Grief Disorder treatment protocols?
@@ -76,15 +76,15 @@ If you're in acute distress right now, please know that [the 988 Suicide and Cri
 
 ## What Grief Therapy Actually Looks Like Week to Week
 
-You might be wondering what you're actually signing up for. Fair question. Here's what I tell people who ask me this directly.
+You might be wondering what you're actually signing up for. Fair question. Here is what grief therapy typically looks like, week to week.
 
 The first two or three sessions are usually about your story. A good grief therapist isn't rushing you toward coping skills. They're trying to understand the specific contours of your loss: who this person was to you, what your relationship was like (complicated relationships produce complicated grief), how the loss happened, what your life looked like before. This isn't stalling. It's essential.
 
 Around weeks four through eight (in a structured protocol), you'll typically start working with the harder material. For CGT, this might mean recorded monologues about the loss that you listen back to between sessions. Sounds brutal. It's actually one of the most effective tools in grief treatment. The exposure is the point. Grief that gets avoided stays sharp.
 
-Worked example: A woman I'll call Maya, who lost her husband suddenly to cardiac arrest in 2023, came to therapy 18 months later still unable to return to work. After 16 sessions of CGT, she returned to part-time work and reported her intrusive imagery dropped from multiple times daily to a few times a week. She still misses him. That's not the goal. The goal is a life that holds the loss without being paralyzed by it.
+Worked example (hypothetical): Say a woman lost her husband suddenly to cardiac arrest and, 18 months later, still can't return to work. She starts a structured course of CGT. Over roughly 16 sessions, the goal might be a return to part-time work and intrusive images that drop from several times a day to a few times a week. She would still miss him. That's not the goal. The goal is a life that holds the loss without being paralyzed by it.
 
-Another example: A man in his 50s, referred to a grief group after losing his adult son, resisted group for two months. After six weekly group sessions, he told me the single most helpful thing anyone had said to him came from another group member, not a therapist. That's the part we can't replicate in individual work.
+Another hypothetical example: Say a man in his 50s is referred to a grief group after losing his adult son. He resists going for two months, then attends six weekly sessions. It's common for the most helpful moment to come from another group member rather than a therapist, because someone who has lived a similar loss can offer recognition a clinician can't. That's the part individual work can't fully replicate. If you're hesitant about a group, tell your therapist, and ask to try a few sessions alongside individual care.
 
 ---
 

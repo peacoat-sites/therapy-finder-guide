@@ -26,7 +26,7 @@ faqs:
     a: "Ask about their specific training and the models they use (Gottman, EFT, IFS, CBT, etc.), their experience with your particular issue, their cancellation policy, and how they handle it if you feel like things aren't working. A good therapist welcomes that last question; it's actually a sign of a healthy therapeutic stance."
 ---
 
-Most people who end up calling an LMFT for the first time spent at least six months telling themselves they didn't need to. I know because I watched it happen repeatedly, sitting in on intake calls during my years working alongside a group practice. The person on the phone has usually tried journaling, tried talking to friends, maybe tried a couples retreat they saw advertised on Instagram. By the time they're dialing, they've already been through enough that the question isn't really "do I [need therapy](/signs-you-might-need-therapy/)" anymore. It's "what kind, and who exactly do I call?"
+Many people who end up calling an LMFT for the first time spent months telling themselves they didn't need to. A common pattern is that they have already tried journaling, tried talking to friends, maybe tried a couples retreat they saw advertised on Instagram. By the time they start dialing, the question usually isn't really "do I [need therapy](/signs-you-might-need-therapy/)" anymore. It's "what kind, and who exactly do I call?" If you have been putting off the call, a good test is whether the same problem has come back after you tried to fix it on your own. If it has, that is reason enough to book a first session.
 
 That's where it gets murky. Therapist licensing is genuinely confusing, and I'd be doing you a disservice if I pretended otherwise. There are LCSWs, LPCs, PhDs, PsyDs, and then there are LMFTs, which stands for Licensed Marriage and Family Therapist. They're not all the same, and for certain kinds of problems, the difference matters more than most people realize.
 
@@ -34,7 +34,7 @@ That's where it gets murky. Therapist licensing is genuinely confusing, and I'd 
 
 ## What an LMFT Actually Does (and the Name Is Misleading)
 
-Here's something that trips people up constantly: you don't have to be married, or in a family, or even in any relationship at all to see an LMFT. I used to assume the same thing until I started paying closer attention to how these clinicians actually practice.
+Here's something that trips people up constantly: you don't have to be married, or in a family, or even in any relationship at all to see an LMFT. The name suggests a narrow focus, but LMFTs are licensed to treat individuals too, so check a clinician's listed specialties rather than judging by the title.
 
 LMFTs are trained through a systemic lens. What that means in plain language is that they're taught to look at a person's problems not just as individual symptoms, but as things that exist within relationships and family systems. Even if you're coming in alone to work on anxiety or grief, an LMFT is going to ask about your family of origin, your attachment patterns, your current relationships. That's not nosiness. That's the model.
 
@@ -42,7 +42,7 @@ The training pipeline is rigorous. A master's degree in marriage and family ther
 
 ## How LMFTs Compare to Other Therapists
 
-I get this question more than almost any other: "What's the actual difference between an LMFT and an LCSW or an LPC?"
+One of the most common questions people have is this: "What's the actual difference between an LMFT and an LCSW or an LPC?"
 
 In day-to-day practice there's more overlap than the licensing categories suggest. A skilled LCSW can absolutely do couples therapy. An LPC can work with family systems. But the *training emphasis* is different, and that matters when you're picking someone for a specific problem.
 

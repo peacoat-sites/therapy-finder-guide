@@ -30,7 +30,7 @@ Most couples therapy articles act like every approach is roughly the same: two p
 
 Here's what I mean by "specific." John and Julie Gottman spent decades in their lab at the University of Washington filming couples, measuring their heart rates, analyzing their language patterns down to individual words. They didn't guess. They watched what actually predicts divorce and what keeps relationships stable, then built a method around that data. The approach isn't "express your feelings more" or "listen better." It's "here are the four patterns destroying your marriage, here's how we measure them, and here's exactly how we interrupt them."
 
-When I started working with couples who'd tried other therapies first, the ones who'd done Gottman before almost always said the same thing: "It felt less like therapy and more like someone diagnosing what was actually broken." That matters. A lot of people spend months in therapy feeling like something's happening without knowing if anything real is shifting. Gottman makes the diagnosis visible.
+Couples who have tried other therapies first often describe Gottman work in similar terms: less like open-ended talk and more like someone diagnosing what is actually broken. That matters. A lot of people spend months in therapy feeling like something is happening without knowing if anything real is shifting. Gottman makes the diagnosis visible. If you are unsure whether your current therapy is moving anywhere, ask your therapist which specific patterns they are tracking and how you will both know when they have improved.
 
 ## The Four Horsemen, and Why They Matter
 
@@ -66,7 +66,7 @@ None of this is mystical. It's mechanical. You learn the pattern, you practice t
 
 But it doesn't work for everyone. Gottman research is honest about this. If there's active infidelity and the unfaithful partner isn't genuinely remorseful, the method will surface that fact quickly but won't fix it. If one person is actively abusive, Gottman method isn't the answer; safety comes first. If one partner has checked out entirely and doesn't want to be there, the techniques won't resurrect motivation that isn't present.
 
-I worked with a couple where the wife said in session two, "I'm here because I told him I'd try therapy, but I'm not staying either way." The therapist didn't pretend the method would save that marriage. She said clearly: "Gottman method is effective for couples who want to repair their relationship but don't know how. That's not your situation. Let's talk about whether you're looking for couples therapy or something else." They ended up in separate therapy, which was the right call.
+Say a couple is in session two, and one partner says, "I'm here because I told him I'd try therapy, but I'm not staying either way." A good Gottman therapist does not pretend the method will save that marriage. A fair response would be: "Gottman method is effective for couples who want to repair their relationship but don't know how. That's not your situation. Let's talk about whether you're looking for couples therapy or something else." In a case like that, separate individual therapy may be the better fit. If you are unsure where you stand, say so early. A therapist who names a mismatch honestly is saving you time and money.
 
 The honesty matters. Gottman-trained therapists aren't selling hope. They're saying: if you're willing to change these four patterns, the research shows this works. If you're not, we should be clear about that now.
 

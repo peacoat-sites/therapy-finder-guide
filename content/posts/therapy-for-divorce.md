@@ -35,7 +35,7 @@ Divorce therapy isn't a luxury add-on for people who have extra time and money. 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">~40% of divorced adults meet criteria for major depression within the first year (Journal of Divorce &amp; Remarriage).</li><li style="margin:5px 0">CBT and emotionally focused therapy (EFT) have the strongest research backing for divorce-related distress.</li><li style="margin:5px 0">Co-parenting therapy is separate from individual therapy and often more immediately effective for reducing conflict.</li><li style="margin:5px 0">Therapist cost ranges from $0 (community mental health) to $300+ per session; insurance now covers more than most people realize.</li><li style="margin:5px 0">Starting therapy before the divorce is finalized produces better outcomes than waiting until after.</li></ul></div>
 
-## The Biggest Mistake People Make (And I Made It Too)
+## The Biggest Mistake People Make (And It's Easy to Repeat)
 
 The common approach is to refer people to therapy after their divorces are finalized, letting the dust settle before doing emotional work. This timing, however, may not be the best strategy.
 

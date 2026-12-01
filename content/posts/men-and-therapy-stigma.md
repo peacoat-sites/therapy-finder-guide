@@ -26,7 +26,7 @@ faqs:
     a: "This genuinely depends on what you're working on. For specific, situational issues like grief, work stress, or anxiety around a particular event, many men notice meaningful shifts within 6 to 10 sessions. For longer-standing patterns or more complex presentations, a realistic timeframe is often 3 to 6 months of weekly sessions. There's no universal answer, but 'I'll try it for 8 sessions and reassess' is a reasonable approach for someone who's skeptical."
 ---
 
-Most men I've worked with didn't book their [first therapy](/what-to-expect-first-therapy-session/) appointment because they wanted to. They booked it because something finally got bad enough that they didn't see another option. A divorce. A job loss. Waking up at 3am for the fourteenth night in a row. By the time they're sitting across from a therapist, they've usually spent months, sometimes years, talking themselves out of it.
+Most men don't book their [first therapy](/what-to-expect-first-therapy-session/) appointment because they want to. They book it because something finally gets bad enough that they don't see another option. A divorce. A job loss. Waking up at 3am for the fourteenth night in a row. By the time they're sitting across from a therapist, they've usually spent months, sometimes years, talking themselves out of it.
 
 That's not weakness. That's the predictable result of a culture that spent decades telling men that needing help was the same as failing.
 
@@ -72,7 +72,7 @@ Cognitive Behavioral Therapy (CBT) tends to have strong initial uptake with skep
 
 Activity-based therapy is worth mentioning too. Some therapists conduct walking sessions. Others integrate things like exercise or skill-building into treatment. The research here is still developing, but clinically, therapists who work extensively with men often report that removing the face-to-face, sitting still, "tell me how you feel" setup can dramatically lower the initial activation energy.
 
-Scenario one: Marcus, a construction foreman I heard about through a colleague, had been having panic attacks for two years before he told anyone. He finally told his wife, who found a therapist through the [Psychology Today therapist directory](https://www.psychologytoday.com/us/therapists) who specialized in men and listed CBT as a primary approach. By session six, Marcus had a panic response toolkit he actually used. By session twelve, his attacks had dropped from roughly weekly to two in a month.
+Scenario one, a hypothetical example: say a construction foreman has had panic attacks for two years before he tells anyone. He finally tells his wife, who finds a therapist through the [Psychology Today therapist directory](https://www.psychologytoday.com/us/therapists) who specializes in men and lists CBT as a primary approach. By session six, he has a panic response toolkit he actually uses. By session twelve, his attacks have dropped from roughly weekly to two in a month. Treat those numbers as an illustration, not a promise. What carries over is the pattern: filter the directory for men's issues and CBT, and measure progress by how often the attacks happen.
 
 For example: someone grieving after a parent's death, not sleeping and irritable with family, might assume therapy costs $200 per session they can't afford. A call to HR could reveal that the company's EAP covers ten free sessions. Many people find that initial awkwardness fades quickly.
 
@@ -80,7 +80,7 @@ For example: someone grieving after a parent's death, not sleeping and irritable
 
 If you're reading this not for yourself but because you're worried about someone, this section is for you.
 
-The research on how to approach this is pretty clear, and most people do it wrong at first (I did too). Leading with "you should see a therapist" almost always activates defensiveness. What works better is specific, observational language: "I've noticed you seem exhausted lately" or "you haven't seemed like yourself since X." You're not diagnosing. You're reflecting back something concrete.
+The research on how to approach this is pretty clear, and most people do it wrong at first. Leading with "you should see a therapist" almost always activates defensiveness. What works better is specific, observational language: "I've noticed you seem exhausted lately" or "you haven't seemed like yourself since X." You're not diagnosing. You're reflecting back something concrete.
 
 From there, offering to help with logistics matters more than people expect. Finding a therapist is genuinely tedious. Insurance verification, waitlists, the awkward first call. If you offer to sit with someone while they make that first call, or help them look through a directory, you're removing friction at exactly the moment it's highest. [NAMI, the National Alliance on Mental Illness](https://www.nami.org/), has a helpline (1-800-950-6264) that can help connect people to local resources, and it's a genuinely useful first call for family members who aren't sure where to start.
 

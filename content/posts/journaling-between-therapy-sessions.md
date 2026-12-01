@@ -30,7 +30,7 @@ If you've recently started therapy, or you're thinking about it, there's a good 
 
 Journaling between sessions can extend therapy's benefits beyond the session. It keeps the work going when your therapist isn't in the room.
 
-Here's what I tell people who are skeptical: you don't have to be a writer. You don't need a beautiful notebook. You don't need to write every day, and you don't need to produce anything coherent. The point isn't the writing. The point is that the act of writing slows your thinking down enough to notice what's actually happening inside you.
+If you're skeptical, start here: you don't have to be a writer. You don't need a beautiful notebook. You don't need to write every day, and you don't need to produce anything coherent. The point isn't the writing. The point is that the act of writing slows your thinking down enough to notice what's actually happening inside you.
 
 ## Why the gap between sessions is where the real work often happens
 

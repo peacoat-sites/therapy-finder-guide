@@ -54,7 +54,7 @@ This work is not the right first stop if someone is in acute crisis, actively st
 
 ## What Happens in a Session
 
-The first time I sat in on a demonstration session of IFS-based inner child work during a training in 2019 (I was helping a clinical team onboard new therapists at a community health center), I expected it to feel theatrical. It rarely does.
+Many people expect a demonstration of IFS-based inner child work to feel theatrical, with dramatic regression or intense emotional release. It rarely does. A typical session is quiet and slow, and much of it is the therapist asking simple questions and giving you time to notice what comes up.
 
 Typical inner child work in session isn't regression therapy in the old Freudian sense. A therapist isn't hypnotizing you or asking you to "become" your child self. What actually happens, depending on the modality, often looks like this:
 

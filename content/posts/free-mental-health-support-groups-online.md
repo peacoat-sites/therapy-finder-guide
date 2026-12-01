@@ -41,7 +41,7 @@ Peer support, specifically, is something the [National Alliance on Mental Illnes
 
 ## The Groups Worth Your Time
 
-Here's what I tell people who are starting from scratch: don't just search "free support group" and click the first thing that comes up. The quality varies enormously, and a poorly moderated group can actually leave you feeling worse.
+If you're starting from scratch, don't just search "free support group" and click the first thing that comes up. The quality varies enormously, and a poorly moderated group can actually leave you feeling worse. Before you commit, check who runs the group, whether the facilitator has training, and whether the group has posted rules about respect and confidentiality.
 
 **NAMI's online programs** are a good starting point. NAMI Connection Recovery Support Groups are free, peer-led, and held multiple times a week on video. They're designed for adults living with mental health conditions (so not specifically caregiver-focused), and the group facilitators go through real training. You can find the schedule on NAMI's website. They also offer Family Support Groups for people supporting a loved one, which often goes completely unaddressed in the support world.
 
@@ -49,7 +49,7 @@ Here's what I tell people who are starting from scratch: don't just search "free
 
 **Mental Health America (MHA)** runs an online peer support community called MHA Screening's peer support section, and they offer a wide network of affiliate programs in different states that host virtual groups. Worth checking their site to see what's available in your state specifically.
 
-**The Depression and Bipolar Support Alliance (DBSA)** operates [free online support groups](/samhsa-mental-health-resources/) multiple times a week through their HealthUnlocked platform. They're specifically peer-led, specifically focused on mood disorders, and I've consistently heard good things about the quality of facilitation. If depression or bipolar disorder is what's bringing you here, start here.
+**The Depression and Bipolar Support Alliance (DBSA)** operates [free online support groups](/samhsa-mental-health-resources/) multiple times a week through their HealthUnlocked platform. They're specifically peer-led and specifically focused on mood disorders, which means the people in the room are dealing with something close to what you are. Facilitation quality still varies from group to group, so judge it for yourself in the first session or two. If depression or bipolar disorder is what's bringing you here, start here.
 
 For addiction and recovery, **SMART Recovery** holds hundreds of free online meetings weekly. It's secular and science-based, which makes it a better fit than AA or NA for a lot of people, though I'll acknowledge that's a slightly contrarian take since the 12-step world has helped millions. SMART's approach uses CBT and rational emotive behavior therapy tools, so if you want to understand why you do what you do as part of recovery, it clicks differently.
 

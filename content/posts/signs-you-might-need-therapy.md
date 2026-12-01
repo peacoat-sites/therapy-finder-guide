@@ -19,22 +19,22 @@ faqs:
   - q: "What if I try therapy and it doesn't help?"
     a: "This happens, and it's worth knowing that therapist fit matters enormously. Research consistently shows that the therapeutic relationship is one of the strongest predictors of outcomes, more so than the specific modality. If you try a therapist and it doesn't click after three or four sessions, it's completely appropriate to try someone else. That's not giving up; that's being a smart consumer of your own care."
   - q: "Can therapy help even if I don't have a diagnosed mental health condition?"
-    a: "Yes, and this is one of the most persistent misconceptions I encounter. Therapy is used effectively for life transitions, relationship issues, career stress, grief, identity questions, and general wellbeing, none of which require a diagnosis. A diagnosis might affect insurance coverage, but it doesn't determine whether therapy is useful for you."
+    a: "Yes, and this is one of the most persistent misconceptions about therapy. Therapy is used effectively for life transitions, relationship issues, career stress, grief, identity questions, and general wellbeing, none of which require a diagnosis. A diagnosis might affect insurance coverage, but it doesn't determine whether therapy is useful for you."
   - q: "How do I find a therapist if I don't know where to start?"
     a: "The NAMI helpline (1-800-950-6264) can help point you toward local resources. Psychology Today's therapist finder lets you filter by specialty, insurance, and location. If cost is a barrier, look specifically for therapists who offer sliding-scale fees, or check whether your employer has an Employee Assistance Program (EAP), which often includes free sessions."
   - q: "Is online therapy as effective as in-person therapy?"
     a: "The research here is genuinely mixed, but more positive than most people expect. For conditions like depression and anxiety, multiple studies have found online CBT to be roughly comparable in effectiveness to in-person delivery. It's probably not the right fit for everyone, particularly for trauma work or more severe presentations, but for many people, the accessibility advantage makes it the option they'll actually use, which matters more than theoretical comparisons."
 ---
 
-Most people wait an average of 11 years between the first signs that something's wrong and the first time they actually sit down with a therapist. Eleven years. I've thought about that number a lot since I first came across it in research from the National Alliance on Mental Illness, and honestly, it haunts me a little.
+Most people wait an average of 11 years between the first signs that something's wrong and the first time they actually sit down with a therapist. Eleven years. That figure comes from research cited by the National Alliance on Mental Illness, and it is a long time to carry something that might have responded to earlier help.
 
-That gap isn't usually about denial, at least not the dramatic kind. It's more like a slow accumulation of reasons not to go: "I'm not sick enough," "real problems are worse than mine," "I'll figure it out," "therapy is for people who can't cope." I said some version of all of those things myself before I finally made an appointment years ago, and what surprised me was how ordinary my reasons for going turned out to be. Not a crisis. Just a persistent, low-grade feeling that I was working way harder than I should have to feel okay.
+That gap isn't usually about denial, at least not the dramatic kind. It's more like a slow accumulation of reasons not to go: "I'm not sick enough," "real problems are worse than mine," "I'll figure it out," "therapy is for people who can't cope." Most people have told themselves some version of all of those. The reasons for finally going tend to be ordinary too. Not a crisis, just a persistent, low-grade feeling of working far harder than you should have to in order to feel okay. If that describes you, it is reason enough to book a first appointment.
 
 So let's talk about what actually signals that therapy might be worth trying, not the dramatic warning signs you already know, but the quieter ones that are easy to explain away.
 
 ## The Signs That Are Easy to Rationalize
 
-Here's the one I see most often, and the one I missed in myself for a long time: you're handling everything fine on paper, but you're exhausted by it. Not tired. Exhausted. There's a difference between being stretched thin because life is busy and burning through enormous amounts of emotional fuel just to maintain what looks, from the outside, like normal functioning.
+Here's one of the most common signs, and one of the easiest to miss: you're handling everything fine on paper, but you're exhausted by it. Not tired. Exhausted. There's a difference between being stretched thin because life is busy and burning through enormous amounts of emotional fuel just to maintain what looks, from the outside, like normal functioning. A quick check: after a day with no unusual demands, do you still feel drained? If so, pay attention.
 
 What I'll be honest about: this particular sign gets dismissed constantly, especially by high-functioning people. You're still meeting deadlines, still showing up for your kids, still answering emails. So how could anything be wrong? But the internal cost of that performance is data. If getting through a routine Tuesday feels like running through wet concrete, that's worth taking seriously.
 
@@ -43,13 +43,13 @@ Other signs in this category, the ones that blend into the background noise of m
 - You're increasingly irritable with people you love, and you don't entirely know why. This cycle might look like snapping at someone over something small and then feeling crushingly guilty about it for days. That cycle, irritation followed by shame followed by more irritation, is something a therapist can actually help break.
 - You've started avoiding things that used to feel manageable. Not phobic avoidance, just quietly opting out. Canceling plans more. Choosing not to have the conversation. Letting the email sit.
 - Sleep has changed, either too much or not enough, and you've stopped tracking it because you've accepted it as normal.
-- You've developed what I privately call "coping workarounds": the extra glass of wine, the doom-scrolling until 1am, the online shopping that doesn't quite make you feel better but gives you something to do with the restlessness.
+- You've developed quiet "coping workarounds": the extra glass of wine, the doom-scrolling until 1am, the online shopping that doesn't quite make you feel better but gives you something to do with the restlessness.
 
 None of these in isolation proves anything. But taken together, and especially if they've been present for more than a few weeks, they're worth paying attention to.
 
 ## The Grief and Loss Signs (Which Include Things We Don't Call Grief)
 
-Most people connect therapy with grief after a death. That's valid, but what surprised me during my time working alongside clinical teams is how often people carry unprocessed loss that they've never labeled as grief because it doesn't fit the recognized mold.
+Most people connect therapy with grief after a death. That's valid, but many people also carry unprocessed loss that they've never labeled as grief because it doesn't fit the recognized mold.
 
 Divorce, obviously. But also: a friendship that quietly collapsed, a career that didn't become what you expected, a health diagnosis that changed what your future looks like, estrangement from family, moving away from a place that felt like home. These losses are real. They create real psychological weight. And because they don't come with a funeral or a casserole from the neighbors, people tend to white-knuckle through them alone.
 
@@ -88,7 +88,7 @@ Note that insurance, community mental health centers, and sliding-scale fees can
 
 Some people have genuinely put in real effort to feel better and just haven't gotten there. They've read the books (if you're in that camp, something like [The Cognitive Behavioral Workbook for Anxiety by William Knaus](https://www.amazon.com/dp/1572249447?tag=contentportfo-20) is a solid starting point, though it works best alongside professional support, not instead of it). They've tried meditation apps. They exercise, eat well, maintain their social connections. And they still feel like something is off.
 
-I'll be honest: this used to make me assume the problem was more severe than average. What I've learned since is that "doing everything right and still struggling" is sometimes a sign of something very specific and very treatable, a particular anxiety pattern, a sleep disorder, an attachment wound that self-help tools simply aren't designed to reach. It's not a failure of effort. It's a signal that you need a different kind of tool.
+If you've done everything right and still feel stuck, it's easy to assume the problem must be unusually severe. More often, "doing everything right and still struggling" points to something specific and treatable, such as a particular anxiety pattern, a sleep disorder, or an attachment wound that self-help tools simply aren't designed to reach. It's not a failure of effort. It's a signal that you need a different kind of tool.
 
 Some common patterns:
 
@@ -96,7 +96,7 @@ Woman in her late 30s, high-functioning by any external measure, exercising dail
 
 Man in his mid-40s, anxiety spiking around work performance. Had been white-knuckling through it for six years. Started EMDR after a therapist identified a trauma connection he'd never made. Reported significant relief after twelve sessions, which at $150 a session wasn't cheap, but was, as he put it, "less than I was spending trying to drink the anxiety down."
 
-Teenager, 16, increasing school avoidance that parents initially attributed to "teenage stuff." Ten weeks of CBT focused on social anxiety. School attendance went from roughly 60% to consistent attendance. The parents told me they wished they'd gone sooner by about two years.
+Teenager, 16, increasing school avoidance that parents initially attributed to "teenage stuff." Say this is followed by ten weeks of CBT focused on social anxiety, and attendance climbs from roughly 60% to consistent. This is a hypothetical example, but the pattern is common: when a teen avoids school for weeks, it is worth asking about anxiety early rather than waiting for it to pass.
 
 ## When "Wait and See" Is the Wrong Call
 

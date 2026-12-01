@@ -53,7 +53,7 @@ I'll be direct: not all therapy modalities have equivalent research support for 
 
 **HAES-aligned therapy** (Health at Every Size) deserves its own mention because it's a values framework, not a technique. Therapists identifying as HAES-informed are explicitly working from a non-diet, weight-neutral stance. This matters enormously for some clients and actively alienates others. It's worth knowing it exists so you can seek it out or not, based on what you need.
 
-Here's what surprised me: the therapeutic relationship itself predicted outcomes more than the specific modality sometimes. A 2014 meta-analysis in the *Journal of Counseling Psychology* found therapeutic alliance accounted for roughly 7-8% of therapy outcomes across conditions. That sounds small until you realize it's comparable to the effect size of the specific technique. Finding a therapist you trust matters, maybe more than finding the "right" type of therapy.
+The therapeutic relationship sometimes predicts outcomes as much as the specific modality does. A 2014 meta-analysis in the *Journal of Counseling Psychology* found therapeutic alliance accounted for roughly 7-8% of therapy outcomes across conditions. That sounds small until you realize it's comparable to the effect size of the specific technique. Finding a therapist you trust matters, maybe more than finding the "right" type of therapy. To check this early, ask yourself after the first two or three sessions whether you feel heard, whether you and the therapist agree on what you're working toward, and whether the approach makes sense to you. If the answer is no to most of these, it is reasonable to raise it with the therapist or try someone else.
 
 ## Finding a Therapist Who Actually Specializes in This
 

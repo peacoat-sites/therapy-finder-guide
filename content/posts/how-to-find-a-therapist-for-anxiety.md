@@ -26,7 +26,7 @@ faqs:
     a: "Open Path Collective offers sessions with licensed therapists at $30 to $80 for those who qualify. University training clinics frequently see clients at low or no cost. Community mental health centers often use sliding-scale fees, and SAMHSA's locator at findtreatment.gov can help you find them by zip code. Cost is a real barrier, but there are usually more options than people realize before they look."
 ---
 
-Most people who need a therapist for anxiety wait an average of 11 years between when symptoms first appear and when they finally get treatment. Eleven years. That number comes from the National Alliance on Mental Illness, and every time I share it with someone, I watch their face do the same thing: a kind of grim recognition. Because most people already know, on some level, that they waited too long.
+Most people who need a therapist for anxiety wait an average of 11 years between when symptoms first appear and when they finally get treatment. Eleven years. That number comes from the National Alliance on Mental Illness, and it likely lands with some grim recognition, because most people already know, on some level, that they waited too long.
 
 The delay in seeking mental health care isn't usually about denial. It's about not knowing where to start. The process of actually finding a therapist, especially for anxiety specifically, is genuinely confusing, and most of the generic advice online ("just search Psychology Today!") skips about eight important steps in between.
 
@@ -86,7 +86,7 @@ A few questions worth asking in your first consultation call (most therapists of
 
 That last one matters more than people expect. Some therapists charge full fee for same-day cancellations. Fine to know before you're in a tight spot.
 
-The measurement question is one I genuinely love asking because it separates therapists who track outcomes from those who don't. A good therapist will mention standardized screening tools like the GAD-7, the PHQ-9 (which assesses depression, often comorbid with anxiety), or the Penn State Worry Questionnaire. Not because paperwork is the point, but because it means they're paying attention to whether you're actually getting better.
+The measurement question is worth asking because it separates therapists who track outcomes from those who don't. A good therapist will mention standardized screening tools like the GAD-7, the PHQ-9 (which assesses depression, often comorbid with anxiety), or the Penn State Worry Questionnaire. Not because paperwork is the point, but because it means they're paying attention to whether you're actually getting better. If the answer is vague, such as "I go by how it feels," ask how you would both know if treatment isn't working.
 
 NAMI's helpline at [nami.org](https://www.nami.org/) is also worth knowing about. Their volunteers can help you figure out which type of provider you need and point you toward local resources. It's free, and the people staffing it have usually been through this themselves.
 
@@ -96,7 +96,7 @@ Studies suggest that the therapeutic alliance, meaning how much trust and connec
 
 Switching therapists is not quitting. It's not rude. It's exactly the right thing to do if the fit isn't there.
 
-For example, consider someone in their early 40s who has spent two years with the same therapist and seen zero improvement in panic attacks. When I asked what approach his therapist used, he said "we talk about my childhood a lot." Exploratory psychodynamic work can be valuable for some presentations, but panic disorder has a very specific, well-researched treatment protocol involving interoceptive exposure (that's intentionally inducing the physical sensations of panic in a controlled way to reduce fear of those sensations). He'd never had it. A referral to a CBT therapist trained in panic disorder treatment would be the appropriate next step. With the right provider, a patient might complete 12 sessions. His Panic Disorder Severity Scale score dropped from 18 to 4.
+For example, say someone in their early 40s has spent two years with the same therapist and seen no improvement in panic attacks. Asked what approach the therapist uses, he answers, "we talk about my childhood a lot." Exploratory psychodynamic work can be valuable for some presentations, but panic disorder has a very specific, well-researched treatment protocol involving interoceptive exposure (that's intentionally inducing the physical sensations of panic in a controlled way to reduce fear of those sensations). If he has never had it, a referral to a CBT therapist trained in panic disorder treatment would be the appropriate next step. With the right provider, a patient might complete around 12 sessions. As a hypothetical, a Panic Disorder Severity Scale score could fall from 18 to 4 over that course, which would be a large drop.
 
 That's not a miracle. That's the right treatment matched to the right condition.
 

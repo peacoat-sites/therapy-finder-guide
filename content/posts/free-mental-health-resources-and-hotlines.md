@@ -25,7 +25,7 @@ author_title: "Therapy Research"
 author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-Most people figure getting mental health support means dropping money on a therapist, waiting weeks (or months) for an opening, and crossing your fingers that your insurance actually pays. I'll be straight with you: that assumption stops a lot of people from reaching out at all. But when I started actually researching this, what jumped out was how many real, free, or nearly-free mental health resources exist right now. Not someday. Today. Available to almost anyone in the U.S. regardless of income, insurance, or where you live. The resources are there. The problem is nobody knows about them.
+Most people figure getting mental health support means dropping money on a therapist, waiting weeks (or months) for an opening, and crossing your fingers that your insurance actually pays. That assumption stops a lot of people from reaching out at all. But many real, free, or nearly-free mental health resources exist right now. Not someday. Today. Available to almost anyone in the U.S. regardless of income, insurance, or where you live. The resources are there. The problem is that few people know about them.
 
 ---
 
@@ -103,7 +103,7 @@ This is where most advice gets fuzzy. Here's how you actually do it.
 
 ## What to Do If You're Uninsured or Underinsured
 
-Let me be direct because the insurance landscape is a maze even for people who work in it.
+Insurance is confusing, so here are the plain answers. Even people who work with it every day find the rules hard to follow.
 
 If you have zero insurance, check Medicaid first. Most states cover therapy, psychiatry, and medication management through Medicaid with little or no cost. Eligibility expanded under the Affordable Care Act, and if you haven't checked in a while, you might now qualify. Healthcare.gov's screener tells you in minutes.
 

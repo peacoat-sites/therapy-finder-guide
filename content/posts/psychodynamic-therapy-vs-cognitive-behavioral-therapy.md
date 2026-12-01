@@ -17,7 +17,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 I'll be honest: most people pick therapy based on vibes or whatever they found on Google, then get surprised when it doesn't feel like what they expected. The real difference between psychodynamic and CBT isn't about one being "better", it's about how they actually work, what you're signing up for, and whether that matches what you actually need right now.
 
-I started paying close attention to this question after a friend spent six months in CBT working through anxiety, felt like she was checking boxes on homework assignments, then switched to psychodynamic therapy and said, "Oh, *this* is why I have anxiety", totally different experience. That gap got me curious about what was actually happening in those rooms.
+Picture someone who spends six months in CBT for anxiety and feels like they are just checking boxes on homework assignments. They might switch to psychodynamic therapy and have a very different experience, one where the question shifts from "how do I change this thought?" to "why do I have this anxiety at all?" That gap is worth understanding before you pick, because the two approaches are doing different work in the room. If a structured approach leaves you feeling like you are going through the motions, tell your therapist early and ask whether the fit is right.
 
 ## What's really going on in CBT
 
@@ -27,7 +27,7 @@ Here's what that looks like in practice. Say someone's got social anxiety. A CBT
 
 The timeframe is usually shorter. We're talking 12 to 20 sessions on average, though it can extend longer. There's measurement built in. You might track anxiety scores week to week or count panic attacks. That specificity is partly why CBT shows up so often in research, you can measure whether it worked.
 
-What surprised me was how much CBT relies on the assumption that your thoughts are distorted or unhelpful. That's powerful for some problems (panic disorder, specific phobias, some depression patterns), but it can feel reductive if your distress isn't really about a thought error. If you're grieving someone or you've survived something genuinely dangerous, telling yourself "think differently" can feel tone-deaf.
+One thing to know is how much CBT relies on the assumption that your thoughts are distorted or unhelpful. That's powerful for some problems (panic disorder, specific phobias, some depression patterns), but it can feel reductive if your distress isn't really about a thought error. If you're grieving someone or you've survived something genuinely dangerous, telling yourself "think differently" can feel tone-deaf. A useful question for a prospective CBT therapist is how they work when the pain is a reasonable response to real events rather than a faulty thought.
 
 ## Psychodynamic therapy operates completely differently
 
@@ -91,7 +91,7 @@ Using [SAMHSA's treatment locator](https://findtreatment.gov/) can help you find
 
 Here's what gets lost in the "which therapy is best" debate: the therapist matters more than the modality.
 
-This was one of those things I thought I understood until I really looked at the data. Studies on therapy effectiveness show consistently that the quality of the therapeutic relationship, whether you feel understood, whether there's trust, whether the therapist is genuinely tracking what you're saying, predicts outcomes as much as the specific technique. A mediocre psychodynamic therapist won't help you as much as a skilled CBT therapist you don't fully trust.
+Studies on therapy effectiveness show consistently that the quality of the therapeutic relationship, whether you feel understood, whether there's trust, whether the therapist is genuinely tracking what you're saying, predicts outcomes as much as the specific technique. A mediocre psychodynamic therapist won't help you as much as a skilled CBT therapist you don't fully trust, and the reverse holds too. So when you compare options, weigh the fit as heavily as the label on the approach.
 
 That means your first session is actually important. You're not just learning about their approach; you're checking whether they seem like someone who gets it. If they don't, keep looking.
 

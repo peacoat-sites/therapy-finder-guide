@@ -27,9 +27,9 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Maybe you've been going to therapy for six weeks, or six months, and you're sitting in the parking lot before a session wondering: *Is this actually doing anything?* You're not sure if what you're feeling is progress or just… talking. You don't want to seem ungrateful, and you're not ready to quit, but the question is sitting there, quietly, and it won't leave.
 
-That question is one of the most common things people bring to me, and it deserves a real answer.
+That question is one of the most common ones people have about therapy, and it deserves a real answer.
 
-Therapy isn't like a broken arm. There's no X-ray to confirm the healing. Progress is often invisible before it becomes obvious, and the markers that actually matter aren't always the ones people expect. Here's what I tell people who are genuinely trying to figure this out: the answer lives in small moments between sessions, not in some dramatic turning point.
+Therapy isn't like a broken arm. There's no X-ray to confirm the healing. Progress is often invisible before it becomes obvious, and the markers that actually matter aren't always the ones people expect. If you're genuinely trying to figure this out, start here: the answer lives in small moments between sessions, not in some dramatic turning point.
 
 ## What Progress in Therapy Actually Looks Like
 
@@ -90,7 +90,7 @@ Knowing your modality helps you evaluate your progress honestly. A tool like [th
 
 ## A Practical Way to Assess Your Own Progress
 
-I recommend something I call a "before and now" check-in. It's simple, but doing it intentionally makes a difference.
+A simple way to check is a "before and now" check-in. It takes little time, but doing it intentionally makes a difference.
 
 **Step 1: Write down why you started therapy.** Be specific. Not "I wanted to feel better," but "I was having panic attacks three times a week" or "I couldn't stop ruminating after any conflict with my partner." If you didn't write it down at the start, reconstruct it as best you can.
 

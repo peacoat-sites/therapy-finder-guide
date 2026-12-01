@@ -38,7 +38,7 @@ Roughly 75% of people who complete a full course of Cognitive Behavioral Therapy
 
 CBT, [Cognitive Behavioral](/psychodynamic-therapy-vs-cognitive-behavioral-therapy/) Therapy, is the most studied psychotherapy in existence. That's not an opinion: a 2021 review in *Psychological Medicine* counted over 1,000 randomized controlled trials examining it. The core idea is straightforward. Thoughts drive feelings, which drive behavior. If your thoughts are distorted or catastrophic, the downstream emotions and actions follow suit. CBT teaches you to catch those distorted thoughts, examine the evidence for and against them, and replace them with more accurate ones.
 
-What CBT is not: a feelings diary, a venting session, or a generic "talk about your problems" format. A good CBT therapist will assign you homework. You'll log automatic thoughts, complete behavioral experiments, and track mood between sessions. The first time I observed a CBT session in a clinical setting, I was struck by how much it resembled tutoring more than what most people picture as therapy. Structured, goal-directed, slightly uncomfortable for people who'd rather talk in circles.
+What CBT is not: a feelings diary, a venting session, or a generic "talk about your problems" format. A good CBT therapist will assign you homework. You'll log automatic thoughts, complete behavioral experiments, and track mood between sessions. In practice, a CBT session often resembles tutoring more than what most people picture as therapy. Structured, goal-directed, slightly uncomfortable for people who'd rather talk in circles.
 
 CBT is well-validated for depression, generalized anxiety disorder, panic disorder, OCD, PTSD, social anxiety, and insomnia (CBT-I for insomnia has remission rates that exceed those of sleep medication in long-term follow-up studies). For most common mental health presentations, it's a reasonable first-line choice.
 
@@ -55,7 +55,7 @@ Standard DBT has four components that CBT doesn't:
 3. Phone coaching (between-session crisis calls to your therapist)
 4. Therapist consultation team (therapists meet weekly to support each other, so burnout doesn't tank your care)
 
-That last one is invisible to clients but genuinely affects quality of care. A therapist who's supported is a better therapist. When I've referred clients to DBT programs and followed up later, the ones who had access to phone coaching consistently reported feeling less alone during high-risk moments, which is exactly what the structure is designed to do.
+That last one is invisible to clients but genuinely affects quality of care. A therapist who's supported is a better therapist. Phone coaching is the part you will feel directly. It is designed to give you skills support during high-risk moments between sessions, so you are not left to cope alone until the next appointment. When you vet a DBT program, ask how phone coaching works: what hours it covers, how quickly the therapist typically calls back, and what kinds of situations it is meant for.
 
 ## Side-by-Side: The Numbers That Matter
 
@@ -86,7 +86,7 @@ Go toward CBT first if: you're dealing with depression, generalized anxiety, soc
 
 DBT belongs in the conversation if: you have a history of self-harm, suicidal behavior, or a BPD diagnosis; if you've tried CBT and found the confrontation of thoughts to be overwhelming rather than helpful; or if emotional intensity is the core problem rather than a side effect of distorted thinking.
 
-Three worked examples from my referral experience:
+Here are three hypothetical examples of how the choice can play out. These are illustrative sketches, not real cases or results:
 
 Client in her late 20s, severe health anxiety, no trauma history → 16 sessions of CBT with a health-anxiety specialist → anxiety scores (GAD-7) dropped from 18 to 6 by session 12, maintained at 6-month check-in.
 

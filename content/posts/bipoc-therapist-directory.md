@@ -26,13 +26,13 @@ faqs:
     a: "Many do, though coverage varies by directory. Inclusive Therapists and Psychology Today have the most robust insurance filters. Therapy for Black Girls and Latinx Therapy often list insurance accepted on individual therapist profiles, but you'll want to call your insurer to confirm the therapist is still in-network before your first session. Networks change frequently, and directories don't always update in real time."
 ---
 
-Most people searching for a BIPOC therapist directory assume the hard part is finding the list. I'd have told you the same thing, maybe three years ago. What I discovered, after spending a lot of time helping clients, colleagues, and honestly myself work through this process, is that the list is the easy part. The harder part is knowing what to do with it, what questions to ask, what red flags to recognize, and why the matching process matters so much more than most articles bother to explain.
+Most people searching for a BIPOC therapist directory assume the hard part is finding the list. It usually isn't. The list is the easy part. The harder part is knowing what to do with it, what questions to ask, what red flags to recognize, and why the matching process matters so much more than most articles bother to explain.
 
 So let me give you the real story.
 
 ## Why "Culturally Competent" Isn't Enough
 
-I'll be honest: the phrase "culturally competent" has started to feel hollow to me. I've seen it slapped on therapist profiles by practitioners who completed a single weekend CEU on diversity and called it a day. That's not a criticism of those therapists as people; it's a criticism of a credentialing landscape that hasn't caught up with what clients actually need.
+The phrase "culturally competent" can feel hollow. It shows up on therapist profiles even when the training behind it may be a single weekend CEU on diversity. That's not a criticism of those therapists as people; it's a criticism of a credentialing system that hasn't caught up with what clients actually need. So treat the phrase as a starting point and ask what it means in practice: what training they have, and what experience they have with your specific background.
 
 What people are really looking for when they search for a BIPOC therapist directory is something more specific: a therapist who won't require them to spend the first six sessions explaining their lived experience before any actual therapeutic work can happen. A Black woman shouldn't have to defend why her hair is political. A Latinx client shouldn't have to translate the concept of familismo to someone who responds with a blank stare. A therapist who shares your racial or ethnic background isn't automatically a perfect fit, but the research consistently shows that racial and ethnic match between client and therapist is associated with longer treatment retention. A 2020 study published in JAMA Psychiatry found that Black and Latinx patients in matched therapeutic relationships were significantly less likely to drop out prematurely than those in unmatched pairings. That's not nothing. That's weeks or months of actual therapeutic progress.
 
@@ -53,13 +53,13 @@ As of July 2026, there are several well-maintained BIPOC therapist directories, 
 | Open Path Collective | Low-income BIPOC-affirming options | Free search, sessions $30-$80 | Not exclusively BIPOC, but filters for it |
 | Psychology Today | General, with race/ethnicity filters | Free | Largest database; quality varies widely |
 
-A reader, Marcus from Atlanta, told me he spent three weeks on Psychology Today before a colleague mentioned Therapy for Black Girls (despite him being a man, the forum community there had leads). He found his current therapist in four days after switching. The directory you start with actually changes your outcome timeline, not just your experience of searching.
+Say you spend three weeks scrolling Psychology Today without finding a good fit, then try a more specialized directory such as Therapy for Black Girls, whose community resources can point you to leads even when you aren't the exact audience. A narrower directory can cut the search from weeks to days. The directory you start with can change your outcome timeline, not just your experience of searching.
 
 ## How to Actually Use These Directories (Without Getting Burned Out)
 
-The search process itself can be exhausting, and I want to be real about that. There's something emotionally taxing about scrolling through faces and bios while already feeling like you need help. I've heard this described as "auditioning people to hear your worst moments." That's accurate.
+The search process itself can be exhausting. There's something emotionally taxing about scrolling through faces and bios while already feeling like you need help. Some people describe it as "auditioning people to hear your worst moments." That's an accurate way to put it, so pace yourself: search in short sessions, and stop when you have three or four candidates.
 
-Here's what I've learned works better than the random-scroll approach:
+Here's what tends to work better than the random-scroll approach:
 
 Start with two or three filters, not ten. Pick modality (CBT, EMDR, somatic, etc.), location or telehealth preference, and insurance or rate range. Let those narrow the field first, then look at profiles.
 
@@ -83,11 +83,11 @@ Scenario: Priya, a second-generation South Asian woman in a mid-sized city, need
 
 ## A Note on Telehealth Versus In-Person
 
-The research here is genuinely mixed, and I won't pretend otherwise. Some meta-analyses suggest telehealth produces roughly equivalent outcomes for depression and anxiety treatment. For trauma-focused work, especially somatic approaches that depend on reading body language and creating physical safety, many clinicians (including ones I respect deeply) believe in-person has a real advantage. What I'd say is: don't let perfect be the enemy of starting. A good telehealth therapist who understands your experience is almost certainly more useful than waiting eighteen months for an in-person match that might not materialize.
+The research here is genuinely mixed. Some meta-analyses suggest telehealth produces roughly equivalent outcomes for depression and anxiety treatment. For trauma-focused work, especially somatic approaches that depend on reading body language and creating physical safety, many clinicians believe in-person has a real advantage. Still, don't let perfect be the enemy of starting. A good telehealth therapist who understands your experience is almost certainly more useful than waiting eighteen months for an in-person match that might not materialize.
 
 If you do go telehealth, check that your therapist is licensed in your state of residence, not just the state where they're located. This trips people up more than you'd expect, and a licensing board complaint is not how anyone wants to end a therapeutic relationship. The BIPOC-focused directories above list licensure states on most profiles, but verify independently before your first session.
 
-If you're working through anxiety between sessions, a structured workbook can help fill the gap. The [CBT Workbook for Adults by Arlin Cuncic](https://www.amazon.com/dp/1647390052?tag=contentportfo-20) is one I've recommended frequently (note: this site may earn a commission from Amazon links). It's practical, not preachy, and it doesn't require you to already understand therapy to use it effectively.
+If you're working through anxiety between sessions, a structured workbook can help fill the gap. The [CBT Workbook for Adults by Arlin Cuncic](https://www.amazon.com/dp/1647390052?tag=contentportfo-20) is a common pick (note: this site may earn a commission from Amazon links). It's practical, not preachy, and it doesn't require you to already understand therapy to use it effectively.
 
 ## Sources
 

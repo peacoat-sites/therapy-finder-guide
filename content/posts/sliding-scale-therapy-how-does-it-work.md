@@ -26,9 +26,9 @@ faqs:
     a: "Search the Psychology Today directory with both the 'sliding scale' filter and a specialty filter (trauma, anxiety, OCD, etc.). Open Path Collective also allows specialty filtering. If you need a very specific specialty, like trauma-focused CBT or EMDR, it may take longer to find a sliding scale provider, but they exist. Don't settle for a mismatch just because it's affordable. A few more weeks of searching is worth it."
 ---
 
-Most people don't realize that roughly 1 in 3 adults who need mental health care in the U.S. never get it, not because they don't want it, but because they can't afford it. That number, pulled from a 2023 Substance Abuse and Mental Health Services Administration (SAMHSA) report, has stayed with me for years. It comes up in my head every time someone tells me, almost apologetically, "I looked into therapy but it was just too expensive."
+Most people don't realize that roughly 1 in 3 adults who need mental health care in the U.S. never get it, not because they don't want it, but because they can't afford it. That number, pulled from a 2023 Substance Abuse and Mental Health Services Administration (SAMHSA) report, points to a common pattern: many people look into therapy, see the price, and stop there. "I looked into therapy but it was just too expensive" is a very common reason people give for not starting.
 
-Here's what I tell people in that situation: sliding scale therapy exists specifically for you. It's not charity, it's not second-tier care, and finding it isn't as complicated as it might feel right now. But there's a lot of confusion about how it actually works, who qualifies, and whether the quality of care suffers when the price goes down. Let me walk through all of it.
+If cost is what's stopping you, know this: sliding scale therapy exists specifically for people in your situation. It's not charity, it's not second-tier care, and finding it isn't as complicated as it might feel right now. But there's a lot of confusion about how it actually works, who qualifies, and whether the quality of care suffers when the price goes down. The sections below cover all of it.
 
 ## What Sliding Scale Actually Means
 
@@ -48,7 +48,7 @@ This is where people get stuck. "Sliding scale" isn't a directory category the s
 
 **Training clinics** at accredited universities are genuinely underused. Graduate students in supervised clinical training see clients for $0 to $30 per session, often in very well-equipped facilities. The students are supervised by licensed clinicians, which means you're getting a team, not just one inexperienced person.
 
-**Open Path Collective** is a vetted network of licensed therapists who agree to charge $30 to $80 per session to members. You pay a one-time $65 membership fee to access the directory. I've referred a lot of people there and the quality is genuinely solid.
+**Open Path Collective** is a vetted network of licensed therapists who agree to charge $30 to $80 per session to members. You pay a one-time $65 membership fee to access the directory. Because every therapist in the network is licensed, you can filter by specialty and location and expect the same credentials you would find in any private practice. Check the current fee on the Open Path site before you join.
 
 **Psychology Today's therapist directory** has a "sliding scale" filter that works decently well, though listings vary in accuracy. You can also search the NAMI (National Alliance on Mental Illness) resource database at nami.org for local options by zip code.
 
@@ -70,7 +70,7 @@ Federally Qualified Health Centers deserve more attention than they get. These a
 
 For example, someone earning $32,000 a year might be placed at $15 per session based on income documentation at a community mental health center. Over eight months of weekly sessions (32 sessions), that totals approximately $480 out-of-pocket, compared to $5,600 at standard private practice rates.
 
-A different path: A recent college graduate in Chicago, employed part-time and uninsured, joins Open Path Collective for the $65 membership fee and finds a therapist offering sessions at $50. He's in his first appointment within nine days. That $65 upfront felt like a barrier to him; he almost didn't do it. I hear that a lot. It's worth it.
+A different path: A recent college graduate in Chicago, employed part-time and uninsured, joins Open Path Collective for the $65 membership fee and finds a therapist offering sessions at $50. He's in his first appointment within nine days. The $65 upfront can feel like a barrier, and some people hesitate over it. It helps to do the math: at $50 a session, the fee is just over one session's cost, and it unlocks every later session at a reduced rate.
 
 A third: A graduate student at a large state university doesn't know her school's psychology department runs a low-fee clinic open to community members. She finds it through a Google search for "[her city] + low cost therapy + training clinic." Her first intake appointment costs $10. Her ongoing sessions are $20. She sees the same therapist-in-training for two full semesters with consistent, supervised care.
 

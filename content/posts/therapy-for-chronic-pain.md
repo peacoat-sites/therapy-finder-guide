@@ -69,7 +69,7 @@ When I help people connect with pain-focused therapists, the question I hear mos
 
 These are ranges from clinical trials, not guarantees, and individual variation is real. Someone with long-standing pain, significant depression, or limited social support may need a longer course. The research here isn't precise enough to promise timelines with confidence, and I'd be skeptical of any practitioner who is.
 
-## Three Real-World Patterns I've Seen
+## Three Real-World Patterns
 
 Working alongside clinical teams, you see patterns. Here are three that stick with me:
 

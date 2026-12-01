@@ -45,7 +45,7 @@ Many practices have you fill out a PHQ-9 (a standardized nine-question depressio
 
 You don't need a diagnosis. You don't need a clear reason. You don't need notes, a symptom timeline, or a prepared speech.
 
-## The One Thing I Tell Everyone to Do the Night Before
+## The One Thing Everyone Should Do the Night Before
 
 Write down three things. Not a full history. Not a crisis timeline. Just three sentences or phrases that answer this question: "What do I most want this person to understand about why I'm here?"
 

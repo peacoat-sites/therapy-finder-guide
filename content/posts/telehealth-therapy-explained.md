@@ -86,7 +86,7 @@ Neither is universally better. Here's what actually differs:
 | Insurance coverage | Increasingly comparable | Broadly covered |
 | Modality availability | Most modalities work; some limitations with somatic therapies | Full range available |
 
-The biggest practical difference I've noticed: people in difficult home environments, whether a controlling partner, noisy shared housing, or zero privacy, genuinely struggle with telehealth. That's not a format failure. It's a logistics problem worth solving before you start, not after.
+The biggest practical difference is the home environment. People living with a controlling partner, in noisy shared housing, or with no privacy often struggle with telehealth. That's not a format failure. It's a logistics problem worth solving before you start, not after. Check whether you have a door that closes, a time when the home is quiet, or a spot like a parked car where you can talk freely. If none of those exist, tell the therapist up front. They can suggest workarounds, such as phone sessions with headphones or an in-person option.
 
 ## What to Expect in a Telehealth Session
 

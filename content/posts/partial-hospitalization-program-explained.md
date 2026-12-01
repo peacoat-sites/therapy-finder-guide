@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 Most people don't hear about partial hospitalization programs until they're already in crisis. You're sitting across from a psychiatrist who just told you that you're "too stable for inpatient but too unwell for weekly outpatient." That gap is real. PHPs fill it.
 
-When I first started learning about psychiatric care levels, PHPs confused me. The name sounds scarier than the reality. "Partial hospitalization" conjures hospital beds, gowns, locked doors. None of that. I found out clinicians were doing a terrible job explaining this option to patients who actually needed it.
+The name of this care level confuses a lot of people, and it sounds scarier than the reality. "Partial hospitalization" conjures hospital beds, gowns, locked doors. None of that applies. You attend during the day and sleep at home. Because the option is often explained poorly, people who need it may never hear about it, so ask your psychiatrist or therapist directly whether a PHP fits your situation.
 
 ## What a PHP Actually Is
 
@@ -35,7 +35,7 @@ A partial hospitalization program is a structured, intensive mental health treat
 
 Group therapy, individual therapy, psychiatric medication management, sometimes skills-based workshops. All in one place. Most programs run 9 AM to 3 PM, though that varies by facility.
 
-Here's what struck me when I looked at the numbers: the clinical contact hours are wildly different from standard outpatient. Weekly therapy is about 50 hours per year. Four weeks of full PHP attendance is roughly 100 hours. That compression makes a real difference for people in acute distress.
+The clinical contact hours are very different from standard outpatient care. Weekly therapy adds up to about 50 hours per year. Four weeks of full PHP attendance is roughly 100 hours. That compression makes a real difference for people in acute distress.
 
 ## Who PHPs Are Actually Designed For
 

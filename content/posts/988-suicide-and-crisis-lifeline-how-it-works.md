@@ -80,7 +80,7 @@ Suicidal crisis is the most visible use case, but it's not the only one. The Lif
 
 Parents call about their children. Partners call about each other. 988 counselors can help you figure out next steps for someone you're worried about, even if that person isn't on the line.
 
-One thing I always tell people who are trying to build some resilience before a crisis point: don't wait until it's a 10 out of 10 to think about this stuff. If you want something concrete to work through between appointments or before you're able to start therapy, something like the [Dialectical Behavior Therapy Skills Workbook](https://www.amazon.com/Dialectical-Behavior-Therapy-Skills-Workbook/dp/1572245131/?tag=contentportfo-20) (Amazon, affiliate link) gives you actual coping tools in your hands, not just reassurances. It won't replace professional support, but having something tangible can matter during the hard nights.
+If you want to build some resilience before a crisis point, don't wait until distress is a 10 out of 10 to start. Coping skills are easier to learn and use when you're at a 3 or 4, so practice them on ordinary rough days and keep the 988 number saved in your phone ahead of time. If you want something concrete to work through between appointments or before you're able to start therapy, something like the [Dialectical Behavior Therapy Skills Workbook](https://www.amazon.com/Dialectical-Behavior-Therapy-Skills-Workbook/dp/1572245131/?tag=contentportfo-20) (Amazon, affiliate link) gives you actual coping tools in your hands, not just reassurances. It won't replace professional support, but having something tangible can matter during the hard nights.
 
 ---
 

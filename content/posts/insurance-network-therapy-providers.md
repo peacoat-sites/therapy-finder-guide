@@ -25,7 +25,7 @@ author_title: "Coping Skills"
 author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people figure that once a therapist accepts their insurance, the hard part is done. I used to think that too. Then I kept running into the same problem: "in-network" isn't a guarantee. It's more like a starting point, and a frustrating one.
+Most people figure that once a therapist accepts their insurance, the hard part is done. It usually isn't. "In-network" isn't a guarantee that you can book an appointment. It's more like a starting point, and a frustrating one. Before you count on a name from your insurer's list, confirm that the therapist is still in your network, is taking new clients, and offers the type of therapy you need.
 
 Here's what actually woke me up to this: a 2022 Senate Finance Committee report found that nearly half of in-network mental health providers listed by major insurers were unreachable, not taking new patients, or not actually offering the services they claimed to have. There's even a name for it now: the ghost network problem. You call the number on your insurance card, get a list of providers, and a huge chunk of those names lead nowhere. That's the situation you're actually working with.
 

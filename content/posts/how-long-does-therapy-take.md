@@ -25,7 +25,7 @@ author_title: "Therapy Access"
 author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people walk into their first therapy session secretly hoping someone will hand them a timeline. Six weeks, maybe eight, and you'll feel better. I used to think that too, before I started working alongside clinical teams and watching how wildly different the actual picture looks from person to person. What surprised me most wasn't that therapy takes time. It was how much the *type* of problem, the *type* of therapy, and a handful of factors most people never think to ask about can shrink or stretch that timeline dramatically.
+Most people walk into their first therapy session secretly hoping someone will hand them a timeline. Six weeks, maybe eight, and you'll feel better. The real picture varies widely from person to person. Therapy does take time, but the bigger surprise is how much the *type* of problem, the *type* of therapy, and a handful of factors most people never think to ask about can shrink or stretch that timeline dramatically.
 
 There is no universal answer, and anyone who gives you one with total confidence is oversimplifying. But that doesn't mean you're flying blind. There's actually a lot of solid research on what predicts shorter versus longer treatment, and knowing it before you start can help you set realistic expectations, ask better questions, and avoid quitting too early because progress felt too slow.
 

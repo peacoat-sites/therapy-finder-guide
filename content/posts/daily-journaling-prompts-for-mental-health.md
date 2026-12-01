@@ -34,7 +34,7 @@ But here's what that study also showed, and what almost nobody mentions: vague e
 
 ## Why Most Journaling Prompts Fail
 
-I've handed clients (and workshop participants) those generic prompt lists. "What are you grateful for?" "What's one positive thing that happened today?" And I watch people's faces. Polite nod. Slight eye-roll they try to suppress.
+Generic prompt lists are easy to hand out and easy to ignore. "What are you grateful for?" and "What's one positive thing that happened today?" tend to get a polite nod and not much else, because they don't ask for anything specific enough to push back on.
 
 Gratitude practice has real evidence behind it, but vague prompts can be ineffective. Gratitude practice has real evidence behind it. You write "I'm grateful for my dog and my coffee" and close the notebook having done absolutely nothing therapeutic.
 
@@ -72,7 +72,7 @@ Different situations call for different entry points. Here's how I'd sort them:
 - "Where do I feel tension in my body right now? If that tension could speak, what would it say?"
 - "What version of myself showed up today? Is that who I want to be?"
 
-One prompt I return to constantly, both personally and in the work I do with referral clients: *"What am I pretending isn't a problem?"* It sounds almost too simple. It isn't.
+One prompt worth returning to again and again: *"What am I pretending isn't a problem?"* It sounds almost too simple. It isn't. Try it once a week, and write for five minutes without editing the first answer that comes up.
 
 ## The Format Question: Freewriting vs. Structured Prompts
 
@@ -84,13 +84,13 @@ When someone is relatively stable and wants deeper self-knowledge, freewriting i
 
 My actual advice: start with structured prompts for the first 10-15 minutes. If something catches, set the prompt aside and follow it.
 
-As for tools, there's nothing wrong with a basic paper journal, and a lot right with it. Research suggests the physical act of handwriting engages different cognitive processing than typing. That said, if the friction of pen-and-paper means you never do it, a notes app beats a beautiful leather journal you never open. I use a Leuchtturm1917 A5 (currently around $25 on Amazon), but I've gone through phases of using Apple Notes when I'm traveling and it works fine.
+As for tools, there's nothing wrong with a basic paper journal, and a lot right with it. Research suggests the physical act of handwriting engages different cognitive processing than typing. That said, if the friction of pen-and-paper means you never do it, a notes app beats a beautiful leather journal you never open. A dotted A5 notebook such as a Leuchtturm1917 is a popular paper choice, and a free app like Apple Notes works fine for days when you're traveling. Pick whichever one you will actually open.
 
 If you want something more guided, *The Anxiety and Worry Workbook* by Clark and Beck is one of the most clinically rigorous CBT workbooks available (around $20-22 on Amazon). It's not soft. It asks hard questions. (Disclosure: this site may earn a commission on purchases through links here.)
 
 ## What Consistency Actually Looks Like
 
-Three concrete outcomes I've seen in the referral and education work I do:
+Here are three concrete outcomes journaling can produce:
 
 Someone using the "what's the worst realistic vs. most likely outcome" prompt every morning can track changes in pre-work anxiety. After six weeks of this practice, anxiety ratings may drop noticeably, say, from an average of 7/10 to about 4/10 on a personal scale. Journaling this way can prepare someone to articulate what is actually happening, making it easier to discuss with a therapist if they choose to start one.
 

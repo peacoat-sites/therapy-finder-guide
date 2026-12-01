@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 Most perfectionists don't think they have a problem. They think they have standards.
 
-I've heard that line, or some version of it, more times than I can count. Someone gets referred to me for a consultation and they'll spend the first ten minutes explaining why their need for control is actually just conscientiousness, professionalism, high expectations they've earned the right to have. And then somewhere around minute fifteen, they mention they've rewritten the same email fourteen times. That they haven't started a project because they can't guarantee it'll go well. That they cried in their car after getting a 94 on something.
+That line, or some version of it, is common. A person might spend the first ten minutes of a consultation explaining why their need for control is really just conscientiousness, professionalism, or high expectations they have earned the right to hold. Then the details surface. They have rewritten the same email fourteen times. They haven't started a project because they can't guarantee it will go well. They cried in the car after getting a 94 on something. If any of that sounds familiar, the gap between standards and suffering is worth examining: standards help you do good work, while perfectionism keeps you from starting, finishing, or feeling okay about what you did.
 
 That's the shape of perfectionism as a clinical problem. Not high standards. Paralysis. Shame. A relationship with your own output that is never, ever settled.
 
@@ -45,7 +45,7 @@ Here's what most people miss: not all perfectionism looks the same. There's self
 
 **Cognitive Behavioral Therapy (CBT)** is the most researched and probably the most common starting point for perfectionism. It works by identifying the specific thoughts driving perfectionistic behavior ("If I make a mistake, people will think I'm incompetent") and systematically testing them against reality. A 2017 trial published in *Cognitive Behaviour Therapy* found that a guided CBT self-help program produced significant reductions in perfectionism and associated anxiety and depression.
 
-If you want to work on this between sessions, a structured workbook helps. *The CBT Workbook for Perfectionism* by Sharon Martin is one I've recommended to a lot of people. It's practical and actually asks you to do things, not just read.
+If you want to work on this between sessions, a structured workbook helps. *The CBT Workbook for Perfectionism* by Sharon Martin is a practical option. It asks you to do things, not just read, and that is the feature to look for in any self-help book: exercises, worksheets, and behavioral experiments rather than explanation alone. Bring what you write to your therapist so the two efforts reinforce each other.
 
 **ACT (Acceptance and Commitment Therapy)** takes a different angle. Instead of challenging whether your thoughts are rational, it teaches you to hold them more lightly. You notice "there's that thought again that I'll be humiliated if this isn't perfect" without fusing to it, without treating it as fact, and you act according to your values anyway. For people who've done CBT and found themselves outsmarting their own thought records, ACT is often the next move. It lands especially well with high-achievers who have a lot of insight into their patterns but can't seem to stop them.
 

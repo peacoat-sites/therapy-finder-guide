@@ -47,7 +47,7 @@ A therapist who is uncomfortable with LGBTQ identity, or who holds religious or 
 
 That's not meant to scare you away from getting help. It means that the *who* matters enormously, and spending a few extra days finding the right person is worth the wait.
 
-I've talked to people who spent years in therapy circling the same issues without ever getting better, only to realize later that a central part of their distress (internalized shame about their identity, family rejection, relationship patterns shaped by having to hide themselves) was never directly addressed because their therapist didn't know how to bring it in. Sometimes they didn't even know they were being underserved. They just thought they weren't "getting" therapy.
+Some people spend years in therapy circling the same issues without getting better. Often a central part of their distress (internalized shame about their identity, family rejection, relationship patterns shaped by having to hide themselves) was never directly addressed, because the therapist didn't know how to bring it in. Many people in this position don't realize they are being underserved. They just assume they aren't "getting" therapy. A useful check: after a few months, ask yourself whether the things that weigh on you most have ever come up in session. If they haven't, raise them directly, and notice whether your therapist engages with curiosity and knowledge or steers away. If the topic keeps getting sidestepped, it may be time to look for someone better equipped.
 
 ## How to Actually Find an Affirming Therapist
 

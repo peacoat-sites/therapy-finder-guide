@@ -93,7 +93,7 @@ Separately: if you have a Flexible Spending Account or Health Savings Account, u
 
 If you're still searching, [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, specialty, and sliding scale availability. Many out-of-network therapists offer reduced fees for uninsured clients or those paying entirely out-of-pocket. Worth asking directly.
 
-One consistent thing I've noticed: people think asking about fees is awkward or rude. It isn't. Private practice therapists handle this conversation daily. A straightforward "I'm going to be filing out-of-network claims, can you provide monthly superbills?" is completely normal.
+Many people think asking about fees is awkward or rude. It isn't. Private practice therapists handle this conversation regularly, and a clear question up front saves both sides confusion later. A straightforward "I'm going to be filing out-of-network claims, can you provide monthly superbills?" is completely normal. Ask about the session fee, the cancellation policy, and whether they offer a reduced rate before you book.
 
 If you're in crisis and cost is the barrier, don't wait on paperwork. The [988 Suicide and Crisis Lifeline](https://988lifeline.org/) is free, confidential, and available 24/7 by call or text.
 

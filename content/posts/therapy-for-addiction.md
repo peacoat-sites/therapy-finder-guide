@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people who finally call a treatment center do it on a Tuesday. I don't know why Tuesday specifically, but after years of working alongside clinical teams, I've noticed the pattern: it's never the rock-bottom Friday night or the awful Sunday morning. It's a few days later, when the dust has settled enough to make a phone call. And the first thing they say, almost without fail, is: "I don't even know what kind of help I need."
+Many people who finally call a treatment center do it a few days after a crisis, not during it. The rock-bottom Friday night or the awful Sunday morning rarely produces the call. It comes once the dust has settled enough to pick up the phone. And the first thing callers often say is: "I don't even know what kind of help I need."
 
 That's where I want to start. Because addiction therapy isn't one thing. It's a collection of genuinely different approaches, and which one you need depends on a lot of factors that a Google search won't sort out for you. What I can do is walk you through what actually works, what the research says (and where the research is honestly murky), and how to find care without burning through your savings or your patience.
 
@@ -34,7 +34,7 @@ That's where I want to start. Because addiction therapy isn't one thing. It's a 
 
 ## What Therapy for Addiction Actually Looks Like
 
-Here's what I got wrong for years: I assumed "therapy" for addiction meant sitting in a circle in a church basement, sharing war stories. That's one version of peer support, and it genuinely helps some people. But clinical therapy for addiction is a different category entirely.
+A common assumption is that "therapy" for addiction means sitting in a circle in a church basement, sharing war stories. That's one version of peer support, and it genuinely helps some people. But clinical therapy for addiction is a different category entirely.
 
 The approaches with the strongest evidence base, as of 2026, are Cognitive Behavioral Therapy (CBT), Motivational Interviewing (MI), and Contingency Management (CM). A 2019 meta-analysis published in *JAMA Psychiatry* looked at over 400 randomized trials and found CBT produced significant reductions in substance use across alcohol, cannabis, and stimulant disorders. Not dramatic remission numbers across the board, but consistent, measurable effect. That's more than you can say for a lot of interventions.
 
@@ -46,7 +46,7 @@ Contingency Management is the one most people haven't heard of, and honestly, th
 
 ## Medication-Assisted Treatment: The Part People Skip
 
-I'll be blunt: the most common mistake I see people make when seeking addiction treatment is treating medication as optional or as "cheating." For opioid use disorder specifically, this framing costs lives.
+Here's the blunt version: the most common mistake in seeking addiction treatment is treating medication as optional or as "cheating." For opioid use disorder specifically, this framing costs lives.
 
 Buprenorphine (Suboxone), methadone, and naltrexone are FDA-approved medications that, when combined with therapy, significantly outperform therapy alone for opioid addiction. A landmark study from the National Institute on Drug Abuse found that patients on buprenorphine had retention rates in treatment nearly three times higher than those receiving only counseling. Three times. That's not a marginal difference.
 
@@ -82,7 +82,7 @@ What most people don't realize is that the Mental Health Parity and Addiction Eq
 
 Community mental health centers and federally qualified health centers offer sliding-scale fees. SAMHSA's locator will help you find these. There are also state-funded programs for people without insurance, with eligibility varying by state.
 
-For self-directed support between sessions, some people find structured CBT workbooks genuinely helpful. *The Addiction Recovery Workbook* by Paula A. Zimbrean is one I've recommended. You can find it on Amazon (note: this site may earn a small commission on purchases made through our links). It's not a substitute for a therapist, but it gives you something to do with the hours between appointments.
+For self-directed support between sessions, some people find structured CBT workbooks genuinely helpful. *The Addiction Recovery Workbook* by Paula A. Zimbrean is one option to consider. You can find it on Amazon (note: this site may earn a small commission on purchases made through our links). It's not a substitute for a therapist, but it gives you something to do with the hours between appointments. Bring the exercises you complete to your next session so your therapist can build on them.
 
 ---
 

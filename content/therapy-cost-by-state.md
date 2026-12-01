@@ -23,7 +23,7 @@ faqs:
     a: "The Counseling Compact (for licensed professional counselors) has been enacted in more than 35 states and began issuing cross-state privileges in its first cohort of states; the Social Work Licensure Compact has been enacted in roughly 30 states and is still standing up its infrastructure. Until your clinician actually holds a compact privilege, assume they need a license in your state."
 ---
 
-It took me two years and three false starts to find a therapist who fit, so I can tell you the two questions that decide most searches before personality even enters into it: what does a session cost where you live, and is the person you found actually allowed to see you there? The second one surprises people. Teletherapy feels borderless, but a video session legally happens in the state where the client is sitting, and every state licenses clinicians separately.
+Two questions decide most therapist searches before personality even enters into it: what does a session cost where you live, and is the person you found actually allowed to see you there? The second one surprises people. Teletherapy feels borderless, but a video session legally happens in the state where the client is sitting, and every state licenses clinicians separately.
 
 There is one big exception to that patchwork: PSYPACT, the interstate compact that lets psychologists practice by video across member states. As of July 2026 it covers 40 states plus DC, with Alaska and Iowa signed on and joining. The table below shows every state's status alongside what a therapy session typically costs there if you pay out of pocket.
 
@@ -52,7 +52,7 @@ If you want to translate a range into your actual annual number for weekly, biwe
 
 ## Deciding between local and cross-state care
 
-Having done this search both ways, my honest take: if your state is in the compact and you live outside a major metro, searching the whole compact usually finds a better fit faster, and often cheaper, because you are no longer limited to whoever has openings within driving distance. The tradeoffs are real, though. Crisis support is harder when your clinician is three states away, some issues genuinely benefit from in-person work, and video versus in-person is not a tie for everyone.
+If your state is in the compact and you live outside a major metro, searching the whole compact usually makes sense. You are no longer limited to whoever has openings within driving distance, so you can often find a better fit faster, and sometimes cheaper. The tradeoffs are real, though. Crisis support is harder when your clinician is three states away, some issues genuinely benefit from in-person work, and video versus in-person is not a tie for everyone. Before you commit, ask any out-of-state clinician what their plan is if you are in crisis, and whether they can coordinate with a local emergency resource near you.
 
 Rules move quickly in this space. Two states joined the compact in the two months before this page was written, and the counselor and social worker compacts will change the picture for master's-level therapists over the next couple of years. I update this table when a state's status changes.
 

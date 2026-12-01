@@ -16,7 +16,7 @@ lastmod: 2026-07-08
 ---
 If you're reading this, you've probably already Googled "equine therapy" at least once and ended up more confused than when you started. Maybe you saw a feel-good news segment, or a friend mentioned it helped their kid, or your therapist brought it up as something worth considering. And now you're sitting here wondering: is this actually legitimate, or is it just an expensive way to pet horses?
 
-Fair question. Here's what I tell people when they ask me that directly: equine therapy is real, it's evidence-supported, and it's genuinely not for everyone. That last part matters, because a lot of wellness content will sell you on something without being honest about who it actually helps. I'd rather give you the full picture.
+Fair question. The short answer: equine therapy is real, it's evidence-supported, and it's genuinely not for everyone. That last part matters, because a lot of wellness content will sell you on something without being honest about who it actually helps. Here's the full picture.
 
 ## What Equine Therapy Actually Is (and Isn't)
 
@@ -28,11 +28,11 @@ The most widely recognized credentialing framework in the U.S. is through the [P
 
 ## Why Horses, Though
 
-I get this question constantly. Why not dogs? (And yes, animal-assisted therapy with dogs is also legitimate and well-studied.) The honest answer is that horses have specific qualities that create a particular kind of therapeutic dynamic.
+A common question is why not dogs? (And yes, animal-assisted therapy with dogs is also legitimate and well-studied.) The honest answer is that horses have specific qualities that create a particular kind of therapeutic dynamic.
 
 Horses are prey animals. They're wired to read emotional and physiological cues with remarkable precision because their survival historically depended on detecting threat quickly. They respond to your nervous system, not your words. You can tell yourself you're calm. The horse will know you're not.
 
-That's not mystical. It's behavioral. A horse that suddenly becomes restless or refuses to move when a client approaches is giving the therapist real-time, unfiltered information that the client's verbal self-report might not capture. I've talked with clinicians who describe it as a kind of biofeedback that you can't fake your way through.
+That's not mystical. It's behavioral. A horse that suddenly becomes restless or refuses to move when a client approaches is giving the therapist real-time, unfiltered information that the client's verbal self-report might not capture. Some clinicians describe this as a kind of biofeedback that you can't fake your way through. If you try a program, ask the therapist how they use the horse's reactions in the session and how they help you process them afterward.
 
 For people who have learned to intellectualize their feelings, or who have spent years convincing themselves and everyone around them that they're fine, this can be disorienting. And disorienting, in a safe context with a good therapist, is often exactly the point.
 

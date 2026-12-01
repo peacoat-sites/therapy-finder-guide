@@ -37,7 +37,7 @@ For you, practically speaking, that means SAMHSA is the organization behind many
 
 The SAMHSA National Helpline is 1-800-662-4357. Free. Confidential. Available 24 hours a day, 365 days a year. It serves people dealing with mental health conditions, substance use disorders, or both. You don't need insurance. You don't need to be in crisis. You can call because you're exhausted and don't know what to do next.
 
-Here's what I tell people who hesitate: you won't be lectured. The staff are trained information specialists, not clinicians, but they're genuinely skilled at listening and connecting callers to local treatment facilities, support groups, and community organizations. The service works in English and Spanish.
+If you hesitate to call, know what to expect: you won't be lectured. The staff are trained information specialists, not clinicians, but they're skilled at listening and connecting callers to local treatment facilities, support groups, and community organizations. The service works in English and Spanish. It helps to have your zip code ready, along with any insurance details and what kind of help you want, but you can still call if you have none of that.
 
 If you're in crisis or thinking about suicide, the 988 Suicide and Crisis Lifeline ([988lifeline.org](https://988lifeline.org/)) is the more direct route. Call or text 988. SAMHSA funds this line, but it's specifically built for immediate crisis intervention with trained counselors on duty around the clock.
 

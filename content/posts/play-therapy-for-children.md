@@ -25,7 +25,7 @@ author_title: "Community Support"
 author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most parents who ask me about play therapy are expecting me to talk them into it. They've already Googled it, watched a few reassuring YouTube videos, and arrived at my inbox half-convinced but unsure if it's "real" therapy or just an expensive playdate. Here's what I actually tell them: it's one of the most evidence-backed approaches we have for children under twelve. The fact that it looks like playing? That's a feature, not a flaw.
+Many parents who look into play therapy arrive half-convinced. They've already Googled it, watched a few reassuring YouTube videos, and still wonder if it's "real" therapy or just an expensive playdate. The short answer: it's one of the most evidence-backed approaches available for children under twelve. The fact that it looks like playing? That's a feature, not a flaw. If you're unsure, ask a prospective therapist to explain how each activity connects to your child's goals.
 
 Let me explain why.
 

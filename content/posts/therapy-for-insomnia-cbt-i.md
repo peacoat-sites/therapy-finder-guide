@@ -30,13 +30,13 @@ Most people who land on an article like this one have already tried everything t
 
 If chronic insomnia is what you're dealing with, those approaches aren't designed to fix it. They might take the edge off. But Cognitive Behavioral Therapy for Insomnia, CBT-I, is the intervention that actually targets the mechanism keeping you awake. And most people have never heard of it.
 
-The number that stopped me cold the first time I saw it: a 2021 meta-analysis published in *Sleep Medicine Reviews* found that CBT-I produces lasting improvement in sleep onset and sleep efficiency in roughly 70-80% of patients who complete a full course. That's not "slightly better sleep." That's remission-level outcomes, in many cases comparable to what sleeping pills produce in the short term, but with effects that hold up one and two years later. Medication doesn't do that. This is why the American College of Physicians now recommends CBT-I as the *first-line* treatment for chronic insomnia, ahead of any medication.
+Here is the number worth pausing on: a 2021 meta-analysis published in *Sleep Medicine Reviews* found that CBT-I produces lasting improvement in sleep onset and sleep efficiency in roughly 70-80% of patients who complete a full course. That's not "slightly better sleep." That's remission-level outcomes, in many cases comparable to what sleeping pills produce in the short term, but with effects that hold up one and two years later. Medication doesn't do that. This is why the American College of Physicians now recommends CBT-I as the *first-line* treatment for chronic insomnia, ahead of any medication.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">CBT-I is the first-line recommended treatment for chronic insomnia, per American College of Physicians guidelines.</li><li style="margin:5px 0">70-80% of patients see meaningful, lasting improvement after completing a full course (Sleep Medicine Reviews, 2021).</li><li style="margin:5px 0">A full CBT-I course typically runs 6-8 weekly sessions; digital programs can cost $30-$150 total.</li><li style="margin:5px 0">Sleep restriction therapy, a core CBT-I technique, feels counterintuitive but is one of the most evidence-backed components.</li><li style="margin:5px 0">Sleeping pills treat symptoms; CBT-I targets the underlying patterns maintaining insomnia.</li></ul></div>
 
 ## What CBT-I Actually Is (And Why It's Not Just "Sleep Hygiene Tips")
 
-I want to clear something up immediately, because I've talked to dozens of people who tried "CBT for sleep" from a YouTube video and concluded it didn't work. Sleep hygiene, the advice about screens before bed and keeping your room cool, is maybe 15% of CBT-I. The part that actually moves the needle is harder and less intuitive.
+One point needs clearing up right away: many people try "CBT for sleep" from a YouTube video and conclude it didn't work. Sleep hygiene, the advice about screens before bed and keeping your room cool, is maybe 15% of CBT-I. The part that actually moves the needle is harder and less intuitive, so a video of tips is not a fair test of the treatment.
 
 CBT-I is a structured, time-limited intervention that targets two things at once: the thoughts that keep you wired at night and the conditioned behaviors that have trained your brain to associate your bed with wakefulness. You probably don't realize you've done this, but if you've spent months lying in bed anxious and sleepless, your nervous system has learned that bed equals vigilance. That's a conditioned response, and it requires direct, behavioral intervention to reverse.
 
@@ -50,17 +50,17 @@ The core components of a proper CBT-I program:
 
 **Relaxation training and sleep scheduling** round out the program, though their contribution is somewhat smaller than the above two.
 
-Here's what I tell people who are skeptical: the reason CBT-I works is that it's not treating insomnia as a symptom of something wrong with your brain chemistry. It's treating it as a learned pattern. And learned patterns can be unlearned.
+If you're skeptical, consider this: CBT-I works because it doesn't treat insomnia as a symptom of something wrong with your brain chemistry. It treats it as a learned pattern. And learned patterns can be unlearned.
 
 ## The Timeline and What to Actually Expect
 
 A standard CBT-I course runs 6-8 weekly sessions, each about 50-60 minutes. Some therapists do a compressed version in four sessions; some programs run ten. The research tends to cluster around six sessions as the sweet spot for most people.
 
-Week one is often the roughest. Sleep restriction, if you're doing it properly, means you may feel genuinely tired during the day for the first five to ten days. I always tell people: that daytime tiredness is the treatment working. It's building the biological drive to sleep that chronic insomnia has eroded. Most people start seeing meaningful improvement by weeks three or four, with continued gains through the end of the program and beyond.
+Week one is often the roughest. Sleep restriction, if you're doing it properly, means you may feel genuinely tired during the day for the first five to ten days. That daytime tiredness is expected, and it's the treatment working. It's building the biological drive to sleep that chronic insomnia has eroded. Plan for it: avoid long drives when drowsy, and tell your therapist if the sleepiness becomes unsafe. Most people start seeing meaningful improvement by weeks three or four, with continued gains through the end of the program and beyond.
 
 Here's a scenario that captures what this looks like in practice:
 
-**A 44-year-old marketing director reported sleeping an average of 4.5 hours per night, with 90-minute sleep-onset delays.** She started CBT-I with a licensed psychologist, completing six weekly sessions. By week four, her sleep onset had dropped to under 20 minutes. At her 12-month follow-up, she reported averaging 6.5 hours with no relapse. She did not use any sleep medication during or after treatment.
+**Example: say a 44-year-old marketing director sleeps an average of 4.5 hours per night, with 90-minute sleep-onset delays.** She starts CBT-I with a licensed psychologist and completes six weekly sessions. A good outcome might look like sleep onset dropping to under 20 minutes by week four, then averaging 6.5 hours at a 12-month follow-up with no relapse and no sleep medication. This is a hypothetical illustration of what a successful course can look like, not a guarantee.
 
 That's not unusual. It's actually a fairly typical outcome.
 
@@ -92,7 +92,7 @@ This moment is almost always a sign the intervention is working, and the next se
 
 That's not a minor caveat. Dropout is a real issue in CBT-I research; some trials report dropout rates around 15-20%, and the people who discontinue early often do so because sleep restriction felt intolerable. If you're working with a therapist, be honest at this stage. A good CBT-I provider will adjust the sleep window slightly rather than lose you from treatment entirely.
 
-**Second scenario:** A 58-year-old retiree completed a digital CBT-I program (Sleepio, 6 weeks) after a two-year history of chronic insomnia. At intake, his sleep efficiency was 61%. At program completion, 84%. At six-month follow-up: 81%. He had discontinued a nightly low-dose zolpidem prescription before starting. No relapse.
+**Second example:** Say a 58-year-old retiree completes a digital CBT-I program (Sleepio, 6 weeks) after a two-year history of chronic insomnia, having stopped a nightly low-dose zolpidem prescription before starting. At intake, his sleep efficiency is 61%. At program completion, it is 84%. At six-month follow-up, it is 81%, a small dip but still far above where he began. This is a hypothetical illustration. Track your own sleep efficiency (time asleep divided by time in bed) weekly so you can see your own trend.
 
 ## What If CBT-I Doesn't Work?
 
@@ -100,7 +100,7 @@ The honest answer is that CBT-I won't resolve every case. If insomnia is seconda
 
 SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) can help you find behavioral health providers in your area. If you're experiencing insomnia alongside depression, anxiety, or other distress, and many people are, the [988 Suicide and Crisis Lifeline](https://988lifeline.org/) also connects callers to mental health support 24 hours a day.
 
-**Third scenario:** A 31-year-old nurse completed six CBT-I sessions with minimal improvement. Subsequent assessment revealed moderate sleep apnea (AHI of 14.3). After starting CPAP therapy, she re-engaged CBT-I for residual conditioned arousal and reported significant improvement within three weeks. The CBT-I alone hadn't failed; it was incomplete information.
+**Third example:** Say a 31-year-old nurse completes six CBT-I sessions with minimal improvement. A follow-up assessment reveals moderate sleep apnea (an example AHI of 14.3). After starting CPAP therapy, she returns to CBT-I to address residual conditioned arousal and improves significantly within three weeks. This is a hypothetical illustration. The lesson: CBT-I alone hadn't failed; it was working with incomplete information. If you see little change after a full course, ask your provider about screening for sleep apnea.
 
 ## Sources
 

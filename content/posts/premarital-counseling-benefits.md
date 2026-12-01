@@ -29,7 +29,7 @@ Most couples spend more time picking a wedding venue than they do preparing for 
 
 ## What Premarital Counseling Actually Is (And Isn't)
 
-Let's get one thing straight: premarital counseling is not for couples in crisis. It's not an admission that something is wrong. The best analogy I've found is physical therapy before an injury. You learn how your body moves, identify weak points, and build habits that prevent damage later. Nobody thinks you're broken because you stretched.
+Let's get one thing straight: premarital counseling is not for couples in crisis. It's not an admission that something is wrong. A useful analogy is physical therapy before an injury. You learn how your body moves, identify weak points, and build habits that prevent damage later. Nobody thinks you're broken because you stretched.
 
 Premarital counseling is structured, therapist-led work done before marriage, typically over four to eight sessions. A licensed therapist or counselor guides you through topics that couples tend to avoid, not because they're cruel topics, but because they're awkward or feel presumptuous to raise before a wedding. Money. Sex. Extended family. Parenting expectations. What happens when one of you gets seriously ill. How you both define a "good enough" life.
 
@@ -39,7 +39,7 @@ Some premarital counseling is faith-based, offered through a church, synagogue, 
 
 ## The Specific Benefits, Ranked by Impact
 
-Not all premarital counseling gains are created equal. Here's what the research and my experience both point to as the highest-value outcomes:
+Not all premarital counseling gains are created equal. Here's what the research points to as the highest-value outcomes:
 
 **1. Conflict skills, before you need them badly.** The biggest predictor of divorce isn't how often couples fight. It's how they fight. Researcher John Gottman identified four communication patterns, contempt, criticism, stonewalling, and defensiveness, that predict relationship breakdown with striking accuracy. Premarital counseling teaches you to recognize and interrupt these patterns before they become your defaults.
 

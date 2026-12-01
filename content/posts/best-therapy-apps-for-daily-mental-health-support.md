@@ -44,7 +44,7 @@ So let's talk about what's actually out there, what works, what's overhyped, and
 
 ## The App That Started the Conversation: BetterHelp and Its Actual Limitations
 
-BetterHelp's probably your first thought. It's everywhere. The ads won't stop. And honestly, I have mixed feelings about it.
+BetterHelp's probably your first thought. It's everywhere. The ads won't stop. That visibility is not the same as a good fit, and the service comes with tradeoffs worth weighing before you sign up.
 
 Here's the straightforward version: BetterHelp connects you with a licensed therapist via text, video, or phone for roughly $60-$100 per week depending on location and plan. For some people, especially those in rural areas or with mobility constraints, that access is genuinely life-changing. For others, it becomes an expensive chat service that doesn't quite deliver what they hoped for.
 
@@ -66,7 +66,7 @@ For *daily* use, the second one tends to be most practical. You're not schedulin
 
 **Woebot** is my honest first pick here. It's a free AI chatbot that delivers CBT techniques through conversation. The research is more solid than most competitors: a 2017 randomized controlled trial in *JMIR Mental Health* found that Woebot reduced depression and anxiety symptoms significantly among college students over two weeks. Small sample, short timeframe, but for a free app that's more than most can claim. It doesn't pretend to be a therapist. It asks you how you're doing, walks you through a thought record, points out cognitive distortions gently. Like having a very patient, very consistent friend who's done a lot of reading.
 
-**Sanvello** (formerly Pacifica) is another one I recommend constantly. About $8.99 per month after a free tier, it combines mood tracking, guided journeys based on CBT and mindfulness, and a community forum. The community piece is genuinely valuable for people who feel isolated, though I'd caution against relying on peer forums for anything crisis-related.
+**Sanvello** (formerly Pacifica) is another solid option for daily use. About $8.99 per month after a free tier, it combines mood tracking, guided journeys based on CBT and mindfulness, and a community forum. The community piece is genuinely valuable for people who feel isolated, though peer forums are a poor place to turn for anything crisis-related. If you are in crisis, call or text 988 instead of posting to a forum.
 
 **Daylio** is strictly a mood and habit journal. No therapy content, no AI. Just a fast, frictionless way to log how you're feeling with a note and some activities. Many people gain valuable insight from six months of Daylio data, spotting patterns like worst days following poor sleep or bad moods clustering around specific relationships. Premium costs $3.99 per month.
 
@@ -84,7 +84,7 @@ Neither of these replaces clinical care for significant depression, anxiety diso
 
 ---
 
-## The AI Companion Problem (And Why I'm Cautious)
+## The AI Companion Problem (And Why Caution Is Warranted)
 
 Replika is the most visible AI companion app: you build a relationship with an AI character, have ongoing conversations, and the app learns your personality over time. Some people find it deeply comforting. I don't want to dismiss that.
 

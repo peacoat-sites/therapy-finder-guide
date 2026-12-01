@@ -44,7 +44,7 @@ Some people turn that abstract idea into something genuinely useful for themselv
 
 ## What CBT Worksheets Are Actually Doing
 
-Here's what I tell people who are new to this: a worksheet is a prompt for a conversation you have with yourself that you'd otherwise skip.
+Here's the simplest way to think about it: a worksheet is a prompt for a conversation you have with yourself that you'd otherwise skip.
 
 When you're anxious or low, your brain moves fast. Connects dots, draws conclusions, files them away before you've had a chance to question any of it. A worksheet slows that down. It asks you to stop and write out what you're thinking, which automatically creates a small distance between you and the thought. That distance is where everything happens.
 

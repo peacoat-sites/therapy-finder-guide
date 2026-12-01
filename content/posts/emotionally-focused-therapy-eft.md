@@ -37,7 +37,7 @@ The therapy is structured around what Johnson calls "de-escalation," which sound
 
 That reframe alone can shift a lot.
 
-From there, the therapist helps each partner access what's underneath the surface behavior. The pursuer who seems angry? Usually terrified of being abandoned. The withdrawer who seems cold? Often overwhelmed, flooded, convinced they're failing their partner. These are attachment needs, and EFT treats them as legitimate and normal rather than pathological. I'll be honest: the first time I saw a skilled EFT therapist reflect a withdrawing husband's fear back to him in session, and watched his partner's entire body posture change in response, it was one of those moments where I understood something in a new way. Not through reading, through watching.
+From there, the therapist helps each partner access what's underneath the surface behavior. The pursuer who seems angry? Usually terrified of being abandoned. The withdrawer who seems cold? Often overwhelmed, flooded, convinced they're failing their partner. These are attachment needs, and EFT treats them as legitimate and normal rather than pathological. In a typical moment, the therapist reflects a withdrawing partner's fear back to him in plain words, such as "it sounds like you go quiet because you're afraid of getting it wrong again." When the other partner hears fear instead of coldness, their posture and tone often soften. You can watch for this in your own sessions: the shift usually comes from hearing the vulnerable feeling named, not from an explanation of the argument.
 
 The therapy typically runs 8-20 sessions depending on the level of distress, though couples with significant trauma history or very entrenched patterns may go longer. It's not a quick fix, and any therapist telling you it is would be worth questioning.
 
@@ -59,9 +59,9 @@ EFT also isn't well-suited to couples where one partner has already emotionally 
 
 ## Finding an EFT Therapist (and What to Actually Ask)
 
-As of July 2026, there are certified EFT therapists practicing across North America, Europe, Australia, and increasingly in other regions. The International Centre for Excellence in Emotionally Focused Therapy (ICEEFT) maintains a directory of certified therapists and supervisors. Psychology Today's therapist directory also allows you to filter by EFT as a modality, which I've found useful when helping people narrow down options in their area.
+As of July 2026, there are certified EFT therapists practicing across North America, Europe, Australia, and increasingly in other regions. The International Centre for Excellence in Emotionally Focused Therapy (ICEEFT) maintains a directory of certified therapists and supervisors. Psychology Today's therapist directory also allows you to filter by EFT as a modality, which is a useful way to narrow down options in your area. Cross-check any name you find there against the ICEEFT directory if you want to confirm certification.
 
-Certification through ICEEFT requires significant supervised clinical hours beyond a graduate degree. Not every competent EFT-informed therapist is formally certified, but certification does signal meaningful training. When I'm helping someone find a therapist, I tell them to ask three specific questions:
+Certification through ICEEFT requires significant supervised clinical hours beyond a graduate degree. Not every competent EFT-informed therapist is formally certified, but certification does signal meaningful training. When you're looking for a therapist, ask three specific questions:
 
 1. What does your EFT training consist of? (You want to hear externship, supervision, not just a weekend workshop.)
 2. How do you handle it when the therapy seems stuck?

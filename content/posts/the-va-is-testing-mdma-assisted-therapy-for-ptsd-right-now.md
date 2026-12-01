@@ -62,7 +62,7 @@ For veterans specifically: if you're interested in the VA trial, the place to st
 
 For everyone else watching this unfold: the PTSD treatment landscape is changing, more slowly than advocates want and faster than skeptics expected. The VA's move into this space doesn't mean psychedelic therapy is ready for your local clinic. What it means is that the question of whether it could be has moved from the margins into a federal research agenda, and that's a real shift worth paying attention to.
 
-This is still early. The research has to hold up. But I've followed enough treatment breakthroughs, and enough false starts, to recognize when something is worth watching closely. This is one of those moments.
+This is still early. The research has to hold up. Treatment breakthroughs in mental health have a history of false starts, so the useful habit is to watch for specific markers: whether enrollment finishes on schedule in late 2026, whether the preliminary results in 2027 are posted on the ClinicalTrials.gov listing (NCT07118839), and whether the FDA responds to that data. If those steps happen, this is worth watching closely.
 
 ---
 

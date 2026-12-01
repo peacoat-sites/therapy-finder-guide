@@ -16,7 +16,7 @@ faqs:
   - q: "How long does therapy for blended families usually take?"
     a: "There's real variation here, but most families working with a skilled stepfamily therapist start seeing meaningful progress within three to six months of consistent sessions. The underlying family system, though, often takes years to fully stabilize. Think of therapy as giving you better tools for a long process, not a fix with an end date."
   - q: "Should stepchildren be included in family therapy sessions?"
-    a: "Not always, and not right away. In my experience, starting with the couple, or with whatever adult subsystem is most strained, tends to be more effective than putting children in the room before the adults have a shared framework. A good therapist will assess this on a case-by-case basis and should explain their reasoning."
+    a: "Not always, and not right away. Starting with the couple, or with whatever adult subsystem is most strained, tends to work better than putting children in the room before the adults have a shared framework. A good therapist will assess this case by case and should explain their reasoning, so ask why they recommend a given format and what would change the plan."
   - q: "What if my ex-partner refuses to cooperate with therapy or actively undermines it?"
     a: "This is one of the hardest variables in blended family therapy, and it's more common than people admit before they're in it. Therapy can still help your household even without cooperation from the other household. The goal becomes building resilience and consistency within your own family unit, and helping children hold two different sets of rules without feeling torn apart by them."
   - q: "Can telehealth work for blended family therapy?"
@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people who call me about blended family therapy start the same way: "We're not in crisis or anything, we're just... struggling." And then, usually within the first three minutes, they describe something that absolutely is a crisis. A teenager who refuses to eat dinner with her stepfather. A dad who's quietly fueling his kids' resentment of their stepmom. Two adults who love each other deeply and are watching that love get sandpapered away, week by week, by a family structure nobody prepared them for.
+Many people who seek out blended family therapy start the same way: "We're not in crisis or anything, we're just... struggling." Then, often within minutes, they describe something that absolutely is a crisis. A teenager who refuses to eat dinner with her stepfather. A dad who's quietly fueling his kids' resentment of their stepmom. Two adults who love each other deeply and are watching that love get sandpapered away, week by week, by a family structure nobody prepared them for. If that sounds familiar, struggling is reason enough to get help.
 
 Blended family stress often signals not that the relationship is wrong, but that you're attempting something genuinely hard without a roadmap, while also managing school pickups and two sets of holiday schedules.
 

@@ -29,7 +29,7 @@ Maybe you've started dreading Sunday evenings. Not in a vague, "weekends go too 
 
 ## What Burnout Actually Is (And Why It Matters for Treatment)
 
-People throw the word "burnout" around a lot, which has made it easy to dismiss. Here's what I tell people who aren't sure if what they're experiencing is "serious enough" to seek help: burnout is not just stress. Stress is temporary pressure. Burnout is what happens when that pressure becomes chronic and the recovery never fully comes.
+People throw the word "burnout" around a lot, which has made it easy to dismiss. If you're not sure whether what you're experiencing is "serious enough" to seek help, start here: burnout is not just stress. Stress is temporary pressure. Burnout is what happens when that pressure becomes chronic and the recovery never fully comes.
 
 The World Health Organization recognized burnout as an occupational phenomenon in 2019, defining it by three core features: exhaustion, growing mental distance from your job (or cynicism toward it), and reduced professional effectiveness. All three together, over time. That distinction matters because it tells you something about how to treat it. If you're just stressed, some rest might reset you. If you're burned out, rest alone rarely works. The well is actually depleted, not just temporarily low.
 
@@ -95,7 +95,7 @@ Between sessions, some people find structured tools helpful. CBT workbooks can h
 
 ## The Fears That Keep People From Starting
 
-I've sat with enough people to know that hesitation around therapy is rarely about not caring. It's usually about something more specific.
+Hesitation around therapy is rarely about not caring. It's usually about something more specific, and naming the specific worry is the first step to getting past it.
 
 **"What if my employer finds out?"** Therapists are bound by confidentiality. Your sessions are private. There are narrow exceptions, like if a therapist believes you pose an imminent risk to yourself or others, but work stress doesn't come close. Your employer has no access to your mental health records.
 
@@ -105,7 +105,7 @@ I've sat with enough people to know that hesitation around therapy is rarely abo
 
 **"What if I don't even know how to describe what I feel?"** You don't need to arrive with an articulate narrative. "I feel drained and I can't figure out why" is a perfectly valid way to start.
 
-Wherever you are right now, just starting to wonder if something's wrong or whether you've been running on empty for years, the fact that you're reading this means something. You're paying attention to yourself, which is more than a lot of people manage. Burnout doesn't get better by pushing through it harder. It gets better with the right kind of help, at the right time, from someone who actually knows how to help. You deserve that. Most people who take that first step tell me, later, that the hardest part was deciding to make it.
+Wherever you are right now, just starting to wonder if something's wrong or whether you've been running on empty for years, the fact that you're reading this means something. You're paying attention to yourself, which is more than a lot of people manage. Burnout doesn't get better by pushing through it harder. It gets better with the right kind of help, at the right time, from someone who actually knows how to help. You deserve that. For many people, the hardest part is deciding to take the first step, so make it small: send one message to one therapist today.
 
 ## Sources & References
 

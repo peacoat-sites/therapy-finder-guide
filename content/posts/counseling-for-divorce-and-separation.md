@@ -21,7 +21,7 @@ faqs:
   - q: "How long does therapy for divorce typically take?"
     a: "There's no honest universal answer. Some people feel significantly better after 10-12 sessions. Others work through divorce-related material for a year or longer, especially when there's trauma, a long marriage, or children involved. A good therapist will set benchmarks with you, not keep you indefinitely without clear goals."
   - q: "Will a therapist take my ex's 'side'?"
-    a: "This is one of the most common fears I hear, and it almost never reflects how individual therapy works. Your therapist is there to support you, full stop. They may gently challenge distorted thinking (that's their job), but they're not a referee, and they're not going to validate your ex behind your back. If you're in couples or co-parenting counseling, a reputable therapist will disclose upfront how they handle impartiality."
+    a: "This is a common fear, and it almost never reflects how individual therapy works. Your therapist is there to support you, full stop. They may gently challenge distorted thinking (that's their job), but they're not a referee, and they're not going to validate your ex behind your back. If you're in couples or co-parenting counseling, a reputable therapist will disclose upfront how they handle impartiality, and you can ask about it directly in the first session."
   - q: "What's the difference between a therapist, a counselor, and a divorce coach?"
     a: "A licensed therapist (LCSW, LPC, MFT, psychologist) is trained to diagnose and treat mental health conditions and has met state licensing requirements. A divorce coach is typically not licensed as a mental health professional and focuses on practical decision-making and logistics rather than emotional processing. Both can be useful, but they're doing different things. If you're struggling emotionally, start with a licensed provider."
 ---
@@ -32,9 +32,9 @@ If that's where you are right now, I want you to know that timing doesn't disqua
 
 ## What divorce counseling actually is (and what it isn't)
 
-Here's what I tell people who are confused about this: divorce counseling isn't marriage counseling. It's not an attempt to save the relationship or convince anyone of anything. It's therapy specifically designed to help you process the end of a partnership, the grief that comes with it, the practical terror of what's next, and all the messy feelings that don't fit neatly into either "sad" or "relieved."
+If you're confused about this, start here: divorce counseling isn't marriage counseling. It's not an attempt to save the relationship or convince anyone of anything. It's therapy specifically designed to help you process the end of a partnership, the grief that comes with it, the practical terror of what's next, and all the messy feelings that don't fit neatly into either "sad" or "relieved."
 
-Some people come in feeling guilty. Some come in feeling nothing at all, which scares them. I worked alongside a grief specialist for several years who used to say that the absence of feeling is often the first chapter of it, and she was right. Divorce grief doesn't follow a clean arc.
+Some people come in feeling guilty. Some come in feeling nothing at all, which scares them. Numbness is common in grief, and it is often an early stage of it rather than a sign that something is wrong with you. Divorce grief doesn't follow a clean arc, so feelings may arrive late, out of order, or all at once.
 
 You might be wondering whether you need counseling if the divorce was your choice, or if it was amicable. The honest answer is yes, potentially, because ambivalence and loss don't require someone to be the villain. Even people who wanted out of their marriage grieve the version of their life they thought they'd have.
 
@@ -79,11 +79,11 @@ This section needs to be its own space, because the dynamic changes completely.
 
 Children don't need you to be okay. They need you to be honest in age-appropriate ways, and they need to see that the adults in their lives are getting support. Research from the American Psychological Association consistently shows that parental conflict, not the divorce itself, is the strongest predictor of long-term negative outcomes for children. The split is survivable. Years of hostility between parents is what does damage.
 
-I tell parents in this situation: your therapy isn't self-indulgent. It's protective of your kids.
+If you're a parent in this situation, keep this in mind: your therapy isn't self-indulgent. It's protective of your kids.
 
 Child therapists who specialize in family transition can also be enormously helpful for children ages 5 and up, particularly if a child is showing behavioral changes, regressing (bedwetting, sleep disruption, clinginess), or expressing guilt about the divorce. Kids are not great at naming grief. They act it out instead.
 
-One concrete example of how this plays out: a mom I supported (details changed, of course) was convinced her 8-year-old son was "fine" because he wasn't crying. He was, however, starting fights at school after years of no behavioral issues. Eight sessions of play therapy later, he'd verbalized for the first time that he thought if he'd been better, his dad wouldn't have left. That's the work.
+Here is a hypothetical example of how this plays out. Say a mom is convinced her 8-year-old son is "fine" because he isn't crying. But he has started fights at school after years of no behavioral issues. That change is the signal. In play therapy, a child like this might eventually say out loud that he thinks if he'd been better, his dad wouldn't have left. Kids often act out grief rather than name it, so a sudden shift in behavior is worth raising with a child therapist. That's the work.
 
 ## How to actually find someone good
 

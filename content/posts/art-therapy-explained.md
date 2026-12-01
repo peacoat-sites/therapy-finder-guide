@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people who ask me about art therapy are secretly asking something else. They're asking: *Is this real therapy, or is it just crafts?*
+Many people who look into art therapy are secretly asking something else: *Is this real therapy, or is it just crafts?*
 
 That question makes complete sense. The name doesn't help. "Art therapy" sounds like something you'd do at a summer camp, not something a licensed clinician uses to help someone process childhood trauma or manage a chronic anxiety disorder. This skepticism is common even among clinicians new to the field. Consider a scenario where a clinician observes a middle-aged man slowly filling a page with black marker while saying almost nothing, and wonders, "What is this accomplishing?" By the end of such a session, the answer often becomes clear. The client had externalized something he couldn't say in words. The image gave it form. A skilled clinician knows exactly what to do with that.
 
