@@ -1,8 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head><meta charset="UTF-8"><title>CBT Thought Record Worksheet</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+.tr-wrap *{box-sizing:border-box;margin:0;padding:0}
 .tr-wrap{font-family:inherit;margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;color:var(--text,#1a1a18)}
 .tr-header{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem}
 .tr-body{padding:20px}
@@ -14,8 +11,8 @@
 .tr-step-label{font-weight:700;font-size:1rem}
 .tr-step-desc{font-size:.88rem;color:var(--muted,#6b6860);margin-bottom:10px;line-height:1.5}
 .tr-hint{font-size:.82rem;color:var(--stone,#a09c94);font-style:italic;margin-top:6px;line-height:1.4}
-textarea{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);font-family:inherit;resize:vertical;min-height:80px;transition:border-color .15s,box-shadow .15s}
-textarea:focus{outline:none;border-color:var(--accent,#059669);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#059669) 20%,transparent)}
+.tr-wrap textarea{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);font-family:inherit;resize:vertical;min-height:80px;transition:border-color .15s,box-shadow .15s}
+.tr-wrap textarea:focus{outline:none;border-color:var(--accent,#059669);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#059669) 20%,transparent)}
 .tr-slider-wrap{margin-top:10px}
 .tr-slider-wrap label{font-size:.88rem;font-weight:600;color:var(--muted,#6b6860);display:block;margin-bottom:6px}
 .tr-slider-row{display:flex;align-items:center;gap:10px}
@@ -42,8 +39,6 @@ input[type=range]{flex:1;accent-color:var(--accent,#059669)}
 .tr-disclaimer-bottom{margin-top:20px;font-size:12px;color:var(--stone,#a09c94);line-height:1.5;border-top:1px solid var(--border,rgba(0,0,0,.1));padding-top:14px}
 @media print{.tr-btns,.tr-past,.tr-chips{display:none}.tr-wrap{border:none}}
 </style>
-</head>
-<body>
 <div class="tr-wrap">
   <div class="tr-header">CBT Thought Record Worksheet</div>
   <div class="tr-body">
@@ -239,5 +234,3 @@ input[type=range]{flex:1;accent-color:var(--accent,#059669)}
   renderPast();
 })();
 </script>
-</body>
-</html>
