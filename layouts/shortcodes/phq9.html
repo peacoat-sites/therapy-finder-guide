@@ -1,238 +1,164 @@
 <style>
-.tr-wrap *{box-sizing:border-box;margin:0;padding:0}
-.tr-wrap{font-family:inherit;margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;color:var(--text,#1a1a18)}
-.tr-header{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem}
-.tr-body{padding:20px}
-.tr-disclaimer{background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:13px 15px;font-size:.88rem;line-height:1.5;color:#7f1d1d;margin-bottom:22px}
-.tr-disclaimer a{color:#991b1b}
-.tr-step{margin-bottom:24px;padding:18px;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:12px;background:var(--surface,#fff)}
-.tr-step-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.tr-badge{width:32px;height:32px;border-radius:50%;background:var(--accent,#059669);color:#fff;font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.tr-step-label{font-weight:700;font-size:1rem}
-.tr-step-desc{font-size:.88rem;color:var(--muted,#6b6860);margin-bottom:10px;line-height:1.5}
-.tr-hint{font-size:.82rem;color:var(--stone,#a09c94);font-style:italic;margin-top:6px;line-height:1.4}
-.tr-wrap textarea{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);font-family:inherit;resize:vertical;min-height:80px;transition:border-color .15s,box-shadow .15s}
-.tr-wrap textarea:focus{outline:none;border-color:var(--accent,#059669);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#059669) 20%,transparent)}
-.tr-slider-wrap{margin-top:10px}
-.tr-slider-wrap label{font-size:.88rem;font-weight:600;color:var(--muted,#6b6860);display:block;margin-bottom:6px}
-.tr-slider-row{display:flex;align-items:center;gap:10px}
-input[type=range]{flex:1;accent-color:var(--accent,#059669)}
-.tr-slider-val{font-weight:700;font-size:1rem;color:var(--accent,#059669);min-width:42px;text-align:right}
-.tr-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.tr-chip{padding:5px 11px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:20px;font-size:.82rem;cursor:pointer;background:var(--surface2,#f5f2ec);color:var(--text,#1a1a18);transition:background .12s,color .12s}
-.tr-chip:hover{background:var(--accent,#059669);color:#fff;border-color:var(--accent,#059669)}
-.tr-btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
-.tr-btn{padding:9px 18px;border:none;border-radius:8px;font-size:.9rem;font-weight:600;cursor:pointer;transition:opacity .15s}
-.tr-btn-save{background:var(--accent,#059669);color:#fff}
-.tr-btn-clear{background:var(--surface2,#f5f2ec);color:var(--text,#1a1a18);border:1px solid var(--border-strong,rgba(0,0,0,.14))}
-.tr-btn-print{background:var(--surface2,#f5f2ec);color:var(--text,#1a1a18);border:1px solid var(--border-strong,rgba(0,0,0,.14))}
-.tr-btn:hover{opacity:.85}
-.tr-toast{display:none;margin-top:12px;padding:10px 14px;background:#d1fae5;color:#065f46;border-radius:8px;font-size:.9rem;font-weight:600}
-.tr-past{margin-top:28px;border-top:1px solid var(--border,rgba(0,0,0,.1));padding-top:20px}
-.tr-past-toggle{background:none;border:none;font-size:.95rem;font-weight:700;cursor:pointer;color:var(--accent,#059669);padding:0;display:flex;align-items:center;gap:6px}
-.tr-past-list{margin-top:14px;display:none}
-.tr-past-entry{padding:12px;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:10px;margin-bottom:10px;background:var(--surface2,#f5f2ec)}
-.tr-past-date{font-size:.8rem;color:var(--stone,#a09c94);margin-bottom:4px}
-.tr-past-excerpt{font-size:.9rem;color:var(--text,#1a1a18);margin-bottom:8px;line-height:1.4}
-.tr-past-del{background:#fee2e2;color:#991b1b;border:none;border-radius:6px;padding:4px 10px;font-size:.8rem;cursor:pointer;font-weight:600}
-.tr-past-del:hover{background:#fecaca}
-.tr-disclaimer-bottom{margin-top:20px;font-size:12px;color:var(--stone,#a09c94);line-height:1.5;border-top:1px solid var(--border,rgba(0,0,0,.1));padding-top:14px}
-@media print{.tr-btns,.tr-past,.tr-chips{display:none}.tr-wrap{border:none}}
+.phq9-wrap{margin:30px 0;border:1px solid var(--border);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+.phq9-head{padding:15px 20px;background:var(--surface2);font-weight:800;font-size:1.1rem}
+.phq9-body{padding:20px}
+.phq9-disclaimer{margin-bottom:20px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,#dc2626 10%,#fff);border:1px solid color-mix(in srgb,#dc2626 35%,transparent);font-size:.9rem;line-height:1.6}
+.phq9-disclaimer strong{color:#dc2626}
+.phq9-intro{font-size:.95rem;color:var(--muted);margin-bottom:16px;line-height:1.5}
+.phq9-question{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.phq9-question:last-of-type{border-bottom:none}
+.phq9-qtext{font-size:.95rem;font-weight:600;color:var(--text);margin-bottom:10px;line-height:1.4}
+.phq9-qnum{color:var(--accent);font-weight:800;margin-right:4px}
+.phq9-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.phq9-opt{position:relative}
+.phq9-opt input{position:absolute;opacity:0;width:0;height:0}
+.phq9-opt label{display:block;padding:9px 12px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;text-align:center;transition:all .15s;background:var(--surface)}
+.phq9-opt input:checked+label{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,#fff);color:var(--accent)}
+.phq9-opt label:hover{border-color:var(--accent)}
+.phq9-crisis-alert{display:none;margin-top:10px;padding:12px 16px;border-radius:10px;background:color-mix(in srgb,#dc2626 10%,#fff);border:1px solid color-mix(in srgb,#dc2626 40%,transparent);font-size:.9rem;line-height:1.5;color:#7f1d1d}
+.phq9-crisis-alert strong{display:block;margin-bottom:4px;font-size:.95rem;color:#dc2626}
+.phq9-btn{margin-top:20px;background:var(--accent);border:none;border-radius:10px;padding:13px 28px;font-size:1rem;font-weight:700;color:#fff;cursor:pointer;transition:opacity .15s}
+.phq9-btn:hover{opacity:.88}
+.phq9-results{display:none;margin-top:20px}
+.phq9-score-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:16px}
+.phq9-rc{background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center}
+.phq9-rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.phq9-rv{display:block;font-size:1.7rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0}
+.phq9-rs{display:block;font-size:11.5px;color:var(--muted)}
+.phq9-callout{margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem;line-height:1.5}
+.phq9-callout b{color:var(--accent)}
+.phq9-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.phq9-cta-primary{background:var(--accent);border:none;border-radius:8px;padding:10px 20px;font-size:.9rem;font-weight:700;color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.phq9-cta-secondary{background:none;border:1px solid var(--border-strong);border-radius:8px;padding:10px 18px;font-size:.9rem;font-weight:600;color:var(--text);cursor:pointer;text-decoration:none;display:inline-block}
+.phq9-cta-secondary:hover,.phq9-cta-primary:hover{opacity:.88}
+.phq9-reset{background:none;border:1px solid var(--border-strong);border-radius:8px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--text);cursor:pointer;margin-top:12px}
+.phq9-reset:hover{border-color:var(--accent)}
+.phq9-note{margin:16px 0 0;font-size:12px;color:var(--stone);line-height:1.5}
+.phq9-severity-0{color:#16a34a!important}
+.phq9-severity-1{color:#ca8a04!important}
+.phq9-severity-2{color:#ea580c!important}
+.phq9-severity-3{color:#dc2626!important}
+.phq9-severity-4{color:#7c1d1d!important}
+@media(max-width:560px){.phq9-rv{font-size:1.4rem}.phq9-options{grid-template-columns:1fr 1fr}}
 </style>
-<div class="tr-wrap">
-  <div class="tr-header">CBT Thought Record Worksheet</div>
-  <div class="tr-body">
 
-    <div class="tr-disclaimer">
-      <strong>Important:</strong> This worksheet is a self-help tool based on standard CBT techniques. It is not a substitute for working with a licensed therapist. If you are in crisis, call or text <strong>988</strong>.
+<div class="phq9-wrap">
+  <div class="phq9-head">PHQ-9 Depression Screening</div>
+  <div class="phq9-body">
+    <div class="phq9-disclaimer">
+      <strong>Important Notice:</strong> This is the PHQ-9, a standardized screening questionnaire used in clinical settings. It is <strong>NOT a diagnosis</strong>. Only a licensed mental health professional or physician can diagnose depression. If you are in crisis or having thoughts of self-harm, <strong>call or text 988</strong> (Suicide &amp; Crisis Lifeline) immediately. For emergencies, call <strong>911</strong>.
+    </div>
+    <p class="phq9-intro">Over the last <strong>2 weeks</strong>, how often have you been bothered by any of the following problems?</p>
+
+    <div id="phq9-questions">
+      <!-- Questions injected by JS -->
     </div>
 
-    <!-- Step 1 -->
-    <div class="tr-step">
-      <div class="tr-step-head"><div class="tr-badge">1</div><div class="tr-step-label">Situation</div></div>
-      <div class="tr-step-desc">What happened? (When, where, who was there?)</div>
-      <textarea id="tr-s1" rows="3" placeholder="Describe the situation that triggered your thoughts or feelings..."></textarea>
-    </div>
+    <button class="phq9-btn" onclick="phq9Calculate()">Calculate My Score</button>
 
-    <!-- Step 2 -->
-    <div class="tr-step">
-      <div class="tr-step-head"><div class="tr-badge">2</div><div class="tr-step-label">Emotions</div></div>
-      <div class="tr-step-desc">What emotions did you feel? Rate the intensity (0–100%)</div>
-      <textarea id="tr-s2" rows="2" placeholder="e.g., Anxious, sad, angry..."></textarea>
-      <div class="tr-chips" id="tr-emotion-chips">
-        <span class="tr-chip" data-target="tr-s2">Anxious</span>
-        <span class="tr-chip" data-target="tr-s2">Sad</span>
-        <span class="tr-chip" data-target="tr-s2">Angry</span>
-        <span class="tr-chip" data-target="tr-s2">Ashamed</span>
-        <span class="tr-chip" data-target="tr-s2">Guilty</span>
-        <span class="tr-chip" data-target="tr-s2">Lonely</span>
-        <span class="tr-chip" data-target="tr-s2">Overwhelmed</span>
-        <span class="tr-chip" data-target="tr-s2">Scared</span>
-        <span class="tr-chip" data-target="tr-s2">Frustrated</span>
-        <span class="tr-chip" data-target="tr-s2">Hopeless</span>
-      </div>
-      <div class="tr-slider-wrap">
-        <label>Intensity</label>
-        <div class="tr-slider-row">
-          <input type="range" id="tr-sl1" min="0" max="100" value="50">
-          <span class="tr-slider-val" id="tr-sl1-val">50%</span>
+    <div class="phq9-results" id="phq9-results">
+      <div class="phq9-score-row">
+        <div class="phq9-rc">
+          <span class="phq9-rl">Total Score</span>
+          <span class="phq9-rv" id="phq9-total">—</span>
+          <span class="phq9-rs">out of 27</span>
+        </div>
+        <div class="phq9-rc">
+          <span class="phq9-rl">Severity</span>
+          <span class="phq9-rv" id="phq9-severity" style="font-size:1.1rem">—</span>
+          <span class="phq9-rs" id="phq9-range">—</span>
         </div>
       </div>
-    </div>
-
-    <!-- Step 3 -->
-    <div class="tr-step">
-      <div class="tr-step-head"><div class="tr-badge">3</div><div class="tr-step-label">Automatic Thoughts</div></div>
-      <div class="tr-step-desc">What thoughts went through your mind? What were you telling yourself?</div>
-      <textarea id="tr-s3" rows="3" placeholder="e.g., 'I always mess everything up.' 'Nobody likes me.'"></textarea>
-    </div>
-
-    <!-- Step 4 -->
-    <div class="tr-step">
-      <div class="tr-step-head"><div class="tr-badge">4</div><div class="tr-step-label">Evidence Supporting This Thought</div></div>
-      <div class="tr-step-desc">What facts or evidence support this thought?</div>
-      <textarea id="tr-s4" rows="3" placeholder="List specific facts — not feelings — that support the thought..."></textarea>
-    </div>
-
-    <!-- Step 5 -->
-    <div class="tr-step">
-      <div class="tr-step-head"><div class="tr-badge">5</div><div class="tr-step-label">Evidence Against This Thought</div></div>
-      <div class="tr-step-desc">What evidence challenges this thought? What would a friend say?</div>
-      <textarea id="tr-s5" rows="3" placeholder="List facts that contradict the thought..."></textarea>
-      <div class="tr-hint">Is this thought 100% true, 100% of the time? What are the exceptions?</div>
-    </div>
-
-    <!-- Step 6 -->
-    <div class="tr-step">
-      <div class="tr-step-head"><div class="tr-badge">6</div><div class="tr-step-label">Balanced Perspective</div></div>
-      <div class="tr-step-desc">Write a more realistic, compassionate thought that considers all the evidence.</div>
-      <textarea id="tr-s6" rows="3" placeholder="e.g., 'I made a mistake this time, but I have succeeded many times before...'"></textarea>
-    </div>
-
-    <!-- Step 7 -->
-    <div class="tr-step">
-      <div class="tr-step-head"><div class="tr-badge">7</div><div class="tr-step-label">Outcome</div></div>
-      <div class="tr-step-desc">Re-rate your emotional intensity now (0–100%) and note what you want to do.</div>
-      <div class="tr-slider-wrap">
-        <label>Intensity now</label>
-        <div class="tr-slider-row">
-          <input type="range" id="tr-sl2" min="0" max="100" value="50">
-          <span class="tr-slider-val" id="tr-sl2-val">50%</span>
-        </div>
+      <div class="phq9-callout" id="phq9-action"></div>
+      <div class="phq9-ctas">
+        Talk to a Therapist
+        Learn About Treatment Options
       </div>
-      <div style="margin-top:12px">
-        <textarea id="tr-s7" rows="2" placeholder="What will I do differently?"></textarea>
-      </div>
-    </div>
-
-    <div class="tr-btns">
-      <button class="tr-btn tr-btn-save" id="tr-save">Save Entry</button>
-      <button class="tr-btn tr-btn-clear" id="tr-clear">Clear Form</button>
-      <button class="tr-btn tr-btn-print" onclick="window.print()">Print</button>
-    </div>
-    <div class="tr-toast" id="tr-toast">Entry saved!</div>
-
-    <!-- Past entries -->
-    <div class="tr-past">
-      <button class="tr-past-toggle" id="tr-past-toggle">&#9660; Past Entries</button>
-      <div class="tr-past-list" id="tr-past-list"></div>
-    </div>
-
-    <div class="tr-disclaimer-bottom">
-      This worksheet is a self-help tool based on standard CBT techniques. It is not a substitute for working with a licensed therapist. If you are in crisis, call or text <strong>988</strong>.
+      <button class="phq9-reset" onclick="phq9Reset()">Retake Screening</button>
+      <p class="phq9-note">This screening tool does not provide a diagnosis. Scores are meant to be reviewed with a qualified healthcare provider who can interpret results in the context of your full clinical picture. PHQ-9 is in the public domain (Pfizer Inc.).</p>
     </div>
   </div>
 </div>
 
 <script>
 (function(){
-  var KEY = 'cbt-records';
-  function load(){ try{ return JSON.parse(localStorage.getItem(KEY)||'[]'); }catch(e){ return []; } }
-  function save(arr){ try{ localStorage.setItem(KEY, JSON.stringify(arr)); }catch(e){} }
-
-  // Slider live update
-  function bindSlider(id, valId){
-    var s=document.getElementById(id), v=document.getElementById(valId);
-    if(!s||!v) return;
-    s.addEventListener('input',function(){ v.textContent=s.value+'%'; });
-  }
-  bindSlider('tr-sl1','tr-sl1-val');
-  bindSlider('tr-sl2','tr-sl2-val');
-
-  // Emotion chips
-  document.querySelectorAll('.tr-chip').forEach(function(chip){
-    chip.addEventListener('click', function(){
-      var ta=document.getElementById(chip.dataset.target);
-      if(!ta) return;
-      var cur=ta.value.trim();
-      ta.value = cur ? cur+', '+chip.textContent : chip.textContent;
+  var qs = [
+    "Little interest or pleasure in doing things",
+    "Feeling down, depressed, or hopeless",
+    "Trouble falling or staying asleep, or sleeping too much",
+    "Feeling tired or having little energy",
+    "Poor appetite or overeating",
+    "Feeling bad about yourself — or that you are a failure or have let yourself or your family down",
+    "Trouble concentrating on things, such as reading the newspaper or watching television",
+    "Moving or speaking so slowly that other people could have noticed? Or the opposite — being so fidgety or restless that you have been moving around a lot more than usual",
+    "Thoughts that you would be better off dead, or of hurting yourself in some way"
+  ];
+  var opts = [["Not at all",0],["Several days",1],["More than half the days",2],["Nearly every day",3]];
+  var container = document.getElementById('phq9-questions');
+  qs.forEach(function(q, i){
+    var qDiv = document.createElement('div');
+    qDiv.className = 'phq9-question';
+    var qText = '<div class="phq9-qtext"><span class="phq9-qnum">'+(i+1)+'.</span>'+q+'</div>';
+    var oHtml = '<div class="phq9-options">';
+    opts.forEach(function(o){
+      var id = 'phq9_q'+(i+1)+'_v'+o[1];
+      oHtml += '<div class="phq9-opt"><input type="radio" name="phq9_q'+(i+1)+'" id="'+id+'" value="'+o[1]+'"'+(i===8?' onchange="phq9CheckQ9()"':'')+'><label for="'+id+'">'+o[0]+'<br><small style="color:var(--stone)">'+o[1]+' pts</small></label></div>';
     });
+    oHtml += '</div>';
+    if(i===8){
+      oHtml += '<div class="phq9-crisis-alert" id="phq9-crisis-q9"><strong>If you are having thoughts of self-harm, please reach out now:</strong>Crisis Line: Call or text <strong>988</strong> &nbsp;|&nbsp; Emergency: <strong>911</strong> &nbsp;|&nbsp; Crisis Text Line: Text <strong>HOME to 741741</strong></div>';
+    }
+    qDiv.innerHTML = qText + oHtml;
+    container.appendChild(qDiv);
   });
-
-  // Save entry
-  document.getElementById('tr-save').addEventListener('click', function(){
-    var entry={
-      date: new Date().toLocaleDateString(),
-      s1: document.getElementById('tr-s1').value,
-      s2: document.getElementById('tr-s2').value,
-      sl1: document.getElementById('tr-sl1').value+'%',
-      s3: document.getElementById('tr-s3').value,
-      s4: document.getElementById('tr-s4').value,
-      s5: document.getElementById('tr-s5').value,
-      s6: document.getElementById('tr-s6').value,
-      sl2: document.getElementById('tr-sl2').value+'%',
-      s7: document.getElementById('tr-s7').value,
-    };
-    var arr=load();
-    arr.unshift(entry);
-    save(arr);
-    var toast=document.getElementById('tr-toast');
-    toast.style.display='block';
-    setTimeout(function(){ toast.style.display='none'; }, 2500);
-    renderPast();
-  });
-
-  // Clear form
-  document.getElementById('tr-clear').addEventListener('click', function(){
-    ['tr-s1','tr-s2','tr-s3','tr-s4','tr-s5','tr-s6','tr-s7'].forEach(function(id){
-      var el=document.getElementById(id); if(el) el.value='';
-    });
-    document.getElementById('tr-sl1').value=50; document.getElementById('tr-sl1-val').textContent='50%';
-    document.getElementById('tr-sl2').value=50; document.getElementById('tr-sl2-val').textContent='50%';
-  });
-
-  // Past entries toggle
-  var pastOpen=false;
-  document.getElementById('tr-past-toggle').addEventListener('click',function(){
-    pastOpen=!pastOpen;
-    document.getElementById('tr-past-list').style.display=pastOpen?'block':'none';
-    document.getElementById('tr-past-toggle').innerHTML=(pastOpen?'&#9650;':'&#9660;')+' Past Entries';
-  });
-
-  function renderPast(){
-    var arr=load().slice(0,5);
-    var el=document.getElementById('tr-past-list');
-    if(!arr.length){ el.innerHTML='<p style="font-size:.9rem;color:var(--stone,#a09c94)">No saved entries yet.</p>'; return; }
-    el.innerHTML='';
-    arr.forEach(function(entry, idx){
-      var div=document.createElement('div'); div.className='tr-past-entry';
-      var excerpt=(entry.s1||'').slice(0,120)+(entry.s1&&entry.s1.length>120?'...':'');
-      div.innerHTML='<div class="tr-past-date">'+entry.date+'</div>'
-        +'<div class="tr-past-excerpt">'+(excerpt||'<em>No situation recorded</em>')+'</div>'
-        +'<button class="tr-past-del" data-idx="'+idx+'">Delete</button>';
-      el.appendChild(div);
-    });
-    el.querySelectorAll('.tr-past-del').forEach(function(btn){
-      btn.addEventListener('click',function(){
-        var arr2=load();
-        arr2.splice(parseInt(btn.dataset.idx),1);
-        save(arr2);
-        renderPast();
-      });
-    });
-  }
-  renderPast();
 })();
+
+function phq9CheckQ9(){
+  var sel = document.querySelector('input[name="phq9_q9"]:checked');
+  var alert = document.getElementById('phq9-crisis-q9');
+  if(sel && parseInt(sel.value) > 0){
+    alert.style.display = 'block';
+  } else {
+    alert.style.display = 'none';
+  }
+}
+
+function phq9Calculate(){
+  var total = 0;
+  var allAnswered = true;
+  for(var i=1;i<=9;i++){
+    var sel = document.querySelector('input[name="phq9_q'+i+'"]:checked');
+    if(!sel){ allAnswered=false; break; }
+    total += parseInt(sel.value);
+  }
+  if(!allAnswered){
+    alert('Please answer all 9 questions before calculating your score.');
+    return;
+  }
+  var severity, cls, action, range;
+  if(total<=4){ severity='Minimal Depression'; cls='phq9-severity-0'; action='<b>Score 0–4:</b> Minimal or no depression symptoms detected. Continue monitoring your mood and well-being. Consider talking to a healthcare provider if you notice changes.'; range='Score 0–4'; }
+  else if(total<=9){ severity='Mild Depression'; cls='phq9-severity-1'; action='<b>Score 5–9:</b> Mild depression symptoms. Consider discussing your mood with your primary care provider or a mental health professional. Lifestyle changes and support can make a difference.'; range='Score 5–9'; }
+  else if(total<=14){ severity='Moderate Depression'; cls='phq9-severity-2'; action='<b>Score 10–14:</b> Moderate depression symptoms. It is suggested that you discuss these results with a healthcare provider. Effective treatments including therapy and medication are available.'; range='Score 10–14'; }
+  else if(total<=19){ severity='Moderately Severe Depression'; cls='phq9-severity-3'; action='<b>Score 15–19:</b> Moderately severe depression symptoms. Professional mental health support is recommended. Please consider contacting a therapist or physician soon.'; range='Score 15–19'; }
+  else { severity='Severe Depression'; cls='phq9-severity-4'; action='<b>Score 20–27:</b> Severe depression symptoms. Strongly recommend seeking immediate professional evaluation. Please contact a mental health professional or your doctor as soon as possible. If in crisis, call or text <strong>988</strong>.'; range='Score 20–27'; }
+
+  document.getElementById('phq9-total').textContent = total;
+  var sevEl = document.getElementById('phq9-severity');
+  sevEl.textContent = severity;
+  sevEl.className = 'phq9-rv '+cls;
+  document.getElementById('phq9-range').textContent = range;
+  document.getElementById('phq9-action').innerHTML = action;
+  document.getElementById('phq9-results').style.display = 'block';
+  document.getElementById('phq9-results').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+function phq9Reset(){
+  document.querySelectorAll('input[name^="phq9_"]').forEach(function(el){ el.checked=false; });
+  document.getElementById('phq9-results').style.display='none';
+  var crisis = document.getElementById('phq9-crisis-q9');
+  if(crisis) crisis.style.display='none';
+  window.scrollTo({top:document.querySelector('.phq9-wrap').offsetTop-80,behavior:'smooth'});
+}
 </script>
 <style>/* dark-mode: light widget boxes re-tinted from the dark surface */
 @media (prefers-color-scheme: dark) {
