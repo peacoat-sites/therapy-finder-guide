@@ -45,7 +45,7 @@ Anger management therapy isn't about suppressing your anger or pretending you do
 
 Anger itself is fine. It's a normal, useful signal that something is wrong. Your boundaries got crossed. You feel disrespected or threatened. Your brain is doing its job. The real issue arrives when anger becomes uncontrollable, when it ignites too fast, burns too intensely, or pushes you toward actions that wreck your relationships, career, or self-respect.
 
-What anger management therapy actually does is help you understand and reshape how you experience, interpret, and respond to anger. It's structured, evidence-based, and borrows heavily from Cognitive Behavioral Therapy (CBT), which zeros in on the thoughts and beliefs that crank up angry responses. If you want the nuts and bolts of how CBT works, check out our [Cognitive Behavioral Therapy explained](/cognitive-behavioral-therapy-explained/) article.
+What anger management therapy actually does is help you understand and reshape how you experience, interpret, and respond to anger. It's structured, evidence-based, and borrows heavily from Cognitive Behavioral Therapy (CBT), which zeros in on the thoughts and beliefs that crank up angry responses. If you want the nuts and bolts of how CBT works, check out our Cognitive Behavioral Therapy explained article.
 
 I've sat with therapists who specialize in this work, and I've noticed something: the clients who make real progress aren't the ones showing up to "control" themselves. They're the ones who get curious about why their anger works the way it does. Curiosity turns out to be a clinical advantage.
 
@@ -55,7 +55,7 @@ I've sat with therapists who specialize in this work, and I've noticed something
 
 Anger management therapy isn't one-size-fits-all. Depending on your specific patterns, whether you've experienced trauma, and what else might be going on clinically, a therapist will pull from different toolkits.
 
-**[Cognitive Behavioral Therapy (CBT)](/cognitive-behavioral-therapy-explained/)** has the most research behind it. The basic move: identify the automatic thoughts and twisted beliefs driving your anger. A lot of people who struggle with anger are running beliefs like "I have to retaliate for any disrespect" or "Not fighting back means I'm weak." CBT helps you actually examine these beliefs and ask whether they're helping you or hurting you.
+**Cognitive Behavioral Therapy (CBT)** has the most research behind it. The basic move: identify the automatic thoughts and twisted beliefs driving your anger. A lot of people who struggle with anger are running beliefs like "I have to retaliate for any disrespect" or "Not fighting back means I'm weak." CBT helps you actually examine these beliefs and ask whether they're helping you or hurting you.
 
 **Dialectical Behavior Therapy (DBT)** stacks skills training on top of that framework. It's particularly good if your anger escalates fast and hard. DBT means a lot of practice with distress tolerance, emotional regulation, and communicating clearly in tense moments. Our [DBT therapy overview](/dbt-therapy-what-is-it/) breaks down the full skill set.
 

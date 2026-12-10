@@ -42,7 +42,7 @@ Not every therapy modality works equally well for ADHD. Here's what the research
 
 **Cognitive Behavioral Therapy (CBT)**
 
-CBT is the most studied psychotherapy for adult ADHD and the one with the strongest evidence base. It targets three things directly: unhelpful thought patterns (like "I'll always be a failure at this"), avoidance behaviors, and concrete skill-building around time management, planning, and emotional regulation. A solid CBT protocol for ADHD typically runs 12 to 20 sessions. If you want the full picture before your first appointment, our breakdown of [Cognitive Behavioral Therapy explained](/cognitive-behavioral-therapy-explained/) is a good starting point.
+CBT is the most studied psychotherapy for adult ADHD and the one with the strongest evidence base. It targets three things directly: unhelpful thought patterns (like "I'll always be a failure at this"), avoidance behaviors, and concrete skill-building around time management, planning, and emotional regulation. A solid CBT protocol for ADHD typically runs 12 to 20 sessions. If you want the full picture before your first appointment, our breakdown of Cognitive Behavioral Therapy explained is a good starting point.
 
 **Dialectical Behavior Therapy (DBT)**
 

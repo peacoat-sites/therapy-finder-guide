@@ -52,7 +52,7 @@ Not all therapy is equally effective for trauma. A skilled therapist won't just 
 
 **Trauma-Focused Cognitive Behavioral Therapy (TF-CBT)**
 
-This is one of the most well-researched modalities for trauma, particularly for children and adolescents but effective for adults too. It works by helping you identify the distorted thought patterns that developed as a result of trauma ("I should have stopped it," "I'm permanently broken") and replace them with more accurate beliefs. Our [detailed breakdown of cognitive behavioral therapy](/cognitive-behavioral-therapy-explained/) gives a solid foundation if you want the broader framework.
+This is one of the most well-researched modalities for trauma, particularly for children and adolescents but effective for adults too. It works by helping you identify the distorted thought patterns that developed as a result of trauma ("I should have stopped it," "I'm permanently broken") and replace them with more accurate beliefs. Our detailed breakdown of cognitive behavioral therapy gives a solid foundation if you want the broader framework.
 
 **EMDR (Eye Movement Desensitization and Reprocessing)**
 

@@ -35,7 +35,7 @@ That distinction is the whole game, so most of this article is about how to tell
 
 ## What "effective" means here
 
-OCD treatment has a clear evidence base. The American Psychiatric Association's practice guideline and the International OCD Foundation (IOCDF) both point to ERP, a form of [cognitive behavioral therapy](/cognitive-behavioral-therapy-explained/), as a core treatment, with SSRIs as the usual medication option, sometimes combined with therapy. ERP means deliberately facing the thing that triggers your obsessions, then not doing the compulsion or ritual that normally follows. You learn, through repetition, that the anxiety passes and the feared outcome doesn't happen (or that you can live with the uncertainty).
+OCD treatment has a clear evidence base. The American Psychiatric Association's practice guideline and the International OCD Foundation (IOCDF) both point to ERP, a form of cognitive behavioral therapy, as a core treatment, with SSRIs as the usual medication option, sometimes combined with therapy. ERP means deliberately facing the thing that triggers your obsessions, then not doing the compulsion or ritual that normally follows. You learn, through repetition, that the anxiety passes and the feared outcome doesn't happen (or that you can live with the uncertainty).
 
 So the question "is online therapy effective?" really splits in two. Can ERP be delivered remotely? And is the person on the other end actually delivering ERP?
 

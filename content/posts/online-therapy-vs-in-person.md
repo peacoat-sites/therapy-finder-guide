@@ -34,7 +34,7 @@ In-person therapy is what most people picture: a scheduled appointment, a waitin
 
 Online therapy covers a wider range of formats than most people realize. It can mean a live video session with a licensed therapist that looks almost identical to in-person, just on a screen. It can also mean asynchronous text messaging through platforms like BetterHelp or Talkspace, where you send messages throughout the week and your therapist responds within a set window. Some platforms offer audio-only sessions. A few hybrid arrangements let you mix video and in-person appointments depending on the week.
 
-Neither format means you're getting watered-down care. Both can involve the same evidence-based approaches: [cognitive behavioral therapy (CBT)](/cognitive-behavioral-therapy-explained/), dialectical behavior therapy (DBT), EMDR, acceptance and commitment therapy (ACT), and others. The delivery method changes. The clinical framework doesn't have to.
+Neither format means you're getting watered-down care. Both can involve the same evidence-based approaches: cognitive behavioral therapy (CBT), dialectical behavior therapy (DBT), EMDR, acceptance and commitment therapy (ACT), and others. The delivery method changes. The clinical framework doesn't have to.
 
 ## The Real Advantages of Online Therapy
 

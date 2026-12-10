@@ -110,7 +110,7 @@ Between sessions, some people find it helpful to use supportive tools for body a
 | EMDR | Trauma memory processing | Bilateral stimulation | PTSD, single-incident trauma |
 | Psychodynamic | Unconscious patterns | Insight and relationship | Long-standing emotional patterns |
 
-These aren't competing therapies. Many clinicians integrate somatic elements into CBT, psychodynamic work, or DBT. If you're curious about how CBT specifically works, [this breakdown of cognitive behavioral therapy](/cognitive-behavioral-therapy-explained/) is genuinely useful. And [DBT therapy is explained in detail here](/dbt-therapy-what-is-it/) if that's something you're considering alongside somatic work.
+These aren't competing therapies. Many clinicians integrate somatic elements into CBT, psychodynamic work, or DBT. If you're curious about how CBT specifically works, this breakdown of cognitive behavioral therapy is genuinely useful. And [DBT therapy is explained in detail here](/dbt-therapy-what-is-it/) if that's something you're considering alongside somatic work.
 
 ## The Bottom Line
 

@@ -82,7 +82,7 @@ This table helps you ask better questions. It's not a substitute for talking to 
 | Cognitive Processing Therapy (CPT) | Individual or group | ~12 sessions | All trauma types, especially when guilt/shame dominate | Requires written homework between sessions |
 | Prolonged Exposure (PE) | Individual | 8-15 sessions | Those who heavily avoid reminders | Involves intentionally revisiting memories; needs a skilled provider |
 | EMDR | Individual | 6-12+ sessions | Single-incident trauma; also used for complex PTSD | No homework; some people see results faster |
-| CBT (trauma-focused) | Individual or group | Varies | Children, adolescents, adults | Broad approach; our [cognitive behavioral therapy explained](/cognitive-behavioral-therapy-explained/) guide covers the foundations |
+| CBT (trauma-focused) | Individual or group | Varies | Children, adolescents, adults | Broad approach; our cognitive behavioral therapy explained guide covers the foundations |
 | DBT | Individual + group | Months to a year+ | Complex PTSD, emotional dysregulation, trauma + borderline PD | Teaches distress tolerance and emotion regulation skills |
 | Group Therapy | Group | Ongoing or time-limited | Those who thrive with peer connection and shared experience | Not a substitute for trauma processing; usually paired with individual therapy |
 
