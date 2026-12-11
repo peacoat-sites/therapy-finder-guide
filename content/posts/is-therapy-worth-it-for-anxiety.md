@@ -110,9 +110,9 @@ Fear of starting is common too. Worries like "I'll be judged," "I'll have to rel
 
 - [SAMHSA: Behavioral Health Treatment Services Locator](https://findtreatment.gov/): searchable directory of mental health treatment facilities, including sliding-scale options.
 - [988 Suicide and Crisis Lifeline](https://988lifeline.org/): free, 24/7 call, text, and chat support in the US.
-- National Institute of Mental Health (NIMH): plain-language pages on anxiety disorders, treatments, and finding help.
-- American Psychological Association: clinical practice guidance and public information on psychotherapy and anxiety.
-- Anxiety & Depression Association of America (ADAA): patient resources and a therapist directory.
+- [National Institute of Mental Health: Anxiety Disorders](https://www.nimh.nih.gov/health/topics/anxiety-disorders): plain-language pages on anxiety disorders, treatments, and finding help.
+- [APA: How psychologists help with anxiety disorders](https://www.apa.org/topics/anxiety/disorders): clinical practice guidance and public information on psychotherapy and anxiety.
+- [Anxiety & Depression Association of America (ADAA)](https://adaa.org/): patient resources and a therapist directory.
 
 
 *Photo: [kaboompics](https://www.pexels.com/@karola-g) via Pexels*
