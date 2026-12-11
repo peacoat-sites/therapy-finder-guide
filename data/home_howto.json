@@ -1,0 +1,31 @@
+{
+ "title": "How to find the right anxiety therapist",
+ "steps": [
+  {
+   "icon": "brain",
+   "title": "Identify your anxiety type",
+   "text": "Anxiety takes different forms, such as GAD, panic disorder, social anxiety or OCD, and each responds to different treatment approaches."
+  },
+  {
+   "icon": "scale",
+   "title": "Know your payment options",
+   "text": "Costs vary by insurance, sliding scale clinics, university training clinics, and online platforms, so check which options fit your situation."
+  },
+  {
+   "icon": "phone",
+   "title": "Call your insurer directly",
+   "text": "Ask member services for an in-network anxiety therapist using CBT or similar approaches, and confirm who is accepting new patients."
+  },
+  {
+   "icon": "search",
+   "title": "Filter therapist directories",
+   "text": "Use Psychology Today to sort by insurance, specialty and modality, and favor therapists who name specific approaches and training."
+  },
+  {
+   "icon": "messages-square",
+   "title": "Ask questions, switch if needed",
+   "text": "Use the free initial call to ask about approach and progress tracking, and change therapists if the fit feels wrong."
+  }
+ ],
+ "url": "/how-to-find-a-therapist-for-anxiety/"
+}
