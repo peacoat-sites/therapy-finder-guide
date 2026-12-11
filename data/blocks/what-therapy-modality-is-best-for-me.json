@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Choose a therapy approach",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Check for a safety issue",
+   "Identify a defined condition",
+   "Decide skills or insight",
+   "Choose your structure level",
+   "Check what you can sustain"
+  ],
+  "watch": {
+   "2": "A technically perfect modality with someone you can't be honest with tends to stall."
+  }
+ }
+}
