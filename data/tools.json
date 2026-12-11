@@ -2,7 +2,7 @@
   {
     "label": "CBT Thought Record",
     "url": "/cbt-thought-record-worksheet/",
-    "icon": "🧮",
+    "icon": "📝",
     "match": [
       "cbt",
       "thought",
@@ -11,9 +11,9 @@
     "desc": "Work through a guided CBT thought record to reframe anxious thinking."
   },
   {
-    "label": "First Therapy Session",
+    "label": "First Session Checklist",
     "url": "/first-therapy-session-checklist/",
-    "icon": "🧮",
+    "icon": "✅",
     "match": [
       "first",
       "session"
@@ -31,9 +31,9 @@
     "desc": "Answer a few questions to find the therapy approach that fits you."
   },
   {
-    "label": "Types Therapy Compared",
+    "label": "Therapy Types Compared",
     "url": "/types-of-therapy-compared/",
-    "icon": "🧮",
+    "icon": "⚖️",
     "match": [
       "types"
     ],
