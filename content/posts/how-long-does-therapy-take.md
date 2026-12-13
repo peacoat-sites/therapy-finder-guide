@@ -1,5 +1,5 @@
 ---
-title: "How Long Does Therapy Actually Take To Work"
+title: "How Long Does Therapy Actually Take to Work?"
 date: 2026-05-23T21:44:36.811630+00:00
 draft: false
 description: "Wondering how long therapy takes? Discover the key factors that affect treatment length, from therapy type to your personal goals, and what to realistically exp"

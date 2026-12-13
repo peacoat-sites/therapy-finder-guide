@@ -1,5 +1,5 @@
 ---
-title: "How Long Should Therapy Sessions Be: What Works Best"
+title: "How Long Should Therapy Sessions Be? What Works Best"
 date: 2026-11-24T23:15:42.905962+00:00
 draft: false
 description: "Discover ideal therapy session lengths and how duration affects treatment outcomes, progress, and cost for different mental health needs."

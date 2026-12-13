@@ -1,5 +1,5 @@
 ---
-title: "Inner Child Work Therapy: Healing Childhood Wounds"
+title: "Inner Child Work in Therapy: Healing Childhood Wounds"
 date: 2026-07-24T15:17:02.234543+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
