@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a personal plan for starting therapy in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your situation, written the way an experienced mental health navigator would lay it out.",
+  "note": "This plan is a starting point, not medical advice: check the details with a licensed mental health professional, your insurance plan, and official sources such as your state licensing board. If you are in crisis or thinking about harming yourself, call or text 988 (US) now.",
+  "plans": [
+    {
+      "key": "choose",
+      "label": "Find the right therapist",
+      "fields": [
+        {
+          "k": "concern",
+          "l": "What you want help with",
+          "ph": "panic attacks, low mood, grief, relationship stress"
+        },
+        {
+          "k": "where",
+          "l": "Location and format",
+          "ph": "Chicago, online only"
+        },
+        {
+          "k": "pay",
+          "l": "Insurance or budget",
+          "ph": "Aetna PPO, or up to $80 per session out of pocket"
+        },
+        {
+          "k": "prefs",
+          "l": "Preferences",
+          "ph": "evening hours, practical approach, a therapist who shares my background"
+        }
+      ],
+      "prompt": "Act as an experienced mental health care navigator who helps people find a therapist. Build me a practical plan to find and choose a good fit.\n\nAbout me:\n- What I want help with: {concern}\n- Location and format: {where}\n- Insurance or budget: {pay}\n- Preferences: {prefs}\n\nGive me:\n1. Which type of professional probably fits my situation (therapist, counselor, psychologist, psychiatrist, social worker) and what the difference means for me in plain terms.\n2. Where to search and which filters to use, including my insurer's directory and the official license lookup to confirm someone is licensed in my state or region.\n3. A short email or phone script for contacting 3 to 5 candidates, plus 8 screening questions (approach, experience with my concern, fees, cancellations, availability, confidentiality).\n4. What to pay attention to in the first session, signs of a good fit, and red flags that mean I should keep looking.\n5. A two-week timeline from first search to first appointment.\n\nFlag anything that needs a licensed professional to decide, such as diagnosis, medication or safety concerns, and point me to official sources to verify. If I describe any risk of harm to myself or others, tell me first to contact local emergency services or a crisis line. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices, provider names or rules; tell me where to check."
+    },
+    {
+      "key": "afford",
+      "label": "Afford therapy and use my insurance",
+      "fields": [
+        {
+          "k": "insurance",
+          "l": "Your insurance situation",
+          "ph": "employer plan with a $1,500 deductible, Medicaid, uninsured"
+        },
+        {
+          "k": "budget",
+          "l": "Monthly budget for therapy",
+          "ph": "$150 a month"
+        },
+        {
+          "k": "freq",
+          "l": "Sessions you hope to have",
+          "ph": "weekly, maybe twice a week at first"
+        },
+        {
+          "k": "where",
+          "l": "Location and who it is for",
+          "ph": "Ohio, for me and possibly my teenager"
+        }
+      ],
+      "prompt": "Act as a patient advocate who helps people pay for mental health care. Build me a practical plan to afford therapy.\n\nAbout me:\n- Insurance situation: {insurance}\n- Monthly budget: {budget}\n- Sessions I hope to have: {freq}\n- Location and who the therapy is for: {where}\n\nGive me:\n1. A call script and checklist of questions for my insurer: in-network and out-of-network benefits, deductible, copay or coinsurance, session limits, prior authorization, coverage for the session frequency I want, telehealth, and coverage for couples, family or child therapy if relevant.\n2. A ranked list of lower-cost options that fit my situation (sliding scale, community clinics, training clinics, employer assistance programs, nonprofits, group therapy, online platforms) and how to verify each one is legitimate.\n3. If I go out of network, how reimbursement usually works (for example a superbill), what to ask the therapist, and what to ask about a written cost estimate.\n4. A simple budget showing how many sessions my monthly amount covers at three example price points that I choose, clearly labelled as examples.\n5. A short script for asking a therapist about a reduced fee.\n\nFlag anything that depends on my specific plan, state or country and needs confirmation from my insurer, a benefits administrator or an official source. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices, coverage rules or program names; tell me where to check."
+    },
+    {
+      "key": "type",
+      "label": "Pick the right type of therapy",
+      "fields": [
+        {
+          "k": "concern",
+          "l": "What you are dealing with",
+          "ph": "panic attacks, OCD, trauma, grief, ADHD, addiction"
+        },
+        {
+          "k": "tried",
+          "l": "What you have tried",
+          "ph": "6 months of talk therapy, medication, nothing yet"
+        },
+        {
+          "k": "style",
+          "l": "What style suits you",
+          "ph": "structured with homework, or open conversation"
+        },
+        {
+          "k": "format",
+          "l": "Format and logistics",
+          "ph": "online, evenings, once a week"
+        }
+      ],
+      "prompt": "Act as a clinician-minded educator who explains therapy types clearly and without hype. Help me work out which kinds of therapy to look into.\n\nAbout me:\n- What I am dealing with: {concern}\n- What I have tried: {tried}\n- Style that suits me: {style}\n- Format and logistics: {format}\n\nGive me:\n1. A shortlist of 3 to 5 therapy approaches that are commonly used for my concern (for example CBT, DBT, EMDR, ACT, exposure-based therapy, somatic or mindfulness-based approaches, group or family therapy), with a plain-English description of what a session looks like.\n2. For each approach, who it tends to suit, what the evidence says in general terms, and the downsides, including that some approaches can feel harder before they get easier.\n3. How online and in-person delivery compare for my concern and my situation.\n4. How long treatment usually takes in general terms, how often sessions are typically scheduled, and why that varies from person to person.\n5. Questions to ask a prospective therapist about their training in the approach and how they measure progress.\n6. Signs that I should also talk to a psychiatrist or doctor.\n\nFlag anything that needs a licensed professional to assess, such as diagnosis or medication, and point me to official sources to verify. If I describe any risk of harm to myself or others, tell me first to contact local emergency services or a crisis line. Ask me up to 3 questions first if something important is missing. Do not invent statistics, study results or rules; tell me where to check."
+    },
+    {
+      "key": "working",
+      "label": "Check if therapy is working or switch",
+      "fields": [
+        {
+          "k": "time",
+          "l": "How long you have been going",
+          "ph": "2 months, weekly 50-minute sessions"
+        },
+        {
+          "k": "goals",
+          "l": "What you wanted from therapy",
+          "ph": "fewer panic attacks, better sleep, handle conflict"
+        },
+        {
+          "k": "now",
+          "l": "What is happening now",
+          "ph": "some progress, but I dread sessions and feel unheard"
+        },
+        {
+          "k": "worry",
+          "l": "Your main worry",
+          "ph": "hurting my therapist's feelings, wasting money"
+        }
+      ],
+      "prompt": "Act as a mental health care navigator helping me decide whether my current therapy is working and what to do next.\n\nAbout me:\n- How long I have been going: {time}\n- What I wanted from therapy: {goals}\n- What is happening now: {now}\n- My main worry: {worry}\n\nGive me:\n1. A simple way to judge progress against my own goals, with signs that therapy is working, signs it is stalled, and what normal discomfort looks like compared with warning signs.\n2. A 4 to 6 session tracking sheet I can fill in myself, so I am not relying on how I feel on one day.\n3. A short script for raising my concerns directly with my therapist, including questions about approach, session length and frequency, and how many sessions we expect to need.\n4. If I decide to switch: how to end therapy respectfully, how to request records, how to avoid a gap in care, and what to look for in the next therapist.\n5. Which situations mean I should not wait, such as boundary violations, feeling unsafe, or getting clearly worse, and who to contact (a licensing board, my insurer or a crisis service).\n\nFlag anything that needs a licensed professional to decide, especially if I take medication or my symptoms are getting worse, and point me to official sources to verify. If I describe any risk of harm to myself or others, tell me first to contact local emergency services or a crisis line. Ask me up to 3 questions first if something important is missing. Do not invent figures, timelines or rules; tell me where to check."
+    }
+  ]
+}
