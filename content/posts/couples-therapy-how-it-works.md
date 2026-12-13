@@ -6,7 +6,7 @@ draft: true
 description: "Discover how couples therapy works, what to expect in sessions, and how it can help you and your partner improve communication, resolve conflict, and strengthen"
 image: "/img/heroes/9064805.jpg"
 categories: ["Relationship"]
-tags: ["couples", "therapy", "works"]
+tags: ["couples therapy", "therapy types"]
 slug: "couples-therapy-how-it-works"
 affiliate_disclosure: true
 faqs:

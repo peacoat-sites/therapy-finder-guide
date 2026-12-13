@@ -7,7 +7,7 @@ draft: true
 description: "Learn the key differences between burnout and depression, including distinct symptoms, causes, and when to seek professional help for each condition."
 image: "/img/heroes/7034474.jpg"
 categories: ["Conditions"]
-tags: ["signs", "burnout", "depression"]
+tags: ["burnout", "depression"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

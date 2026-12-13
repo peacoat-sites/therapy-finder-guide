@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective therapy options for treating depression and anxiety together. Learn how combined approaches can help you manage symptoms and improve your men"
 image: "/img/heroes/7699423.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "depression", "anxiety", "together"]
+tags: ["depression", "anxiety", "therapy types"]
 slug: "therapy-for-depression-and-anxiety-together"
 affiliate_disclosure: true
 author: "Alex Morgan"

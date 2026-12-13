@@ -6,7 +6,7 @@ draft: true
 description: "Thinking about starting therapy as an adult? Discover practical tips on finding the right therapist, what to expect, and how to make the most of every session."
 image: "/img/heroes/9064338.jpg"
 categories: ["Getting Started"]
-tags: ["starting", "therapy", "adult", "guide"]
+tags: ["finding a therapist", "therapy types"]
 slug: "starting-therapy-as-adult-guide"
 affiliate_disclosure: true
 faqs:

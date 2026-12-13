@@ -5,7 +5,7 @@ draft: false
 description: "Discover how grief counseling can help you navigate loss and find healing. Learn about different therapy types, finding the right counselor, and coping strategi"
 image: "/img/heroes/23496573.jpg"
 categories: ["Conditions"]
-tags: ["grief", "counseling", "guide"]
+tags: ["grief", "therapy types", "finding a therapist"]
 slug: "grief-counseling-guide"
 affiliate_disclosure: true
 faqs:

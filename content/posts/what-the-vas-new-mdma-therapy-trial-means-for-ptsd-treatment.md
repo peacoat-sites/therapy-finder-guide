@@ -5,7 +5,7 @@ draft: false
 description: "Discover what the VA's groundbreaking MDMA therapy trial means for veterans with PTSD and how this landmark study could reshape future mental health treatment o"
 image: "/img/heroes/7467871.jpg"
 categories: ["trending"]
-tags: ["what", "va's", "mdma", "therapy", "trial"]
+tags: ["psychedelics", "ptsd", "veterans"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

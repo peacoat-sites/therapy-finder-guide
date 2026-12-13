@@ -7,7 +7,7 @@ draft: true
 description: "Essential steps to prepare for your first therapy session. Learn what to expect, what to bring, and how to get the most from counseling."
 image: "/img/heroes/295480.jpg"
 categories: ["Getting Started"]
-tags: ["prepare", "your", "first", "counseling", "appointment"]
+tags: ["finding a therapist", "therapy types"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

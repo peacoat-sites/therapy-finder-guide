@@ -5,7 +5,7 @@ draft: false
 description: "Discover how talk therapy physically rewires neural pathways, reduces stress hormones, and creates lasting brain changes that improve mental health."
 image: "/img/heroes/8560049.jpg"
 categories: ["Getting Started"]
-tags: ["does", "talk", "therapy", "change", "brain"]
+tags: ["therapy types", "stress"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

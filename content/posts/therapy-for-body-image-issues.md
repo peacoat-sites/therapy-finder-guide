@@ -5,7 +5,7 @@ draft: false
 description: "Struggling with body image issues? Discover how therapy can help you build a healthier relationship with your body, boost confidence, and improve your overall w"
 image: "/img/heroes/37894683.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "body", "image", "issues"]
+tags: ["therapy types", "anxiety"]
 slug: "therapy-for-body-image-issues"
 affiliate_disclosure: true
 faqs:

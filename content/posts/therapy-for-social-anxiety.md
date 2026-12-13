@@ -5,7 +5,7 @@ draft: false
 description: "Struggling with social anxiety? Discover how therapy can help you build confidence, manage fear, and connect with others. Find the right treatment option for yo"
 image: "/img/heroes/7278794.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "social", "anxiety"]
+tags: ["anxiety", "medication", "therapy types"]
 slug: "therapy-for-social-anxiety"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how equine therapy uses horses to support mental and physical health, who it helps, what a session looks like, and how to find a program near you."
 image: "/img/heroes/26745345.jpg"
 categories: ["Therapy Types"]
-tags: ["equine", "therapy", "explained"]
+tags: ["therapy types", "stress"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

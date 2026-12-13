@@ -6,7 +6,7 @@ draft: true
 description: "Discover how therapy helps people with chronic illness manage pain, reduce stress, and improve quality of life through proven mental health strategies."
 image: "/img/heroes/7176317.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "chronic", "illness"]
+tags: ["stress", "therapy types"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

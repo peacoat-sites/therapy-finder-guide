@@ -7,7 +7,7 @@ draft: true
 description: "Explore mental health resources available to active duty and veteran military personnel, including counseling, crisis support, and treatment options."
 image: "/img/heroes/7468058.jpg"
 categories: ["Specialized"]
-tags: ["military", "mental", "health", "resources"]
+tags: ["veterans", "crisis support"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

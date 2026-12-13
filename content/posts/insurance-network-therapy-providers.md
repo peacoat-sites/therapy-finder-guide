@@ -5,7 +5,7 @@ draft: false
 description: "Find in-network therapy providers covered by your insurance plan. Learn how to search for licensed therapists, reduce out-of-pocket costs, and maximize your men"
 image: "/img/heroes/7736044.jpg"
 categories: ["Cost & Access"]
-tags: ["insurance", "network", "therapy", "providers"]
+tags: ["insurance", "finding a therapist"]
 slug: "insurance-network-therapy-providers"
 affiliate_disclosure: true
 faqs:

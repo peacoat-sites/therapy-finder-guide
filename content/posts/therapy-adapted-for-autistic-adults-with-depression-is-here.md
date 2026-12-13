@@ -6,7 +6,7 @@ draft: false
 description: "Discover evidence-based therapy approaches specifically designed for autistic adults experiencing depression. Learn how adapted treatments address unique needs "
 image: "/img/heroes/7176305.jpg"
 categories: ["trending"]
-tags: ["therapy", "adapted", "autistic", "adults", "with"]
+tags: ["depression", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

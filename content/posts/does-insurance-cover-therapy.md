@@ -6,7 +6,7 @@ draft: true
 description: "Find out if insurance covers therapy, what mental health benefits are included in your plan, and how to navigate copays, deductibles, and in-network providers."
 image: "/img/heroes/7735632.jpg"
 categories: ["Cost & Access"]
-tags: ["does", "insurance", "cover", "therapy"]
+tags: ["insurance", "cost", "finding a therapist"]
 slug: "does-insurance-cover-therapy"
 affiliate_disclosure: true
 faqs:

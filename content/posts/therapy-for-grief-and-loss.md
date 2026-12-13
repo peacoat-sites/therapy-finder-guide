@@ -5,7 +5,7 @@ draft: false
 description: "Find compassionate therapy for grief and loss. Explore proven approaches to help you heal, process emotions, and move forward after losing someone you love."
 image: "/img/heroes/8871551.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "grief", "loss"]
+tags: ["grief", "therapy types"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

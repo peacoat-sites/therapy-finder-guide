@@ -5,7 +5,7 @@ draft: false
 description: "Explore the key differences between support groups and therapy to find the right mental health option for your needs, goals, and personal situation."
 image: "/img/heroes/5710922.jpg"
 categories: ["Therapy Types"]
-tags: ["support", "groups", "therapy"]
+tags: ["group therapy", "therapy types"]
 slug: "support-groups-vs-therapy"
 affiliate_disclosure: true
 faqs:

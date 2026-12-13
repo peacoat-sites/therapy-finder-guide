@@ -6,7 +6,7 @@ draft: false
 description: "Discover how artificial intelligence is changing therapy dynamics as more clients bring AI tools to their sessions. Explore benefits, challenges, and ethical co"
 image: "/img/heroes/36764831.jpg"
 categories: ["trending"]
-tags: ["when", "clients", "bring", "their", "therapy"]
+tags: ["ai", "apps"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

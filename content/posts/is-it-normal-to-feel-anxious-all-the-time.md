@@ -7,7 +7,7 @@ draft: true
 description: "Explore whether persistent anxiety is normal, what causes it, and when to seek help for managing constant worry and stress."
 image: "/img/heroes/7279110.jpg"
 categories: ["Conditions"]
-tags: ["normal", "feel", "anxious", "time"]
+tags: ["anxiety", "stress"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

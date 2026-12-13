@@ -5,7 +5,7 @@ draft: false
 description: "Discover effective therapy options for panic attacks, from cognitive behavioral therapy to medication. Learn which treatments work best and how to find relief."
 image: "/img/heroes/3772612.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "panic", "attacks"]
+tags: ["anxiety", "cbt", "medication"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

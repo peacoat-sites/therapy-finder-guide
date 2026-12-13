@@ -5,7 +5,7 @@ draft: false
 description: "Discover effective therapy options designed for first responders dealing with PTSD, stress, and trauma to support mental health and long-term wellness."
 image: "/img/heroes/2030190.jpg"
 categories: ["Specialized"]
-tags: ["therapy", "first", "responders"]
+tags: ["ptsd", "stress", "trauma"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

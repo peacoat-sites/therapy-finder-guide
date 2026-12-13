@@ -6,7 +6,7 @@ draft: true
 description: "Struggling with relationship problems? Discover how therapy can help you improve communication, resolve conflicts, and build stronger, healthier connections wit"
 image: "/img/heroes/5336920.jpg"
 categories: ["Relationship"]
-tags: ["therapy", "relationship", "issues"]
+tags: ["couples therapy"]
 slug: "therapy-for-relationship-issues"
 affiliate_disclosure: true
 faqs:

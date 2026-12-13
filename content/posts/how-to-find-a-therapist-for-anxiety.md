@@ -6,7 +6,7 @@ draft: false
 description: "Anxiety affects millions, but finding the right therapist feels overwhelming. Learn exactly how to find a therapist for anxiety and start feeling better."
 image: "/img/heroes/5699424.jpg"
 categories: ["Finding Help"]
-tags: ["find", "therapist", "anxiety"]
+tags: ["anxiety", "finding a therapist"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

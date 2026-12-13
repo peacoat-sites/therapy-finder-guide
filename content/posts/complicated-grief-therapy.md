@@ -6,7 +6,7 @@ draft: false
 description: "Learn how specialized complicated grief therapy helps people process intense loss. Discover evidence-based treatment approaches and recovery timelines."
 image: "/img/heroes/36729378.jpg"
 categories: ["Conditions"]
-tags: ["complicated", "grief", "therapy"]
+tags: ["grief", "therapy types"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

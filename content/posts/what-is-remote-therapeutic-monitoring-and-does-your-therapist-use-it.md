@@ -6,7 +6,7 @@ draft: true
 description: "Remote Therapeutic Monitoring uses technology to track patient health between therapy sessions. Learn how RTM works, its benefits, and whether your therapist us"
 image: "/img/heroes/23496577.jpg"
 categories: ["trending"]
-tags: ["what", "remote", "therapeutic", "monitoring", "does"]
+tags: ["apps", "online therapy"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

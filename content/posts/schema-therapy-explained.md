@@ -5,7 +5,7 @@ draft: false
 description: "Discover how schema therapy works, what emotional schemas are, and how this powerful approach helps you break lifelong patterns and heal deep-rooted issues."
 image: "/img/heroes/7176322.jpg"
 categories: ["Therapy Types"]
-tags: ["schema", "therapy", "explained"]
+tags: ["therapy types", "trauma"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

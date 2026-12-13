@@ -6,7 +6,7 @@ draft: false
 description: "Discover effective journaling prompts designed to reduce stress, boost mood, and improve mental wellness. Start your daily practice today."
 image: "/img/heroes/6940362.jpg"
 categories: ["Getting Started"]
-tags: ["daily", "journaling", "prompts", "mental", "health"]
+tags: ["stress", "mindfulness"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

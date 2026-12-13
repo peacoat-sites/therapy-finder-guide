@@ -5,7 +5,7 @@ draft: false
 description: "Telehealth therapy explained: Learn how online mental health counseling works, its benefits, effectiveness, and what to expect from virtual therapy sessions."
 image: "/img/heroes/7195319.jpg"
 categories: ["Therapy Types"]
-tags: ["telehealth", "therapy", "explained"]
+tags: ["online therapy", "therapy types"]
 slug: "telehealth-therapy-explained"
 affiliate_disclosure: true
 faqs:

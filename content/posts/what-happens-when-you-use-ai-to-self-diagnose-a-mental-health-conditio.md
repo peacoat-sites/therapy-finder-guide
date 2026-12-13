@@ -5,7 +5,7 @@ draft: false
 description: "Thinking about using AI to self-diagnose a mental health condition? Discover the risks, benefits, and what experts say you should do instead."
 image: "/img/heroes/20492225.jpg"
 categories: ["trending"]
-tags: ["what", "happens", "when", "self-diagnose", "mental"]
+tags: ["ai", "screening tools"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

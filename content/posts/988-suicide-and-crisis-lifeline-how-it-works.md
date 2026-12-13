@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the 988 Suicide and Crisis Lifeline works, who answers your call, and what to expect when you reach out for immediate mental health support."
 image: "/img/heroes/7128188.jpg"
 categories: ["Crisis"]
-tags: ["suicide", "crisis", "lifeline", "works"]
+tags: ["crisis support", "depression"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

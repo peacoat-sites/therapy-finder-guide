@@ -6,7 +6,7 @@ draft: true
 description: "Thinking about returning to therapy? Discover helpful tips on how to reconnect with a therapist, what to expect, and how to make the most of your sessions."
 image: "/img/heroes/5699435.jpg"
 categories: ["Getting Started"]
-tags: ["returning", "therapy"]
+tags: ["finding a therapist", "therapy types"]
 slug: "returning-to-therapy"
 affiliate_disclosure: true
 faqs:

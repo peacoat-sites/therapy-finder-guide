@@ -5,7 +5,7 @@ draft: false
 description: "Find expert guidance on therapy for LGBTQ clients with affirming counselors who create safe, inclusive spaces to support mental health, identity, and personal g"
 image: "/img/heroes/18500700.jpg"
 categories: ["Specialized"]
-tags: ["therapy", "lgbtq", "affirming", "counselors"]
+tags: ["finding a therapist", "therapist credentials"]
 slug: "therapy-for-lgbtq-affirming-counselors"
 affiliate_disclosure: true
 faqs:

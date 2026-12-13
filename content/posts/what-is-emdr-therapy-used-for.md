@@ -6,7 +6,7 @@ draft: true
 description: "EMDR therapy helps treat trauma, PTSD, anxiety, phobias, and more. Discover how this powerful eye movement technique works and what conditions it can effectivel"
 image: "/img/heroes/37719875.jpg"
 categories: ["Therapy Types"]
-tags: ["what", "emdr", "therapy", "used"]
+tags: ["trauma", "ptsd", "therapy types"]
 slug: "what-is-emdr-therapy-used-for"
 affiliate_disclosure: true
 faqs:

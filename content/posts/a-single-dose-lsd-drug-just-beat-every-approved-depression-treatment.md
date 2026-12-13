@@ -5,7 +5,7 @@ draft: false
 description: "Discover how a single-dose LSD treatment outperformed every FDA-approved depression medication in groundbreaking new research that could revolutionize mental he"
 image: "/img/heroes/12785272.jpg"
 categories: ["trending"]
-tags: ["single-dose", "drug", "just", "beat", "every"]
+tags: ["psychedelics", "depression", "medication"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

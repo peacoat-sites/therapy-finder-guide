@@ -5,7 +5,7 @@ draft: false
 description: "Discover how therapy helps healthcare workers manage burnout, compassion fatigue, and stress. Learn about mental health support options made for medical profess"
 image: "/img/heroes/6712685.jpg"
 categories: ["Specialized"]
-tags: ["therapy", "healthcare", "workers"]
+tags: ["burnout", "stress"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

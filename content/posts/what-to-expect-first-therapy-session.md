@@ -5,7 +5,7 @@ draft: false
 description: "Nervous about your first therapy session? Learn what to expect, how to prepare, and what your therapist will ask so you can feel calm and confident walking in."
 image: "/img/heroes/23496505.jpg"
 categories: ["Getting Started"]
-tags: ["what", "expect", "first", "therapy", "session"]
+tags: ["finding a therapist", "therapy types"]
 slug: "what-to-expect-first-therapy-session"
 affiliate_disclosure: true
 faqs:

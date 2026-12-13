@@ -6,7 +6,7 @@ draft: false
 description: "Sliding scale therapy lets you pay based on income, not a fixed rate. Learn how to qualify, what to expect, and how fees like $20 to $80 are set."
 image: "/img/heroes/5336957.jpg"
 categories: ["Cost & Access"]
-tags: ["sliding", "scale", "therapy", "does", "work"]
+tags: ["cost", "finding a therapist"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

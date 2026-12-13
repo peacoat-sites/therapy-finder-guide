@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective trauma therapy approaches, evidence-based treatments, and coping strategies to help survivors heal from PTSD and emotional wounds."
 image: "/img/heroes/8964945.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "trauma", "survivors"]
+tags: ["trauma", "ptsd", "therapy types"]
 slug: "therapy-for-trauma-survivors"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: false
 description: "Compare cognitive behavioral therapy and dialectical behavior therapy. Learn the key differences, effectiveness rates, and which treatment suits different menta"
 image: "/img/heroes/5699435.jpg"
 categories: ["Therapy Types"]
-tags: ["whats", "difference"]
+tags: ["cbt", "dbt", "therapy types"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

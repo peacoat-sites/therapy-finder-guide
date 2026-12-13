@@ -7,7 +7,7 @@ draft: true
 description: "Learn how exposure therapy treats anxiety and phobias by gradually facing fears in a safe, controlled environment with professional guidance."
 image: "/img/heroes/7176322.jpg"
 categories: ["Therapy Types"]
-tags: ["exposure", "therapy", "explained"]
+tags: ["anxiety", "therapy types"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

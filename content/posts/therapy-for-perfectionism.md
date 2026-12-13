@@ -5,7 +5,7 @@ draft: false
 description: "Struggling with perfectionism? Discover how therapy can help you overcome unrealistic standards, reduce anxiety, and build a healthier, more balanced mindset to"
 image: "/img/heroes/8961409.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "perfectionism"]
+tags: ["anxiety", "therapy types"]
 slug: "therapy-for-perfectionism"
 affiliate_disclosure: true
 faqs:

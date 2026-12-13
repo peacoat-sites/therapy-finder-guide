@@ -6,7 +6,7 @@ draft: true
 description: "Discover proven strategies to overcome therapy resistance and make real progress in mental health treatment with expert-backed techniques."
 image: "/img/heroes/271639.jpg"
 categories: ["Getting Started"]
-tags: ["therapy", "resistance", "overcoming"]
+tags: ["therapy types", "finding a therapist"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

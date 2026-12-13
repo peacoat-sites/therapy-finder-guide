@@ -5,7 +5,7 @@ draft: false
 description: "Learn what steps to take during a mental health crisis, including how to stay safe, who to call for help, and when to seek emergency support for yourself or oth"
 image: "/img/heroes/5699746.jpg"
 categories: ["Crisis"]
-tags: ["what", "during", "mental", "health", "crisis"]
+tags: ["crisis support", "stress"]
 slug: "what-to-do-during-a-mental-health-crisis"
 affiliate_disclosure: true
 faqs:

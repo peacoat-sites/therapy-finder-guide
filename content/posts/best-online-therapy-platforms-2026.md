@@ -6,7 +6,7 @@ draft: false
 description: "The best online therapy depends on fit, not advertising. See how platforms differ on matching, insurance, cost and the type of therapy you get."
 image: "/img/heroes/17485350.jpg"
 categories: ["Finding Help"]
-tags: ["best", "online", "therapy", "platforms", "2026"]
+tags: ["online therapy", "finding a therapist", "insurance"]
 slug: "best-online-therapy-platforms"
 affiliate_disclosure: true
 author: "Kim Davis"

@@ -7,7 +7,7 @@ draft: true
 description: "Discover how therapy helps during divorce. Learn costs, timelines, and what to expect from professional support through separation."
 image: "/img/heroes/7176226.jpg"
 categories: ["Life Events"]
-tags: ["therapy", "divorce"]
+tags: ["couples therapy", "cost"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

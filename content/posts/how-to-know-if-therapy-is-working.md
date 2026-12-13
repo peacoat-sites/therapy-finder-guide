@@ -5,7 +5,7 @@ draft: false
 description: "Wondering if therapy is actually helping you? Learn the key signs that therapy is working, from improved mood to better relationships, and when to reassess your"
 image: "/img/heroes/23496501.jpg"
 categories: ["Getting Started"]
-tags: ["know", "therapy", "working"]
+tags: ["therapy types", "finding a therapist"]
 slug: "how-to-know-if-therapy-is-working"
 affiliate_disclosure: true
 faqs:

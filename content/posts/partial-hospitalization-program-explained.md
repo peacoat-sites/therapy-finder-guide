@@ -5,7 +5,7 @@ draft: false
 description: "Learn what a partial hospitalization program is, how it works, who it helps, and what to expect during treatment in this clear, complete overview."
 image: "/img/heroes/5711032.jpg"
 categories: ["Level of Care"]
-tags: ["partial", "hospitalization", "program", "explained"]
+tags: ["therapy types", "crisis support"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

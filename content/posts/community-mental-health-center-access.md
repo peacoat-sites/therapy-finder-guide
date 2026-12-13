@@ -5,7 +5,7 @@ draft: false
 description: "Discover how community mental health centers provide accessible, affordable care for all. Learn about services, eligibility, locations, and how to get the suppo"
 image: "/img/heroes/7176300.jpg"
 categories: ["Cost & Access"]
-tags: ["community", "mental", "health", "center", "access"]
+tags: ["finding a therapist", "cost", "insurance"]
 slug: "community-mental-health-center-access"
 affiliate_disclosure: true
 faqs:

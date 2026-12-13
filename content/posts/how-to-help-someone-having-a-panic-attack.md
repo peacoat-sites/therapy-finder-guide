@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to help someone having a panic attack with calm, practical steps. Discover what to say, what to avoid, and when to seek professional help."
 image: "/img/heroes/37494324.jpg"
 categories: ["Crisis"]
-tags: ["help", "someone", "having", "panic", "attack"]
+tags: ["anxiety", "crisis support"]
 slug: "how-to-help-someone-having-a-panic-attack"
 affiliate_disclosure: true
 faqs:

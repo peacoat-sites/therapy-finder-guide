@@ -5,7 +5,7 @@ draft: false
 description: "Journaling between therapy sessions can deepen self-awareness and accelerate healing. Discover prompts and techniques to make the most of your practice."
 image: "/img/heroes/5717022.jpg"
 categories: ["Getting Started"]
-tags: ["journaling", "between", "therapy", "sessions"]
+tags: ["therapy types", "mindfulness"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

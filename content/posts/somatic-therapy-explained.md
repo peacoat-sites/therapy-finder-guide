@@ -6,7 +6,7 @@ draft: true
 description: "Somatic therapy explained: Learn how this body-focused healing approach treats trauma and emotional pain by reconnecting mind and body for lasting wellness."
 image: "/img/heroes/9064779.jpg"
 categories: ["Therapy Types"]
-tags: ["somatic", "therapy", "explained"]
+tags: ["therapy types", "trauma", "stress"]
 slug: "somatic-therapy-explained"
 affiliate_disclosure: true
 faqs:

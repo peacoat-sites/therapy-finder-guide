@@ -5,7 +5,7 @@ draft: false
 description: "Discover how Emotionally Focused Therapy strengthens relationships by reshaping emotional bonds. Learn what EFT involves and how it can help couples and individ"
 image: "/img/heroes/7176218.jpg"
 categories: ["Relationship"]
-tags: ["emotionally", "focused", "therapy"]
+tags: ["couples therapy", "therapy types"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

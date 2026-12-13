@@ -5,7 +5,7 @@ draft: false
 description: "Explore how VR therapy is being used to treat anxiety, PTSD, phobias and other mental health conditions with immersive digital environments."
 image: "/img/heroes/7864611.jpg"
 categories: ["Therapy Types"]
-tags: ["virtual", "reality", "therapy"]
+tags: ["anxiety", "ptsd", "therapy types"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

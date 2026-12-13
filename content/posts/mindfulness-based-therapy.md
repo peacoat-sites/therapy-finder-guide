@@ -5,7 +5,7 @@ draft: false
 description: "Discover how mindfulness-based therapy combines ancient meditation practices with modern psychology to reduce stress, anxiety, and depression effectively."
 image: "/img/heroes/6793195.jpg"
 categories: ["Therapy Types"]
-tags: ["mindfulness-based", "therapy"]
+tags: ["mindfulness", "stress", "anxiety"]
 slug: "mindfulness-based-therapy"
 affiliate_disclosure: true
 faqs:

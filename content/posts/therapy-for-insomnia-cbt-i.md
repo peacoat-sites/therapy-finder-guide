@@ -6,7 +6,7 @@ draft: false
 description: "Discover how cognitive behavioral therapy for insomnia (CBT-I) helps 80% of patients sleep better. Learn costs, effectiveness, and what to expect."
 image: "/img/heroes/7640997.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "insomnia", "cbt-i"]
+tags: ["cbt", "cost"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

@@ -7,7 +7,7 @@ draft: true
 description: "Explore how religious faith-based therapy approaches help patients. Evidence-based insights on spiritual healing methods and mental health outcomes."
 image: "/img/heroes/9064384.jpg"
 categories: ["Therapy Types"]
-tags: ["religious", "faith-based", "therapy"]
+tags: ["therapy types", "depression"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

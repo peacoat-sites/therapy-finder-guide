@@ -6,7 +6,7 @@ draft: true
 description: "Discover the key differences between online therapy and in-person therapy to help you choose the best option for your mental health needs and lifestyle."
 image: "/img/heroes/5905961.jpg"
 categories: ["Therapy Types"]
-tags: ["online", "therapy", "in-person"]
+tags: ["online therapy", "finding a therapist"]
 slug: "online-therapy-vs-in-person"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn the key indicators that therapy has achieved its goals and when it's healthy to end your therapeutic relationship with confidence."
 image: "/img/heroes/3812723.jpg"
 categories: ["Getting Started"]
-tags: ["when", "stop", "therapy"]
+tags: ["finding a therapist", "therapy types"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

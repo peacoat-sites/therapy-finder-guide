@@ -6,7 +6,7 @@ draft: false
 description: "Therapy for divorce works best when it fits your situation. Read what divorce counseling is, which therapy types help, what it costs and how to help kids."
 image: "/img/heroes/3958379.jpg"
 categories: ["Life Events"]
-tags: ["counseling", "divorce", "separation"]
+tags: ["couples therapy", "family therapy", "children"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

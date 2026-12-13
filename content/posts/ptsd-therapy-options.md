@@ -6,7 +6,7 @@ draft: true
 description: "Explore effective PTSD therapy options including CBT, EMDR, and exposure therapy. Learn how professional treatment can help manage symptoms and improve your qua"
 image: "/img/heroes/7467842.jpg"
 categories: ["Conditions"]
-tags: ["PTSD", "therapy", "options"]
+tags: ["ptsd", "therapy types", "trauma"]
 slug: "ptsd-therapy-options"
 affiliate_disclosure: true
 faqs:

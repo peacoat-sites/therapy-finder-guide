@@ -5,7 +5,7 @@ draft: false
 description: "Explore the evidence behind online OCD therapy, including effectiveness rates, best treatment types, and how virtual sessions compare to in-person care."
 image: "/img/heroes/6937836.jpg"
 categories: ["Therapy Types"]
-tags: ["online", "therapy", "effective"]
+tags: ["ocd", "online therapy"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

@@ -6,7 +6,7 @@ draft: true
 description: "Anger management therapy helps you understand and control anger triggers. Learn effective techniques to reduce stress, improve relationships, and achieve emotio"
 image: "/img/heroes/783941.jpg"
 categories: ["Conditions"]
-tags: ["anger", "management", "therapy"]
+tags: ["therapy types", "stress"]
 slug: "anger-management-therapy"
 affiliate_disclosure: true
 faqs:

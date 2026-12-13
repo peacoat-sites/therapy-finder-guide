@@ -5,7 +5,7 @@ draft: false
 description: "Learn how parent-child interaction therapy strengthens bonds, reduces behavior problems, and improves communication through proven play-based techniques."
 image: "/img/heroes/4934177.jpg"
 categories: ["Specialized"]
-tags: ["parent-child", "interaction", "therapy"]
+tags: ["parenting", "children", "family therapy"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

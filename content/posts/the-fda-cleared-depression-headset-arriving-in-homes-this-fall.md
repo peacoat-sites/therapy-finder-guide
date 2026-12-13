@@ -6,7 +6,7 @@ draft: true
 description: "The FDA-cleared depression headset is coming to homes this fall. Learn how this breakthrough wearable technology works and what it means for mental health treat"
 image: "/img/heroes/5155322.jpg"
 categories: ["trending"]
-tags: ["fda-cleared", "depression", "headset", "arriving", "homes"]
+tags: ["depression", "apps"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

@@ -5,7 +5,7 @@ draft: false
 description: "Explore therapy options for bipolar disorder, including CBT, DBT, and interpersonal therapy. Find which evidence-based approaches work best."
 image: "/img/heroes/5699493.jpg"
 categories: ["Conditions"]
-tags: ["what", "therapy", "modality", "best", "bipolar"]
+tags: ["cbt", "dbt", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

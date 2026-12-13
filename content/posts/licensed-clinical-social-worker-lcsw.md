@@ -6,7 +6,7 @@ draft: false
 description: "Learn what LCSWs are, their education requirements, licensure process, and career outlook. Discover if becoming a licensed clinical social worker is right for y"
 image: "/img/heroes/7176185.jpg"
 categories: ["Finding Help"]
-tags: ["licensed", "clinical", "social", "worker", "lcsw"]
+tags: ["therapist credentials", "finding a therapist"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

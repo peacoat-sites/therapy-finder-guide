@@ -5,7 +5,7 @@ draft: false
 description: "Learn about the Gottman method in couples therapy. Discover evidence-based techniques to improve communication, resolve conflict, and strengthen your relationsh"
 image: "/img/heroes/8575567.jpg"
 categories: ["Relationship"]
-tags: ["gottman", "method", "couples", "therapy"]
+tags: ["couples therapy", "therapy types"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

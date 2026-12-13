@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best therapy apps for daily mental health support. Compare top-rated options for anxiety, depression, and stress relief to find your perfect mental"
 image: "/img/heroes/36729380.jpg"
 categories: ["Resources"]
-tags: ["best", "therapy", "apps", "daily", "mental"]
+tags: ["apps", "anxiety", "stress"]
 slug: "best-therapy-apps-for-daily-mental-health-support"
 affiliate_disclosure: true
 faqs:

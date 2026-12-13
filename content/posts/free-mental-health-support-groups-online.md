@@ -5,7 +5,7 @@ draft: false
 description: "Discover free mental health support groups online to connect with others, share experiences, and find emotional support from the comfort of your home."
 image: "/img/heroes/8512131.jpg"
 categories: ["Resources"]
-tags: ["free", "mental", "health", "support", "groups"]
+tags: ["group therapy", "online therapy", "cost"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

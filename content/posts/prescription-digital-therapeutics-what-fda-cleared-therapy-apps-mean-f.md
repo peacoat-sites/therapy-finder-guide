@@ -6,7 +6,7 @@ draft: false
 description: "Discover how FDA-cleared prescription digital therapeutics are transforming treatment. Learn what therapy apps mean for your health, insurance coverage, and car"
 image: "/img/heroes/17514177.jpg"
 categories: ["trending"]
-tags: ["prescription", "digital", "therapeutics:", "what", "fda-cleared"]
+tags: ["apps", "insurance"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

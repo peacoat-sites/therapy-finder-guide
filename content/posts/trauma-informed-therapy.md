@@ -7,7 +7,7 @@ draft: true
 description: "Learn how trauma-informed therapy creates safety and trust for healing. Discover key principles and what to expect in treatment."
 image: "/img/heroes/5217836.jpg"
 categories: ["Therapy Types"]
-tags: ["trauma-informed", "therapy"]
+tags: ["trauma", "therapy types"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

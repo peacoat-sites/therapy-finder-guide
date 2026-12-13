@@ -6,7 +6,7 @@ draft: true
 description: "Find a trauma-informed therapist who truly understands your needs. Learn what to look for, questions to ask, and where to search for the right specialist."
 image: "/img/heroes/5699500.jpg"
 categories: ["Specialized"]
-tags: ["find", "trauma", "informed", "therapist"]
+tags: ["trauma", "finding a therapist"]
 slug: "how-to-find-a-trauma-informed-therapist"
 affiliate_disclosure: true
 faqs:

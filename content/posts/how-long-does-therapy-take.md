@@ -5,7 +5,7 @@ draft: false
 description: "Wondering how long therapy takes? Discover the key factors that affect treatment length, from therapy type to your personal goals, and what to realistically exp"
 image: "/img/heroes/5699473.jpg"
 categories: ["Getting Started"]
-tags: ["long", "does", "therapy", "take"]
+tags: ["therapy types", "finding a therapist"]
 slug: "how-long-does-therapy-take"
 affiliate_disclosure: true
 faqs:

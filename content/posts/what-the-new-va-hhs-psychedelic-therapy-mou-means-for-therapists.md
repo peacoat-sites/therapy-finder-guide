@@ -6,7 +6,7 @@ draft: true
 description: "Explore how the new VA-HHS psychedelic therapy MOU impacts mental health professionals, from training requirements to clinical practice opportunities and career"
 image: "/img/heroes/7467927.jpg"
 categories: ["trending"]
-tags: ["what", "va-hhs", "psychedelic", "therapy", "means"]
+tags: ["psychedelics", "veterans", "therapist credentials"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

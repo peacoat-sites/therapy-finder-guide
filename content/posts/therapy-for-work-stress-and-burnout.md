@@ -5,7 +5,7 @@ draft: false
 description: "Struggling with work stress and burnout? Discover how therapy can help you set boundaries, rebuild energy, and restore balance. Take the first step toward feeli"
 image: "/img/heroes/7640765.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "work", "stress", "burnout"]
+tags: ["burnout", "stress"]
 slug: "therapy-for-work-stress-and-burnout"
 affiliate_disclosure: true
 faqs:

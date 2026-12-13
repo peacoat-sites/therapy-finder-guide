@@ -7,7 +7,7 @@ description: "Use our therapy cost calculator to estimate your out-of-pocket exp
 author: "Alex Morgan"
 image: "/img/heroes/4386370.jpg"
 categories: ["Finding Help"]
-tags: ["therapy cost", "therapy affordability", "insurance", "mental health access"]
+tags: ["cost", "insurance"]
 faqs:
  - q: "How much does therapy cost without insurance?"
    a: "Without insurance, therapy typically costs $100 to $250 per session with a licensed therapist in private practice. The average is around $150 per session, though rates vary significantly by location, therapist credentials, and specialization. Affordable alternatives like Open Path Collective ($30-$80), university training clinics ($0-$20), and online platforms ($60-$100/week) can substantially reduce out-of-pocket costs."

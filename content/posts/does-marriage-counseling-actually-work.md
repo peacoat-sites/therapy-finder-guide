@@ -5,7 +5,7 @@ draft: false
 description: "Wondering if marriage counseling actually works? Discover success rates, what factors influence outcomes, and how couples therapy can help save or strengthen yo"
 image: "/img/heroes/4098223.jpg"
 categories: ["Relationship"]
-tags: ["does", "marriage", "counseling", "actually", "work"]
+tags: ["couples therapy", "therapy types"]
 slug: "does-marriage-counseling-actually-work"
 affiliate_disclosure: true
 faqs:

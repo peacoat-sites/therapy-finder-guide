@@ -6,7 +6,7 @@ draft: false
 description: "Learn how inner child work therapy helps adults process childhood trauma and emotional pain. Discover techniques and benefits for emotional healing."
 image: "/img/heroes/8307158.jpg"
 categories: ["Therapy Types"]
-tags: ["inner", "child", "work", "therapy"]
+tags: ["trauma", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

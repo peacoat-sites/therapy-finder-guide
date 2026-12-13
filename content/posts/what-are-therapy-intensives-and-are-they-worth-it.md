@@ -6,7 +6,7 @@ draft: true
 description: "Discover what therapy intensives are, how they work, and whether they're worth the investment for your mental health and personal growth goals."
 image: "/img/heroes/9064691.jpg"
 categories: ["trending"]
-tags: ["what", "therapy", "intensives", "they", "worth"]
+tags: ["therapy types", "cost"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

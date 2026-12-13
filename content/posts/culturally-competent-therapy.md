@@ -5,7 +5,7 @@ draft: false
 description: "Discover how culturally competent therapy improves mental health outcomes by honoring your background, values, and identity in every session."
 image: "/img/heroes/7447083.jpg"
 categories: ["Finding Help"]
-tags: ["culturally", "competent", "therapy"]
+tags: ["finding a therapist", "therapist credentials"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

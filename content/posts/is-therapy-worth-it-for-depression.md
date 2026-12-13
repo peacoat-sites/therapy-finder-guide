@@ -5,7 +5,7 @@ draft: false
 description: "Learn whether therapy helps depression, what to expect from treatment, and how to decide if it's right for you."
 image: "/img/heroes/5699436.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "worth", "depression"]
+tags: ["depression", "therapy types"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

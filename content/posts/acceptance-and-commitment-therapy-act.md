@@ -5,7 +5,7 @@ draft: false
 description: "Acceptance and Commitment Therapy (ACT) is a psychological treatment that helps you build psychological flexibility by accepting thoughts and committing to valu"
 image: "/img/heroes/7176301.jpg"
 categories: ["Therapy Types"]
-tags: ["acceptance", "commitment", "therapy"]
+tags: ["therapy types", "anxiety"]
 slug: "acceptance-and-commitment-therapy-act"
 affiliate_disclosure: true
 faqs:

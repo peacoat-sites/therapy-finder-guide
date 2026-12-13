@@ -7,7 +7,7 @@ description: "Take the PHQ-9 depression screening questionnaire used by clinicia
 author: "Alex Morgan"
 image: "/img/heroes/3807571.jpg"
 categories: ["Conditions"]
-tags: ["depression", "screening", "PHQ-9", "mental health assessment"]
+tags: ["screening tools", "depression"]
 faqs:
  - q: "Is the PHQ-9 accurate?"
    a: "The PHQ-9 has been validated in numerous clinical studies and is widely used by primary care physicians and mental health professionals. However, it is a screening tool, not a diagnostic instrument. A mental health professional uses PHQ-9 results alongside clinical interviews and history."

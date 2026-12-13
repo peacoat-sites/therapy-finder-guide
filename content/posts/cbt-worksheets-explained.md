@@ -5,7 +5,7 @@ draft: false
 description: "Discover how CBT worksheets work, what they cover, and how they help you challenge negative thoughts and build healthier thinking patterns."
 image: "/img/heroes/6532528.jpg"
 categories: ["Therapy Types"]
-tags: ["worksheets", "explained"]
+tags: ["cbt", "anxiety"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

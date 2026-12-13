@@ -5,7 +5,7 @@ draft: false
 description: "Sessions feel like just going through the motions? Learn the real signs it is time to switch therapists and how to make the change without guilt."
 image: "/img/heroes/8560047.jpg"
 categories: ["Getting Started"]
-tags: ["when", "switch", "therapists"]
+tags: ["finding a therapist", "therapy types"]
 slug: "when-to-switch-therapists"
 affiliate_disclosure: true
 faqs:

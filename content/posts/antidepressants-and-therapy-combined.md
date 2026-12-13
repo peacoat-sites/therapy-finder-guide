@@ -5,7 +5,7 @@ draft: false
 description: "Discover how combining antidepressants with therapy can boost treatment outcomes for depression, offering a powerful, evidence-based approach to lasting mental "
 image: "/img/heroes/6255882.jpg"
 categories: ["Therapy Types"]
-tags: ["antidepressants", "therapy", "combined"]
+tags: ["depression", "medication", "therapy types"]
 slug: "antidepressants-and-therapy-combined"
 affiliate_disclosure: true
 faqs:

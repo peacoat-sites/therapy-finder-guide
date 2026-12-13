@@ -6,7 +6,7 @@ draft: true
 description: "Explore the most common types of therapy explained simply, from CBT to psychodynamic approaches, to help you find the right mental health support for your needs"
 image: "/img/heroes/23495753.jpg"
 categories: ["Therapy Types"]
-tags: ["types", "therapy", "explained"]
+tags: ["therapy types", "cbt"]
 slug: "types-of-therapy-explained"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: false
 description: "Discover how music therapy improves sleep quality, reduces anxiety, and enhances mental health. Learn the science-backed benefits and costs."
 image: "https://images.pexels.com/photos/374888/pexels-photo-374888.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["Therapy Types"]
-tags: ["music", "therapy", "benefits"]
+tags: ["anxiety", "stress", "cost"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

@@ -5,7 +5,7 @@ draft: false
 description: "Deep TMS is showing promising results for PTSD and depression. Explore the latest clinical data, how the treatment works, and what it means for patients seeking"
 image: "/img/heroes/5042606.jpg"
 categories: ["trending"]
-tags: ["deep", "ptsd", "depression:", "what", "data"]
+tags: ["ptsd", "depression", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

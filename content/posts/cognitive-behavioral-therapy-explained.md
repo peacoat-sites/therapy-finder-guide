@@ -6,7 +6,7 @@ draft: true
 description: "Learn how cognitive behavioral therapy works, what to expect from CBT sessions, and how this evidence-based treatment can help manage anxiety, depression, and m"
 image: "/img/heroes/9064691.jpg"
 categories: ["Therapy Types"]
-tags: ["cognitive", "behavioral", "therapy", "explained"]
+tags: ["cbt", "anxiety", "depression"]
 slug: "cognitive-behavioral-therapy-explained"
 affiliate_disclosure: true
 faqs:

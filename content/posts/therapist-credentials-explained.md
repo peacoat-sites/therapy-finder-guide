@@ -5,7 +5,7 @@ draft: false
 description: "Understand the difference between therapist licenses and certifications. Learn what LPC, LCSW, and other credentials mean for your mental health care."
 image: "/img/heroes/9064678.jpg"
 categories: ["Finding Help"]
-tags: ["therapist", "credentials", "explained"]
+tags: ["therapist credentials", "finding a therapist"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

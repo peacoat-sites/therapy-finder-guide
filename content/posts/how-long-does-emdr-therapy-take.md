@@ -5,7 +5,7 @@ draft: false
 description: "Discover what to expect from EMDR therapy duration. Learn how many sessions you'll need and factors affecting treatment length."
 image: "/img/heroes/8560049.jpg"
 categories: ["Therapy Types"]
-tags: ["long", "does", "emdr", "therapy", "take"]
+tags: ["therapy types", "trauma"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

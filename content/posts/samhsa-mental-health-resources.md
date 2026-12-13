@@ -5,7 +5,7 @@ draft: false
 description: "Learn about SAMHSA mental health resources, including crisis hotlines, treatment locators, and support programs to help individuals and families find care and r"
 image: "/img/heroes/5699437.jpg"
 categories: ["Resources"]
-tags: ["SAMHSA", "mental", "health", "resources"]
+tags: ["crisis support", "finding a therapist", "cost"]
 slug: "samhsa-mental-health-resources"
 affiliate_disclosure: true
 faqs:

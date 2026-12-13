@@ -5,7 +5,7 @@ draft: false
 description: "Discover ideal therapy session lengths and how duration affects treatment outcomes, progress, and cost for different mental health needs."
 image: "/img/heroes/5336957.jpg"
 categories: ["Getting Started"]
-tags: ["long", "should", "therapy", "sessions"]
+tags: ["therapy types", "cost"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

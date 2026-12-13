@@ -5,7 +5,7 @@ draft: false
 description: "Discover the key benefits of premarital counseling and how it strengthens communication, builds trust, and prepares couples for a healthy, lasting marriage."
 image: "/img/heroes/7176182.jpg"
 categories: ["Relationship"]
-tags: ["premarital", "counseling", "benefits"]
+tags: ["couples therapy"]
 slug: "premarital-counseling-benefits"
 affiliate_disclosure: true
 faqs:

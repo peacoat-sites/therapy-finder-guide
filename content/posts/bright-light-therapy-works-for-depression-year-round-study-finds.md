@@ -5,7 +5,7 @@ draft: false
 description: "A JAMA Psychiatry meta-analysis of 11 trials found bright light therapy improved remission in nonseasonal depression. See the results, how to use it, and cautions."
 image: "/img/heroes/6029037.jpg"
 categories: ["trending"]
-tags: ["bright", "light", "therapy", "works", "depression"]
+tags: ["depression", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

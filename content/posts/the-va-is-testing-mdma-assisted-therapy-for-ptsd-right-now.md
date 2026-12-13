@@ -7,7 +7,7 @@ description: "Here is a meta description within the 140-155 character range:
 The VA is actively testing MDMA-assisted therapy to treat PTSD in veterans. Learn how this groun"
 image: "/img/heroes/7467846.jpg"
 categories: ["trending"]
-tags: ["testing", "mdma-assisted", "therapy", "ptsd", "right"]
+tags: ["ptsd", "veterans", "psychedelics"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

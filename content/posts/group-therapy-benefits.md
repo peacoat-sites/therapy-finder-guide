@@ -5,7 +5,7 @@ draft: false
 description: "Group therapy offers emotional support, reduces isolation, and provides affordable mental health treatment through shared experiences with others facing similar"
 image: "/img/heroes/5711158.jpg"
 categories: ["Therapy Types"]
-tags: ["group", "therapy", "benefits"]
+tags: ["group therapy", "cost"]
 slug: "group-therapy-benefits"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: false
 description: "Discover effective therapy options for postpartum depression to help new moms heal, regain balance, and bond with their baby during this challenging time."
 image: "/img/heroes/7176029.jpg"
 categories: ["Life Events"]
-tags: ["therapy", "postpartum", "depression", "moms"]
+tags: ["depression", "parenting"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

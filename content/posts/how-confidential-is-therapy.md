@@ -5,7 +5,7 @@ draft: false
 description: "Learn what therapists must keep private, when confidentiality breaks down, and how legal exceptions protect you and others."
 image: "/img/heroes/7699530.jpg"
 categories: ["Getting Started"]
-tags: ["confidential", "therapy"]
+tags: ["therapist credentials", "finding a therapist"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

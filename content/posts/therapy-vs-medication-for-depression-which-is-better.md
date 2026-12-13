@@ -5,7 +5,7 @@ draft: false
 description: "Discover whether therapy or medication works best for depression. Compare effectiveness, benefits, and side effects to help you make the right treatment choice "
 image: "/img/heroes/16051954.jpg"
 categories: ["Therapy Types"]
-tags: ["therapy", "medication", "depression", "which", "better"]
+tags: ["depression", "medication", "therapy types"]
 slug: "therapy-vs-medication-for-depression-which-is-better"
 affiliate_disclosure: true
 faqs:

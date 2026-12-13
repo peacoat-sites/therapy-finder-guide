@@ -5,7 +5,7 @@ draft: false
 description: "Discover how AI is quietly entering therapy sessions to record and analyze conversations, what it means for your privacy, and what rights you have as a patient."
 image: "/img/heroes/5699456.jpg"
 categories: ["trending"]
-tags: ["your", "therapist", "using", "record", "your"]
+tags: ["ai", "therapist credentials"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

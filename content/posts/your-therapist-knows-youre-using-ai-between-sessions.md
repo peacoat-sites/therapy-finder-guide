@@ -5,7 +5,7 @@ draft: false
 description: "Discover how therapists are responding to clients using AI for mental health support between sessions and what it means for your care and treatment progress."
 image: "/img/heroes/31466991.jpg"
 categories: ["trending"]
-tags: ["your", "therapist", "knows", "you're", "using"]
+tags: ["ai", "apps"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

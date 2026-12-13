@@ -6,7 +6,7 @@ draft: false
 description: "Discover the best BIPOC therapist directories to find a culturally competent mental health provider who truly understands your background and experience."
 image: "/img/heroes/5699500.jpg"
 categories: ["Finding Help"]
-tags: ["bipoc", "therapist", "directory"]
+tags: ["finding a therapist", "therapist credentials"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

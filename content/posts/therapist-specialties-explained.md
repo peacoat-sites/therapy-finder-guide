@@ -7,7 +7,7 @@ draft: true
 description: "Discover different therapist specialties and approaches to mental health treatment. Learn which therapeutic focus suits your needs best."
 image: "/img/heroes/5699448.jpg"
 categories: ["Finding Help"]
-tags: ["therapist", "specialties", "explained"]
+tags: ["therapy types", "finding a therapist"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

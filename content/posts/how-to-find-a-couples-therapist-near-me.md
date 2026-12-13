@@ -6,7 +6,7 @@ draft: true
 description: "Find the right couples therapist near you with our simple guide. Learn what to look for, where to search, and how to choose the best fit for your relationship."
 image: "/img/heroes/7176232.jpg"
 categories: ["Relationship"]
-tags: ["find", "couples", "therapist", "near"]
+tags: ["couples therapy", "finding a therapist"]
 slug: "how-to-find-a-couples-therapist-near-me"
 affiliate_disclosure: true
 faqs:

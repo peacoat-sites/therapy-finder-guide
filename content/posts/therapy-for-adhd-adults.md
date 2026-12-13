@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective therapy options for ADHD adults, including cognitive behavioral therapy, coaching, and medication management strategies to improve focus and "
 image: "/img/heroes/7176057.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "ADHD", "adults"]
+tags: ["adhd", "finding a therapist", "medication"]
 slug: "therapy-for-adhd-adults"
 affiliate_disclosure: true
 faqs:

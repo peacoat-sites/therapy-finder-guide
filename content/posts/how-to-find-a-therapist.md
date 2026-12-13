@@ -6,7 +6,7 @@ draft: true
 description: "Find the right therapist for your needs with our step-by-step guide. Learn how to search, compare, and choose a mental health professional with confidence."
 image: "/img/heroes/8430313.jpg"
 categories: ["Finding Help"]
-tags: ["find", "therapist"]
+tags: ["finding a therapist", "therapist credentials"]
 slug: "how-to-find-a-therapist"
 affiliate_disclosure: true
 faqs:

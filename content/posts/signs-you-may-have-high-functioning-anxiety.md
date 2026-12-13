@@ -6,7 +6,7 @@ draft: true
 description: "Discover the subtle signs of high functioning anxiety, from overthinking and perfectionism to hidden stress, and learn how to recognise and manage this conditio"
 image: "/img/heroes/4458263.jpg"
 categories: ["Conditions"]
-tags: ["signs", "have", "high", "functioning", "anxiety"]
+tags: ["anxiety", "stress"]
 slug: "signs-you-may-have-high-functioning-anxiety"
 affiliate_disclosure: true
 faqs:

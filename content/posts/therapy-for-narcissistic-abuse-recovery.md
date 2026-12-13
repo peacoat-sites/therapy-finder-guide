@@ -7,7 +7,7 @@ draft: true
 description: "Discover evidence-based therapy methods for narcissistic abuse recovery, including trauma-focused techniques and strategies to rebuild after emotional harm."
 image: "/img/heroes/23496574.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "narcissistic", "abuse", "recovery"]
+tags: ["trauma", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

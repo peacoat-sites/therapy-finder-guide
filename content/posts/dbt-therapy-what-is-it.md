@@ -6,7 +6,7 @@ draft: true
 description: "Discover what DBT therapy is, how it works, and who it can help. Learn about the key skills taught in dialectical behaviour therapy and its proven benefits."
 image: "/img/heroes/5711027.jpg"
 categories: ["Therapy Types"]
-tags: ["therapy", "what"]
+tags: ["dbt", "therapy types"]
 slug: "dbt-therapy-what-is-it"
 affiliate_disclosure: true
 faqs:

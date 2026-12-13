@@ -7,7 +7,7 @@ draft: true
 description: "Learn if Medicaid covers mental health therapy, what services are included, state variations, and how to access benefits."
 image: "/img/heroes/5699476.jpg"
 categories: ["Cost & Access"]
-tags: ["does", "medicaid", "cover", "mental", "health"]
+tags: ["medicaid", "insurance"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

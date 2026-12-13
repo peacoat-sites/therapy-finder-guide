@@ -5,7 +5,7 @@ draft: false
 description: "Discover how art therapy works, who it helps, and what to expect in a session. Explore the mental health benefits of creative expression through guided art."
 image: "/img/heroes/7283256.jpg"
 categories: ["Therapy Types"]
-tags: ["therapy", "explained"]
+tags: ["therapy types", "stress"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

@@ -5,7 +5,7 @@ draft: false
 description: "Find affordable therapy options near you with our practical guide. Learn how to search for low-cost therapists, sliding scale fees, and community mental health "
 image: "/img/heroes/14797777.jpg"
 categories: ["Finding Help"]
-tags: ["find", "affordable", "therapist", "near"]
+tags: ["cost", "finding a therapist"]
 slug: "how-to-find-an-affordable-therapist-near-me"
 affiliate_disclosure: true
 faqs:

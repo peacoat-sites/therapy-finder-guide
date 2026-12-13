@@ -6,7 +6,7 @@ draft: false
 description: "Learn what licensed marriage and family therapists do, their qualifications, and how they help couples and families resolve conflicts and strengthen relationshi"
 image: "/img/heroes/7176286.jpg"
 categories: ["Finding Help"]
-tags: ["licensed", "marriage", "family", "therapist", "lmft"]
+tags: ["therapist credentials", "couples therapy", "family therapy"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

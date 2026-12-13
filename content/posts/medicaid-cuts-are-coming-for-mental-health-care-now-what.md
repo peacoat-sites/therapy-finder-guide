@@ -5,7 +5,7 @@ draft: false
 description: "Medicaid cuts threaten mental health care access for millions. Learn what these changes mean for patients, providers, and how to navigate your coverage options."
 image: "/img/heroes/7789610.jpg"
 categories: ["trending"]
-tags: ["medicaid", "cuts", "coming", "mental", "health"]
+tags: ["medicaid", "insurance"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

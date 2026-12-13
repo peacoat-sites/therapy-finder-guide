@@ -6,7 +6,7 @@ draft: true
 description: "Explore the best teen therapy options available, from cognitive behavioral therapy to group counseling. Find the right mental health support for your teenager t"
 image: "/img/heroes/4100425.jpg"
 categories: ["Specialized"]
-tags: ["teen", "therapy", "options"]
+tags: ["teens", "therapy types", "group therapy"]
 slug: "teen-therapy-options"
 affiliate_disclosure: true
 faqs:

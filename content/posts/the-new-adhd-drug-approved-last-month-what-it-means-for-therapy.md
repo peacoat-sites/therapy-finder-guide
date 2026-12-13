@@ -5,7 +5,7 @@ draft: false
 description: "The FDA recently approved a new ADHD medication. Learn how this breakthrough treatment works, its benefits, potential side effects, and what it means for therap"
 image: "/img/heroes/7653088.jpg"
 categories: ["trending"]
-tags: ["adhd", "drug", "approved", "last", "month:"]
+tags: ["adhd", "medication"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

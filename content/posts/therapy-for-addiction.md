@@ -5,7 +5,7 @@ draft: false
 description: "Discover effective therapy options for addiction including CBT, group counseling, and holistic approaches to help you achieve lasting sobriety and recovery."
 image: "/img/heroes/9064384.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "addiction"]
+tags: ["addiction", "group therapy", "therapy types"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

@@ -7,7 +7,7 @@ draft: true
 description: "Learn how psychiatrists manage medications to treat mental health conditions, including monitoring, adjustments, and working with your care team."
 image: "/img/heroes/6627834.jpg"
 categories: ["Finding Help"]
-tags: ["psychiatrist", "medication", "management"]
+tags: ["medication", "therapist credentials"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

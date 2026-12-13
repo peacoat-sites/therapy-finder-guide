@@ -6,7 +6,7 @@ draft: false
 description: "Men face unique barriers to mental health treatment. Explore the stigma, misconceptions, and practical steps to build a healthier approach to therapy."
 image: "/img/heroes/7447247.jpg"
 categories: ["Getting Started"]
-tags: ["therapy", "stigma"]
+tags: ["stress", "finding a therapist"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

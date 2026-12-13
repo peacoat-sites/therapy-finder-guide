@@ -7,7 +7,7 @@ draft: true
 description: "Explore effective therapeutic methods for veterans managing combat-related PTSD and trauma. Evidence-based treatments and recovery strategies."
 image: "/img/heroes/7467868.jpg"
 categories: ["Specialized"]
-tags: ["therapy", "veterans", "with", "combat", "trauma"]
+tags: ["veterans", "ptsd", "trauma"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

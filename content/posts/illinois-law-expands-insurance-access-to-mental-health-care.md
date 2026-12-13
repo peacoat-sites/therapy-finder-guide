@@ -5,7 +5,7 @@ draft: false
 description: "Illinois expands mental health insurance coverage, improving access to therapy and psychiatric care. Learn how the new law benefits residents seeking treatment."
 image: "/img/heroes/36729385.jpg"
 categories: ["trending"]
-tags: ["illinois", "expands", "insurance", "access", "mental"]
+tags: ["insurance", "finding a therapist"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

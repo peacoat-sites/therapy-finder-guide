@@ -6,7 +6,7 @@ draft: true
 description: "Compare psychologist PhD vs PsyD degrees including training, career paths, salary, and which doctoral program fits your goals in psychology."
 image: "/img/heroes/7972966.jpg"
 categories: ["Finding Help"]
-tags: ["psychologist", "psyd"]
+tags: ["therapist credentials", "finding a therapist"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

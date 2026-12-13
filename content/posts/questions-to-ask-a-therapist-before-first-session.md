@@ -7,7 +7,7 @@ draft: true
 description: "Prepare for your first therapy appointment with these essential questions. Learn what to ask about approach, cost, confidentiality, and more."
 image: "/img/heroes/36729378.jpg"
 categories: ["Finding Help"]
-tags: ["questions", "therapist", "before", "first", "session"]
+tags: ["finding a therapist", "cost"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

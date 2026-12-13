@@ -5,7 +5,7 @@ draft: false
 description: "Discover effective therapy options for eating disorders, including CBT, DBT and family-based treatment, to support lasting recovery and improve your mental heal"
 image: "/img/heroes/5842232.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "eating", "disorders"]
+tags: ["finding a therapist", "therapy types"]
 slug: "therapy-for-eating-disorders"
 affiliate_disclosure: true
 author: "Jamie Sullivan"

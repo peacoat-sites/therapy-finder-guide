@@ -6,7 +6,7 @@ draft: false
 description: "Wondering if therapy is right for you? These 7 telling signs suggest it might be time to talk to a mental health professional."
 image: "/img/heroes/23496577.jpg"
 categories: ["Conditions"]
-tags: ["signs", "might", "need", "therapy"]
+tags: ["finding a therapist", "stress"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

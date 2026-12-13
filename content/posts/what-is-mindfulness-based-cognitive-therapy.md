@@ -5,7 +5,7 @@ draft: false
 description: "Learn how MBCT combines mindfulness meditation with cognitive therapy to treat depression, anxiety, and chronic pain effectively."
 image: "/img/heroes/7113565.jpg"
 categories: ["Therapy Types"]
-tags: ["what", "mindfulness", "based", "cognitive", "therapy"]
+tags: ["mindfulness", "depression", "anxiety"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

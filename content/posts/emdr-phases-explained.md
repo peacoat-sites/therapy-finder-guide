@@ -6,7 +6,7 @@ draft: false
 description: "Learn the 8 phases of EMDR therapy, from history-taking to closure. Understand how each step helps process traumatic memories."
 image: "/img/heroes/4100433.jpg"
 categories: ["Therapy Types"]
-tags: ["emdr", "phases", "explained"]
+tags: ["trauma", "ptsd", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

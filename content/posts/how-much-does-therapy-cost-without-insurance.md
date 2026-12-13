@@ -5,7 +5,7 @@ draft: false
 description: "How much therapy costs without insurance: a typical session runs about $175, but sliding scale fees, community clinics and training clinics can lower it."
 image: "/img/heroes/4968396.jpg"
 categories: ["Cost & Access"]
-tags: ["much", "does", "therapy", "cost", "without"]
+tags: ["cost", "insurance"]
 slug: "how-much-does-therapy-cost-without-insurance"
 affiliate_disclosure: true
 faqs:

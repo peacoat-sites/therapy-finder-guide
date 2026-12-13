@@ -7,7 +7,7 @@ draft: true
 description: "Learn what it takes to become an LPC, including education requirements, licensing steps, and career opportunities in mental health counseling."
 image: "/img/heroes/5336963.jpg"
 categories: ["Finding Help"]
-tags: ["licensed", "professional", "counselor"]
+tags: ["therapist credentials", "finding a therapist"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

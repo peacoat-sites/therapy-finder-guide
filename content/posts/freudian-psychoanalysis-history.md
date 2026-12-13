@@ -5,7 +5,7 @@ draft: false
 description: "Explore how Freud's revolutionary psychoanalytic theory emerged in 1895 and shaped modern psychology through the 20th century."
 image: "/img/heroes/37503529.jpg"
 categories: ["Getting Started"]
-tags: ["freudian", "psychoanalysis", "history"]
+tags: ["therapy types", "therapist credentials"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

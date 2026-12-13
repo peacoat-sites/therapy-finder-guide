@@ -7,7 +7,7 @@ draft: true
 description: "Learn how partial hospitalization programs provide intensive mental health treatment during the day while allowing patients to return home at night."
 image: "/img/heroes/5699454.jpg"
 categories: ["Level of Care"]
-tags: ["what", "partial", "hospitalization", "program", "mental"]
+tags: ["therapy types", "insurance"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

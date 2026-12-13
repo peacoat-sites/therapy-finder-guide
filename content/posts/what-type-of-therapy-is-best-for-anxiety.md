@@ -6,7 +6,7 @@ draft: false
 description: "Discover which therapy works best for anxiety, from CBT to exposure therapy. Learn what each approach involves and how to choose the right one for you."
 image: "/img/heroes/6255877.jpg"
 categories: ["Therapy Types"]
-tags: ["what", "type", "therapy", "best", "anxiety"]
+tags: ["anxiety", "cbt", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

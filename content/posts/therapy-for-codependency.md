@@ -7,7 +7,7 @@ draft: true
 description: "Learn how therapy helps codependent people recognize unhealthy patterns, set boundaries, and develop healthier relationships with practical evidence-based appro"
 image: "/img/heroes/6255633.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "codependency"]
+tags: ["couples therapy", "therapy types"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

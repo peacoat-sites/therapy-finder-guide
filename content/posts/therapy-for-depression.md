@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective therapy options for depression, including CBT, talk therapy, and more. Learn how professional treatment can help you reclaim your well-being "
 image: "/img/heroes/8560213.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "depression"]
+tags: ["depression", "finding a therapist", "cbt"]
 slug: "therapy-for-depression"
 affiliate_disclosure: true
 faqs:

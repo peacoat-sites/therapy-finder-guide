@@ -5,7 +5,7 @@ draft: false
 description: "Explore evidence-based therapy options for OCD including ERP and cognitive behavioral therapy. Learn how treatment can help manage symptoms and improve quality "
 image: "/img/heroes/9065234.jpg"
 categories: ["Conditions"]
-tags: ["therapy"]
+tags: ["ocd", "cbt"]
 slug: "therapy-for-ocd"
 affiliate_disclosure: true
 faqs:

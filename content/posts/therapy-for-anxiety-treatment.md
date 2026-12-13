@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective therapy options for anxiety treatment. Learn how CBT, mindfulness, and other proven approaches can help you manage symptoms and reclaim your "
 image: "/img/heroes/36729381.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "anxiety", "treatment"]
+tags: ["anxiety", "cbt", "mindfulness"]
 slug: "therapy-for-anxiety-treatment"
 affiliate_disclosure: true
 faqs:

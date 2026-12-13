@@ -6,7 +6,7 @@ draft: false
 description: "Struggling to afford mental health care? Explore free and low cost therapy options including sliding scale clinics, apps, and community resources."
 image: "/img/heroes/7176026.jpg"
 categories: ["Cost & Access"]
-tags: ["free", "cost", "therapy", "options"]
+tags: ["cost", "apps", "finding a therapist"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

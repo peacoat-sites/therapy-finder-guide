@@ -5,7 +5,7 @@ draft: false
 description: "Psilocybin therapy approaches FDA approval. Explore whether insurance will cover this breakthrough treatment and what it means for patients seeking mental healt"
 image: "/img/heroes/7176296.jpg"
 categories: ["trending"]
-tags: ["psilocybin", "therapy", "fda's", "door.", "will"]
+tags: ["psychedelics", "insurance"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

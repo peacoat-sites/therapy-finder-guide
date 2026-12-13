@@ -5,7 +5,7 @@ draft: false
 description: "Explore whether therapy works for anxiety, what types are most effective, and how to know if it's right for you."
 image: "/img/heroes/6255882.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "worth", "anxiety"]
+tags: ["anxiety", "therapy types"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

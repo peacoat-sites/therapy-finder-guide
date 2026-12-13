@@ -5,7 +5,7 @@ draft: false
 description: "FQHCs offer therapy on a sliding fee scale based on income and family size, with no insurance required. Learn who qualifies, what to bring, and how to find one."
 image: "/img/heroes/8460030.jpg"
 categories: ["Cost & Access"]
-tags: ["federally", "qualified", "health", "center", "therapy"]
+tags: ["cost", "insurance", "finding a therapist"]
 slug: "federally-qualified-health-center-therapy"
 affiliate_disclosure: true
 faqs:

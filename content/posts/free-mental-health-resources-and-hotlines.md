@@ -5,7 +5,7 @@ draft: false
 description: "Find free mental health resources, crisis hotlines, and support services available 24/7. Get help for anxiety, depression, and more without the cost barrier."
 image: "/img/heroes/12210665.jpg"
 categories: ["Finding Help"]
-tags: ["free", "mental", "health", "resources", "hotlines"]
+tags: ["crisis support", "cost", "anxiety"]
 slug: "free-mental-health-resources-and-hotlines"
 affiliate_disclosure: true
 faqs:

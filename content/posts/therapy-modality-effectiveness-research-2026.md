@@ -6,7 +6,7 @@ draft: false
 description: "Compare CBT, DBT, EMDR, psychodynamic, and ACT therapy by effectiveness, cost, duration, and what each treats best. Evidence-based guide for clinicians."
 image: "/img/heroes/b310aaec5672.jpg"
 categories: ["Therapy Types"]
-tags: ["comparison", "2026", "costs", "data"]
+tags: ["therapy types", "cbt"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

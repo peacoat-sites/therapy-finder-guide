@@ -7,7 +7,7 @@ draft: true
 description: "Discover why 70% of PTSD patients respond to evidence-based therapy. Learn which approaches are most effective and what to expect from treatment."
 image: "/img/heroes/6255633.jpg"
 categories: ["Conditions"]
-tags: ["best", "therapy", "approach", "ptsd"]
+tags: ["ptsd", "therapy types"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

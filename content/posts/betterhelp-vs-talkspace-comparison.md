@@ -5,7 +5,7 @@ draft: false
 description: "Comparing BetterHelp vs Talkspace? Discover pricing, therapist quality, features, and user experience to find the best online therapy platform for your needs."
 image: "/img/heroes/5217840.jpg"
 categories: ["Cost & Access"]
-tags: ["BetterHelp", "Talkspace", "comparison"]
+tags: ["online therapy", "apps", "cost"]
 slug: "betterhelp-vs-talkspace-comparison"
 affiliate_disclosure: true
 faqs:

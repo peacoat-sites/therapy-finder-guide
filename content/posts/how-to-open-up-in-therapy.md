@@ -7,7 +7,7 @@ draft: true
 description: "Learn why most therapy patients find it hard to be vulnerable and discover practical strategies to share more authentically with your therapist."
 image: "/img/heroes/3958431.jpg"
 categories: ["Getting Started"]
-tags: ["open", "therapy"]
+tags: ["therapy types", "stress"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

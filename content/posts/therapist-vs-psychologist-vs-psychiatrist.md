@@ -6,7 +6,7 @@ draft: true
 description: "Confused about therapist vs psychologist vs psychiatrist? Learn the key differences in training, treatment approaches, and when to see each mental health profes"
 image: "/img/heroes/23496502.jpg"
 categories: ["Finding Help"]
-tags: ["therapist", "psychologist", "psychiatrist"]
+tags: ["therapist credentials", "medication"]
 slug: "therapist-vs-psychologist-vs-psychiatrist"
 affiliate_disclosure: true
 faqs:

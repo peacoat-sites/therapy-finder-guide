@@ -6,7 +6,7 @@ draft: true
 description: "Discover how child therapy works, what to expect, and how to support your child's mental health journey with this practical guide for parents."
 image: "/img/heroes/23495765.jpg"
 categories: ["Specialized"]
-tags: ["child", "therapy", "guide", "parents"]
+tags: ["children", "parenting"]
 slug: "child-therapy-guide-for-parents"
 affiliate_disclosure: true
 faqs:

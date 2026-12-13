@@ -5,7 +5,7 @@ draft: false
 description: "Compare psychodynamic therapy and cognitive behavioral therapy: differences, effectiveness, costs, and which approach may work best for your mental health needs"
 image: "/img/heroes/7176318.jpg"
 categories: ["Therapy Types"]
-tags: ["psychodynamic", "therapy", "cognitive", "behavioral", "therapy"]
+tags: ["therapy types", "cbt"]
 author: "Jamie Sullivan"
 author_slug: "jamie-sullivan"
 author_title: "Finding a Therapist"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how play therapy helps children express emotions, overcome trauma, and improve behaviour through guided, therapeutic play techniques with trained profe"
 image: "/img/heroes/7296459.jpg"
 categories: ["Specialized"]
-tags: ["play", "therapy", "children"]
+tags: ["children", "trauma", "therapy types"]
 slug: "play-therapy-for-children"
 affiliate_disclosure: true
 faqs:

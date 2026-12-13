@@ -5,7 +5,7 @@ draft: false
 description: "Learn how family therapy resolves parent-teen conflict in 30 days. Expert techniques to improve communication and rebuild trust with your teenager."
 image: "/img/heroes/23495751.jpg"
 categories: ["Relationship"]
-tags: ["family", "therapy", "parent", "teen", "conflict"]
+tags: ["family therapy", "teens", "parenting"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

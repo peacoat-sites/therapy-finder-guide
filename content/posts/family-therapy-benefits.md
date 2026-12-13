@@ -6,7 +6,7 @@ draft: true
 description: "Discover the key benefits of family therapy, including improved communication, stronger bonds, and effective conflict resolution to help your family heal and th"
 image: "/img/heroes/7447263.jpg"
 categories: ["Relationship"]
-tags: ["family", "therapy", "benefits"]
+tags: ["family therapy", "parenting"]
 slug: "family-therapy-benefits"
 affiliate_disclosure: true
 faqs:

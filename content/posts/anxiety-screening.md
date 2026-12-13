@@ -7,7 +7,7 @@ description: "Take the GAD-7 anxiety screening questionnaire used by clinicians.
 author: "Alex Morgan"
 image: "/img/heroes/897817.jpg"
 categories: ["Conditions"]
-tags: ["anxiety", "screening", "GAD-7", "mental health assessment"]
+tags: ["screening tools", "anxiety"]
 faqs:
  - q: "What does GAD-7 stand for?"
    a: "GAD-7 stands for Generalized Anxiety Disorder 7-item scale. It was developed to screen for generalized anxiety disorder and to measure anxiety severity. Despite the name, it is used to detect a range of anxiety conditions, not just generalized anxiety disorder."

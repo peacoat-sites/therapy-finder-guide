@@ -6,7 +6,7 @@ draft: true
 description: "Learn what mental health parity law means, how it protects your access to mental health care, and what to do if your insurance denies coverage unfairly."
 image: "/img/heroes/48148.jpg"
 categories: ["Cost & Access"]
-tags: ["mental", "health", "parity", "explained"]
+tags: ["insurance", "cost"]
 slug: "mental-health-parity-law-explained"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how therapy helps you overcome people pleasing patterns, set healthy boundaries, and build authentic relationships rooted in self-worth and confidence."
 image: "/img/heroes/7699526.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "people", "pleasing"]
+tags: ["therapy types", "stress"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective therapy options for imposter syndrome to build confidence, silence self-doubt, and embrace your true abilities and accomplishments."
 image: "/img/heroes/6255629.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "imposter", "syndrome"]
+tags: ["therapy types", "anxiety"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

@@ -7,7 +7,7 @@ draft: true
 description: "Explore evidence-based chronic pain therapy options. Learn how many patients achieve significant relief and what treatment approaches work best."
 image: "/img/heroes/8313219.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "chronic", "pain"]
+tags: ["therapy types", "medication"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

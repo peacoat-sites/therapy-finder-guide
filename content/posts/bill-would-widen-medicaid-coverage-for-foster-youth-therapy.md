@@ -5,7 +5,7 @@ draft: false
 description: "Bill Would Widen Medicaid Coverage for Foster Youth Therapy. Learn how proposed legislation expands mental health services and support for vulnerable youth in c"
 image: "/img/heroes/4100638.jpg"
 categories: ["trending"]
-tags: ["bill", "would", "widen", "medicaid", "coverage"]
+tags: ["medicaid", "children", "insurance"]
 author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"

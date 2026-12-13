@@ -7,7 +7,7 @@ draft: true
 description: "Learn how therapy homework accelerates healing. Discover what therapists assign, why it matters, and how to get the most from your assignments."
 image: "/img/heroes/3958402.jpg"
 categories: ["Getting Started"]
-tags: ["therapy", "homework", "explained"]
+tags: ["therapy types"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

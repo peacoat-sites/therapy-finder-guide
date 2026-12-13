@@ -5,7 +5,7 @@ draft: false
 description: "Save on therapy costs using your FSA or HSA. Learn how these tax-advantaged accounts cover mental health sessions and how to maximize your benefits today."
 image: "/img/heroes/5699507.jpg"
 categories: ["Cost & Access"]
-tags: ["therapy", "costs"]
+tags: ["cost", "insurance"]
 slug: "fsa-hsa-for-therapy-costs"
 affiliate_disclosure: true
 faqs:

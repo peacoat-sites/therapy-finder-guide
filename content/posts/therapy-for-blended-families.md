@@ -5,7 +5,7 @@ draft: false
 description: "Discover how therapy helps blended families build trust, improve communication, and create harmony between stepparents, stepchildren, and siblings."
 image: "/img/heroes/7447261.jpg"
 categories: ["Relationship"]
-tags: ["therapy", "blended", "families"]
+tags: ["family therapy", "parenting"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

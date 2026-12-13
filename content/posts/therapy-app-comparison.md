@@ -5,7 +5,7 @@ draft: false
 description: "Compare leading therapy apps side-by-side. See pricing, features, and therapy types to find the right mental health app for your needs."
 image: "/img/heroes/3831731.jpg"
 categories: ["Cost & Access"]
-tags: ["therapy", "comparison"]
+tags: ["apps", "online therapy", "cost"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"

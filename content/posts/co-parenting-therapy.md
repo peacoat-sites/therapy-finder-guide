@@ -5,7 +5,7 @@ draft: false
 description: "Discover how co-parenting therapy helps separated parents communicate better, reduce conflict, and prioritize their children's well-being with professional guid"
 image: "/img/heroes/5699421.jpg"
 categories: ["Relationship"]
-tags: ["co-parenting", "therapy"]
+tags: ["family therapy", "parenting", "couples therapy"]
 slug: "co-parenting-therapy"
 affiliate_disclosure: true
 faqs:

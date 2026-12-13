@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective therapy options for adult children of alcoholics to heal childhood trauma, break unhealthy patterns, and build healthier relationships."
 image: "/img/heroes/7176305.jpg"
 categories: ["Conditions"]
-tags: ["therapy", "adult", "children", "alcoholics"]
+tags: ["trauma", "addiction", "family therapy"]
 author: "Taylor Brooks"
 author_slug: "taylor-brooks"
 author_title: "Community Support"

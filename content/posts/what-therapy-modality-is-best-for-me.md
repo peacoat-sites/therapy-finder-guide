@@ -5,7 +5,7 @@ draft: false
 description: "Compare therapy types from CBT to psychodynamic. Discover which approach fits your needs, goals, and personality for better mental health outcomes."
 image: "/img/heroes/23496570.jpg"
 categories: ["Getting Started"]
-tags: ["what", "therapy", "modality", "best"]
+tags: ["therapy types", "finding a therapist"]
 author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"

@@ -6,7 +6,7 @@ draft: true
 description: "Not sure if what you are feeling is an emergency? Find 24/7 crisis lines including 988, text and chat options, and how to get help right now."
 image: "/img/heroes/23496453.jpg"
 categories: ["Crisis"]
-tags: ["mental", "health", "crisis", "resources"]
+tags: ["crisis support", "stress"]
 slug: "mental-health-crisis-resources"
 affiliate_disclosure: true
 faqs:

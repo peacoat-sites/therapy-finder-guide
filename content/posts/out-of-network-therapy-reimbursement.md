@@ -5,7 +5,7 @@ draft: false
 description: "Learn how out-of-network therapy reimbursement works, what to expect from your insurance plan, and how to maximize your mental health benefits and save money."
 image: "/img/heroes/7163953.jpg"
 categories: ["Cost & Access"]
-tags: ["out-of-network", "therapy", "reimbursement"]
+tags: ["insurance", "cost"]
 slug: "out-of-network-therapy-reimbursement"
 affiliate_disclosure: true
 faqs:

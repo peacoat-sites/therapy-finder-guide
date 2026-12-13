@@ -5,7 +5,7 @@ draft: false
 description: "Discover Rogers humanistic therapy approach and its 50 foundational principles for authentic personal development and psychological well-being."
 image: "/img/heroes/9064694.jpg"
 categories: ["Therapy Types"]
-tags: ["humanistic", "therapy", "rogers", "approach"]
+tags: ["therapy types", "therapist credentials"]
 author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"
