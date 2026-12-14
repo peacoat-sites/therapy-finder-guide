@@ -1,8 +1,8 @@
 ---
-title: "Why Healthcare Workers Need Therapy Too"
+title: "Therapy for Health Care Professionals and How to Access It"
 date: 2026-06-29T16:46:53.585572+00:00
 draft: false
-description: "Discover how therapy helps healthcare workers manage burnout, compassion fatigue, and stress. Learn about mental health support options made for medical profess"
+description: "Therapy for health care professionals works best when the approach fits the problem. Covers CBT, EMDR, confidentiality, and shift-friendly scheduling."
 image: "/img/heroes/6712685.jpg"
 categories: ["Specialized"]
 tags: ["burnout", "stress"]
@@ -23,14 +23,12 @@ faqs:
    a: "For most people dealing with burnout, anxiety, and occupational stress (rather than severe psychiatric conditions), the research suggests telehealth CBT and ACT are comparably effective to in-person formats. The bigger clinical caveat is that severe depression or PTSD may benefit from in-person care, particularly if safety is a concern."
  - q: "What if I can't afford therapy or my insurance coverage is limited?"
    a: "Open Path Collective offers sessions at reduced rates (often $30 to $80) for people who don't qualify for free services but can't afford standard fees. Community mental health centers, teaching clinics at psychology graduate programs, and some hospital employee assistance programs also offer low-cost or free sessions. SAMHSA's locator at findtreatment.gov can help you find sliding-scale options by zip code."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most people assume that being surrounded by medical knowledge makes it easier to ask for help. Often, though, the opposite is true.
+**Therapy for health care professionals tends to work best when the approach fits the problem and the practical barriers, confidentiality and scheduling, are addressed first.** Cognitive Behavioral Therapy has the strongest evidence for burnout, anxiety, and occupational stress, while EMDR has credible evidence for PTSD symptoms after traumatic events at work. Most states do not require therapists to report mental health treatment to licensing boards, but rules vary by state, and some employment contracts include disclosure clauses.
 
-Healthcare workers are, statistically, one of the groups *least* likely to seek mental health treatment, despite being one of the groups most likely to need it. A 2021 survey published in JAMA Network Open found that 49% of physicians reported burnout, 38% reported anxiety, and 15% reported symptoms consistent with PTSD. Those numbers almost certainly got worse during the pandemic years, and as of June 2026, they haven't bounced back anywhere close to baseline. Survey figures also depend on who chooses to respond, and clinicians who fear professional consequences may under-report, so the real numbers may well be higher.
-
-The barriers here are specific and stubborn. This isn't just garden-variety reluctance. It's a professional culture that quietly teaches people that needing help is a form of failure, combined with genuine, legitimate fears about confidentiality, licensure, and peer perception. Understanding those barriers is where any honest conversation about this has to start.
+The rest of this article explains how confidentiality and licensure concerns work, which types of therapy suit which problems, how to find early-morning, evening, or telehealth appointments around shift work, and where peer support and crisis resources such as 988 fit in.
 
 ## The Confidentiality Problem Is Real (And Often Misunderstood)
 

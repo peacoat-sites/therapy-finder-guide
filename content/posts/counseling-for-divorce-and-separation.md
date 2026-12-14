@@ -1,9 +1,9 @@
 ---
-title: "Therapy for Divorce and Separation: Finding Support"
+title: "What Separation Counseling Is and How to Find the Right Help"
 date: 2026-07-13T16:08:56.633039+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Therapy for divorce works best when it fits your situation. Read what divorce counseling is, which therapy types help, what it costs and how to help kids."
+description: "Separation counseling is therapy that helps you process the end of a partnership. See which therapy types fit, what sessions cost and how to support kids."
 image: "/img/heroes/3958379.jpg"
 categories: ["Life Events"]
 tags: ["couples therapy", "family therapy", "children"]
@@ -26,9 +26,9 @@ faqs:
     a: "A licensed therapist (LCSW, LPC, MFT, psychologist) is trained to diagnose and treat mental health conditions and has met state licensing requirements. A divorce coach is typically not licensed as a mental health professional and focuses on practical decision-making and logistics rather than emotional processing. Both can be useful, but they're doing different things. If you're struggling emotionally, start with a licensed provider."
 ---
 
-Most people don't call a therapist the day they decide to separate. They wait. Sometimes weeks, sometimes months. They try to hold things together themselves, or they lean on a friend who's already exhausted from listening, or they spend late nights reading Reddit threads trying to figure out if what they're feeling is normal. By the time someone reaches out to a professional, they've usually been carrying this alone for a long time.
+**Separation counseling is therapy that helps you process the end of a partnership, including grief, fear of what comes next and mixed feelings, rather than an effort to save the relationship.** The right type depends on your situation, since CBT, ACT, grief-focused therapy and co-parenting counseling each address different needs, and cost varies by provider, location and insurance. Starting does not require a crisis, and feeling sad, relieved or numb are all common reasons to seek support.
 
-If that's where you are right now, I want you to know that timing doesn't disqualify you from getting help. You're not too late. You're not too far gone. And you don't have to be in crisis to deserve support.
+The sections below cover what divorce counseling is, the therapy types that help, session costs and ways to pay, how to support children, and how to find a therapist who fits.
 
 ## What divorce counseling actually is (and what it isn't)
 

@@ -1,8 +1,8 @@
 ---
-title: "Stop Chasing Perfect: How Therapy Rewires Perfectionism"
+title: "Perfectionism Therapy Options and How to Find a Therapist"
 date: 2026-06-11T17:10:03.742340+00:00
 draft: false
-description: "Struggling with perfectionism? Discover how therapy can help you overcome unrealistic standards, reduce anxiety, and build a healthier, more balanced mindset to"
+description: "Perfectionism therapy usually means CBT, ACT, or ERP, matched to your type and related conditions. Learn how to find a therapist and what to expect."
 image: "/img/heroes/8961409.jpg"
 categories: ["Conditions"]
 tags: ["anxiety", "therapy types"]
@@ -23,15 +23,11 @@ author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"
 author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-14T16:00:00Z
 ---
-Most perfectionists don't think they have a problem. They think they have standards.
+**Therapy for perfectionism usually centers on CBT, ACT, or ERP, and the best fit depends on the type of perfectionism and any related condition, such as anxiety, OCD, depression, or an eating disorder.** Perfectionism is not a DSM-5 diagnosis, so treatment targets the fear it protects against and the conditions it tends to travel with. CBT tests perfectionistic thoughts against reality, ACT teaches people to hold those thoughts more lightly, and ERP suits compulsive "just right" patterns.
 
-That line, or some version of it, is common. A person might spend the first ten minutes of a consultation explaining why their need for control is really just conscientiousness, professionalism, or high expectations they have earned the right to hold. Then the details surface. They have rewritten the same email fourteen times. They haven't started a project because they can't guarantee it will go well. They cried in the car after getting a 94 on something. If any of that sounds familiar, the gap between standards and suffering is worth examining: standards help you do good work, while perfectionism keeps you from starting, finishing, or feeling okay about what you did.
-
-That's the shape of perfectionism as a clinical problem. Not high standards. Paralysis. Shame. A relationship with your own output that is never, ever settled.
-
-The good news is that therapy works for this. Really works. But what kind of therapy, how to find it, and what to actually expect are things most articles breeze past in favor of vague reassurance. So let's be specific.
+The rest of this article covers the three types of perfectionism, how each therapy approach works, how to find a therapist when "perfectionism" is rarely listed as a specialty, and what sessions involve, from early assessment to the uncomfortable middle phase.
 
 ## What You're Actually Treating
 

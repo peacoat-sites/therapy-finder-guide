@@ -1,9 +1,9 @@
 ---
-title: "$40 vs $175: How Sliding Scale Therapy Pricing Works"
+title: "What Is Sliding Scale Therapy and How Does It Work?"
 date: 2026-07-11T14:39:08.357223+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Sliding scale therapy lets you pay based on income, not a fixed rate. Learn how to qualify, what to expect, and how fees like $20 to $80 are set."
+description: "Sliding scale therapy means paying a fee based on your income instead of a fixed rate. See where to find providers, typical costs, and how to ask for one."
 image: "/img/heroes/5336957.jpg"
 categories: ["Cost & Access"]
 tags: ["cost", "finding a therapist"]
@@ -26,9 +26,9 @@ faqs:
     a: "Search the Psychology Today directory with both the 'sliding scale' filter and a specialty filter (trauma, anxiety, OCD, etc.). Open Path Collective also allows specialty filtering. If you need a very specific specialty, like trauma-focused CBT or EMDR, it may take longer to find a sliding scale provider, but they exist. Don't settle for a mismatch just because it's affordable. A few more weeks of searching is worth it."
 ---
 
-Most people don't realize that roughly 1 in 3 adults who need mental health care in the U.S. never get it, not because they don't want it, but because they can't afford it. That number, pulled from a 2023 Substance Abuse and Mental Health Services Administration (SAMHSA) report, points to a common pattern: many people look into therapy, see the price, and stop there. "I looked into therapy but it was just too expensive" is a very common reason people give for not starting.
+**Sliding scale therapy means the therapist charges a fee based on your income and circumstances instead of a fixed rate, so a lower income means a lower session fee.** A therapist with a $175 standard rate might accept anywhere from $40 to $175. Each provider sets its own scale, since no federal rule governs it, and some ask for proof of income while others take your word.
 
-If cost is what's stopping you, know this: sliding scale therapy exists specifically for people in your situation. It's not charity, it's not second-tier care, and finding it isn't as complicated as it might feel right now. But there's a lot of confusion about how it actually works, who qualifies, and whether the quality of care suffers when the price goes down. The sections below cover all of it.
+The rest of this article covers where to find sliding scale providers, what different provider types typically cost, how to ask for a reduced fee, and whether lower fees mean lower quality care. If you are in crisis, call or text 988 instead of searching for a therapist.
 
 ## What Sliding Scale Actually Means
 

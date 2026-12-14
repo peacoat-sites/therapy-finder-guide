@@ -1,8 +1,8 @@
 ---
-title: "Social Anxiety Treatment: What Works, With or Without Medication"
+title: "Social Anxiety Treatment Options, With or Without Medication"
 date: 2026-05-28T09:41:50.165730+00:00
 draft: false
-description: "The most effective social anxiety treatment is CBT with gradual exposure. Here is how it works, when medication helps, and how to find a therapist who treats it."
+description: "CBT with gradual exposure is the best-studied social anxiety treatment. Learn how therapy works, when medication may help, and how to find a therapist."
 image: "/img/heroes/7278794.jpg"
 categories: ["Conditions"]
 tags: ["anxiety", "medication", "therapy types"]
@@ -23,13 +23,11 @@ author: "Kim Davis"
 author_slug: "kim-davis"
 author_title: "Coping Skills"
 author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-12-13T12:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-**Short answer:** the best-studied treatment for social anxiety disorder is cognitive behavioral therapy (CBT) built for social anxiety, usually weekly sessions over three to four months, with gradual exposure to feared situations as the core ingredient. Medication, most often an SSRI such as sertraline or escitalopram, is an option when therapy alone is not enough or not available, and is a decision to make with a doctor. Group CBT, acceptance and commitment therapy (ACT) and CBT-based self-help workbooks also help, especially for milder symptoms.
+**The best-studied social anxiety treatment is cognitive behavioral therapy (CBT) built for social anxiety, with gradual exposure to feared situations as the core ingredient.** Sessions are usually weekly over three to four months. Medication, most often an SSRI such as sertraline or escitalopram, is an option when therapy alone is not enough or not available, and the decision belongs with a doctor. Group CBT, acceptance and commitment therapy (ACT) and CBT-based workbooks also help, especially for milder symptoms. Timelines and results vary by person and severity.
 
-You rehearsed the coffee order three times in your head before walking up to the counter. And then the barista asked a follow-up question you didn't expect, your face went hot, and you spent the next two hours replaying that 45-second interaction wondering if you'd seemed weird. If that sounds familiar, you're not dramatic and you're not broken. You're dealing with social anxiety, and it's more treatable than most people think.
-
-Social anxiety disorder affects roughly 15 million adults in the United States, making it one of the most common mental health conditions there is. Yet the average person waits over a decade before seeking treatment. A decade of turning down invitations, white-knuckling through work presentations, and quietly building a life that gets smaller every year. That doesn't have to be your story.
+The rest of this article explains how social anxiety differs from shyness and introversion, how each therapy approach works, and how to find a therapist. It also gives a step-by-step plan for getting started, describes what sessions look like, and lists lower-cost options when access is limited.
 
 ## What Social Anxiety Actually Is (And What It Isn't)
 

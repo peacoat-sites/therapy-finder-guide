@@ -1,8 +1,8 @@
 ---
-title: "Therapy for Burnout: How to Recover From Work Stress"
+title: "Therapy for Burnout and How to Start Getting Help"
 date: 2026-05-23T04:47:39.607901+00:00
 draft: false
-description: "Struggling with work stress and burnout? Discover how therapy can help you set boundaries, rebuild energy, and restore balance. Take the first step toward feeli"
+description: "Therapy for burnout is usually skills-based care, often CBT, that targets overwork habits. Learn the types, when to start, and how to find a therapist."
 image: "/img/heroes/7640765.jpg"
 categories: ["Conditions"]
 tags: ["burnout", "stress"]
@@ -23,9 +23,11 @@ author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"
 author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-Maybe you've started dreading Sunday evenings. Not in a vague, "weekends go too fast" kind of way, but in a chest-tightening, stomach-dropping way that you can't quite explain to the people around you. You're getting your work done. You're showing up. From the outside, things probably look fine. But something has shifted, and you know it. You're more irritable than you used to be, you can't seem to recover on weekends the way you once could, and the things that used to feel meaningful at work now feel like a performance you're barely keeping up. If any of that lands, you're not weak, you're not broken, and you're not alone. You might be burned out. And therapy might be exactly what you need.
+**Therapy for burnout is usually active, skills-based treatment, most often cognitive behavioral therapy (CBT), that works on patterns like perfectionism and overwork when rest alone has not helped.** The World Health Organization defines burnout by exhaustion, growing mental distance from the job, and reduced professional effectiveness, and it can overlap with depression or anxiety. Which approach fits depends on the person, so a licensed therapist can help sort out what is going on.
+
+The rest of this article explains the main therapy types, signs that therapy is the right next step, how to find a therapist and check insurance coverage, and common fears about starting, such as employer privacy.
 
 ## What Burnout Actually Is (And Why It Matters for Treatment)
 

@@ -2,7 +2,7 @@
 title: "Does Marriage Counseling Work? What the Research Shows"
 date: 2026-06-10T16:51:20.178339+00:00
 draft: false
-description: "Wondering if marriage counseling actually works? Discover success rates, what factors influence outcomes, and how couples therapy can help save or strengthen yo"
+description: "Marriage counseling can work, depending on timing, both partners' commitment and therapist fit. See what research shows, when it fails, and how to choose."
 image: "/img/heroes/4098223.jpg"
 categories: ["Relationship"]
 tags: ["couples therapy", "therapy types"]
@@ -23,11 +23,11 @@ author: "Chris Peterson"
 author_slug: "chris-peterson"
 author_title: "Therapy Research"
 author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-The honest answer is: sometimes. That's not the hedge you'll find in most articles about marriage counseling, which tend to land somewhere between cautious optimism and outright cheerleading. But vague encouragement doesn't help you decide whether to spend $150 per session on couples therapy or have a harder conversation about whether your relationship is actually salvageable.
+**Marriage counseling can work, but whether it does depends on timing, both partners' commitment, and the fit with the therapist.** Research on approaches like Emotionally Focused Therapy and the Gottman Method is strong, though most studies track outcomes only months after treatment, and couples who stop practicing the skills tend to slide back. It tends to struggle when one partner has already mentally left, when addiction is untreated, or when domestic violence is present.
 
-So let's be specific about what the research says, where counseling tends to fail, and what actually predicts whether it'll work for you.
+The rest of this article covers the research and its limits, when counseling tends to fail, how the main approaches differ, what to look for in a therapist, and what couples can do between sessions.
 
 ---
 

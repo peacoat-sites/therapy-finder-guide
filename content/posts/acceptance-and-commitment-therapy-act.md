@@ -1,8 +1,8 @@
 ---
-title: "ACT Therapy for Anxiety: How It Works and What to Expect"
+title: "How ACT Therapy for Anxiety Works and What to Expect"
 date: 2026-05-21T22:37:04.862909+00:00
 draft: false
-description: "Acceptance and Commitment Therapy (ACT) is a psychological treatment that helps you build psychological flexibility by accepting thoughts and committing to valu"
+description: "ACT therapy for anxiety helps you accept anxious thoughts and act on your values instead of fighting them. See how it differs from CBT and what to expect."
 image: "/img/heroes/7176301.jpg"
 categories: ["Therapy Types"]
 tags: ["therapy types", "anxiety"]
@@ -23,9 +23,11 @@ author: "Alex Morgan"
 author_slug: "alex-morgan"
 author_title: "Therapy Access"
 author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You've tried the self-help thing. Journaled. Done the mirror affirmations. White-knuckled your way through anxious days telling yourself to think positive. And the worry's still there. The grief's still there. The self-doubt hasn't budged. What if the problem isn't that you haven't tried hard enough, but that the entire strategy is backwards? What if telling yourself you need to eliminate painful thoughts before you can live is the thing actually keeping you stuck? That's the central idea of Acceptance and Commitment Therapy, or ACT. For a lot of people, it changes everything.
+**ACT therapy for anxiety helps you accept anxious thoughts and feelings instead of fighting them, while you take action guided by your values.** Developed by psychologist Steven Hayes in the 1980s, it aims to build psychological flexibility, the ability to stay present and act on what matters even when discomfort shows up. Unlike CBT, it does not focus on restructuring thoughts, and the goal is living better rather than feeling better. Whether it fits depends on the person and the provider.
+
+The rest of this article explains how ACT compares with CBT, walks through its six core processes, lists conditions it is used for, describes what a session may feel like, and covers finding a trained therapist, cost, and crisis support.
 
 ---
 

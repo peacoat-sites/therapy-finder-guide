@@ -1,8 +1,8 @@
 ---
-title: "What Your Therapist Can't Share: Therapy Confidentiality Explained"
+title: "What Are the Exceptions to Confidentiality in Therapy?"
 date: 2026-11-24T01:12:00.582981+00:00
 draft: false
-description: "Learn what therapists must keep private, when confidentiality breaks down, and how legal exceptions protect you and others."
+description: "Therapists must break confidentiality for imminent danger to self or others, child or elder abuse, and valid court orders. Rules vary by state and situation."
 image: "/img/heroes/7699530.jpg"
 categories: ["Getting Started"]
 tags: ["therapist credentials", "finding a therapist"]
@@ -23,11 +23,12 @@ faqs:
     a: "Crisis lines like the 988 Suicide and Crisis Lifeline operate under their own confidentiality policies, not a standard therapist-client relationship. Most follow confidentiality practices similar to therapy but can dispatch emergency services if they believe you're in immediate danger. The 988 Lifeline's privacy policy is posted on their website."
   - q: "If my employer pays for my Employee Assistance Program (EAP) therapy, can they see what I discuss?"
     a: "No. EAP counseling is confidential, and your employer cannot access what you discuss in sessions. The employer typically receives only aggregate, anonymous data about how many employees used the service, nothing individual. This is true even though the employer funds the benefit."
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Therapy confidentiality is real, legally enforceable, and much stronger than most people assume. But it's not absolute, and knowing exactly where the limits are will serve you better than a vague reassurance that "what you say stays in the room."
+**Therapy is confidential, with a few exceptions.** Therapists must break confidentiality when there is imminent danger to self or others, when current child or elder abuse is disclosed, or when a valid court order requires it. Outside those situations, your records cannot be shared with employers, family, or insurers without your written consent (with narrow exceptions). The exact rules, including those for minors and court cases, vary by state.
 
-The short version: therapists are legally and ethically required to keep your disclosures private with a small number of well-defined exceptions. Those exceptions matter, and you deserve to understand them before your first session, not after.
+The rest of this article explains how HIPAA and state law protect what you say, walks through each exception in detail, and covers what insurance, group therapy, and online platforms change. It also lists questions to ask your therapist before your first session.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Therapy conversations are legally protected by confidentiality in all 50 U.S. states and by HIPAA at the federal level.</li><li style="margin:5px 0">Therapists must break confidentiality in 3 main situations: imminent danger to self or others, child/elder abuse, and valid court orders.</li><li style="margin:5px 0">Your records can't be shared with employers, family, or insurers without your written consent (with narrow exceptions).</li><li style="margin:5px 0">"Privileged communication" means your therapist can refuse to testify about your sessions in most court proceedings.</li><li style="margin:5px 0">You can ask your therapist about their exact confidentiality policies before disclosing anything sensitive.</li></ul></div>
 
