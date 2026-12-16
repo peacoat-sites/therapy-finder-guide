@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Build and run an exposure plan",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Complete a thorough assessment",
+   "Understand the avoidance loop",
+   "Build your ladder together",
+   "Practice in session and at home",
+   "Review and adjust weekly"
+  ],
+  "watch": {
+   "3": "Jumping to the top rung because it seems efficient can overwhelm you and confirm the fear instead of testing it.",
+   "4": "Ending an exercise at the moment of peak panic teaches your brain that escaping was what saved you.",
+   "5": "If you've practiced consistently, your therapist agrees the plan is sound, and you're still getting worse, ask for a reassessment."
+  }
+ }
+}
