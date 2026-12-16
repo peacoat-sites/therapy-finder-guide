@@ -165,3 +165,8 @@
 # 2026-12-14: old URLs still requested (GA4 404 report)
 /family-therapy-benefits/ /family-therapy-for-parent-teen-conflict/ 301
 /family-therapy-benefits /family-therapy-for-parent-teen-conflict/ 301
+# 2026-12-16: old URLs still requested (GA4 404 report)
+/licensed-professional-counselor-lpc/ /therapist-credentials-explained/ 301
+/licensed-professional-counselor-lpc /therapist-credentials-explained/ 301
+/therapy-for-chronic-pain/ /what-therapy-modality-is-best-for-me/ 301
+/therapy-for-chronic-pain /what-therapy-modality-is-best-for-me/ 301
