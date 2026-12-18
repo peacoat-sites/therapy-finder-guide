@@ -20,10 +20,10 @@ faqs:
    a: "The research on teletherapy is genuinely reassuring here. Multiple studies, including research published during and after the pandemic period, show that teletherapy produces comparable outcomes to in-person therapy for most presentations. For couples especially, online sessions can actually reduce some logistical barriers that prevent people from going. The main caveat is that some therapists prefer in-person for high-conflict couples, where reading full body language is especially important."
  - q: "How do I know if what I'm experiencing is relationship problems or something I need to address individually first?"
    a: "Honestly? This is a question worth raising directly in a first consultation with a therapist. A good therapist can help you assess this early in the process. A useful rule of thumb: if similar patterns have shown up across multiple different relationships in your life, that's often a signal that individual work would be valuable. If the issues are specific and situational to this relationship, couples work may be the right entry point."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people don't call a therapist until about six years after problems start. Six years. You think things will improve on their own. You worry that suggesting therapy means admitting the relationship is broken. Or you both feel something's off but can't quite articulate it, so you keep replaying the same fights, the same uncomfortable silences, the same slow distance. Research shows that couples who benefit most from therapy aren't usually the ones in crisis. They're the ones who walked in while they still had something to work with.

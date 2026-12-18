@@ -19,10 +19,10 @@ faqs:
    a: "In most cases, yes, as long as the provider is licensed in your state and in-network with your plan. Since 2020, telehealth parity has expanded significantly, though coverage rules vary by state and plan. Always confirm telehealth is covered when you call to verify benefits."
  - q: "What is mental health parity and does it protect me?"
    a: "The Mental Health Parity and Addiction Equity Act (MHPAEA) requires that insurers cover mental health services at parity with medical or surgical benefits. In plain terms, they can't impose stricter limits on mental health visits than they do on, say, physical therapy. If you believe your insurer is applying more restrictive rules to mental health care than to other medical care, you can file a complaint with your state insurance commissioner."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people figure that once a therapist accepts their insurance, the hard part is done. It usually isn't. "In-network" isn't a guarantee that you can book an appointment. It's more like a starting point, and a frustrating one. Before you count on a name from your insurer's list, confirm that the therapist is still in your network, is taking new clients, and offers the type of therapy you need.

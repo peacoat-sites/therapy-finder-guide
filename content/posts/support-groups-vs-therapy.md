@@ -19,10 +19,10 @@ faqs:
    a: "In the U.S., licensed therapists hold credentials like LCSW, LPC, LMFT, PhD, PsyD, or MD (for psychiatrists). You can verify licensure through your state's licensing board website. Credentials matter, but so does fit. A therapist can be technically excellent and still not be the right match for you. If after several sessions you feel consistently misunderstood or like you're not making any movement, it's okay to look for someone else."
  - q: "Can I do both at the same time?"
    a: "Absolutely, and for many people this is the most effective combination. A therapist helps you build specific skills and process root issues. A support group provides ongoing community and normalizes your experience. They work in parallel, not in competition. Some therapists actively encourage their clients to attend support groups as part of a broader care plan."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You finally worked up the nerve to tell your doctor you've been struggling. She nods, scribbles something on her notepad, and says, "You might want to try a support group or therapy." You leave the office no clearer than when you walked in. Are those the same thing? Is one better than the other? Can you even afford therapy right now?

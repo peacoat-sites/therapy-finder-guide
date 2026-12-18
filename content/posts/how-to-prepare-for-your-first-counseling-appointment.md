@@ -8,10 +8,10 @@ description: "Essential steps to prepare for your first therapy session. Learn w
 image: "/img/heroes/295480.jpg"
 categories: ["Getting Started"]
 tags: ["finding a therapist", "therapy types"]
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-prepare-for-your-first-counseling-appointment"
 affiliate_disclosure: true
 faqs:

@@ -20,10 +20,10 @@ faqs:
    a: "A well-trained couples therapist won't align with either partner. That said, they may challenge both of you at different times, and that can feel like being called out. If you feel like the therapist is consistently siding with your partner in a way that feels unfair, bring it up directly. That conversation itself can be productive. If the imbalance is real and doesn't improve, it's okay to seek a different therapist."
  - q: "How much does couples therapy typically cost, and does insurance cover it?"
    a: "Costs vary significantly based on location, therapist credentials, and session length. Many insurance plans cover couples therapy when there's a mental health diagnosis associated with one partner, though coverage varies widely. It's worth calling your insurance company directly and asking specifically about outpatient mental health benefits for couples counseling. Many therapists also offer sliding scale fees. Don't assume it's out of reach without asking."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture this: two people who genuinely love each other sitting in silence on opposite ends of the couch, not because they're strangers, but because they've had the same argument so many times they've run out of words. Sound familiar? Research published in the *Journal of Marital and Family Therapy* found that couples wait an average of six years after serious problems begin before seeking therapy. Six years. That's a long time to white-knuckle something that a skilled therapist could help you actually work through.

@@ -20,10 +20,10 @@ faqs:
    a: "Not necessarily. Some therapy approaches are entirely focused on present patterns and current functioning. Psychodynamic work goes deeper into history, but even then, the pace is yours. You're not obligated to go anywhere you're not ready to go. A good therapist follows your lead."
  - q: "How long will I need to be in therapy?"
    a: "It depends on what you're working on, the approach being used, and how you respond. CBT for a specific phobia might wrap up in 12 sessions. Processing complex trauma might take years. Most people find that even a relatively short course of therapy (three to six months) produces meaningful change. Ongoing therapy for long-term support is also legitimate, this isn't a race to the exit."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people wait an average of 11 years between the onset of mental health symptoms and actually getting treatment. Eleven years. That's not buried in some footnote, it shows up repeatedly in mental health research, and every time I see it, I think about all the people white-knuckling through their twenties, their relationships, their careers, quietly wondering if something's broken in them. If you're reading this right now, you're probably not in year one of whatever you're carrying. And you're probably tired of carrying it alone.

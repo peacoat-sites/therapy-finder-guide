@@ -19,10 +19,10 @@ faqs:
    a: "Ask directly. A good therapist won't be put off by the question. Ask about their specific training and experience with your presenting concern, whether anxiety, trauma, grief, relationship issues, or anything else. Look for specific credentials, additional training certifications like EMDR, CBT, or DBT, and experience with your population. Licensure (LCSW, LPC, PhD, PsyD, MFT) indicates a baseline of training, but specialty experience matters on top of that. If your therapist can't articulate why their approach is suited to your needs, that's worth investigating."
  - q: "What if I can't afford long-term therapy?"
    a: "This is a real and legitimate concern. A few options worth exploring: community mental health centers often offer sliding-scale fees. University training clinics provide supervised therapy at reduced cost. Many employers offer Employee Assistance Programs (EAPs) with free sessions. Open Path Collective is one organization that connects people with affordable therapists. NAMI's helpline at nami.org can help you identify local resources. Insurance parity laws also mean that mental health benefits should be comparable to physical health benefits, so it's worth pushing your insurance provider if y"
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people walk into their first therapy session secretly hoping someone will hand them a timeline. Six weeks, maybe eight, and you'll feel better. The real picture varies widely from person to person. Therapy does take time, but the bigger surprise is how much the *type* of problem, the *type* of therapy, and a handful of factors most people never think to ask about can shrink or stretch that timeline dramatically.

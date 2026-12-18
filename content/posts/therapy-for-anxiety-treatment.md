@@ -20,10 +20,10 @@ faqs:
    a: "Cost is a real barrier and it's worth being practical about it. Options include community mental health centers, university training clinics (where supervised graduate students provide therapy at reduced cost), sliding scale therapists, and telehealth platforms that operate at lower price points than traditional private practice. SAMHSA's treatment locator at findtreatment.gov can help identify local low-cost options."
  - q: "Is online therapy as effective as in-person therapy for anxiety?"
    a: "For most anxiety presentations, research supports telehealth CBT as comparably effective to in-person delivery. The key factors are the therapeutic relationship, the consistency of attendance, and engagement with between-session practice, none of which are uniquely dependent on being in the same room. For some people, the reduced friction of telehealth actually improves consistency."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your heart's racing in a work meeting. You've got no idea why. Your palms are damp, you're half-listening to whoever's talking, and you're half-convinced something is seriously wrong even though nothing is. You make it through, drive home, spend the evening replaying the whole thing. It happens three times, four times, five times a week. You've Googled your symptoms, reassured yourself it's probably nothing, then Googled again. If that sounds like you, first thing: you're not alone. Second thing: you're not stuck. Anxiety is one of the most treatable mental health conditions out there, and therapy (the right kind, matched to what you're actually dealing with) can change things in ways that feel almost impossible to believe until you experience them.

@@ -19,10 +19,10 @@ faqs:
    a: "The honest answer is: for some things, in some contexts, yes. Apps built on CBT principles, like MindShift, have reasonable evidence behind them for mild to moderate anxiety and mood issues. They are not effective replacements for clinical care for serious mental health conditions. Think of them as a supplement or a bridge, not a ceiling."
  - q: "How do I support someone else who needs help but won't reach out?"
    a: "You can't force someone into care, and trying to tends to backfire. What you can do is reduce the friction. Offer to sit with them while they make a call. Look up the nearest community health center so they don't have to do that work alone. Remind them that 988 exists and you can text together if that feels easier. Being a consistent, non-pressuring presence matters more than any single resource."
-author: "Chris Peterson"
-author_slug: "chris-peterson"
-author_title: "Therapy Research"
-author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people figure getting mental health support means dropping money on a therapist, waiting weeks (or months) for an opening, and crossing your fingers that your insurance actually pays. That assumption stops a lot of people from reaching out at all. But many real, free, or nearly-free mental health resources exist right now. Not someday. Today. Available to almost anyone in the U.S. regardless of income, insurance, or where you live. The resources are there. The problem is that few people know about them.

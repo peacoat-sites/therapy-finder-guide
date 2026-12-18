@@ -75,7 +75,7 @@
   "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}",
   "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}",
   "author": {
-    "@type": "Person",
+    "@type": "Organization",
     "name": "{{ .Params.author | default .Site.Params.author | replaceRE "\"" "\\\"" }}",
     "url": "{{ .Site.BaseURL }}{{ with .Params.author_slug }}{{ . }}{{ else }}{{ .Params.author | urlize }}{{ end }}/"
   },
@@ -151,7 +151,7 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
+  "@type": "Organization",
   "name": "{{ .Params.author_name | replaceRE "\"" "\\\"" }}",
   "url": "{{ .Permalink }}",
   "image": "{{ (printf "img/authors/%s.jpg" .Params.author_slug) | absURL }}",

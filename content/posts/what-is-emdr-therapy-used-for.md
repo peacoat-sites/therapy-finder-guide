@@ -20,10 +20,10 @@ faqs:
    a: "During and immediately after active reprocessing sessions, you may feel worse before you feel better. New memories or emotions can surface. This is normal and part of the process, not a sign that treatment is failing. That's exactly why the preparation phase exists, to make sure you have the coping resources to manage what comes up between sessions. If you're experiencing significant destabilization, a competent EMDR therapist will slow the pace or shift focus."
  - q: "Can I do EMDR online?"
    a: "Yes. Telehealth EMDR has become common since 2020, and the research on its effectiveness is reasonably encouraging. Bilateral stimulation can be delivered via screen-based eye movement tools or audio tones through headphones. It's not identical to in-person, but for people with limited local access to trained therapists, it's a legitimate option rather than a workaround."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've probably heard EMDR mentioned in the same breath as trauma therapy, maybe in a podcast, a therapist's office waiting room, or a Reddit thread about PTSD. What most coverage does next is where it goes wrong: it describes the eye movements, calls it "unconventional," and moves on. That leaves the actual question unanswered. What does EMDR *do*, who is it actually for, and is it worth pursuing? Those are the questions worth answering.

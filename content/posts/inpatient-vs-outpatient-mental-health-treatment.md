@@ -20,10 +20,10 @@ faqs:
    a: "There should be. A responsible discharge plan includes a follow-up appointment scheduled before you leave, a medication plan, and a recommendation for the next level of care (often PHP or IOP). If a hospital is discharging someone without these elements in place, that's worth pushing back on. Ask the social worker directly: 'What is the step-down plan?'"
  - q: "What if I can't afford any of these options?"
    a: "Community mental health centers, FQHCs, and state-funded programs exist specifically for this. NAMI's helpline (1-800-950-6264) can help you identify local resources by state. Open Path Collective offers reduced-rate therapy sessions ($30 to $80) for people who don't qualify for Medicaid but can't afford standard rates."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people don't learn the difference between inpatient and outpatient mental health treatment while they're calm and researching. They learn it in crisis, or watching someone they love go through one, while a doctor or ER nurse is asking them to make a decision they've never had to think about before. That moment hits different.

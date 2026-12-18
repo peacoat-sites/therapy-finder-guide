@@ -19,10 +19,10 @@ faqs:
     a: "For mild to moderate anxiety and depression in adults, the research generally shows comparable outcomes. For more complex presentations, including trauma disorders, active psychosis, or situations requiring crisis management, in-person care with a specialist is typically more appropriate. Convenience is a real benefit of online therapy, but it's not inherently superior, and it's not always cheaper once you account for insurance benefits you might have for in-person care."
   - q: "How long will I need to go to therapy?"
     a: "It depends on what you're working on and what you want. Short-term, structured approaches like CBT often produce meaningful results in 8 to 20 sessions for specific issues like phobias or mild depression. Deeper work on personality patterns, complex trauma, or relationship dynamics tends to take longer. A good therapist will set goals with you early and revisit them regularly. You should feel the work moving, not stalled."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people spend more time researching a new laptop than they spend researching how to find a therapist. Then they hit a wall, assume therapy is something only people with good insurance and disposable income can afford, and quietly drop the idea. That assumption is wrong, and it's costing people real help. Affordable therapy exists in more forms than most guides bother to explain. Here's the actual map.

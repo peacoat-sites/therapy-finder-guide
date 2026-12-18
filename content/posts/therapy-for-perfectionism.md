@@ -19,10 +19,10 @@ faqs:
    a: "You don't need that label, but you do want someone experienced with anxiety, OCD, or the modalities listed above. Ask about their specific approach and whether they've worked with people whose perfectionism is affecting their work, relationships, or daily functioning. That conversation will tell you a lot."
  - q: "My perfectionism helps me succeed. Why fix it?"
    a: "This is worth sitting with honestly. Adaptive perfectionism (high standards, conscientiousness, pride in your work) is real and valuable. The clinical kind is the version that's costing you more than it's giving you. If you're sleeping fine, finishing things, and not in constant dread of evaluation, maybe there's nothing to fix. If the opposite is true, the success is probably happening despite the perfectionism, not because of it."
-author: "Chris Peterson"
-author_slug: "chris-peterson"
-author_title: "Therapy Research"
-author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Therapy for perfectionism usually centers on CBT, ACT, or ERP, and the best fit depends on the type of perfectionism and any related condition, such as anxiety, OCD, depression, or an eating disorder.** Perfectionism is not a DSM-5 diagnosis, so treatment targets the fear it protects against and the conditions it tends to travel with. CBT tests perfectionistic thoughts against reality, ACT teaches people to hold those thoughts more lightly, and ERP suits compulsive "just right" patterns.

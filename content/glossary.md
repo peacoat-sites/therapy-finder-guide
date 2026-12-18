@@ -3,8 +3,8 @@ title: "Therapy Glossary: 37 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every therapy term you keep running into, defined in plain English. 37 definitions, alphabetical, written for beginners."
-author: "Kim Davis"
-author_slug: "kim-davis"
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

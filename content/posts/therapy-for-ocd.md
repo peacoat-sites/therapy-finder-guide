@@ -19,10 +19,10 @@ faqs:
    a: "ERP is adapted for children and adolescents and is equally effective. Family involvement is typically a bigger part of treatment with younger clients, since parents and caregivers can unintentionally reinforce compulsions by providing reassurance. A good child therapist will work with the whole family system. Our child therapy guide for parents has more on what to look for when finding a provider for a young person."
  - q: "Can online therapy work for OCD?"
    a: "Yes. Multiple studies have examined internet-delivered ERP and found outcomes comparable to in-person treatment. Telehealth has also meaningfully expanded access to OCD specialists for people in rural areas or regions where trained providers are scarce. The logistics are slightly different (doing exposures at home rather than in a clinic), but many therapists find this is actually an advantage since real-world contexts are built right into the sessions."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You've checked the stove four times. You know it's off. You watched yourself turn the knob. And yet the thought is already creeping back in, louder this time, more insistent. So you check again. This is the exhausting loop that millions of people live inside every day, and if it sounds familiar, you should know something important: effective treatment exists, and it works better than most people realize.

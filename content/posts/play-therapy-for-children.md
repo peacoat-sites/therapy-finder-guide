@@ -19,10 +19,10 @@ faqs:
    a: "Yes, but keep it simple and honest. Something like: 'You're going to meet someone whose job is helping kids when things feel hard or confusing. You'll get to play there.' Avoid overselling it or making it sound like a reward, and definitely don't describe it as a punishment or imply something is wrong with them."
  - q: "What if my child refuses to go?"
    a: "Some resistance is normal, especially for kids who are anxious or have had bad experiences with doctors. A good play therapist has handled this before. Let the therapist know in advance, and ask about strategies for the first session. Forcing a child into the room isn't usually productive, but a warm, low-pressure introduction can change the dynamic quickly."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many parents who look into play therapy arrive half-convinced. They've already Googled it, watched a few reassuring YouTube videos, and still wonder if it's "real" therapy or just an expensive playdate. The short answer: it's one of the most evidence-backed approaches available for children under twelve. The fact that it looks like playing? That's a feature, not a flaw. If you're unsure, ask a prospective therapist to explain how each activity connects to your child's goals.

@@ -9,10 +9,10 @@ categories: ["Finding Help"]
 tags: ["online therapy", "finding a therapist", "insurance"]
 slug: "best-online-therapy-platforms"
 affiliate_disclosure: true
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 ---
 **The best online therapy is the platform that fits your diagnosis, insurance, budget and schedule, and the therapist match matters as much as the brand.** Subscription platforms such as BetterHelp typically run $240 to $360 per month. Talkspace and Teladoc are worth checking first for insurance coverage, and Open Path Collective offers sliding-scale sessions. No single ranking settles this for everyone.

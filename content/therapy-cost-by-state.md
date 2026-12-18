@@ -2,9 +2,9 @@
 title: "Therapy Cost by State: Session Prices and Where Online Therapy Can Cross State Lines"
 slug: "therapy-cost-by-state"
 date: 2026-07-18
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "Typical self-pay therapy session costs in all 50 states plus DC, and every state's PSYPACT status, so you know whether an online psychologist in another state can legally see you."
 categories: ["Cost & Access"]
 featured_depth: true

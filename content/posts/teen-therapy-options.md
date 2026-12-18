@@ -20,10 +20,10 @@ faqs:
    a: "Telehealth therapy has solid evidence for anxiety and depression in adolescents, particularly for teens in rural areas or those with social anxiety that makes in-person sessions harder to start. It's not ideal for every teen or every presenting concern. Teens with active suicidal ideation, severe symptoms, or those who need a structured physical environment may do better in person. For many teens, though, the convenience and reduced stigma of logging in from their room actually improves attendance."
  - q: "Can my teen's pediatrician help with mental health referrals?"
    a: "Yes, and this is an underused resource. Pediatricians often know which local therapists work well with adolescents and can flag whether a psychiatric evaluation for medication makes sense. Many pediatric practices now screen for depression and anxiety at well visits. If your teen has a longstanding relationship with their pediatrician, that trusted voice recommending therapy can sometimes do more than a parent's suggestion."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your 15-year-old hasn't left their room in three weeks. They're sleeping until noon, their grades have tanked, they snap at everyone, and when you ask what's wrong you get a shrug or a slammed door. Something's clearly off. You just have no idea what to do about it.

@@ -1,37 +1,9 @@
 [
   {
-    "slug": "alex-morgan",
-    "name": "Alex Morgan",
-    "title": "Therapy Access",
-    "specialty": "Therapy Access",
-    "bio": "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "chris-peterson",
-    "name": "Chris Peterson",
-    "title": "Therapy Research",
-    "specialty": "Therapy Research",
-    "bio": "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "jamie-sullivan",
-    "name": "Jamie Sullivan",
-    "title": "Finding a Therapist",
-    "specialty": "Finding a Therapist",
-    "bio": "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "kim-davis",
-    "name": "Kim Davis",
-    "title": "Coping Skills",
-    "specialty": "Coping Skills",
-    "bio": "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "taylor-brooks",
-    "name": "Taylor Brooks",
-    "title": "Community Support",
-    "specialty": "Community Support",
-    "bio": "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+    "slug": "editorial-team",
+    "name": "Therapy Finder Guide Editorial Team",
+    "title": "Editorial team",
+    "specialty": "Therapy Finder Guide",
+    "bio": "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
   }
 ]

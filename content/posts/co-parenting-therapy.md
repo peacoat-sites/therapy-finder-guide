@@ -19,10 +19,10 @@ faqs:
    a: "Family therapy usually involves the whole family unit working on relationships together. Co-parenting therapy is specifically focused on the parenting relationship between two adults who are no longer together, with the explicit goal of making the child's environment more stable. The child may not be in the room at all."
  - q: "How do I bring this up to my ex without starting a fight?"
    a: "Frame it around the kids, not the relationship. 'I think we could both use some support figuring out a system that works better for the kids' lands differently than anything that sounds like 'you need to change.' Asking your own therapist or attorney to make the recommendation can also take the pressure off you personally."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most parents don't plan to end up in co-parenting therapy. They land there after something breaks. A judge recommends it. A school pickup turns into a shouting match. Your kid suddenly refuses to go to the other parent's house. You show up because you need this fixed, not because you want to work on yourself. That context shapes everything about how the therapy actually works.

@@ -20,10 +20,10 @@ faqs:
    a: "The rules around confidentiality in family therapy are slightly more complex than in individual therapy. Generally, the therapist keeps information private from people outside the family, but within a family session, everyone present hears what's said. Some therapists also meet with individual family members separately, and policies about what gets shared from those private meetings vary by therapist. Ask about this explicitly in your first consultation. You deserve a clear answer."
  - q: "Can family therapy help when there's been abuse?"
    a: "This requires careful thought. Family therapy is generally not recommended as the primary intervention in situations involving active domestic violence or abuse. In those cases, safety comes first, and individual therapy or crisis services are typically more appropriate starting points. That said, after safety is established, some forms of family therapy can be part of a broader healing process. Always consult with a mental health professional about your specific situation before deciding."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture this: a family sits around a dinner table in complete silence. Mom stares at her phone. Dad pushes food around his plate. Their teenage daughter disappeared to her room the moment the meal started, and their twelve-year-old son is watching the whole thing, not sure whether to laugh or cry. No one is screaming. No one is throwing dishes. But something is very, very wrong. This scene, quiet and ordinary as it looks, is exactly the kind of thing that brings families into therapy. And it's exactly the kind of thing that therapy can actually fix.

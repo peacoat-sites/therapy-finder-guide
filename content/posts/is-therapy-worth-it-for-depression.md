@@ -6,10 +6,10 @@ description: "Learn whether therapy helps depression, what to expect from treatm
 image: "/img/heroes/5699436.jpg"
 categories: ["Conditions"]
 tags: ["depression", "therapy types"]
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "is-therapy-worth-it-for-depression"
 affiliate_disclosure: true
 faqs:

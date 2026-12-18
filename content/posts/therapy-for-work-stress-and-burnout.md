@@ -19,10 +19,10 @@ faqs:
    a: "This is an honest and fair question. Therapy won't fix a toxic boss, an unrealistic workload, or a workplace culture that rewards overfunction. What it can do is help you clarify what you can and can't change, make decisions from a clearer headspace, set limits more effectively, and process the impact that environment has had on you. Sometimes therapy helps people stay and navigate better. Sometimes it helps people get clear that leaving is the right choice. Both are legitimate outcomes."
  - q: "How long does therapy for burnout typically take?"
    a: "It depends on the depth of what you're dealing with and the type of therapy. For someone whose burnout is relatively recent and situational, 8 to 12 sessions of CBT can produce real results. For someone with longer-standing patterns, deeper anxiety, or burnout that has developed over years, the work often takes longer. Your therapist should give you a working sense of the timeline after the first couple of sessions. If they can't speak to this at all, it's okay to ask directly."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Therapy for burnout is usually active, skills-based treatment, most often cognitive behavioral therapy (CBT), that works on patterns like perfectionism and overwork when rest alone has not helped.** The World Health Organization defines burnout by exhaustion, growing mental distance from the job, and reduced professional effectiveness, and it can overlap with depression or anxiety. Which approach fits depends on the person, so a licensed therapist can help sort out what is going on.

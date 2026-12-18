@@ -19,10 +19,10 @@ faqs:
    a: "Yes, and this is actually one of the best use cases for these accounts. Pay your therapist directly, request a superbill, and submit it to your FSA or HSA administrator for reimbursement. The reimbursement process is straightforward once you have the right documentation."
  - q: "Can I contribute to an FSA and an HSA at the same time?"
    a: "Generally, no. If you have a standard Health FSA, contributing to an HSA at the same time is not allowed by IRS rules. There is one exception: a 'limited-purpose FSA' that only covers dental and vision can coexist with an HSA. If you're unsure what kind of FSA your employer offers, HR or your benefits portal will have the answer."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 If you've finally decided to start therapy and then looked at the cost, you know that specific sinking feeling. Maybe your insurance has a high deductible you haven't met yet, or your plan barely covers mental health visits, or you're paying entirely out of pocket. Here's the part nobody mentions: you may already have a tax-advantaged account sitting in your benefits portal that can make therapy significantly more affordable. FSAs and HSAs don't get nearly enough attention in conversations about mental health access, and that's a real shame.

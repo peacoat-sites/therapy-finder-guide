@@ -23,10 +23,10 @@ faqs:
    a: "FQHCs are required to offer mental health services, including individual therapy. You might see a licensed clinical social worker, a licensed professional counselor, or a psychologist, depending on the site. Some locations also offer psychiatric services such as medication evaluation and management. Not every site has every specialty, so call ahead and ask what behavioral health care is available."
  - q: "Do FQHCs take insurance for mental health care?"
    a: "Yes. If you have private insurance, an FQHC will bill your insurer and you pay your normal cost-sharing. If you are uninsured or underinsured, you can apply for the sliding fee discount instead. Insurance is not required to be seen."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-26
 ---
 You're reading about Federally Qualified Health Centers because you need help and you want to know if you can afford it. For many people the answer is yes, though cost and availability vary by site. Here's how it works.

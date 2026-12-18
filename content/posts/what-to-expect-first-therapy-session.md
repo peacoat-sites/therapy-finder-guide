@@ -19,10 +19,10 @@ faqs:
    a: "Your insurance information if applicable, a list of any current medications, and anything you wrote down while preparing (notes on symptoms, questions you want to ask). You don't need files or records unless your therapist specifically requested them. Keep it simple."
  - q: "What if I realize mid-session that I don't want to be there?"
    a: "That happens, and it's worth unpacking rather than just fleeing. Sometimes that discomfort is avoidance, the same avoidance that might have delayed making the appointment in the first place. Sometimes it's a genuine signal that the therapist isn't the right fit. Try to finish the session if you can, and then reflect honestly on what you were feeling and why. One session of discomfort isn't necessarily a reason to stop. Consistent discomfort, or a therapist who feels unsafe, is a different story."
-author: "Chris Peterson"
-author_slug: "chris-peterson"
-author_title: "Therapy Research"
-author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people spend more time researching a new restaurant than preparing for their first therapy session. Then the appointment arrives, they sit down across from a stranger, and the first question, "So, what brings you in today?", lands like a spotlight. If you've ever frozen in that moment, or skipped booking the appointment entirely because you weren't sure what you were walking into, you're not alone. That uncertainty is one of the most common reasons people delay getting help they actually need.

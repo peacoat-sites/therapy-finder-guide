@@ -20,10 +20,10 @@ faqs:
     a: "Therapists (including LCSWs, LPCs, and MFTs) are licensed clinicians trained to provide talk therapy. Psychologists (PhD or PsyD) have doctoral-level training and can conduct psychological testing in addition to therapy. Psychiatrists are medical doctors who specialize in mental health and primarily focus on medication management, though some also provide therapy. If you're wondering whether you might benefit from medication, a psychiatrist or your primary care doctor is the right starting point."
   - q: "How do I know if a therapist is actually good?"
     a: "You'll often feel it within the first two sessions. A good therapist listens without rushing, reflects back what you've said accurately, challenges you without shaming you, and makes you feel like a competent adult rather than a patient being managed. If you leave sessions feeling vaguely worse for several weeks in a row without any sense of progress or understanding, it's worth raising that directly or reconsidering the fit."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've finally decided you want to talk to someone. Maybe it took months to get here. Maybe a specific Tuesday broke something open and you realized you couldn't keep white-knuckling it alone. You open Google, type "find a therapist near me," and suddenly you're staring at a wall of names, credentials, and therapy types you've never heard of. LCSW, CBT, EMDR, DBT. Insurance accepted, sliding scale, telehealth only. Within five minutes, you've closed the tab and told yourself you'll try again later. Sound familiar? You're not alone, and the fact that the process feels this confusing is a real problem, not a reflection of your readiness or willpower.

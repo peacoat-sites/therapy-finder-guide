@@ -19,10 +19,10 @@ faqs:
    a: "ACT has been adapted for younger populations, though the delivery looks different. Playful metaphors and stories replace some of the more abstract concepts. If you're considering therapy for a young person, our child therapy guide for parents covers how to evaluate different approaches and what age-appropriate therapy looks like in practice."
  - q: "What if ACT doesn't work for me?"
    a: "That's a fair question to ask upfront. ACT is well-researched but it's not the right fit for every person or every situation. If it doesn't resonate, that's useful information, not a failure. Other approaches like DBT (particularly useful for emotional dysregulation) or trauma-focused work might be better suited. Our overview of DBT therapy is a good next read if you're exploring options."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **ACT therapy for anxiety helps you accept anxious thoughts and feelings instead of fighting them, while you take action guided by your values.** Developed by psychologist Steven Hayes in the 1980s, it aims to build psychological flexibility, the ability to stay present and act on what matters even when discomfort shows up. Unlike CBT, it does not focus on restructuring thoughts, and the goal is living better rather than feeling better. Whether it fits depends on the person and the provider.

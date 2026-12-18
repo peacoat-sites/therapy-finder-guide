@@ -19,10 +19,10 @@ faqs:
    a: "Most plans have two separate deductibles: in-network and out-of-network. The out-of-network deductible is almost always higher. You have to meet it before reimbursement starts. Some plans apply out-of-network spending toward your out-of-pocket maximum; others don't. This is one of the most confusing parts of the process, so get it clarified on that first call."
  - q: "Should I use an out-of-network therapist if I can barely afford the copay for an in-network one?"
    a: "Probably not, unless you're very confident about the reimbursement math and have cash flow to bridge the gap between paying sessions and receiving reimbursement checks. In-network care at a manageable cost beats out-of-network care that creates financial stress. That said, sliding scale rates from out-of-network therapists sometimes end up cheaper than in-network copays. Compare actual numbers before deciding."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You found the right therapist. She specializes in exactly what you're dealing with, her reviews are solid, and she has an opening next week. Then you check her insurance status: out-of-network. Most people close the tab.

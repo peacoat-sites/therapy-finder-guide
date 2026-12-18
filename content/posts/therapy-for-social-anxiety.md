@@ -19,10 +19,10 @@ faqs:
    a: "The research on this has grown substantially in recent years, and the short answer is: generally yes, for social anxiety. Several studies have found that CBT delivered via telehealth produces comparable outcomes to in-person therapy. The one place in-person may have an edge is for certain in-vivo exposures where the therapist is physically present with you. Talk to your therapist about how they handle exposures in a telehealth format."
  - q: "What if I tried therapy before and it didn't help?"
    a: "This is worth unpacking rather than writing off. Was the previous therapy CBT-based and focused specifically on social anxiety? Many people have had experience with general talk therapy or supportive counseling that, while valuable in some ways, doesn't directly address the cognitive and behavioral mechanisms of social anxiety. If your previous therapy didn't include structured exposure work, you may not have actually tried what the evidence says works. It's worth giving a different approach or a different therapist a real chance."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **The best-studied social anxiety treatment is cognitive behavioral therapy (CBT) built for social anxiety, with gradual exposure to feared situations as the core ingredient.** Sessions are usually weekly over three to four months. Medication, most often an SSRI such as sertraline or escitalopram, is an option when therapy alone is not enough or not available, and the decision belongs with a doctor. Group CBT, acceptance and commitment therapy (ACT) and CBT-based workbooks also help, especially for milder symptoms. Timelines and results vary by person and severity.

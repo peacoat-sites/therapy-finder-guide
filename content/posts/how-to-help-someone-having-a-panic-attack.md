@@ -20,10 +20,10 @@ faqs:
    a: "Some people need to be alone during a panic attack. If they're insisting on space, honor it while staying within earshot. 'I'll be right over here' is the right answer. Don't withdraw completely. Don't hover. It's an uncomfortable middle, but it's what the person is asking for."
  - q: "Is it useful to remind someone that panic attacks aren't dangerous?"
    a: "After the acute phase, maybe. During it, usually not. 'This isn't dangerous' competes with every signal the person's body is sending, and their body is louder than you are right now. Save the psychoeducation for when they've had water and ten minutes to breathe."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most articles about panic attacks spend three paragraphs explaining what a panic attack *is* before they get to anything useful. You're already standing next to someone who's hyperventilating and gripping a table. You don't need a definition.

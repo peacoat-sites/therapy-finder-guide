@@ -20,10 +20,10 @@ faqs:
    a: "Yes, though the honest answer is that healing from complex trauma (the kind that results from prolonged, repeated trauma rather than a single incident) takes longer and benefits from specialized care. Complex PTSD carries its own distinct challenges, including impacts on identity, relationships, and emotional regulation. The progress can feel slower and less linear. But clinical evidence and lived experience both support that meaningful healing is possible. It may not mean erasing the past. It often means the past no longer controls your present."
  - q: "Do I have to talk about what happened in detail for therapy to work?"
    a: "No. Some modalities, particularly somatic experiencing and certain EMDR protocols, work without requiring detailed verbal accounts of traumatic events. Even within talk-based approaches, a good trauma therapist will never pressure you to disclose more than you're ready for. The goal is always to work at the edge of your window of tolerance, not to push you over it. Your readiness and your pace matter."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in your car in a grocery store parking lot. The fluorescent lights pouring through the windows feel suffocating, they're the same ones from the hospital, from that day. You can't go inside. You're not being dramatic. You're not "crazy." This is a trauma response, and millions of people know exactly what this moment feels like.

@@ -19,10 +19,10 @@ faqs:
    a: "Look into community mental health centers, sliding-scale therapists (Psychology Today's filter includes this), university training clinics where supervised graduate students offer lower-cost sessions, and Open Path Collective, which connects clients to therapists at reduced rates. Your insurance may also cover more than you think."
  - q: "Is it worth trying online therapy apps for body image issues?"
    a: "Apps like BetterHelp or Talkspace can provide access to licensed therapists and have lower barriers to entry. The evidence on their effectiveness compared to traditional therapy is still developing. I'd think of them as a reasonable starting point, especially if they get you talking to someone when you otherwise wouldn't, but for more severe body image distress or BDD, an in-person therapist with specific training is preferable if you can access one."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who start therapy for body image issues don't think they're "sick enough" to be there. That's the first thing worth saying out loud, because it keeps a lot of people out of the room who genuinely need to be in it.

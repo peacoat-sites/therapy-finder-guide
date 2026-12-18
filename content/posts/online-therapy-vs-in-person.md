@@ -20,10 +20,10 @@ faqs:
    a: "Any legitimate therapist, whether you find them through an app or a directory, should be able to provide their license number and the state in which they're licensed. You can verify licenses through your state's professional licensing board website. Most reputable platforms, and all entries in Psychology Today's directory, require verified credentials for listing."
  - q: "What's the difference between online therapy platforms and independent therapists who do telehealth?"
    a: "Platforms like BetterHelp or Talkspace employ or contract therapists directly and set the pricing model, often on a subscription basis. Independent therapists who offer telehealth are private practitioners who happen to conduct sessions via video rather than in person. The main differences tend to be in billing structure, insurance compatibility (platforms often don't accept insurance; independent telehealth therapists often do), and the continuity of the relationship. Many people find that working with an independent therapist, even via video, feels more like traditional therapy."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Deciding to try therapy is hard. Then comes the logistical question: do you find someone local? Use one of those apps? What's actually the difference? Many people stall right here, not because they don't want help, but because the logistics feel like a second obstacle course after the emotional hurdle of deciding to seek help. So let's cut through it.

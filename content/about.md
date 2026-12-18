@@ -11,15 +11,9 @@ layout: "about-page"
 
 Therapy Finder Guide helps people find and afford mental health care: types of therapy, finding a provider, insurance and costs, and what to expect.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Alex Morgan](/alex-morgan/)**: how to find and start therapy, from insurance to the first appointment
-- **[Chris Peterson](/chris-peterson/)**: the research on therapy types such as CBT, ACT and trauma-focused therapy
-- **[Jamie Sullivan](/jamie-sullivan/)**: finding a therapist who fits: directories, sliding-scale options and waitlists
-- **[Kim Davis](/kim-davis/)**: mindfulness and stress-reduction skills to use between sessions
-- **[Taylor Brooks](/taylor-brooks/)**: peer support and community-based mental health resources
+Every article is published under one byline, the Therapy Finder Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

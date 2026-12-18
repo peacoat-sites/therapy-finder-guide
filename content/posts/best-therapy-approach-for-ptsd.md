@@ -8,10 +8,10 @@ description: "Discover why 70% of PTSD patients respond to evidence-based therap
 image: "/img/heroes/6255633.jpg"
 categories: ["Conditions"]
 tags: ["ptsd", "therapy types"]
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "best-therapy-approach-for-ptsd"
 affiliate_disclosure: true
 faqs:

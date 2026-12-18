@@ -20,10 +20,10 @@ faqs:
    a: "A trained DBT therapist has completed structured training in the full DBT model, practices all four components, and participates in a consultation team. A DBT-informed therapist uses DBT concepts and skills within their broader practice but may not offer the complete model. Neither label is automatically better, but they're not equivalent. Ask questions before committing to a provider."
  - q: "Does DBT work for teens and adolescents?"
    a: "Yes, and there's a specifically adapted version called DBT-A (DBT for Adolescents) that's been well-studied. DBT-A also involves family members as part of the treatment, which makes sense given how much teens' emotional experiences are embedded in family dynamics. If you're a parent looking for support for a teenager, look specifically for therapists who mention DBT-A training."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You've tried therapy before, maybe even more than once, and it helped a little. But the part of you that floods with emotion, that reacts in ways you regret hours later, that part never quite got addressed. Willpower alone hasn't budged it. If that's you, DBT is probably the conversation you haven't had yet.

@@ -20,10 +20,10 @@ faqs:
    a: "Absolutely. ADHD affects partners, families, and friendships in real ways, from forgotten commitments to emotional reactivity to the exhausting dynamic where one partner handles most of the household management. Individual therapy helps you understand and change your patterns. Couples work can help both partners understand what ADHD is actually doing to the relationship and build fairer, more workable dynamics. Our guide to how couples therapy works covers what that process looks like."
  - q: "What if I've tried therapy before and it didn't help?"
    a: "This comes up a lot. The most common reason therapy doesn't land for adults with ADHD is a mismatch between the therapy style and the ADHD brain. Open-ended, unstructured approaches can feel pointless or frustrating. If your previous therapist didn't use a structured, skills-based modality like CBT or DBT, it may be worth trying again with a provider specifically trained in those approaches. A bad fit isn't evidence that therapy can't work for you. Getting support for ADHD as an adult isn't about fixing a flaw. It's about finally having tools that match how your brain actually works. The right"
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You finally sit down to pay your bills. Twenty minutes later, you're reorganizing your bookshelf, watching a YouTube video about the history of staplers, and vaguely aware that the bills are still unpaid. Sound familiar? For the estimated 8 to 10 million adults in the United States living with ADHD, this kind of moment isn't laziness or lack of willpower. It's a neurological reality. And yet, most adults with ADHD spent decades being told they just needed to "try harder." Therapy can't erase ADHD, but it can genuinely change how you live with it.

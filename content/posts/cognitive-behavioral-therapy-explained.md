@@ -20,10 +20,10 @@ faqs:
    a: "There are real options here. Community mental health centers often provide sliding-scale or low-cost therapy. Open Path Collective is a network of therapists who offer reduced-fee sessions specifically for people who can't afford standard rates. University training clinics, where graduate-level therapists work under close supervision, typically charge significantly less than private practice. Telehealth platforms have also made lower-cost CBT-based therapy more accessible. Some apps like Woebot and MoodKit incorporate CBT principles, though they're not a substitute for working with a licensed"
  - q: "How quickly does CBT work?"
    a: "This depends heavily on what you're treating and how consistently you practice between sessions. Some people notice meaningful change within four to six sessions. Research on CBT for panic disorder often shows significant symptom reduction within eight to twelve sessions. Depression typically takes a bit longer. There's no universal timeline, and comparing your progress to someone else's is rarely useful. What the research does show clearly is that active engagement with the homework component is one of the strongest predictors of speed of change."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been waking up at 3 a.m. for six months. Same thoughts looping. Worst-case scenarios on repeat. You've tried journaling, meditation apps, cutting caffeine. Nothing works. Your doctor mentions CBT and you nod, but honestly? You have no idea what it actually involves or if it'd even help someone like you.

@@ -19,10 +19,10 @@ faqs:
    a: "Mostly just terminology. In practice, the terms are used interchangeably. 'Marriage counseling' sometimes implies a shorter, more advice-oriented approach, while 'couples therapy' often suggests a deeper therapeutic process, but there's no standardized distinction. What matters is the therapist's training and approach, not what they call it on their website."
  - q: "Should we try marriage counseling before deciding to divorce?"
    a: "It depends on whether ambivalence is real on both sides. If it is, discernment counseling (mentioned above) is a better fit than jumping into process therapy. If one person has emotionally checked out, therapy can clarify that faster than more years of limping along. Either outcome is information."
-author: "Chris Peterson"
-author_slug: "chris-peterson"
-author_title: "Therapy Research"
-author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Marriage counseling can work, but whether it does depends on timing, both partners' commitment, and the fit with the therapist.** Research on approaches like Emotionally Focused Therapy and the Gottman Method is strong, though most studies track outcomes only months after treatment, and couples who stop practicing the skills tend to slide back. It tends to struggle when one partner has already mentally left, when addiction is untreated, or when domestic violence is present.

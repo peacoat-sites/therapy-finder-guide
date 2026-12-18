@@ -19,10 +19,10 @@ faqs:
    a: "It happens. You're allowed to ask both providers to explain their reasoning, and you're allowed to facilitate a conversation between them. If they're deeply at odds and neither can explain their position clearly, that's useful information about the quality of your care."
  - q: "Is online therapy effective when combined with antidepressants?"
    a: "The data on teletherapy quality is genuinely encouraging. A 2020 review in Journal of Affective Disorders found outcomes comparable to in-person CBT for depression and anxiety. The platform matters less than the therapist's training and the consistency of your attendance."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who start antidepressants expect the medication to do the heavy lifting. That's understandable, and also where things tend to go sideways.

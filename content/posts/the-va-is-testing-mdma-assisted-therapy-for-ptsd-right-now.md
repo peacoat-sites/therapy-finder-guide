@@ -8,10 +8,10 @@ The VA is actively testing MDMA-assisted therapy to treat PTSD in veterans. Lear
 image: "/img/heroes/7467846.jpg"
 categories: ["trending"]
 tags: ["ptsd", "veterans", "psychedelics"]
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

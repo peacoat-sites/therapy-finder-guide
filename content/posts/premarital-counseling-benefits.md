@@ -19,10 +19,10 @@ faqs:
    a: "The research is positive, though not magic. A meta-analysis published in the Journal of Family Psychology found that couples who participated in premarital education had meaningfully stronger relationship outcomes on average. No one can guarantee your marriage will succeed. What the data shows is that preparation improves the odds, and that couples who engage in it tend to handle conflict better over time. That's a realistic framing, not a sales pitch."
  - q: "When should we start premarital counseling?"
    a: "Earlier than you think. Ideally, start three to six months before the wedding, not three weeks before. You want enough time to surface difficult topics and actually work through them, not just check a box. If something significant comes up in session, you want room to address it without a venue deposit and 150 RSVPs hanging over the conversation."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most couples spend more time picking a wedding venue than they do preparing for the marriage itself. The wedding industry is loud and immediate, with vendors and timelines and Pinterest boards demanding constant attention. The actual relationship, the one that will outlast the flowers and the open bar, gets squeezed into whatever's left. Premarital counseling exists precisely to correct that imbalance, and the research backs it up: couples who participate in premarital education report significantly higher marital satisfaction and meaningfully lower divorce rates compared to those who don't. Not a small effect. Worth paying attention to.

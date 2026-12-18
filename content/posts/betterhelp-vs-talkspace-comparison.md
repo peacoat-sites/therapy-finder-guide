@@ -19,10 +19,10 @@ faqs:
    a: "Yes, with the same legal exceptions that apply to all therapy: therapists are mandated reporters and are required to break confidentiality if there's credible risk of harm to yourself or others. Both platforms use encrypted communication and are HIPAA-compliant. That said, review each platform's current privacy policy. BetterHelp's 2023 FTC settlement is relevant context here."
  - q: "What if I realize I need more support than these platforms offer?"
    a: "This happens, and recognizing it is a sign the process is working. If your therapist on either platform indicates they aren't the right level of care for your needs, take that seriously. Ask them for a referral, or use Psychology Today's directory to find in-person providers who specialize in your specific situation. Transitioning from online therapy to a higher level of care is normal and doesn't mean online therapy failed you."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You've decided to try online therapy. Good. That's the hard part. Now you open a browser and immediately land in a marketing war between two platforms that both claim to be the most affordable, most flexible, most effective option available. BetterHelp says it has over 30,000 therapists. Talkspace counters with insurance coverage and a clinical pedigree. Neither ad tells you what actually matters when you're anxious at 11pm and need to know if someone will actually help you.

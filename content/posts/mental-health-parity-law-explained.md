@@ -20,10 +20,10 @@ faqs:
    a: "Not automatically. The question is whether your plan imposes comparable limits on other outpatient services. If your plan caps outpatient physical therapy at 10 visits per year as well, that limit could be consistent with parity. If your therapist is capped at 10 visits but your physical therapist faces no such limit, that's the kind of disparity worth investigating."
  - q: "Where do I actually report a parity violation?"
    a: "For employer-sponsored plans: the Department of Labor's Employee Benefits Security Administration (EBSA) at 1-866-444-3272. For individual or small group market plans: your state insurance commissioner's office. For Medicaid: your state Medicaid agency. Document everything before you call."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You call your insurance company to ask about therapy coverage. The hold music plays for eleven minutes. When someone finally picks up, they tell you your plan covers "medically necessary" mental health services, but your therapist's claims keep getting denied. Meanwhile, your neighbor had knee surgery last month and sailed through the approval process without a single hiccup. That gap, that specific frustration, is exactly what mental health parity law was designed to close. And understanding it might be the most practical thing you do for your mental health care this year.

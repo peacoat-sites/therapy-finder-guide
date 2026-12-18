@@ -19,10 +19,10 @@ faqs:
    a: "Licensed therapists are required by law to use HIPAA-compliant platforms. Before starting, ask your therapist which platform they use and confirm it meets privacy standards. On your end, using headphones and finding a private space significantly reduces the risk of others overhearing your session."
  - q: "What if I have a crisis during a telehealth session?"
    a: "A trained therapist will have a safety plan in place before this happens. During your intake, your therapist should ask for your address and an emergency contact so they can act if needed. If you're experiencing a mental health emergency outside of a session, contact the 988 Suicide and Crisis Lifeline by calling or texting 988, or go to your nearest emergency room."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been meaning to call a therapist for months. Finally, you do. The first three aren't taking new patients. The fourth is 45 minutes away with only Tuesday morning appointments. You work Tuesday mornings. Browser closes. You'll try again later. For most people, later never happens. Telehealth therapy exists because of exactly this gap, between deciding you need help and actually getting it.

@@ -6,7 +6,7 @@
 
 # 2026-07-18 structural cleanup 301s
 /author/ /about/ 301
-/dr.-chris-peterson/ /chris-peterson/ 301
+/dr.-chris-peterson/ /editorial-team/ 301
 
 # 2026-07-18 duplicate-topic merges
 /what-the-new-deep-tms-data-means-for-ptsd-and-depression/ /deep-tms-for-ptsd-and-depression-what-the-new-data-show/ 301
@@ -21,7 +21,7 @@
 /categories/signs-and-symptoms/ /categories/conditions/ 301
 /categories/treatment/ /categories/therapy-types/ 301
 /categories/types-of-therapy/ /categories/therapy-types/ 301
-/dr-chris-peterson/ /chris-peterson/ 301
+/dr-chris-peterson/ /editorial-team/ 301
 /megan-strand/ /about/ 301
 /988-mental-health-hotline-guide/ /988-suicide-and-crisis-lifeline-how-it-works/ 301
 /bright-light-therapy-works-for-depression-beyond-winter-sad/ /bright-light-therapy-works-for-depression-year-round-study-finds/ 301
@@ -68,7 +68,7 @@
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /best-online-therapy-platforms-2026 /best-online-therapy-platforms/ 301
 /author /about/ 301
-/dr.-chris-peterson /chris-peterson/ 301
+/dr.-chris-peterson /editorial-team/ 301
 /what-the-new-deep-tms-data-means-for-ptsd-and-depression /deep-tms-for-ptsd-and-depression-what-the-new-data-show/ 301
 /categories/cost-and-access /categories/cost--access/ 301
 /categories/costs /categories/cost--access/ 301
@@ -79,7 +79,7 @@
 /categories/signs-and-symptoms /categories/conditions/ 301
 /categories/treatment /categories/therapy-types/ 301
 /categories/types-of-therapy /categories/therapy-types/ 301
-/dr-chris-peterson /chris-peterson/ 301
+/dr-chris-peterson /editorial-team/ 301
 /megan-strand /about/ 301
 /988-mental-health-hotline-guide /988-suicide-and-crisis-lifeline-how-it-works/ 301
 /bright-light-therapy-works-for-depression-beyond-winter-sad /bright-light-therapy-works-for-depression-year-round-study-finds/ 301
@@ -183,3 +183,14 @@
 /therapy-homework-explained /what-therapy-modality-is-best-for-me/ 301
 /what-are-therapy-intensives-and-are-they-worth-it/ /what-therapy-modality-is-best-for-me/ 301
 /what-are-therapy-intensives-and-are-they-worth-it /what-therapy-modality-is-best-for-me/ 301
+# byline consolidation 2026-12-18
+/alex-morgan/ /editorial-team/ 301
+/alex-morgan /editorial-team/ 301
+/chris-peterson/ /editorial-team/ 301
+/chris-peterson /editorial-team/ 301
+/jamie-sullivan/ /editorial-team/ 301
+/jamie-sullivan /editorial-team/ 301
+/kim-davis/ /editorial-team/ 301
+/kim-davis /editorial-team/ 301
+/taylor-brooks/ /editorial-team/ 301
+/taylor-brooks /editorial-team/ 301

@@ -1835,7 +1835,7 @@ def _depersona(content: str, niche: str) -> str:
     try:
         client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
         prompt = (
-            f"This {niche} article is published under a pen name with no professional license or career history. Return ONLY a JSON array of "
+            f"This {niche} article is published under the site's editorial-team byline, with no professional license or career history behind it. Return ONLY a JSON array of "
             "edits, each {\"find\": <one complete sentence copied exactly>, \"replace\": <rewritten complete sentence, or \"\" to delete>}. "
             "Edit only sentences where the writer claims personal professional experience, credentials, clients, patients, cases, "
             "or a personal story, and case studies about specific named readers, clients, or pets. Rewrite them as general guidance "

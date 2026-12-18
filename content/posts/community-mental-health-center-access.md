@@ -19,10 +19,10 @@ faqs:
    a: "Yes, a few things. Ask specifically about walk-in crisis services, which are separate from standard intake waitlists. Ask about telehealth availability. Request to be placed on cancellation lists. And consider whether a university training clinic could bridge the gap while you wait, since supervised graduate student therapists often have shorter waits and lower costs."
  - q: "What if I've had a bad experience with a CMHC before?"
    a: "That's a legitimate concern and worth taking seriously. CMHC experiences vary widely, and a poor fit with a provider or a frustrating intake process doesn't mean the system has nothing to offer. If you're willing to try again, ask specifically about which providers are taking new clients and whether you can request a particular modality or therapist background. You have more agency in the process than most people realize."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people think community mental health centers are a last resort, the bare-bones option you turn to when everything else falls through. That view is out of date. Many of these centers offer a wide range of services, from therapy and medication management to crisis care and case management, and few people know how to access them effectively. The truth is, CMHCs serve millions of Americans every year. For a lot of those people, they're not a backup plan. They're the primary plan.

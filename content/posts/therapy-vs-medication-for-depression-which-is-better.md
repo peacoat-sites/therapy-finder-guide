@@ -19,10 +19,10 @@ faqs:
     a: "Community mental health centers offer sliding-scale fees based on income. Open Path Collective connects people with therapists at reduced rates (roughly $30 to $80 per session). University training clinics often offer low-cost sessions with supervised graduate students. NAMI's helpline can also point you toward local resources."
   - q: "Will I have to be on antidepressants forever?"
     a: "Most people with a first episode of depression take antidepressants for six to twelve months, then taper under medical guidance. Whether you continue long-term depends on your history of recurrence and how you do after stopping. It's a conversation, not a life sentence."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 The honest answer nobody wants to hear is: you probably can't know which one is right for you without trying. And that uncertainty is genuinely hard to sit with when you're depressed and barely have the energy to make coffee in the morning, let alone research treatment options.

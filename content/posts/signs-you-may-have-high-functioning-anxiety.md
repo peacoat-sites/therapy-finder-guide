@@ -20,10 +20,10 @@ faqs:
    a: "This fear comes up constantly, and the honest answer is: not in the way you're afraid of. What therapy typically does is shift the source of motivation from fear to something more sustainable. Most people find they're actually more effective after treatment, not because the anxiety was helping, but because they're no longer burning energy on the suppression."
  - q: "How do I know if what I'm experiencing is anxiety or just normal stress?"
    a: "Duration and proportion are the two things to look at. Normal stress is usually tied to a specific stressor and eases when the situation changes. Anxiety tends to persist, shift objects, and feel disproportionate to the actual circumstances. If the worry is constant, if it's jumped from topic to topic, or if relief is only ever temporary, that pattern is worth discussing with a professional."
-author: "Alex Morgan"
-author_slug: "alex-morgan"
-author_title: "Therapy Access"
-author_bio: "Alex Morgan is the byline used at Therapy Finder Guide for articles on how to find and start therapy, from insurance to the first appointment. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You probably don't think of yourself as an anxious person. You show up on time. You get things done. You're the one people call when they need something handled. The idea that you might have an anxiety disorder feels almost insulting, like a misdiagnosis meant for someone else.

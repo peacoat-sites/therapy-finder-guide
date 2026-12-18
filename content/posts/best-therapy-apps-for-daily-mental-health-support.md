@@ -19,10 +19,10 @@ faqs:
    a: "No app is an appropriate substitute for crisis support. If you're in immediate distress, call or text 988 (Suicide and Crisis Lifeline) or go to your nearest emergency room. Apps like Woebot and Sanvello are designed for ongoing daily support, not acute intervention."
  - q: "How do I know which app is right for me?"
    a: "Honestly, it depends on what you're missing. If you feel disconnected from your emotional patterns, start with a mood tracker like Daylio. If you want skill-building and psychoeducation, Woebot or Sanvello. If stress and sleep are your primary issues, Headspace. Give any app at least two weeks before deciding it doesn't work: the first few days are usually the awkward learning curve, not the real experience."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people download a therapy app at 11pm on a Tuesday, when calling anyone feels impossible and the waiting room of a therapist's office feels like a different planet. If that's where you are right now, this article is for you.

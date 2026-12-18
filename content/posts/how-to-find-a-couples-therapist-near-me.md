@@ -20,10 +20,10 @@ faqs:
    a: "There's no universal answer, and any therapist who gives you a firm number without knowing your situation is guessing. Short-term focused work might be 8 to 12 sessions. Longer-term relational work, especially following significant betrayal or where patterns are deeply entrenched, might run 6 months to a year or more. That said, you should expect to notice some meaningful shift within the first 6 to 8 sessions. If you feel entirely stuck after that, it's fair to raise it with your therapist or consider a different fit."
  - q: "What if one of us wants to use therapy to break up and the other wants to save the relationship?"
    a: "This is more common than people admit, and a good therapist can work with it. The goal of couples therapy isn't always reconciliation. Sometimes the work is about separating with more clarity and less damage, especially when children are involved. Be honest with your therapist about where each of you is. Trying to hide a foot already out the door usually just prolongs pain."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most couples wait six years after serious problems start before they seek therapy. Six years. That comes straight from Dr. John Gottman's research, which is about as rigorous as relationship science gets. By the time people finally sit across from a therapist together, resentment has hardened, communication patterns have become almost ritualistic, and at least one person is already checked out emotionally. I'm telling you this not to scare you, but because if you're reading this right now, you're already ahead of the curve. The fact that you're searching for a couples therapist at all matters.

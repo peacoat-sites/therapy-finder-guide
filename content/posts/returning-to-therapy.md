@@ -20,10 +20,10 @@ faqs:
    a: "It depends on what 'bad terms' means. If you simply stopped going without notice, most therapists won't hold that against you. If there was a specific conflict, it might be worth addressing it directly or finding someone new, depending on what you're comfortable with."
  - q: "How do I know if I actually need to go back or if I'm just having a hard week?"
    a: "If you've been asking yourself this question for more than a couple of weeks, that's usually the answer. A hard week passes; a lingering sense that something needs attention doesn't resolve on its own the same way."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Maybe you've been in therapy before. Maybe it helped, maybe it didn't, or maybe life just got busy and you stopped going. Now it's months or years later and you're wondering if you should try again. That particular kind of wondering, the quiet "should I go back?" that surfaces at 11pm on a Tuesday, is something many people describe. And the fact that you're asking at all usually means the answer is yes.

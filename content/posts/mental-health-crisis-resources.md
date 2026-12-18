@@ -20,10 +20,10 @@ faqs:
    a: "Yes, completely. Crisis lines are for people who are overwhelmed, not just people who are suicidal. Severe anxiety, panic that won't stop, feeling completely unable to cope, relationship violence, psychotic episodes: all of these are appropriate reasons to call. You don't have to meet any particular threshold."
  - q: "What if I don't have insurance and need ongoing care after a crisis?"
    a: "NAMI's HelpLine at 1-800-950-6264 is a good starting point. Community mental health centers often provide services on a sliding fee scale based on income. Federally Qualified Health Centers (FQHCs) are also required to offer mental health services regardless of ability to pay. You can find one near you at findahealthcenter.hrsa.gov."
-author: "Taylor Brooks"
-author_slug: "taylor-brooks"
-author_title: "Community Support"
-author_bio: "Taylor Brooks is the byline used at Therapy Finder Guide for articles on peer support and community-based mental health resources. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're on hour three of sitting with something that feels too heavy to carry alone, and you don't know if what you're feeling counts as a "real" emergency. You're not sure if you should call someone, and you don't want to overreact. If you're wondering whether you need help, that question itself is worth taking seriously.

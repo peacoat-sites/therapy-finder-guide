@@ -6,10 +6,10 @@ description: "Learn what a partial hospitalization program is, how it works, who
 image: "/img/heroes/5711032.jpg"
 categories: ["Level of Care"]
 tags: ["therapy types", "crisis support"]
-author: "Chris Peterson"
-author_slug: "chris-peterson"
-author_title: "Therapy Research"
-author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "partial-hospitalization-program-explained"
 affiliate_disclosure: true
 faqs:

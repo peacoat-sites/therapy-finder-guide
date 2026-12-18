@@ -19,10 +19,10 @@ faqs:
    a: "Call or text 988. The 988 Suicide and Crisis Lifeline (988lifeline.org) connects you with a trained crisis counselor, free, 24 hours a day. This is not just for people who are suicidal. It's for anyone in acute emotional distress who needs to talk to someone right now. Local crisis centers and hospital emergency departments are also options for immediate mental health emergencies. Don't let cost keep you from getting help in a genuine crisis."
  - q: "Can I negotiate the fee with a therapist directly?"
    a: "Yes, and more therapists are open to this than most people expect. Be straightforward. Something like: 'I really want to work with you and I've read your profile carefully. My budget is X per session. Is that something you'd be able to accommodate, even temporarily while I'm in a financial bind?' The worst they can say is no. Many will either agree, offer a middle number, or refer you to someone who can help at your price point."
-author: "Chris Peterson"
-author_slug: "chris-peterson"
-author_title: "Therapy Research"
-author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Therapy without insurance typically costs between $75 and $300 per session, depending mostly on where the therapist practices and their credentials.** Major cities like New York City or San Francisco often run $150 to $300, mid-sized cities and suburbs $100 to $180, and rural areas can start around $75 to $100. Sliding scale therapists, community mental health centers, and university training clinics can bring the cost down to between $0 and $100, depending on income.

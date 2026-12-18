@@ -20,10 +20,10 @@ faqs:
    a: "Community mental health centers often offer sliding-scale fees based on household income. University training clinics, where supervised graduate students provide therapy, are another option and tend to be lower cost. Some private therapists also offer reduced fees for families in need, so it's worth asking directly. SAMHSA's treatment locator is a practical place to start if cost is a barrier."
  - q: "What if I think the therapist isn't a good fit?"
    a: "Change therapists. Seriously. The research on therapeutic alliance, meaning the quality of the relationship between client and therapist, shows it's one of the strongest predictors of outcome. If your child dreads sessions, feels unheard, or isn't making any progress after two or three months, it's not giving up to look for someone else. It's advocating for your child. Most therapists understand this and won't take it personally. You can even ask your current therapist for a recommendation if the relationship has been respectful."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your eight-year-old has been melting down every morning before school for three months. Earlier bedtimes, calmer routines, reward charts, nothing works. Then a teacher pulls you aside and gently suggests therapy, and your stomach drops. Not because you disagree, but because you have no idea where to start, whether your kid will refuse to go, or what actually happens in a therapy session with a second-grader. You're not alone. And you're not failing as a parent for being here.

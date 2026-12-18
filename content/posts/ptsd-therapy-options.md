@@ -20,10 +20,10 @@ faqs:
    a: "This is more common than people admit, and it doesn't mean therapy can't work for you. It often means the previous therapy wasn't trauma-focused. General supportive counseling or talk therapy without a structured trauma processing component frequently doesn't move the needle on PTSD. Asking specifically for CPT, PE, or EMDR from a trained provider is a meaningfully different experience."
  - q: "Can children and teenagers get PTSD treatment?"
    a: "Yes, and early treatment matters. Trauma-Focused Cognitive Behavioral Therapy (TF-CBT) is the gold standard for children and adolescents, typically involving both the child and a caregiver. Our child therapy guide for parents and teen therapy options article cover what to look for and how to access age-appropriate care."
-author: "Jamie Sullivan"
-author_slug: "jamie-sullivan"
-author_title: "Finding a Therapist"
-author_bio: "Jamie Sullivan is the byline used at Therapy Finder Guide for articles on finding a therapist who fits: directories, sliding-scale options and waitlists. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 3 a.m. strikes again. Heart hammering. The smell is back, the sound is back, and you're absolutely certain you're there, in that moment from years ago, even though your eyes tell you otherwise. That's PTSD. It doesn't leave memories. It leaves wounds that keep tearing open.

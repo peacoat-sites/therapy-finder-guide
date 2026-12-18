@@ -20,10 +20,10 @@ faqs:
    a: "This varies enormously. CBT for a specific phobia might take 8 to 12 sessions. Processing a single traumatic event with EMDR might take 6 to 12 sessions. Long-standing patterns addressed through psychodynamic therapy might unfold over one to three years of weekly sessions. There's no universal answer, and any therapist who promises a specific timeline without knowing your situation is overpromising."
  - q: "What if I can't afford therapy?"
    a: "Cost is a real barrier, and it deserves a real answer. Options include community mental health centers (which often use sliding scale fees), university training clinics where supervised graduate students offer lower-cost therapy, and open path collective or similar directories for reduced-fee providers. NAMI's helpline can also point you toward free resources in your area."
-author: "Kim Davis"
-author_slug: "kim-davis"
-author_title: "Coping Skills"
-author_bio: "Kim Davis is the byline used at Therapy Finder Guide for articles on mindfulness and stress-reduction skills to use between sessions. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've finally decided to try therapy. You search online, find a list of credentials that reads like a foreign language (CBT, DBT, EMDR, psychodynamic, somatic, ACT, IFS), and close the tab. A few days later you try again, get overwhelmed, and quietly talk yourself out of the whole thing. This happens to more people than anyone admits, and it breaks my heart because that moment of confusion is usually the only thing standing between someone and real help.

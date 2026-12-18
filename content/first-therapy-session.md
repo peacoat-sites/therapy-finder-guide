@@ -4,8 +4,8 @@ description: "Prepare for your first therapy appointment with our interactive ch
 date: 2026-06-10
 slug: "first-therapy-session-checklist"
 categories: ["Finding Help"]
-author: "Chris Peterson"
-author_slug: "chris-peterson"
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
 image: "https://images.pexels.com/photos/9562136/pexels-photo-9562136.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 ---
 

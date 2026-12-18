@@ -6,10 +6,10 @@ description: "Explore the evidence behind online OCD therapy, including effectiv
 image: "/img/heroes/6937836.jpg"
 categories: ["Therapy Types"]
 tags: ["ocd", "online therapy"]
-author: "Chris Peterson"
-author_slug: "chris-peterson"
-author_title: "Therapy Research"
-author_bio: "Chris Peterson is the byline used at Therapy Finder Guide for articles on the research on therapy types such as CBT, ACT and trauma-focused therapy. It is a pen name, not a psychologist or licensed clinician; how articles are researched and checked is explained in our editorial standards."
+author: "Therapy Finder Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "is-online-therapy-effective-for-ocd"
 affiliate_disclosure: true
 faqs:
