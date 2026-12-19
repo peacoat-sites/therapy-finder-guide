@@ -1,5 +1,5 @@
 ---
-title: "70% of Complicated Grief Patients Find Relief With Therapy"
+title: "Complicated Grief Therapy: How It Works and Who It Helps"
 date: 2026-08-15T13:54:21.748249+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

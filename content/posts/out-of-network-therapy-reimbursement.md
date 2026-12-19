@@ -1,5 +1,5 @@
 ---
-title: "Get Reimbursed For Out-Of-Network Therapy"
+title: "Get Reimbursed for Out-Of-Network Therapy"
 date: 2026-05-28T05:38:29.936626+00:00
 draft: false
 description: "Learn how out-of-network therapy reimbursement works, what to expect from your insurance plan, and how to maximize your mental health benefits and save money."

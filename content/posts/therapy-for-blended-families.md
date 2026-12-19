@@ -1,5 +1,5 @@
 ---
-title: "Blended Family Conflicts: A Guide To Healing Through Therapy"
+title: "Blended Family Conflicts: A Guide to Healing Through Therapy"
 date: 2026-07-04T14:53:42.721509+00:00
 draft: false
 description: "Discover how therapy helps blended families build trust, improve communication, and create harmony between stepparents, stepchildren, and siblings."

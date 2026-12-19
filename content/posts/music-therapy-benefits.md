@@ -1,5 +1,5 @@
 ---
-title: "67% of Patients Report Better Sleep With Music Therapy"
+title: "Music Therapy Benefits: What the Research Shows"
 date: 2026-08-13T14:39:25.898131+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

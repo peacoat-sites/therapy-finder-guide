@@ -1,5 +1,5 @@
 ---
-title: "Free Online Support Groups For Mental Health"
+title: "Free Online Support Groups for Mental Health"
 date: 2026-06-18T16:46:32.362340+00:00
 draft: false
 description: "Discover free mental health support groups online to connect with others, share experiences, and find emotional support from the comfort of your home."

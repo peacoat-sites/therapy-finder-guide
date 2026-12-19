@@ -1,5 +1,5 @@
 ---
-title: "What Happens When You Use AI to Self-Diagnose a Mental Health Condition"
+title: "What Happens When You Use AI to Self-Diagnose a Mental Health Condition?"
 date: 2026-07-11T14:37:04.621617+00:00
 draft: false
 description: "Thinking about using AI to self-diagnose a mental health condition? Discover the risks, benefits, and what experts say you should do instead."

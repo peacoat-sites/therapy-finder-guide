@@ -1,5 +1,5 @@
 ---
-title: "How To Use Journaling Between Therapy Sessions"
+title: "How to Use Journaling Between Therapy Sessions"
 date: 2026-06-26T15:40:52.267762+00:00
 draft: false
 description: "Journaling between therapy sessions can deepen self-awareness and accelerate healing. Discover prompts and techniques to make the most of your practice."

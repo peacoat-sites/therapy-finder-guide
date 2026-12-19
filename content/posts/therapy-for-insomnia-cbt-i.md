@@ -1,5 +1,5 @@
 ---
-title: "80% of Insomnia Patients Improve With CBT-I Therapy"
+title: "CBT-I for Insomnia: How This Therapy Works"
 date: 2026-08-04T15:58:21.900342+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
