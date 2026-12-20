@@ -197,3 +197,6 @@
 # auto 2026-12-19: old URLs still requested (GA4 404 report)
 /dbt-therapy-what-is-it/ /cbt-vs-dbt-whats-the-difference/ 301
 /dbt-therapy-what-is-it /cbt-vs-dbt-whats-the-difference/ 301
+# auto 2026-12-20: old URLs still requested (GA4 404 report)
+/therapy-for-divorce/ /counseling-for-divorce-and-separation/ 301
+/therapy-for-divorce /counseling-for-divorce-and-separation/ 301
