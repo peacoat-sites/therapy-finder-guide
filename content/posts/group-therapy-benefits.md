@@ -51,7 +51,7 @@ Group work can accelerate progress on interpersonal issues compared to individua
 
 ## Who Benefits Most from Group Therapy
 
-Group therapy works across depression, generalized anxiety, social anxiety, grief, trauma, eating disorders, substance use, anger, relationship difficulties. The National Alliance on Mental Illness (NAMI) recognizes it as an effective evidence-based option for many of these, and their resources at [nami.org](https://www.nami.org/) are a solid starting point if you're trying to figure out whether group treatment fits your situation.
+Group therapy works across depression, generalized anxiety, [social anxiety](/therapy-for-social-anxiety/), grief, trauma, eating disorders, substance use, anger, relationship difficulties. The National Alliance on Mental Illness (NAMI) recognizes it as an effective evidence-based option for many of these, and their resources at [nami.org](https://www.nami.org/) are a solid starting point if you're trying to figure out whether group treatment fits your situation.
 
 Social anxiety is particularly interesting. For someone with social anxiety, being in a room with strangers sounds like torture. But that's exactly why it works. Exposure to the feared situation, combined with skilled therapeutic support and the lived proof that other people accept you, beats talking about it in a private office. It's active, not just reflective.
 

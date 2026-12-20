@@ -34,7 +34,7 @@ So let me be actually useful here.
 
 ## What "anxiety" means for your therapist search
 
-This matters more than most people think. Anxiety isn't one thing. Generalized Anxiety Disorder (GAD), panic disorder, social anxiety, OCD, specific phobias, and health anxiety all sit under the same umbrella, but they respond differently to different therapeutic approaches. A therapist who's excellent with social anxiety may have limited experience with OCD, and those two conditions have meaningfully different evidence-based treatments.
+This matters more than most people think. Anxiety isn't one thing. Generalized Anxiety Disorder (GAD), panic disorder, [social anxiety](/therapy-for-social-anxiety/), OCD, specific phobias, and health anxiety all sit under the same umbrella, but they respond differently to different therapeutic approaches. A therapist who's excellent with social anxiety may have limited experience with OCD, and those two conditions have meaningfully different evidence-based treatments.
 
 For example, someone with contamination OCD referred to a general anxiety therapist may end up with a provider who practices supportive talk therapy almost exclusively. In such cases, a person can spend months talking about feelings and get worse, not better. What she needed was Exposure and Response Prevention (ERP), which is the gold-standard treatment for OCD, and very different from standard Cognitive Behavioral Therapy. That kind of mismatch is an expensive lesson in both time and money.
 

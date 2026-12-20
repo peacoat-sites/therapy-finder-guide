@@ -2,7 +2,7 @@
 title: "Social Anxiety Treatment Options, With or Without Medication"
 date: 2026-05-28T09:41:50.165730+00:00
 draft: false
-description: "CBT with gradual exposure is the best-studied social anxiety treatment. Learn how therapy works, when medication may help, and how to find a therapist."
+description: "The best-studied social anxiety treatment is CBT with gradual exposure, usually weekly for three to four months. A doctor can advise on medication."
 image: "/img/heroes/7278794.jpg"
 categories: ["Conditions"]
 tags: ["anxiety", "medication", "therapy types"]
@@ -19,6 +19,8 @@ faqs:
    a: "The research on this has grown substantially in recent years, and the short answer is: generally yes, for social anxiety. Several studies have found that CBT delivered via telehealth produces comparable outcomes to in-person therapy. The one place in-person may have an edge is for certain in-vivo exposures where the therapist is physically present with you. Talk to your therapist about how they handle exposures in a telehealth format."
  - q: "What if I tried therapy before and it didn't help?"
    a: "This is worth unpacking rather than writing off. Was the previous therapy CBT-based and focused specifically on social anxiety? Many people have had experience with general talk therapy or supportive counseling that, while valuable in some ways, doesn't directly address the cognitive and behavioral mechanisms of social anxiety. If your previous therapy didn't include structured exposure work, you may not have actually tried what the evidence says works. It's worth giving a different approach or a different therapist a real chance."
+ - q: "What are the most effective remedies for social anxiety?"
+   a: "The best-studied option is cognitive behavioral therapy built for social anxiety, with gradual exposure to feared situations as the core ingredient. Acceptance and commitment therapy, group therapy and CBT-based workbooks can also help, especially for milder symptoms. Medication, most often an SSRI, is an option when therapy alone is not enough or not available, and that decision belongs with a doctor. Results vary by person and severity."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

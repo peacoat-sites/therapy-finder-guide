@@ -40,7 +40,7 @@ CBT, [Cognitive Behavioral](/psychodynamic-therapy-vs-cognitive-behavioral-thera
 
 What CBT is not: a feelings diary, a venting session, or a generic "talk about your problems" format. A good CBT therapist will assign you homework. You'll log automatic thoughts, complete behavioral experiments, and track mood between sessions. In practice, a CBT session often resembles tutoring more than what most people picture as therapy. Structured, goal-directed, slightly uncomfortable for people who'd rather talk in circles.
 
-CBT is well-validated for depression, generalized anxiety disorder, panic disorder, OCD, PTSD, social anxiety, and insomnia (CBT-I for insomnia has remission rates that exceed those of sleep medication in long-term follow-up studies). For most common mental health presentations, it's a reasonable first-line choice.
+CBT is well-validated for depression, generalized anxiety disorder, panic disorder, OCD, PTSD, [social anxiety](/therapy-for-social-anxiety/), and insomnia (CBT-I for insomnia has remission rates that exceed those of sleep medication in long-term follow-up studies). For most common mental health presentations, it's a reasonable first-line choice.
 
 ## Where DBT Comes From, and Why It Exists
 

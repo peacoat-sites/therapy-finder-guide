@@ -1,8 +1,8 @@
 ---
-title: "What Schema Therapy Is and How Schema Therapists Work"
+title: "Schema Therapy: What It Is, How It Works and Who It Suits"
 date: 2026-06-30T16:11:35.135818+00:00
 draft: false
-description: "Schema therapy is a long-term approach that targets childhood-rooted patterns called schemas. See how it works, who it suits, and how to find a trained one."
+description: "Schema therapy is a long-term psychotherapy for deep-rooted patterns from childhood. See how it works, who it suits and how to find a trained therapist."
 image: "/img/heroes/7176322.jpg"
 categories: ["Therapy Types"]
 tags: ["therapy types", "trauma"]
@@ -23,6 +23,8 @@ faqs:
    a: "In some depth, yes. Schema therapy will look at where your patterns came from, which often means exploring childhood experiences. The therapist isn't just asking you to recount painful memories clinically; the experiential techniques are designed to process those memories rather than just analyze them. It can be uncomfortable, but a good schema therapist will pace it carefully and won't push you somewhere you're not ready to go."
  - q: "What's the difference between schemas and cognitive distortions?"
    a: "Cognitive distortions (from classic CBT) are thinking errors: catastrophizing, all-or-nothing thinking, etc. Schemas are more foundational. They're deep-seated beliefs and emotional patterns about yourself and the world that generate those distortions in the first place. Addressing a cognitive distortion without addressing the underlying schema is a bit like fixing a symptom without the cause: the distortion keeps coming back because the schema is still running underneath it."
+ - q: "What is schema therapy used for?"
+   a: "Schema therapy is used for long-standing patterns that feel like part of your personality. The strongest evidence is for borderline personality disorder. It is also used for chronic depression, eating disorders, repeating relationship problems, anxiety tied to perfectionism or defectiveness schemas, and complex PTSD. For a recent, specific problem, CBT or EMDR may get there faster."
 lastmod: 2026-12-14T16:00:00Z
 ---
 
