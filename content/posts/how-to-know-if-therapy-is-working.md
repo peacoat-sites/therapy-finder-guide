@@ -113,7 +113,7 @@ A simple way to check is a "before and now" check-in. It takes little time, but 
 
 ## Having the Conversation With Your Therapist
 
-A lot of people never ask their therapist if therapy is working. They either assume the therapist would bring it up, or they're afraid the question will offend. Here's what I want you to know: asking this question is not rude. It's clinically appropriate, and a good therapist will meet it openly.
+A lot of people never ask their therapist if therapy is working. They either assume the therapist would bring it up, or they're afraid the question will offend. Asking this question is not rude. It's clinically appropriate, and a good therapist will meet it openly.
 
 You can say something as direct as: "I want to do a check-in about where we are. I've been coming for about [timeframe] and I want to make sure we're on the right track. Can you share what you're observing and whether you think our approach is still the right fit?"
 

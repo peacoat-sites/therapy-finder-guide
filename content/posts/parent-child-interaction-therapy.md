@@ -46,7 +46,7 @@ It's not a fit for every situation. If a child's primary presenting concern is a
 
 ## What the Research Actually Shows
 
-Here's where I'll be blunt: PCIT has better outcome data than most child therapy approaches you'll encounter. A 2020 meta-analysis in *Clinical Child and Family Psychology Review* aggregated findings across dozens of studies and found significant reductions in child externalizing behavior and significant improvements in parenting practices across populations and settings. Effect sizes in the moderate-to-large range. That's meaningful.
+PCIT has better outcome data than most child therapy approaches. A 2020 meta-analysis in *Clinical Child and Family Psychology Review* aggregated findings across dozens of studies and found significant reductions in child externalizing behavior and significant improvements in parenting practices across populations and settings. Effect sizes in the moderate-to-large range. That's meaningful.
 
 A few worked examples from clinical research and practice give you a concrete sense of what this looks like in real outcomes:
 

@@ -36,7 +36,7 @@ But here's what that study also showed, and what almost nobody mentions: vague e
 
 Generic prompt lists are easy to hand out and easy to ignore. "What are you grateful for?" and "What's one positive thing that happened today?" tend to get a polite nod and not much else, because they don't ask for anything specific enough to push back on.
 
-Gratitude practice has real evidence behind it, but vague prompts can be ineffective. Gratitude practice has real evidence behind it. You write "I'm grateful for my dog and my coffee" and close the notebook having done absolutely nothing therapeutic.
+Gratitude practice has real evidence behind it, but vague prompts can be ineffective. You write "I'm grateful for my dog and my coffee" and close the notebook having done absolutely nothing therapeutic.
 
 A prompt earns its place when it creates a little friction. Not pain, friction. It should make you think, "Hm, I don't know the answer to that immediately." That pause is where the useful stuff lives.
 

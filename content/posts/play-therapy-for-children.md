@@ -27,8 +27,6 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Many parents who look into play therapy arrive half-convinced. They've already Googled it, watched a few reassuring YouTube videos, and still wonder if it's "real" therapy or just an expensive playdate. The short answer: it's one of the most evidence-backed approaches available for children under twelve. The fact that it looks like playing? That's a feature, not a flaw. If you're unsure, ask a prospective therapist to explain how each activity connects to your child's goals.
 
-Let me explain why.
-
 ## What Play Therapy Actually Is (And Isn't)
 
 Kids don't process trauma, anxiety, or grief by sitting in a chair and talking through feelings for fifty minutes. Their brains aren't built that way yet. The prefrontal cortex, the part that handles verbal reasoning and self-reflection, is still very much under construction. Play is how children think. It's how they test ideas, rehearse fears, and make sense of confusing experiences.

@@ -28,8 +28,6 @@ faqs:
 
 Most people searching for a BIPOC therapist directory assume the hard part is finding the list. It usually isn't. The list is the easy part. The harder part is knowing what to do with it, what questions to ask, what red flags to recognize, and why the matching process matters so much more than most articles bother to explain.
 
-So let me give you the real story.
-
 ## Why "Culturally Competent" Isn't Enough
 
 The phrase "culturally competent" can feel hollow. It shows up on therapist profiles even when the training behind it may be a single weekend CEU on diversity. That's not a criticism of those therapists as people; it's a criticism of a credentialing system that hasn't caught up with what clients actually need. So treat the phrase as a starting point and ask what it means in practice: what training they have, and what experience they have with your specific background.

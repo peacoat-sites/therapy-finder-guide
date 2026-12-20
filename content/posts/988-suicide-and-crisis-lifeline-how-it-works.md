@@ -30,7 +30,7 @@ You're probably reading this because something is wrong right now, or because so
 
 It is. You can call.
 
-Let me walk you through exactly how 988 works, what actually happens when you reach out, and why some of the fears people have about calling are mostly unfounded.
+This article explains how 988 works, what actually happens when someone reaches out, and why some of the fears people have about calling are mostly unfounded.
 
 ---
 
@@ -68,7 +68,7 @@ The overwhelming majority of 988 contacts, well over 95% by most reported estima
 
 That said, if a counselor believes there is imminent risk to your life and they cannot keep you safe through the conversation, they may initiate what's called a "welfare check" or coordinate with emergency services. This is not done casually or without effort to de-escalate first. And the 988 Lifeline has been actively working with SAMHSA and local partners to reduce police involvement in mental health responses, shifting toward mobile crisis teams where communities have them available.
 
-I'm not going to tell you the system is perfect. In some communities, coordination between 988 and local crisis response is better than others. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has published clear guidance on understanding your rights during a mental health crisis, and it's worth reading if this is a specific concern for you.
+The system is not perfect. In some communities, coordination between 988 and local crisis response is better than others. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has published clear guidance on understanding your rights during a mental health crisis, and it's worth reading if this is a specific concern.
 
 The honest bottom line: the risk of calling and getting an unwanted police response is real but small, and it exists mostly in situations of declared, immediate danger. People who call 988 to talk about suicidal thoughts they're having, or a really terrible week, or a panic attack, are not getting dispatched on.
 

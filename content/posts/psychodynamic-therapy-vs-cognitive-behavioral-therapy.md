@@ -15,7 +15,7 @@ affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-I'll be honest: most people pick therapy based on vibes or whatever they found on Google, then get surprised when it doesn't feel like what they expected. The real difference between psychodynamic and CBT isn't about one being "better", it's about how they actually work, what you're signing up for, and whether that matches what you actually need right now.
+Most people pick therapy based on vibes or whatever they found on Google, then get surprised when it doesn't feel like what they expected. The real difference between psychodynamic and CBT isn't about one being "better", it's about how they actually work, what you're signing up for, and whether that matches what you actually need right now.
 
 Picture someone who spends six months in CBT for anxiety and feels like they are just checking boxes on homework assignments. They might switch to psychodynamic therapy and have a very different experience, one where the question shifts from "how do I change this thought?" to "why do I have this anxiety at all?" That gap is worth understanding before you pick, because the two approaches are doing different work in the room. If a structured approach leaves you feeling like you are going through the motions, tell your therapist early and ask whether the fit is right.
 
@@ -65,8 +65,6 @@ What actually matters: if you've got acute situational anxiety or you want focus
 
 ## How they'd handle the same situation differently
 
-Let me walk you through what these actually look like side by side, because the difference becomes clearer when you see it in motion.
-
 Imagine someone with perfectionism who's exhausted and avoiding starting projects. 
 
 **CBT approach**: Identify the thought ("If it's not perfect, it's a failure"), examine its accuracy, develop alternative thoughts ("Done is better than perfect" or "Mistakes are data"), then practice submitting imperfect work. Track the anxiety that comes up; notice it doesn't lead to disaster. Typically 12 to 16 sessions. Homework every week.
@@ -77,7 +75,7 @@ Both can work. But they're offering different things. One gives you tools to thi
 
 ## Cost and logistics matter, even if we don't like admitting it
 
-I'll be direct: therapy access is a real constraint, and pretending it doesn't matter is naive.
+Therapy access is a real constraint, and pretending it doesn't matter is naive.
 
 CBT is more common and often more affordable because sessions are standardized and therapists can see more clients with a structured protocol. As of July 2026, insurance is more likely to cover CBT because it fits the medical model, specific diagnosis, measurable outcomes, time-limited. That's not a coincidence.
 

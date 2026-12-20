@@ -36,7 +36,7 @@ So let's talk about what actually signals that therapy might be worth trying, no
 
 Here's one of the most common signs, and one of the easiest to miss: you're handling everything fine on paper, but you're exhausted by it. Not tired. Exhausted. There's a difference between being stretched thin because life is busy and burning through enormous amounts of emotional fuel just to maintain what looks, from the outside, like normal functioning. A quick check: after a day with no unusual demands, do you still feel drained? If so, pay attention.
 
-What I'll be honest about: this particular sign gets dismissed constantly, especially by high-functioning people. You're still meeting deadlines, still showing up for your kids, still answering emails. So how could anything be wrong? But the internal cost of that performance is data. If getting through a routine Tuesday feels like running through wet concrete, that's worth taking seriously.
+This particular sign gets dismissed constantly, especially by high-functioning people. You're still meeting deadlines, still showing up for your kids, still answering emails. So how could anything be wrong? But the internal cost of that performance is data. If getting through a routine Tuesday feels like running through wet concrete, that's worth taking seriously.
 
 Other signs in this category, the ones that blend into the background noise of modern life:
 

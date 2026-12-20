@@ -40,7 +40,7 @@ You might be wondering whether you need counseling if the divorce was your choic
 
 ## The types of therapy that actually help
 
-This is where I'll be direct, because a lot of people pick a therapist without any framework and end up frustrated.
+A framework matters here, because a lot of people pick a therapist without one and end up frustrated.
 
 For divorce and separation specifically, a few modalities have real evidence behind them:
 

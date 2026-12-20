@@ -29,7 +29,7 @@ Maybe you've been sitting with something heavy for a few weeks, or maybe it's be
 
 It does. And some of it is genuinely good.
 
-Free online support groups aren't therapy, and I want to be honest with you about that from the start. They won't replace a skilled clinician if you're in a real crisis. But for the gap between "I'm struggling" and "I'm in a therapist's office," they can be an actual lifeline. Many people use these groups to get stable enough to start therapy, to maintain their progress between sessions, and sometimes to sustain themselves through periods when they simply couldn't afford anything else. That's real value.
+Free online support groups aren't therapy, and it's worth being clear about that from the start. They won't replace a skilled clinician in a real crisis. But for the gap between "I'm struggling" and "I'm in a therapist's office," they can be an actual lifeline. Many people use these groups to get stable enough to start therapy, to maintain their progress between sessions, and sometimes to sustain themselves through periods when they simply couldn't afford anything else. That's real value.
 
 ## What You're Actually Looking For (Even If You Don't Know It Yet)
 

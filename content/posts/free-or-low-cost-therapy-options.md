@@ -111,7 +111,7 @@ And if you're managing anxiety or depression alongside therapy, or waiting for y
 
 ---
 
-If there's one thing I want you to take away from this: the cost of therapy is a real obstacle, but it's not as absolute as it feels at 2am when you're looking at private practice rates and quietly closing the tab. There are specific, legitimate paths to care at $0 to $80 a month. The work is in knowing where to look and making one phone call. Start with the EAP question, or with findtreatment.gov. That's enough for today.
+The key takeaway: the cost of therapy is a real obstacle, but it's not as absolute as it feels at 2am when looking at private practice rates and quietly closing the tab. There are specific, legitimate paths to care at $0 to $80 a month. The work is in knowing where to look and making one phone call. Start with the EAP question, or with findtreatment.gov. That's enough for today.
 
 ---
 

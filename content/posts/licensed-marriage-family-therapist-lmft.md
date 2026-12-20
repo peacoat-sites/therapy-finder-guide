@@ -84,7 +84,7 @@ Another scenario: a 34-year-old man coming in alone, dealing with what he descri
 
 ## When an LMFT Might Not Be the Best Fit
 
-I want to be honest here because not every therapist type is right for every situation.
+Not every therapist type is right for every situation.
 
 If you're managing a serious psychiatric condition like schizophrenia, bipolar disorder with frequent episodes, or medication-resistant depression, you'll likely need a psychiatrist involved in your care alongside any talk therapist. LMFTs don't prescribe and aren't trained in medication management. That's not a knock on them; it's just scope of practice.
 

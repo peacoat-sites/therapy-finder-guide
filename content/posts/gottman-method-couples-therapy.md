@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most couples therapy articles act like every approach is roughly the same: two people, one therapist, talk it out. Gottman method is nothing like that. It's research-backed, highly specific about what you're looking for, and honestly, it works or it doesn't pretty fast. You'll know within six to eight sessions whether your therapist is doing real Gottman work or just calling it that.
 
-Here's what I mean by "specific." John and Julie Gottman spent decades in their lab at the University of Washington filming couples, measuring their heart rates, analyzing their language patterns down to individual words. They didn't guess. They watched what actually predicts divorce and what keeps relationships stable, then built a method around that data. The approach isn't "express your feelings more" or "listen better." It's "here are the four patterns destroying your marriage, here's how we measure them, and here's exactly how we interrupt them."
+The Gottman Method is a good example of what "specific" means. John and Julie Gottman spent decades in their lab at the University of Washington filming couples, measuring their heart rates, analyzing their language patterns down to individual words. They didn't guess. They watched what actually predicts divorce and what keeps relationships stable, then built a method around that data. The approach isn't "express your feelings more" or "listen better." It's "here are the four patterns destroying your marriage, here's how we measure them, and here's exactly how we interrupt them."
 
 Couples who have tried other therapies first often describe Gottman work in similar terms: less like open-ended talk and more like someone diagnosing what is actually broken. That matters. A lot of people spend months in therapy feeling like something is happening without knowing if anything real is shifting. Gottman makes the diagnosis visible. If you are unsure whether your current therapy is moving anywhere, ask your therapist which specific patterns they are tracking and how you will both know when they have improved.
 
@@ -52,7 +52,7 @@ If you walk into a Gottman-trained therapist's office expecting to sit on a couc
 
 A typical first session includes an assessment called the "Couples Therapy Intake," which is more structured questionnaire than conversation. The therapist wants to know your history, what's broken, what you've tried before. But they're also listening for which Horsemen appear in how you describe the problem. Do you blame each other? Where's the contempt in your language? Do you cut each other off? The assessment takes about 90 minutes.
 
-By session two or three, the therapist gives you feedback. Here's what I've observed. These are the patterns I see. This is where the Four Horsemen show up in your dynamic. Some couples hear this and something clicks. Others get defensive, which is its own data point.
+By session two or three, the therapist gives you feedback. This includes the observed patterns and where the Four Horsemen show up in the couple's dynamic. Some couples hear this and something clicks. Others get defensive, which is its own data point.
 
 Then comes the work. The therapist teaches you specific techniques. The most famous is "softening startup" for complaints. Instead of "You never listen to me," it's "I felt dismissed yesterday when I was talking about work, and I need you to hear this." It's the same complaint, but without the character attack. Stupid-sounding? Maybe. Effective? The research backs it. Couples who learn to soften their startup complaint see measurable improvement in how their partner receives it.
 
@@ -78,7 +78,7 @@ If you're looking for a therapist as of July 2026, the Gottman Institute maintai
 
 Cost is real. A Gottman-trained therapist typically charges between $180 and $300 per session in major metros. That's 50% to 100% more than a standard couples therapist. Couples usually need 12 to 20 sessions to see real change, so you're looking at $2,000 to $6,000 total, and that's before insurance, which may or may not cover couples therapy. Some insurance plans exclude it entirely. Check your plan's language on "marriage counseling" before you commit.
 
-A couple from Portland worked with a Gottman therapist for 16 sessions over four months at $250 per session (total: $4,000). Insurance covered 70% of it. They reported that the targeted nature of the work meant they didn't waste time in vague conversations; they went straight to the patterns and broke them. From their perspective, it was cheaper than ongoing therapy for years with no clear progress.
+For example, suppose a couple works with a Gottman therapist for 16 sessions over four months at $250 per session (total: $4,000), and insurance covers 70% of it. They might find that the targeted nature of the work means they don't waste time in vague conversations; they go straight to the patterns and break them. From their perspective, it could be cheaper than ongoing therapy for years with no clear progress.
 
 ## Sources
 

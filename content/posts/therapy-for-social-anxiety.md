@@ -104,7 +104,7 @@ A realistic treatment timeline for social anxiety with consistent CBT is roughly
 
 ## When Therapy Is Hard to Access
 
-I want to be honest because access barriers are real. If you don't have insurance, if your insurance doesn't cover mental health well, or if you're in a rural area with limited local providers, "just find a therapist" can feel like hollow advice.
+Access barriers are real. If you don't have insurance, if your insurance doesn't cover mental health well, or if you're in a rural area with limited local providers, "just find a therapist" can feel like hollow advice.
 
 A few options worth knowing about:
 

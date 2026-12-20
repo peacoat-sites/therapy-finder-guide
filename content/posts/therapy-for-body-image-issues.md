@@ -43,7 +43,7 @@ Some approaches do use "mirror exposure" or body checking exercises, but these a
 
 ## The Therapy Types That Actually Have Evidence Behind Them
 
-I'll be direct: not all therapy modalities have equivalent research support for body image work, and a lot of therapists use terms loosely in their bios. Here's what I'd actually look for.
+Not all therapy modalities have equivalent research support for body image work, and a lot of therapists use terms loosely in their bios. Here's what to look for.
 
 **Cognitive Behavioral Therapy (CBT)** has the strongest, most consistent evidence base for both body dysmorphic disorder and body image disturbance tied to [eating disorders](/therapy-for-eating-disorders/). A 2017 Cochrane review of psychological treatments for BDD found CBT significantly more effective than waitlist controls, and it remains the first-line recommendation from most clinical bodies. CBT for body image targets the cognitive distortions (the mental shortcuts telling you everyone is staring at your skin) and the avoidance behaviors that reinforce them.
 

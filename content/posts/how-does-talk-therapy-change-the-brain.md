@@ -46,7 +46,7 @@ That top-down change matters. When the prefrontal cortex gets stronger, it's bet
 
 There's also evidence, from work by researchers like Louis Cozolino at Pepperdine, that therapy promotes neurogenesis in the hippocampus, the brain region central to memory and emotional regulation. Chronic stress shrinks the hippocampus. Effective therapy, particularly therapy that addresses trauma, appears to help reverse some of that damage.
 
-I want to be honest here: this research is promising but still developing. Brain imaging studies tend to have small sample sizes, and we can't yet say with precision "12 sessions of CBT grows your hippocampus by X percent." What we can say is that the direction of evidence is consistent, and consistent enough that major research institutions are no longer asking whether therapy changes the brain. They're asking how, and how much.
+This research is promising but still developing. Brain imaging studies tend to have small sample sizes, and it isn't yet possible to say with precision "12 sessions of CBT grows your hippocampus by X percent." What can be said is that the direction of evidence is consistent, and consistent enough that major research institutions are no longer asking whether therapy changes the brain. They're asking how, and how much.
 
 ## The relationship itself is a neurological event
 

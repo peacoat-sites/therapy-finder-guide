@@ -67,7 +67,7 @@ For uninsured people or those with high out-of-pocket costs, some facilities off
 
 ## What PHPs Don't Do Well
 
-The research on long-term outcomes is mixed, and I'm not going to sell you on a perfect solution. PHPs work well for stabilization and acute symptom management. Whether they change the long-term course of a condition is less clear. They're a treatment episode, not a cure.
+The research on long-term outcomes is mixed, and no program offers a perfect solution. PHPs work well for stabilization and acute symptom management. Whether they change the long-term course of a condition is less clear. They're a treatment episode, not a cure.
 
 They also require real logistical capacity. You need transportation to and from the program every day. You need housing stability. If you're in a domestic violence situation or don't have safe housing to return to each night, a PHP might not be appropriate regardless of your clinical profile. That practical reality gets glossed over in clinical discussions.
 

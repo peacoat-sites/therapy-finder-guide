@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people download a therapy app at 11pm on a Tuesday, when calling anyone feels impossible and the waiting room of a therapist's office feels like a different planet. If that's where you are right now, this article is for you.
 
-I want to be honest upfront: therapy apps are not therapy. That's not a knock on them. It's just an important distinction that a lot of app marketing quietly blurs. What the best ones *are* is genuinely useful, often surprisingly moving, and for many people the difference between doing something and doing nothing. That matters more than I can overstate.
+Therapy apps are not therapy. That's not a knock on them. It's just an important distinction that a lot of app marketing quietly blurs. What the best ones *are* is genuinely useful, often surprisingly moving, and for many people the difference between doing something and doing nothing. That matters a great deal.
 
 So let's talk about what's actually out there, what works, what's overhyped, and how to figure out which tool fits where you are right now.
 

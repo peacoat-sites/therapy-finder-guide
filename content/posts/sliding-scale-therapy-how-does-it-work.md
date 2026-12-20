@@ -76,7 +76,7 @@ A third: A graduate student at a large state university doesn't know her school'
 
 ## How to Ask for Sliding Scale Without Feeling Awkward About It
 
-This is the part nobody really talks about, but it's where a lot of people stall. Asking for a reduced fee can feel embarrassing. It shouldn't, but it does, and I'm not going to pretend otherwise.
+This is the part nobody really talks about, but it's where a lot of people stall. Asking for a reduced fee can feel embarrassing. It shouldn't, but it does, and that is worth acknowledging.
 
 Here's a script that works. When you contact a therapist, you can say: "I'm interested in your services and I wanted to ask whether you have any sliding scale availability. My budget is around [X] per session." That's it. You don't need to explain your whole financial situation in the first email. A good therapist will either confirm they have a spot at that rate, tell you what they can offer, or let you know they're full on sliding scale slots but can point you elsewhere.
 

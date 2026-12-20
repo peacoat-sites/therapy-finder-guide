@@ -60,8 +60,6 @@ Duration typically runs four to eight weeks, sometimes longer. You don't get to 
 
 ## The Insurance and Cost Reality
 
-Here's where I'll be direct about something a lot of providers sidestep.
-
 IOPs are typically covered by insurance, including Medicaid and Medicare, but "covered" does a lot of heavy lifting in that sentence. Coverage varies by state, by plan, by diagnosis, and by whether the specific facility is in-network. Prior authorization is almost always required. Some insurers push back after a week or two, claiming you've made sufficient progress, which is often administrative pressure rather than clinical judgment.
 
 Ask these questions before you commit to a program:

@@ -33,7 +33,7 @@ The comorbidity angle gets little attention in public conversations about PTSD t
 | Standard TMS | Not cleared | Not specified in study | Established efficacy | Figure-eight coil, targets cortical regions |
 | MDMA-Assisted Therapy | Under VA trial | Under investigation | Under investigation | Psychopharmacological + psychotherapeutic approach |
 
-Here's where I'll be honest about something that can feel frustrating to patients who are suffering right now. BrainsWay holds FDA clearance for major depressive disorder, anxiety symptoms associated with depression, OCD, and smoking addiction. PTSD is not on that list. That regulatory gap has real consequences.
+This can feel frustrating to patients who are suffering right now. BrainsWay holds FDA clearance for major depressive disorder, anxiety symptoms associated with depression, OCD, and smoking addiction. PTSD is not on that list. That regulatory gap has real consequences.
 
 When a treatment isn't FDA-cleared for a specific condition, insurance coverage becomes a serious obstacle. Providers who want to use it off-label face higher liability exposure. And clinical guidelines, which shape how most psychiatrists and therapists practice, don't change until research clears a much higher bar than a conference poster presentation. These findings were presented as exactly that: a poster, not yet a peer-reviewed published trial. The BrainsWay press release itself was transparent about this being preliminary data, and that distinction matters. Preliminary doesn't mean wrong. It means the scientific community hasn't fully vetted it yet.
 

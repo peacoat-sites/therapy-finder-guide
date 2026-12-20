@@ -87,7 +87,7 @@ Group art therapy is underutilized and underappreciated. Worth asking about.
 
 ## What to Try at Home (and What It Can't Replace)
 
-I'm going to be direct here: self-guided art-making is not a substitute for clinical art therapy. But it can be a meaningful complement, particularly between sessions or while you're waiting to get connected with a therapist.
+Self-guided art-making is not a substitute for clinical art therapy. But it can be a meaningful complement, particularly between sessions or while you're waiting to get connected with a therapist.
 
 There are solid workbooks worth considering. *The Art Therapy Sourcebook* by Cathy Malchiodi (one of the field's most recognized figures) is a genuinely useful introduction (available on Amazon, and yes, this site may earn a small commission if you purchase through our links). There are also CBT-integrated art journaling guides that combine cognitive restructuring prompts with visual exercises, which some people find easier to engage with than traditional thought records.
 

@@ -42,7 +42,7 @@ What most people don't realize is that the phrase "I treat anxiety" on a therapi
 
 ## The evidence behind the treatments
 
-Here's where I'm going to be direct: Cognitive Behavioral Therapy (CBT) has by far the strongest research base for anxiety disorders. A 2021 meta-analysis published in *JAMA Psychiatry* looked at 41 randomized controlled trials and found CBT produced significant symptom reduction in 60 to 80 percent of patients with GAD, social anxiety, and panic disorder. That's a wide range, yes, but it's also a remarkably consistent signal across dozens of studies.
+Cognitive Behavioral Therapy (CBT) has by far the strongest research base for anxiety disorders. A 2021 meta-analysis published in *JAMA Psychiatry* looked at 41 randomized controlled trials and found CBT produced significant symptom reduction in 60 to 80 percent of patients with GAD, social anxiety, and panic disorder. That's a wide range, yes, but it's also a remarkably consistent signal across dozens of studies.
 
 Acceptance and Commitment Therapy (ACT) has strong evidence too, particularly for GAD and health anxiety. EMDR gets recommended a lot for anxiety, especially when there's trauma involved, and the research supports it specifically for PTSD-related anxiety, though the evidence for primary anxiety disorders is thinner. Exposure therapies (including ERP for OCD) are consistently rated by clinicians as among the most effective but also the most uncomfortable for patients, which is probably why they're underused.
 
@@ -65,7 +65,7 @@ That said, most people don't pay full out-of-pocket rates. Here's how the actual
 | University training clinic | $0 – $50 | Graduate students supervised by licensed clinicians |
 | Online platforms (e.g. Talkspace, BetterHelp) | $65 – $100/week | Messaging + video; coverage varies |
 
-I want to be honest about online platforms: they're convenient, and for mild-to-moderate anxiety they can be a solid starting point or bridge while you wait for in-person availability. But if you have severe panic disorder, OCD, or agoraphobia, the evidence for asynchronous text-based therapy is weak. Some conditions need the structure of a true in-person relationship. I'd be cautious about substituting a chat platform for proper ERP treatment for OCD, for instance.
+Online platforms are convenient, and for mild-to-moderate anxiety they can be a solid starting point or bridge while waiting for in-person availability. But for severe panic disorder, OCD, or agoraphobia, the evidence for asynchronous text-based therapy is weak. Some conditions need the structure of a true in-person relationship. Substituting a chat platform for proper ERP treatment for OCD, for instance, calls for caution.
 
 The sliding scale option is genuinely underused. For example, someone who has been avoiding therapy for two years because they assumed they couldn't afford it might use SAMHSA's treatment locator at findtreatment.gov to find a community mental health center nearby.  In cases like this, GAD-7 scores have dropped from the severe range at intake to minimal by discharge, which is consistent with what well-delivered CBT can achieve. That's not unusual for CBT when it's done properly.
 

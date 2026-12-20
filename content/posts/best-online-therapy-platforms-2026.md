@@ -38,7 +38,7 @@ The telehealth therapy space has expanded dramatically since the pandemic pushed
 
 Platforms differ a lot in how they vet their therapists, so ask before you sign up. Some require licensed clinicians with multiple years of post-licensure experience. Others accept provisionally licensed therapists (which isn't necessarily bad, but it's something you should know). Check the therapist's profile for license type and years in practice, and look the license up on your state board's website. A few platforms have faced real scrutiny. In 2023, the FTC took action against BetterHelp over its data-sharing practices and related advertising claims. That case resulted in a $7.8 million settlement and refunds to affected users. The platform has since updated its privacy policies, but it's a useful reminder that "licensed and confidential" doesn't always mean what you assume it does.
 
-I'll be honest: if you go into this expecting a clean ranking where platform one beats platform two on every metric, you're going to be disappointed. The right platform depends on your diagnosis, your schedule, your insurance situation, and sometimes just whether you click with the therapist you're matched with.
+Anyone going into this expecting a clean ranking where platform one beats platform two on every metric is likely to be disappointed. The right platform depends on the diagnosis, the schedule, the insurance situation, and sometimes just whether the client clicks with the matched therapist.
 
 ## What the Platforms Actually Offer (And Where They Fall Short)
 
@@ -90,7 +90,7 @@ If you want to supplement your therapy work at home, structured workbooks can ge
 
 ## Getting Started Without Getting Stuck
 
-Decision paralysis around choosing a platform is real, and it delays care in a way that genuinely costs people. Here's what I'd actually do.
+Decision paralysis around choosing a platform is real, and it delays care in a way that genuinely costs people. The practical approach is to pick a reasonable option and start.
 
 Check your insurance first. Spend twenty minutes on the phone or the insurance portal. If telehealth mental health is covered, narrow your search to platforms that accept it. Talkspace and Teladoc are good starting points for insurance integration.
 
