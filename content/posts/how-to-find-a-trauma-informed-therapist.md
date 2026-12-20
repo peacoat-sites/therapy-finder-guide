@@ -48,7 +48,7 @@ A few approaches with solid research behind them:
 
 **Somatic therapies** (Somatic Experiencing, Sensorimotor Psychotherapy) focus on how trauma lives in the body, not just the mind. If you've ever noticed that talking about something difficult causes a physical reaction, tightness in the chest, a knot in the stomach, shaking, these approaches address that directly rather than bypassing it. Peter Levine developed Somatic Experiencing; his book *Waking the Tiger* remains genuinely useful reading if you want to understand the theory.
 
-**Internal Family Systems (IFS)**, developed by Richard Schwartz, works with the idea that we have different "parts" of ourselves, some of which carry pain or protective roles. It sounds abstract until you're in a session, and then it often clicks. IFS is increasingly used for complex trauma, particularly for people whose trauma was relational or happened in childhood.
+**Internal Family Systems (IFS):** Developed by Richard Schwartz, works with the idea that we have different "parts" of ourselves, some of which carry pain or protective roles. It sounds abstract until you're in a session, and then it often clicks. IFS is increasingly used for complex trauma, particularly for people whose trauma was relational or happened in childhood.
 
 **Trauma-Focused CBT (TF-CBT)** was designed primarily for children and adolescents but adapted versions are used with adults too. If you're a parent seeking help for a child who has experienced trauma, a TF-CBT trained clinician is what you're looking for specifically.
 

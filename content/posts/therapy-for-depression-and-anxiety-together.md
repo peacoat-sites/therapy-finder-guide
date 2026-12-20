@@ -39,7 +39,7 @@ There's endless noise online about therapy types. I'll be direct about what has 
 
 **Acceptance and Commitment Therapy (ACT)** has gained serious traction over the past decade, and for people whose depression and anxiety both root in relentless self-criticism and psychological rigidity, I think ACT sometimes outperforms traditional CBT. It doesn't ask you to challenge your thoughts so much as change your relationship with them. Notice the thought. Don't let it drive. *The Happiness Trap* by Russ Harris is a solid self-help workbook for this, available on Amazon, and gives you foundation before or alongside working with a therapist.
 
-**Behavioral Activation**, used within CBT or standalone, specifically targets the withdrawal and inertia of depression. Recent meta-analyses suggest it also reduces anxiety, particularly [social anxiety](/therapy-for-social-anxiety/). It's less about "doing more" in some vague sense and more about strategically reintroducing meaningful activity in small, graded steps.
+**Behavioral Activation:** Used within CBT or standalone, specifically targets the withdrawal and inertia of depression. Recent meta-analyses suggest it also reduces anxiety, particularly [social anxiety](/therapy-for-social-anxiety/). It's less about "doing more" in some vague sense and more about strategically reintroducing meaningful activity in small, graded steps.
 
 **Mindfulness-Based Cognitive Therapy (MBCT)** is worth knowing about if you've experienced multiple depressive episodes. Oxford developed it in the 1990s specifically for preventing recurrence, and there's solid evidence it reduces anxiety symptoms alongside depressive relapse. Jon Kabat-Zinn's *Full Catastrophe Living* is the foundational text, though it's a genuine time commitment.
 

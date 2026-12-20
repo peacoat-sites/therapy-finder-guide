@@ -23,13 +23,13 @@ Automatic negative thoughts (ANTs) are the quick, often unexamined judgments our
 
 The worksheet below guides you through seven sequential steps:
 
-1. **Situation**, describe what happened factually, without interpretation
-2. **Emotions**, name what you felt and rate the intensity
-3. **Automatic Thoughts**, capture the exact thoughts your mind produced
-4. **Evidence For**, list factual support for the thought (not feelings)
-5. **Evidence Against**, list facts that challenge the thought
-6. **Balanced Perspective**, write a more realistic, compassionate alternative
-7. **Outcome**, re-rate your emotional intensity after the exercise
+1. **Situation:** Describe what happened factually, without interpretation
+2. **Emotions:** Name what you felt and rate the intensity
+3. **Automatic Thoughts:** Capture the exact thoughts your mind produced
+4. **Evidence For:** List factual support for the thought (not feelings)
+5. **Evidence Against:** List facts that challenge the thought
+6. **Balanced Perspective:** Write a more realistic, compassionate alternative
+7. **Outcome:** Re-rate your emotional intensity after the exercise
 
 Research published in journals including *Cognitive Therapy and Research* and *Behaviour Research and Therapy* shows that regular use of thought records reduces the frequency and believability of automatic negative thoughts over time. Even a few weeks of consistent practice can produce measurable changes in mood and cognitive flexibility.
 

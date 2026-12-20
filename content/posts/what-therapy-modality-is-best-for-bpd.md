@@ -40,7 +40,7 @@ DBT was developed by Marsha Linehan specifically for people with chronic suicida
 Full DBT has four components:
 
 1. **Weekly individual therapy**, which focuses on your specific targets, usually safety first, then behaviors that interfere with treatment, then quality-of-life issues.
-2. **A weekly skills group**, typically about two hours, teaching mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness.
+2. **A weekly skills group:** Typically about two hours, teaching mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness.
 3. **Between-session phone coaching**, where you can reach your therapist for help applying skills in the moment.
 4. **A therapist consultation team**, which you don't see but which keeps your clinician supported and on-model.
 
