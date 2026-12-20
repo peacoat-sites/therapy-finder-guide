@@ -1,4 +1,5 @@
-{{- if not site.Params.hide_amazon -}}
+{{- $sensitive := findRE `(?i)depress|antidepress|suicid|self-harm|anxiety|panic|ptsd|trauma|grief|mental health|psychiatr|bipolar|eating disorder|addiction|overdose|cancer|chemo|dementia|seizure|poison|toxic|emergency` (printf "%s %s %s" .Title (delimit (.Params.tags | default slice) " ") (delimit (.Params.categories | default slice) " ")) 1 -}}
+{{- if and (not site.Params.hide_amazon) (not .Params.no_affiliate) (not $sensitive) -}}
 {{- $pageKw := slice -}}
 {{- range .Params.tags -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
 {{- range .Params.keywords -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
