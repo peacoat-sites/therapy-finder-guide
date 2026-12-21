@@ -25,9 +25,22 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 **The best-studied social anxiety treatment is cognitive behavioral therapy (CBT) built for social anxiety, with gradual exposure to feared situations as the core ingredient.** Sessions are usually weekly over three to four months. Medication, most often an SSRI such as sertraline or escitalopram, is an option when therapy alone is not enough or not available, and the decision belongs with a doctor. Group CBT, acceptance and commitment therapy (ACT) and CBT-based workbooks also help, especially for milder symptoms. Timelines and results vary by person and severity.
+
+## Social Anxiety Treatment Options at a Glance
+
+| Treatment | What it involves | Often a fit for |
+|---|---|---|
+| CBT for social anxiety (individual) | Weekly sessions that challenge fearful predictions and build gradual exposure to feared situations | Most adults; the most studied first option |
+| Group CBT | The same methods in a small group, so practice with other people happens in the session | People who want built-in exposure or a lower cost per session |
+| Acceptance and commitment therapy (ACT) | Learning to make room for anxious thoughts while acting on what matters | People who found standard CBT too clinical or got partial results |
+| CBT workbooks and guided self-help | Working through structured CBT exercises alone or with light support | Milder symptoms, or while waiting for a therapist |
+| SSRI or SNRI medication | A daily prescription, such as sertraline, escitalopram or venlafaxine, prescribed and monitored by a doctor | Moderate to severe symptoms, or when therapy alone is not enough |
+| Beta blockers (as needed) | A prescription taken before a specific event to blunt physical symptoms such as shaking and a racing heart | Performance situations like presentations; not a treatment for general social anxiety |
+
+Medication choices, doses and combinations are a decision for a doctor or psychiatrist. Benzodiazepines are generally not a first choice for social anxiety because of dependence risk.
 
 The rest of this article explains how social anxiety differs from shyness and introversion, how each therapy approach works, and how to find a therapist. It also gives a step-by-step plan for getting started, describes what sessions look like, and lists lower-cost options when access is limited.
 
