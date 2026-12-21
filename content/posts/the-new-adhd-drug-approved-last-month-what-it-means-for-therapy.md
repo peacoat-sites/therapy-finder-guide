@@ -1,8 +1,8 @@
 ---
-title: "The New ADHD Drug Approved Last Month: What It Means for Therapy"
+title: "Simtriyo, the New ADHD Drug: What It Means for Therapy"
 date: 2026-08-12T14:38:39.206748+00:00
 draft: false
-description: "The FDA recently approved a new ADHD medication. Learn how this breakthrough treatment works, its benefits, potential side effects, and what it means for therap"
+description: "The FDA approved Simtriyo (centanafadine) for ADHD in July 2026. See how it works, its possible side effects, and how it fits alongside therapy."
 image: "/img/heroes/7653088.jpg"
 categories: ["trending"]
 tags: ["adhd", "medication"]
