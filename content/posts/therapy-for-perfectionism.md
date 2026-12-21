@@ -2,7 +2,7 @@
 title: "Perfectionism Therapy Options and How to Find a Therapist"
 date: 2026-06-11T17:10:03.742340+00:00
 draft: false
-description: "Perfectionism therapy usually means CBT, ACT, or ERP, matched to your type and related conditions. Learn how to find a therapist and what to expect."
+description: "Perfectionism therapy usually starts with CBT. ACT suits overthinkers, ERP suits compulsive patterns. See which fits and how to find a therapist."
 image: "/img/heroes/8961409.jpg"
 categories: ["Conditions"]
 tags: ["anxiety", "therapy types"]
@@ -19,11 +19,13 @@ faqs:
    a: "You don't need that label, but you do want someone experienced with anxiety, OCD, or the modalities listed above. Ask about their specific approach and whether they've worked with people whose perfectionism is affecting their work, relationships, or daily functioning. That conversation will tell you a lot."
  - q: "My perfectionism helps me succeed. Why fix it?"
    a: "This is worth sitting with honestly. Adaptive perfectionism (high standards, conscientiousness, pride in your work) is real and valuable. The clinical kind is the version that's costing you more than it's giving you. If you're sleeping fine, finishing things, and not in constant dread of evaluation, maybe there's nothing to fix. If the opposite is true, the success is probably happening despite the perfectionism, not because of it."
+ - q: "Can self-help work for perfectionism, or do I need a therapist?"
+   a: "A 2017 trial found that a guided CBT self-help program produced significant reductions in perfectionism and related anxiety and depression. A workbook with exercises and behavioral experiments can help between sessions, and bringing what you write to a therapist lets the two efforts reinforce each other."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 **Therapy for perfectionism usually centers on CBT, ACT, or ERP, and the best fit depends on the type of perfectionism and any related condition, such as anxiety, OCD, depression, or an eating disorder.** Perfectionism is not a DSM-5 diagnosis, so treatment targets the fear it protects against and the conditions it tends to travel with. CBT tests perfectionistic thoughts against reality, ACT teaches people to hold those thoughts more lightly, and ERP suits compulsive "just right" patterns.
 
@@ -48,6 +50,19 @@ If you want to work on this between sessions, a structured workbook helps. *The 
 **OCD-focused therapies:** Specifically ERP (Exposure and Response Prevention), matter more than people expect. A meaningful subset of clinical perfectionism overlaps with OCD, particularly around things like symmetry, "just right" feelings, and compulsive checking or redoing. If your perfectionism has a compulsive quality to it, seek out a therapist trained specifically in ERP. Not every CBT therapist has that training.
 
 **Schema Therapy and psychodynamic approaches** go deeper into where perfectionism came from. If yours is rooted in early messages about conditional love or being valued only for achievement, a longer-term relational approach may do more than symptom-focused work alone. That said, it's slower and often pricier, so starting with CBT or ACT is typically suggested unless short-term approaches have already let you down.
+
+## Which therapy is best for perfectionism?
+
+CBT is the usual starting point for perfectionism therapy, since it is the most researched approach. The best fit still depends on how the perfectionism shows up and what it travels with, such as anxiety, OCD, depression, or an eating disorder.
+
+| Approach | Often a good fit when | Worth knowing |
+|---|---|---|
+| CBT | Perfectionistic thoughts drive behavior ("If I make a mistake, people will think I'm incompetent") | Tests those thoughts against reality through behavioral experiments |
+| ACT | CBT left you outsmarting your own thought records, or you have plenty of insight but can't stop the patterns | Teaches you to hold thoughts more lightly and act on your values anyway |
+| ERP | Perfectionism feels compulsive: symmetry, "just right" feelings, checking, or redoing | Look for a therapist trained specifically in ERP, as not every CBT therapist is |
+| Schema or psychodynamic | Perfectionism is rooted in early messages about conditional love or being valued only for achievement | Slower and often pricier, so usually tried after CBT or ACT unless short-term approaches have already failed |
+
+Because perfectionism is not a DSM-5 diagnosis, a good therapist will also look at what the perfectionism is protecting against, such as fear of judgment or failure, before trying to change it.
 
 ## Finding Someone Who Actually Gets This
 

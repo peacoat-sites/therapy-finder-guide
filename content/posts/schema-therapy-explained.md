@@ -2,7 +2,7 @@
 title: "Schema Therapy: What It Is, How It Works and Who It Suits"
 date: 2026-06-30T16:11:35.135818+00:00
 draft: false
-description: "Schema therapy is a long-term psychotherapy for deep-rooted patterns from childhood. See how it works, who it suits and how to find a trained therapist."
+description: "Schema therapy is a long-term psychotherapy that targets deep childhood-formed beliefs using cognitive, behavioral and experiential methods."
 image: "/img/heroes/7176322.jpg"
 categories: ["Therapy Types"]
 tags: ["therapy types", "trauma"]
@@ -25,12 +25,27 @@ faqs:
    a: "Cognitive distortions (from classic CBT) are thinking errors: catastrophizing, all-or-nothing thinking, etc. Schemas are more foundational. They're deep-seated beliefs and emotional patterns about yourself and the world that generate those distortions in the first place. Addressing a cognitive distortion without addressing the underlying schema is a bit like fixing a symptom without the cause: the distortion keeps coming back because the schema is still running underneath it."
  - q: "What is schema therapy used for?"
    a: "Schema therapy is used for long-standing patterns that feel like part of your personality. The strongest evidence is for borderline personality disorder. It is also used for chronic depression, eating disorders, repeating relationship problems, anxiety tied to perfectionism or defectiveness schemas, and complex PTSD. For a recent, specific problem, CBT or EMDR may get there faster."
-lastmod: 2026-12-14T16:00:00Z
+ - q: "How many schemas are there in schema therapy?"
+   a: "Jeffrey Young originally identified 18 core early maladaptive schemas, grouped into five categories called schema domains. Examples include Abandonment, Defectiveness and Subjugation."
+lastmod: 2026-12-21T16:00:00Z
 ---
 
 **Schema therapy is a long-term form of psychotherapy, developed by psychologist Jeffrey Young, that targets early maladaptive schemas: deeply held beliefs about oneself and the world that form in childhood when emotional needs go unmet.** It combines cognitive, behavioral, and experiential techniques such as imagery rescripting and chairwork. Treatment often runs 50 to 100+ sessions for complex cases, and the strongest evidence is for borderline personality disorder. Whether it fits depends on how long-standing the problem is.
 
 The rest of this article explains schemas and modes, what the stages of treatment involve, who it suits and who may be better served by CBT or EMDR, and how to find a therapist with formal ISST training, including typical costs and insurance questions.
+
+## What is schema therapy? A quick summary
+
+Schema therapy is a long-term psychotherapy developed by Dr. Jeffrey Young that targets early maladaptive schemas: deeply held beliefs about yourself and the world that form in childhood when emotional needs go unmet. It combines cognitive, behavioral and experiential techniques.
+
+- **Origin:** Young developed it in the late 1980s and early 1990s, originally for people with personality disorders who were not responding to standard CBT.
+- **Core ideas:** 18 core schemas grouped into five domains, plus schema modes such as Vulnerable Child, Detached Protector and Inner Critic.
+- **Main techniques:** imagery rescripting, chairwork, cognitive reframing and behavioral pattern-breaking.
+- **Typical length:** often 50 to 100+ sessions. Two to four years is not unusual for complex cases such as borderline personality disorder or significant childhood trauma.
+- **Strongest evidence:** borderline personality disorder.
+- **Best suited to:** long-standing patterns that feel like part of your personality and have not shifted with briefer treatments. For a discrete, recent problem, CBT or EMDR may get there faster.
+- **Goal:** building a "healthy adult mode" that can meet your own emotional needs and set limits.
+- **Finding a therapist:** look for formal training through the International Society of Schema Therapy (ISST), because the term is not protected in most U.S. states.
 
 ## What Schema Therapy Actually Is
 

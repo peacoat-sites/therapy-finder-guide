@@ -1,9 +1,9 @@
 ---
 title: "What Separation Counseling Is and How to Find the Right Help"
 date: 2026-07-13T16:08:56.633039+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Separation counseling is therapy that helps you process the end of a partnership. See which therapy types fit, what sessions cost and how to support kids."
+description: "Separation counseling is therapy for processing the end of a partnership, not saving it. Compare CBT, ACT, grief and co-parenting help, plus costs."
 image: "/img/heroes/3958379.jpg"
 categories: ["Life Events"]
 tags: ["couples therapy", "family therapy", "children"]
@@ -24,6 +24,8 @@ faqs:
     a: "This is a common fear, and it almost never reflects how individual therapy works. Your therapist is there to support you, full stop. They may gently challenge distorted thinking (that's their job), but they're not a referee, and they're not going to validate your ex behind your back. If you're in couples or co-parenting counseling, a reputable therapist will disclose upfront how they handle impartiality, and you can ask about it directly in the first session."
   - q: "What's the difference between a therapist, a counselor, and a divorce coach?"
     a: "A licensed therapist (LCSW, LPC, MFT, psychologist) is trained to diagnose and treat mental health conditions and has met state licensing requirements. A divorce coach is typically not licensed as a mental health professional and focuses on practical decision-making and logistics rather than emotional processing. Both can be useful, but they're doing different things. If you're struggling emotionally, start with a licensed provider."
+  - q: "Is separation counseling the same as marriage counseling?"
+    a: "No. Marriage counseling aims to repair a relationship, while separation counseling helps you process the end of a partnership, including grief, fear of what comes next and mixed feelings. Some former partners do use joint formats such as discernment counseling, but both people must participate in good faith."
 ---
 
 **Separation counseling is therapy that helps you process the end of a partnership, including grief, fear of what comes next and mixed feelings, rather than an effort to save the relationship.** The right type depends on your situation, since CBT, ACT, grief-focused therapy and co-parenting counseling each address different needs, and cost varies by provider, location and insurance. Starting does not require a crisis, and feeling sad, relieved or numb are all common reasons to seek support.
@@ -53,6 +55,20 @@ For divorce and separation specifically, a few modalities have real evidence beh
 **Co-parenting counseling** is a separate thing entirely and often misunderstood. The focus is on developing a functional framework for raising kids together, separate from the relationship with your ex. Some therapists specialize in exactly this. If children are involved, pursuing co-parenting counseling as a parallel track, not a replacement for individual work, is often recommended.
 
 A note on couples therapy post-separation: some former partners do engage in what's called "discernment counseling" or "divorce mediation therapy" to reach a more peaceful separation. This can be useful, but it requires both people to show up in good faith, which isn't always possible.
+
+## What type of separation counseling fits your situation?
+
+Separation counseling is usually individual therapy focused on processing the end of a partnership, not on saving it. The best fit depends on what is hardest right now.
+
+| If this describes you | Worth asking about |
+|---|---|
+| Thoughts like "I'm unlovable" or "I ruined my children's lives" | Cognitive Behavioral Therapy (CBT) |
+| Intellectually accepting the split but emotionally bracing for it to reverse | Acceptance and Commitment Therapy (ACT) |
+| Trauma, sudden loss, or a relationship that ended without closure | Grief-focused therapy |
+| Children involved and a need to work out how to raise them together | Co-parenting counseling, alongside individual work |
+| Both partners willing to attend in good faith and aiming for a more peaceful separation | Discernment counseling or divorce mediation therapy |
+
+CBT is skills-focused and present-oriented, so it can feel surface-level if deep history needs processing. Joint options only work when both people show up in good faith, which is not always possible. When booking, ask a prospective therapist whether they have specific experience with divorce and separation, and what their approach looks like in the early stages.
 
 ## What it costs, and how to actually afford it
 
