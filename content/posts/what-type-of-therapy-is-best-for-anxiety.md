@@ -1,9 +1,9 @@
 ---
 title: "Best Therapy Types for Anxiety: 5 Proven Options"
 date: 2026-07-09T16:14:15.232251+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Discover which therapy works best for anxiety, from CBT to exposure therapy. Learn what each approach involves and how to choose the right one for you."
+description: "Therapy for depression and anxiety: ACT and MBCT are the options listed for both, with CBT the usual start for anxiety. See how they compare."
 image: "/img/heroes/6255877.jpg"
 categories: ["Therapy Types"]
 tags: ["anxiety", "cbt", "therapy types"]
@@ -24,6 +24,8 @@ faqs:
     a: "Don't write yourself off. University training clinics offer sliding-scale fees, often as low as $20-40 a session, with supervised graduate students who are frequently excellent. Community mental health centers operate on sliding scales too. NAMI's helpline can point you toward low-cost local resources. If those still aren't accessible, a structured self-help workbook based on CBT has actual evidence behind it as a stand-alone intervention for mild-to-moderate anxiety."
   - q: "Should I try to diagnose my type of anxiety before finding a therapist?"
     a: "It helps to come in with observations rather than a diagnosis. Notice patterns: does your anxiety spike in social situations specifically, or is it constant and diffuse? Does it follow triggers you can name, or does it seem to come from nowhere? That information helps a clinician figure out what they're working with quickly. You don't need to have it figured out in advance; that's their job. But the more specific you can be about when and how your anxiety shows up, the faster you'll get a useful answer."
+  - q: "What type of therapy is best for anxiety?"
+    a: "CBT is the usual starting point for generalized anxiety, social anxiety, panic disorder, and specific phobias. ERP is the specific variant needed for OCD, EMDR is often used for trauma-related anxiety, and ACT is a common next option if CBT does not suit you."
 ---
 
 Most articles about anxiety therapy do one of two things: they list every therapy type in existence and call them all "effective," or they push CBT as the obvious winner without explaining why, when it's actually not the right fit for a meaningful slice of anxious people. Neither approach helps you make a real decision.
@@ -73,6 +75,16 @@ Here's how the main therapy types stack up for anxiety, as of July 2026, based o
 | Psychodynamic Therapy | Anxiety with unclear origins, relationship patterns | Variable, often longer | Moderate | Slower results; less structured |
 
 ACT deserves a specific mention because it's underused. Where CBT asks you to challenge and change anxious thoughts, ACT asks you to change your relationship with them. You're not trying to eliminate anxiety; you're learning to do what matters to you even while anxiety is present. For people who've tried CBT and found the thought-restructuring piece frustrating or unconvincing, ACT is often the next best bet. Some people respond to its frame much faster.
+
+## What therapy works for depression and anxiety together?
+
+Two approaches in this comparison are specifically listed for anxiety that comes with depression: Acceptance and Commitment Therapy (ACT) and Mindfulness-Based CBT (MBCT). CBT is still the usual starting point for anxiety disorders themselves, so it is worth asking a therapist how they would handle both problems at once.
+
+- **ACT:** Suited to generalized anxiety, anxiety plus depression, and values conflicts. It typically runs 8-16 sessions. Rather than challenging anxious thoughts, it teaches you to change your relationship with them and act on what matters to you while anxiety is present. It can be a good next step if thought-restructuring in CBT felt frustrating or unconvincing.
+- **MBCT:** Suited to recurrent anxiety and anxiety plus depression. It usually runs 8 weeks in a group. It tends to work better for relapse prevention than for acute anxiety.
+- **DBT skills:** An option when anxiety comes with emotional dysregulation, though it is typically intensive (6 months or more) and has a group component.
+
+When searching for a therapist, look for specific disorder mentions and training in the approach, not just a profile that lists "anxiety" among many modalities. This article focuses on anxiety, so anyone dealing with significant low mood should raise it openly with a therapist or doctor so the treatment plan covers both.
 
 ## How to Actually Find the Right Therapist
 
