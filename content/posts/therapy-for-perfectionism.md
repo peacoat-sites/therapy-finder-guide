@@ -47,13 +47,13 @@ If you want to work on this between sessions, a structured workbook helps. *The 
 
 **OCD-focused therapies:** Specifically ERP (Exposure and Response Prevention), matter more than people expect. A meaningful subset of clinical perfectionism overlaps with OCD, particularly around things like symmetry, "just right" feelings, and compulsive checking or redoing. If your perfectionism has a compulsive quality to it, seek out a therapist trained specifically in ERP. Not every CBT therapist has that training.
 
-**Schema Therapy and psychodynamic approaches** go deeper into where perfectionism came from. If yours is rooted in early messages about conditional love or being valued only for achievement, a longer-term relational approach may do more than symptom-focused work alone. That said, it's slower and often pricier, and I'd typically suggest starting with CBT or ACT unless short-term approaches have already let you down.
+**Schema Therapy and psychodynamic approaches** go deeper into where perfectionism came from. If yours is rooted in early messages about conditional love or being valued only for achievement, a longer-term relational approach may do more than symptom-focused work alone. That said, it's slower and often pricier, so starting with CBT or ACT is typically suggested unless short-term approaches have already let you down.
 
 ## Finding Someone Who Actually Gets This
 
 Here's the frustrating part: "perfectionism" isn't a specialty most therapists list, so searching for it directly is mostly useless. What you want is someone who explicitly lists anxiety disorders, OCD, or self-esteem as their focus, and who uses CBT, ACT, or ERP as their primary modalities.
 
-[Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by issue and approach, which genuinely helps narrow things down. If cost or access is a barrier, [SAMHSA's treatment locator](https://findtreatment.gov/) connects you to community mental health centers and sliding-scale options.
+[Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by issue and approach, which helps narrow things down. If cost or access is a barrier, [SAMHSA's treatment locator](https://findtreatment.gov/) connects you to community mental health centers and sliding-scale options.
 
 Ask a therapist directly in a consultation call: "Do you have experience treating perfectionism and anxiety, and what's your approach?" A good therapist won't be thrown by that. A vague or defensive answer tells you something.
 

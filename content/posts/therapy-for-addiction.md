@@ -28,13 +28,13 @@ lastmod: 2026-11-16T16:00:00Z
 
 Many people who finally call a treatment center do it a few days after a crisis, not during it. The rock-bottom Friday night or the awful Sunday morning rarely produces the call. It comes once the dust has settled enough to pick up the phone. And the first thing callers often say is: "I don't even know what kind of help I need."
 
-That's where I want to start. Because addiction therapy isn't one thing. It's a collection of genuinely different approaches, and which one you need depends on a lot of factors that a Google search won't sort out for you. What I can do is walk you through what actually works, what the research says (and where the research is honestly murky), and how to find care without burning through your savings or your patience.
+This is where to start. Addiction therapy isn't one thing. It's a collection of different approaches, and which one fits depends on a lot of factors that a Google search won't sort out. What follows is a walk through what actually works, what the research says (and where the research is honestly murky), and how to find care without burning through savings or patience.
 
 ---
 
 ## What Therapy for Addiction Actually Looks Like
 
-A common assumption is that "therapy" for addiction means sitting in a circle in a church basement, sharing war stories. That's one version of peer support, and it genuinely helps some people. But clinical therapy for addiction is a different category entirely.
+A common assumption is that "therapy" for addiction means sitting in a circle in a church basement, sharing war stories. That's one version of peer support, and it helps some people. But clinical therapy for addiction is a different category entirely.
 
 The approaches with the strongest evidence base, as of 2026, are Cognitive Behavioral Therapy (CBT), Motivational Interviewing (MI), and Contingency Management (CM). A 2019 meta-analysis published in *JAMA Psychiatry* looked at over 400 randomized trials and found CBT produced significant reductions in substance use across alcohol, cannabis, and stimulant disorders. Not dramatic remission numbers across the board, but consistent, measurable effect. That's more than you can say for a lot of interventions.
 
@@ -56,11 +56,11 @@ Medication-Assisted Treatment (MAT) isn't a crutch. It's a treatment. The therap
 
 ## How to Actually Find a Therapist Who Knows What They're Doing
 
-This is where things get frustrating, so I'll cut right to the useful part.
+This is where things get frustrating, so here is the useful part.
 
 Not every licensed therapist has meaningful training in addiction. A general practice therapist with an LCSW or LPC may be wonderful for depression or anxiety, but addiction requires specific competencies. When you're vetting someone, ask directly: "Do you have training in CBT for substance use disorders?" and "Are you comfortable working alongside a prescriber if medication is part of my treatment?" How they answer tells you a lot.
 
-[SAMHSA's treatment locator at findtreatment.gov](https://findtreatment.gov/) is genuinely the most efficient place to start for finding licensed programs and providers in your area. Filter by "outpatient," by substance type, and by whether they offer MAT. It's not perfect, some listings are outdated, but it's the most comprehensive database available in the U.S. and it's free.
+[SAMHSA's treatment locator at findtreatment.gov](https://findtreatment.gov/) is the most efficient place to start for finding licensed programs and providers in your area. Filter by "outpatient," by substance type, and by whether they offer MAT. It's not perfect, since some listings are outdated, but it's the most comprehensive database available in the U.S. and it's free.
 
 [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) is useful for finding individual therapists and lets you filter by "substance use" as a specialty. The profiles also show insurance accepted, which saves a lot of phone tag.
 
@@ -76,13 +76,13 @@ A college student struggling with cannabis and alcohol was referred through his 
 
 Let's talk cost, because it matters and most articles won't be direct about it.
 
-Outpatient addiction therapy sessions typically run between $100 and $250 per session without insurance, depending on your region and the provider's credentials. Intensive outpatient programs can run significantly more per week. Residential treatment, if clinically warranted, can cost thousands per month. These are real barriers and I don't want to gloss over them.
+Outpatient addiction therapy sessions typically run between $100 and $250 per session without insurance, depending on your region and the provider's credentials. Intensive outpatient programs can run significantly more per week. Residential treatment, if clinically warranted, can cost thousands per month. These are real barriers and should not be glossed over.
 
 What most people don't realize is that the Mental Health Parity and Addiction Equity Act requires most insurance plans to cover substance use disorder treatment at the same level as medical or surgical treatment. That means if your plan covers 20 therapy sessions for depression, it should cover 20 sessions for addiction. Insurers sometimes apply this inconsistently, and appealing a denial is often worth it.
 
 Community mental health centers and federally qualified health centers offer sliding-scale fees. SAMHSA's locator will help you find these. There are also state-funded programs for people without insurance, with eligibility varying by state.
 
-For self-directed support between sessions, some people find structured CBT workbooks genuinely helpful. *The Addiction Recovery Workbook* by Paula A. Zimbrean is one option to consider. You can find it on Amazon (note: this site may earn a small commission on purchases made through our links). It's not a substitute for a therapist, but it gives you something to do with the hours between appointments. Bring the exercises you complete to your next session so your therapist can build on them.
+For self-directed support between sessions, some people find structured CBT workbooks helpful. *The Addiction Recovery Workbook* by Paula A. Zimbrean is one option to consider. You can find it on Amazon (note: this site may earn a small commission on purchases made through these links). It's not a substitute for a therapist, but it gives you something to do with the hours between appointments. Bring the exercises you complete to your next session so your therapist can build on them.
 
 ---
 

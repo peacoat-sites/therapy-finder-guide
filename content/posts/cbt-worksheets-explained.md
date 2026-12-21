@@ -31,7 +31,7 @@ That's not a motivation problem. It's a context problem. Nobody told them what t
 
 Cognitive Behavioral Therapy worksheets are structured writing exercises built around one central idea: your thoughts, feelings, and behaviors are connected, and you can learn to interrupt unhelpful patterns by examining them on paper. That's the whole thing. Everything else flows from that.
 
-Some people turn that abstract idea into something genuinely useful for themselves, while others spend months filling out worksheets mechanically without getting much out of them. The difference almost always comes down to whether they understood what they were doing and why.
+Some people turn that abstract idea into something useful for themselves, while others spend months filling out worksheets mechanically without getting much out of them. The difference almost always comes down to whether they understood what they were doing and why.
 
 <div class="value-module">
  <div class="vm-head">Common CBT Worksheet Types Compared</div>
@@ -68,7 +68,7 @@ CBT isn't one fixed technique. It's a family of approaches, and the worksheets r
 
 **Safety behavior worksheets** come up frequently in treatment for social anxiety and OCD. They're designed to help you identify the subtle things you do to manage anxiety in situations (like rehearsing what you'll say before a phone call) and test what happens when you don't do them.
 
-Most people don't actually need all of these. A solid thought record and a behavioral activation log cover the majority of what people use them for. I'd skip the elaborate workbooks aimed at doing twelve different CBT techniques simultaneously, at least until you've got the basics down.
+Most people don't actually need all of these. A solid thought record and a behavioral activation log cover the majority of what people use them for. The elaborate workbooks aimed at doing twelve different CBT techniques simultaneously are best skipped, at least until the basics are down.
 
 If you're looking for a reliable starting point on your own, [The Feeling Good Handbook by David D. Burns](https://www.amazon.com/Feeling-Good-Handbook-David-Burns/dp/0452281326?tag=contentportfo-20) remains one of the most practical introductions to CBT worksheets in print. (Full disclosure: this site may earn a small commission on that link.) Burns explains the reasoning behind each tool in plain language, which makes the difference between doing the worksheets and actually understanding them.
 
@@ -92,7 +92,7 @@ Date your worksheets and keep them. After a few weeks, patterns will emerge. You
 
 Worksheets are a tool, not a treatment. That distinction matters.
 
-They're genuinely useful for people who are in therapy and want something to work with between sessions. They're useful for people with mild-to-moderate anxiety or low mood who want a structured way to examine their thinking. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) offers solid psychoeducation resources that can help contextualize where CBT worksheets fit within a broader approach to mental health care.
+They're useful for people who are in therapy and want something to work with between sessions. They're useful for people with mild-to-moderate anxiety or low mood who want a structured way to examine their thinking. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) offers solid psychoeducation resources that can help contextualize where CBT worksheets fit within a broader approach to mental health care.
 
 What they're not: a replacement for professional support if you're dealing with trauma, severe depression, active suicidal ideation, or anything that's significantly disrupting your daily functioning. In those situations, worksheets might still have a role, but that role should be decided with a therapist. Please don't try to CBT your way through a crisis alone.
 

@@ -10,7 +10,7 @@ slug: "therapy-vs-medication-for-depression-which-is-better"
 affiliate_disclosure: true
 faqs:
   - q: "Is therapy or medication better for long-term depression?"
-    a: "For chronic, long-term depression, research generally supports a combination of both, but therapy may provide more lasting benefit after treatment ends because it builds skills that remain with you. Medication is appropriate for long-term maintenance in many cases as well, particularly with recurrent depression. This is genuinely a question to work out with a psychiatrist or therapist who knows your history."
+    a: "For chronic, long-term depression, research generally supports a combination of both, but therapy may provide more lasting benefit after treatment ends because it builds skills that remain with you. Medication is appropriate for long-term maintenance in many cases as well, particularly with recurrent depression. This is a question to work out with a psychiatrist or therapist who knows your history."
   - q: "Can I do therapy without medication for severe depression?"
     a: "It's possible, but the evidence suggests severe depression responds better to medication, often in combination with therapy. Severe symptoms can make it hard to engage with and benefit from therapy alone. A psychiatrist can help you assess where you fall on the severity spectrum and what's appropriate."
   - q: "How long does it take to know if antidepressants are working?"
@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-The honest answer nobody wants to hear is: you probably can't know which one is right for you without trying. And that uncertainty is genuinely hard to sit with when you're depressed and barely have the energy to make coffee in the morning, let alone research treatment options.
+The honest answer nobody wants to hear is: you probably can't know which one is right for you without trying. And that uncertainty is hard to sit with when you're depressed and barely have the energy to make coffee in the morning, let alone research treatment options.
 
 The "therapy vs. medication" framing is itself part of the problem. It forces a competition where there doesn't need to be one. Most people who improve use both therapy and medication, at least for a period. The either/or question may be less useful than considering both options.
 
@@ -48,7 +48,7 @@ Long-term outcomes differ between approaches. Therapy may have a more durable ef
 
 ## What therapy actually does (and doesn't do)
 
-Therapy is not just talking about your feelings. I say this because that misconception stops a lot of people, particularly men, from ever starting. CBT, which is the most researched approach for depression, is structured, somewhat skills-based, and very focused on the relationship between your thoughts, behaviors, and mood. A good CBT therapist will assign you homework. They'll ask you to track your thoughts, test assumptions, schedule activities that counteract withdrawal. It can feel almost clinical.
+Therapy is not just talking about your feelings. That misconception stops a lot of people, particularly men, from ever starting. CBT, which is the most researched approach for depression, is structured, somewhat skills-based, and very focused on the relationship between your thoughts, behaviors, and mood. A good CBT therapist will assign you homework. They'll ask you to track your thoughts, test assumptions, schedule activities that counteract withdrawal. It can feel almost clinical.
 
 Other modalities matter too. Behavioral Activation is a stripped-down approach that focuses specifically on getting you moving and re-engaging with life (strong evidence base, underrated). IPT (Interpersonal Therapy) works well when depression is tied to grief, role transitions, or relationship conflict. ACT (Acceptance and Commitment Therapy) takes a different angle entirely, less about changing thoughts, more about changing your relationship to them.
 
@@ -56,7 +56,7 @@ What therapy won't do is fix a chemical imbalance quickly. The "chemical imbalan
 
 Cost is real. A weekly therapy session in a major city runs $150 to $300 out of pocket. With insurance it can be much lower, but insurance coverage for mental health remains inconsistent and frustrating. If cost is a genuine barrier, community mental health centers, graduate training clinics, and platforms like Open Path Collective (sessions starting around $30 to $80) are legitimate lower-cost options.
 
-If you want to start building some CBT skills on your own while you're figuring out next steps, *Mind Over Mood* by Christine Padesky is one of the best self-help resources grounded in actual clinical evidence. It won't replace a therapist, but for mild symptoms, some people find it genuinely useful as a starting point.
+If you want to start building some CBT skills on your own while you're figuring out next steps, *Mind Over Mood* by Christine Padesky is one of the best self-help resources grounded in actual clinical evidence. It won't replace a therapist, but for mild symptoms, some people find it useful as a starting point.
 
 ## What medication actually does (and doesn't do)
 
@@ -70,13 +70,13 @@ Psychiatrists prescribe medication. Your primary care doctor can too, and many p
 
 ## When combination treatment makes the most sense
 
-I mentioned earlier that combination treatment is common among people who get better. The evidence most strongly supports it in these situations:
+As noted earlier, combination treatment is common among people who get better. The evidence most strongly supports it in these situations:
 
 Severe or recurrent depression. Moderate depression that hasn't responded to one approach alone. Situations where someone needs faster symptom relief (medication can help stabilize someone faster) while also building coping skills and addressing underlying patterns (therapy's domain). Dysthymia, which is a lower-grade but persistent depression lasting two or more years, tends to respond particularly well to combined treatment.
 
 There's a practical sequencing question too. Some people start medication, stabilize, and then begin therapy from a place where they can actually engage with it. Others start therapy and find that medication becomes necessary partway through when depression worsens. There's no single right sequence.
 
-The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has a helpline (1-800-950-NAMI) and genuinely useful resources if you're trying to understand your options and don't know where to start. They're not just for people in crisis.
+The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has a helpline (1-800-950-NAMI) and useful resources if you're trying to understand your options and don't know where to start. They're not just for people in crisis.
 
 ## The factors that actually help you decide
 

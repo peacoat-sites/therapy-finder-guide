@@ -12,7 +12,7 @@ faqs:
  - q: "Is 6 sessions of therapy enough to see results?"
    a: "For very specific, focused concerns like preparing for a particular anxiety-inducing situation or processing a recent loss, 6 sessions can be meaningful. But for most mental health concerns, 6 sessions is really just the beginning. Research suggests that 15 to 20 sessions is closer to where many people start experiencing lasting, clinically significant change. That said, even a handful of sessions can provide useful perspective and coping tools. Talk openly with your therapist about what's realistic for your specific situation."
  - q: "Does therapy get harder before it gets better?"
-   a: "For many people, yes. This is one of the least-discussed realities of the process. Once the initial relief of starting therapy fades, you often move into material that's genuinely uncomfortable: patterns, memories, or dynamics you've avoided for a reason. This isn't a sign you're going backward. It's often a sign you're getting somewhere real. A good therapist will normalize this and help you track progress that isn't always linear."
+   a: "For many people, yes. This is one of the least-discussed realities of the process. Once the initial relief of starting therapy fades, you often move into material that's uncomfortable: patterns, memories, or dynamics you've avoided for a reason. This isn't a sign you're going backward. It's often a sign you're getting somewhere real. A good therapist will normalize this and help you track progress that isn't always linear."
  - q: "Can I do therapy faster by going more than once a week?"
    a: "Sometimes, yes. More frequent sessions can be particularly helpful in the early stages of treatment, during a crisis period, or when working through specific trauma processing protocols like EMDR. Twice-weekly sessions compress the timeline for some modalities. However, this isn't always clinically appropriate, and it's not a simple multiplier. More sessions require more emotional bandwidth between sessions, not less. This is a conversation to have with your therapist based on your specific goals and capacity."
  - q: "How do I know if my therapist is actually qualified for what I'm dealing with?"
@@ -33,7 +33,7 @@ There is no universal answer, and anyone who gives you one with total confidence
 
 **"Therapy means something is wrong with you"**: Most people assume therapy is a last resort, something you do only when you're broken or in crisis. But research shows 90% of therapy clients report therapy as beneficial for general life improvement, not just symptom relief. The American Psychological Association found that therapy-goers cite goals like "personal growth," "relationship skills," and "life direction" just as often as treating diagnosed conditions. Therapy isn't a diagnostic stamp; it's a tool. Athletes use coaches to improve already-good performance. Executives use therapists the same way, to optimize mental performance and navigate life's normal complexity.
 
-That sounds a little harsh, I know. But hear me out.
+That may sound a little harsh, but the reasoning is worth considering.
 
 The question assumes therapy is like a course of antibiotics. Take the full round, problem solved. Therapy is closer to physical rehabilitation after an injury. A sprained ankle and a torn ACL both send you to the same type of professional, but they don't have the same recovery arc. Neither does a situational bout of anxiety after a job loss and a decade of complex trauma.
 
@@ -50,7 +50,7 @@ What the data does suggest: the first 8 to 12 sessions are often the most tellin
 | EMDR | 6-12 sessions (single-incident trauma) | Single-incident trauma (car accident, specific assault) | Longer for complex/repeated trauma | 
 | Psychodynamic Therapy | Varies, often years | Unconscious patterns, early relationship patterns | No predetermined timeline, deep exploratory work |
 
-This is where the picture gets genuinely interesting, because different therapeutic modalities are literally designed with different time horizons in mind.
+This is where the picture gets interesting, because different therapeutic modalities are literally designed with different time horizons in mind.
 
 **Cognitive Behavioral Therapy (CBT)** is the most researched short-term approach. For conditions like panic disorder, specific phobias, or mild to moderate depression, structured CBT protocols typically run 12 to 20 sessions. The model is skills-based. You learn to identify distorted thought patterns, practice challenging them, and gradually change behaviors. It's structured enough that many CBT workbooks, like [The Cognitive Behavioral Workbook for Anxiety by William Knaus](https://www.amazon.com/s?k=cognitive+behavioral+workbook+anxiety&tag=contentportfo-20), can supplement your sessions meaningfully. (Heads up: this site may earn a small commission on purchases through links like that one.)
 
@@ -58,13 +58,13 @@ This is where the picture gets genuinely interesting, because different therapeu
 
 **EMDR (Eye Movement Desensitization and Reprocessing)** for single-incident trauma, say a car accident or a specific assault, can sometimes show significant results in 6 to 12 sessions. Complex trauma, meaning repeated adverse experiences over time, takes considerably longer.
 
-**Psychodynamic therapy** doesn't operate on a predetermined timeline at all. It works by exploring unconscious patterns rooted in early relationships and life history. Some people stay in this kind of therapy for years, not because they're stuck, but because they're doing deep, layered work that genuinely takes time to unfold.
+**Psychodynamic therapy** doesn't operate on a predetermined timeline at all. It works by exploring unconscious patterns rooted in early relationships and life history. Some people stay in this kind of therapy for years, not because they're stuck, but because they're doing deep, layered work that takes time to unfold.
 
 If your therapist hasn't told you what modality they primarily use, ask. It's one of the most practical questions you can start with.
 
 ## The Factors That Actually Predict Your Personal Timeline
 
-Here's where I want to be really direct, because these factors matter more than most articles let on.
+To be direct, these factors matter more than most articles let on.
 
 **Severity and duration of symptoms.** Acute stress following a recent loss responds faster than a depression that's been building since adolescence. That's not pessimism, just mechanics.
 
@@ -92,9 +92,9 @@ No tier here is better than the other. Long-term therapy isn't a sign you're mor
 
 Many people hit week 10 or 12 and conclude it's not working. Sometimes that assessment is accurate. Often it's not.
 
-There's actually a documented phenomenon in which a small percentage of clients genuinely get worse in therapy. This is real and worth knowing about. It's not common, but it can happen, particularly when the therapeutic approach is mismatched to the client's needs or when the therapist lacks specific training for that presenting issue.
+There's actually a documented phenomenon in which a small percentage of clients get worse in therapy. This is real and worth knowing about. It's not common, but it can happen, particularly when the therapeutic approach is mismatched to the client's needs or when the therapist lacks specific training for that presenting issue.
 
-More often, what people describe as "stuck" is actually the slow, unglamorous middle phase of therapy. The initial relief of finally talking to someone has faded. You haven't yet seen the changes show up in your daily life. This phase genuinely is harder than the beginning.
+More often, what people describe as "stuck" is actually the slow, unglamorous middle phase of therapy. The initial relief of finally talking to someone has faded. You haven't yet seen the changes show up in your daily life. This phase is harder than the beginning.
 
 A few practical steps if you're questioning whether things are moving:
 
@@ -106,7 +106,7 @@ A few practical steps if you're questioning whether things are moving:
 
 4. **Check the practical stuff.** Are you seeing your therapist consistently? Are you doing any reflection between sessions? Even keeping a simple journal or using a tool like [The Anxiety and Worry Workbook by Clark and Beck](https://www.amazon.com/s?k=anxiety+and+worry+workbook+clark+beck&tag=contentportfo-20) can accelerate what happens in the room. (Always confirm with your therapist that any supplemental tool is a good fit for your situation.)
 
-5. **Evaluate fit honestly.** Therapeutic alliance is one of the strongest predictors of outcome in the research literature. If you've been seeing someone for 3 months and still don't feel like they genuinely understand you, that's data worth taking seriously.
+5. **Evaluate fit honestly.** Therapeutic alliance is one of the strongest predictors of outcome in the research literature. If you've been seeing someone for 3 months and still don't feel like they understand you, that's data worth taking seriously.
 
 If you're not sure where to find a new therapist or want to explore options, [SAMHSA's treatment locator at findtreatment.gov](https://findtreatment.gov/) is a solid starting point. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) also offers a helpline and can help you understand your options, including how to think about insurance coverage and care levels.
 
@@ -114,7 +114,7 @@ If you're not sure where to find a new therapist or want to explore options, [SA
 
 This question doesn't get talked about enough. Most people assume therapy ends when they feel fine. But "fine" is too low a bar.
 
-Therapy is typically complete when the goals you came in with have been addressed, when you have enough tools and self-awareness to handle future challenges without necessarily needing a session to process them, and when the work feels genuinely complete rather than abandoned.
+Therapy is typically complete when the goals you came in with have been addressed, when you have enough tools and self-awareness to handle future challenges without necessarily needing a session to process them, and when the work feels complete rather than abandoned.
 
 A good therapist should be regularly revisiting goals with you and actively planning toward closure, not keeping you indefinitely. If you've been in therapy for years and nobody's ever raised the question of what completion might look like, that's worth raising yourself.
 
@@ -122,7 +122,7 @@ Ending therapy doesn't mean you can never go back. Many people do a course of th
 
 ---
 
-The honest truth is that asking "how long will therapy take" before you start is like asking how long it takes to get fit before you've seen a doctor about what you're working with. It's a reasonable question, but the answer depends on too many variables to give you a single number. What I can tell you is that showing up consistently, being honest with your therapist, and asking hard questions along the way will shorten the timeline more than almost anything else. The process doesn't have to be perfect to be working. It just has to keep moving.
+The honest truth is that asking "how long will therapy take" before you start is like asking how long it takes to get fit before you've seen a doctor about what you're working with. It's a reasonable question, but the answer depends on too many variables to give you a single number. What can be said is that showing up consistently, being honest with your therapist, and asking hard questions along the way will shorten the timeline more than almost anything else. The process doesn't have to be perfect to be working. It just has to keep moving.
 
 ## Sources & References
 

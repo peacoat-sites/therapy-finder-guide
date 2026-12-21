@@ -14,9 +14,9 @@ faqs:
  - q: "Is it normal to feel worse at the start of therapy?"
    a: "Yes, and this is one of the most important things to understand. When you begin talking about things you've been avoiding or suppressing, there's often a temporary increase in distress. This is sometimes called the 'therapy dip' and it doesn't mean therapy is failing. If the feeling of getting worse persists for many weeks without any sense of direction or understanding, that's when it's worth raising with your therapist."
  - q: "What if I like my therapist but don't feel like we're making progress?"
-   a: "Liking your therapist matters a lot, and the therapeutic alliance is genuinely one of the strongest predictors of good outcomes. But warmth alone isn't treatment. You can like someone and still need a different approach, a different modality, or even an adjunct resource like a structured workbook. Try having a direct conversation about your goals and whether the current approach is aligned with them. Psychology Today's therapist directory lets you filter by specialty and modality if you ever do need to find someone new."
+   a: "Liking your therapist matters a lot, and the therapeutic alliance is one of the strongest predictors of good outcomes. But warmth alone isn't treatment. You can like someone and still need a different approach, a different modality, or even an adjunct resource like a structured workbook. Try having a direct conversation about your goals and whether the current approach is aligned with them. Psychology Today's therapist directory lets you filter by specialty and modality if you ever do need to find someone new."
  - q: "Can I track my progress between sessions on my own?"
-   a: "Absolutely, and I'd encourage it. Journaling between sessions is one of the most consistent predictors of therapy outcomes. You don't have to write essays. Even brief notes about your mood, a reaction you had, or a pattern you noticed can give you and your therapist valuable data. A structured mindfulness or CBT workbook can provide prompts if blank pages feel daunting. (Disclosure: this site may earn a commission from qualifying purchases.)"
+   a: "Absolutely, and it is encouraged. Journaling between sessions is one of the most consistent predictors of therapy outcomes. You don't have to write essays. Even brief notes about your mood, a reaction you had, or a pattern you noticed can give you and your therapist valuable data. A structured mindfulness or CBT workbook can provide prompts if blank pages feel daunting. (Disclosure: this site may earn a commission from qualifying purchases.)"
  - q: "Should I switch therapists if I'm not sure therapy is working?"
    a: "Not necessarily, and not immediately. The first step is a direct conversation with your current therapist. Switching too quickly can sometimes replicate an avoidance pattern rather than solve a real problem. But if you've had that honest conversation, given it a fair amount of time, and still see no movement and no explanation you find credible, then seeking a second opinion or a different provider is a legitimate and healthy choice. It's not betrayal. It's self-advocacy."
 author: "Therapy Finder Guide Editorial Team"
@@ -29,7 +29,7 @@ Maybe you've been going to therapy for six weeks, or six months, and you're sitt
 
 That question is one of the most common ones people have about therapy, and it deserves a real answer.
 
-Therapy isn't like a broken arm. There's no X-ray to confirm the healing. Progress is often invisible before it becomes obvious, and the markers that actually matter aren't always the ones people expect. If you're genuinely trying to figure this out, start here: the answer lives in small moments between sessions, not in some dramatic turning point.
+Therapy isn't like a broken arm. There's no X-ray to confirm the healing. Progress is often invisible before it becomes obvious, and the markers that actually matter aren't always the ones people expect. For anyone trying to figure this out, a good place to start is this: the answer lives in small moments between sessions, not in some dramatic turning point.
 
 ## What Progress in Therapy Actually Looks Like
 
@@ -76,7 +76,7 @@ Watch for these signs that something needs to change:
 | EMDR | Trauma-focused | Traumatic memory becomes distant or neutral, memory shifts from "wound" to "fact" | After targeted memory processing sessions |
 | DBT | Skills-focused | Demonstrable use of skills in real situations (distress tolerance, emotional regulation, interpersonal effectiveness) | Ongoing skill application tracking |
 
-The *timeline* and *texture* of progress look genuinely different depending on what kind of therapy you're in.
+The *timeline* and *texture* of progress look different depending on what kind of therapy you're in.
 
 **Cognitive Behavioral Therapy (CBT)** is goal-oriented and usually time-limited. Progress tends to be more measurable: you're completing thought records, your depression symptom scores (therapists often use tools like the PHQ-9) are trending down, you're practicing exposures. If you're in CBT and can't point to any behavioral change after 8-12 sessions, raise that with your therapist.
 
@@ -121,7 +121,7 @@ If your therapist becomes defensive or dismissive in response to that question, 
 
 You might also want to bring concrete examples. "Last month I handled this situation differently, and I'm not sure if that's connected to our work" is a great conversation starter. Therapists often see patterns you can't, and this kind of specificity helps them give you better feedback.
 
-The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) also offers guidance on what to expect from mental health treatment and how to advocate for yourself within the system, which can be genuinely useful if you're not sure how to raise concerns.
+The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) also offers guidance on what to expect from mental health treatment and how to advocate for yourself within the system, which can be useful if you're not sure how to raise concerns.
 
 Progress in therapy is real even when it's hard to see. The fact that you're asking whether it's working means you're paying attention, and that attention itself is part of the process. You don't have to wait for a revelation. You just have to keep looking at the small moments, keep the conversation honest with your therapist, and trust that growth rarely announces itself before it's already happened.
 

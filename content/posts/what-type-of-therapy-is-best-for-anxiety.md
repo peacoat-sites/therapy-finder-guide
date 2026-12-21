@@ -30,11 +30,11 @@ Most articles about anxiety therapy do one of two things: they list every therap
 
 So let's do this properly.
 
-Anxiety isn't a single thing, and treatment isn't one-size-fits-all, even though the research landscape narrows it down considerably. There are genuinely better and worse starting points. Many people spend months in the wrong type of therapy because they weren't told upfront what approach fits their specific anxiety.
+Anxiety isn't a single thing, and treatment isn't one-size-fits-all, even though the research landscape narrows it down considerably. There are better and worse starting points. Many people spend months in the wrong type of therapy because they weren't told upfront what approach fits their specific anxiety.
 
 ## The Short Answer (Before We Get Into It)
 
-If I had to pick a starting point for most people with generalized anxiety, [social anxiety](/therapy-for-social-anxiety/), panic disorder, or specific phobias, it's Cognitive Behavioral Therapy. CBT has more randomized controlled trial support than any other modality for anxiety disorders. A 2021 meta-analysis in *Psychological Medicine* covering over 11,000 participants found CBT produced clinically significant improvement in roughly 60% of cases across anxiety disorders. That's not magic, but it's the highest consistent hit rate in the literature.
+For most people with generalized anxiety, [social anxiety](/therapy-for-social-anxiety/), panic disorder, or specific phobias, the usual starting point is Cognitive Behavioral Therapy. CBT has more randomized controlled trial support than any other modality for anxiety disorders. A 2021 meta-analysis in *Psychological Medicine* covering over 11,000 participants found CBT produced clinically significant improvement in roughly 60% of cases across anxiety disorders. That's not magic, but it's the highest consistent hit rate in the literature.
 
 That said, "most people" isn't you. And there's a real argument for starting somewhere different depending on what's driving your anxiety, what your history looks like, and, frankly, what you'll actually stick with.
 
@@ -72,7 +72,7 @@ Here's how the main therapy types stack up for anxiety, as of July 2026, based o
 | Mindfulness-Based CBT (MBCT) | Recurrent anxiety, anxiety + depression | 8 weeks (group) | Moderate-strong | Better for relapse prevention than acute anxiety |
 | Psychodynamic Therapy | Anxiety with unclear origins, relationship patterns | Variable, often longer | Moderate | Slower results; less structured |
 
-ACT deserves a specific mention because it's genuinely underused. Where CBT asks you to challenge and change anxious thoughts, ACT asks you to change your relationship with them. You're not trying to eliminate anxiety; you're learning to do what matters to you even while anxiety is present. For people who've tried CBT and found the thought-restructuring piece frustrating or unconvincing, ACT is often the next best bet. Some people respond to its frame much faster.
+ACT deserves a specific mention because it's underused. Where CBT asks you to challenge and change anxious thoughts, ACT asks you to change your relationship with them. You're not trying to eliminate anxiety; you're learning to do what matters to you even while anxiety is present. For people who've tried CBT and found the thought-restructuring piece frustrating or unconvincing, ACT is often the next best bet. Some people respond to its frame much faster.
 
 ## How to Actually Find the Right Therapist
 
@@ -84,17 +84,17 @@ A therapist saying "I use CBT" on their profile doesn't tell you much. Lots of t
 - Named training programs or certifications (ABCT membership, IOCDF-certified for OCD work)
 - Language about structured treatment, exposure work, or skills practice (vague language often signals vague treatment)
 
-Psychology Today's therapist directory lets you filter by specialty, therapy type, and insurance, and it's the most reliable starting point I know for this kind of specific search. For people who aren't sure where to begin, the National Alliance on Mental Illness also runs a helpline (1-800-950-NAMI) where you can talk to someone who can help you figure out what type of help fits your situation.
+Psychology Today's therapist directory lets you filter by specialty, therapy type, and insurance, which makes it a reliable starting point for this kind of specific search. For people who aren't sure where to begin, the National Alliance on Mental Illness also runs a helpline (1-800-950-NAMI) where you can talk to someone who can help you figure out what type of help fits your situation.
 
 If in-person therapy isn't accessible, telehealth has expanded enormously. The evidence on video-delivered CBT is solid: a 2020 Cochrane review found no clinically meaningful difference in outcomes between video and in-person CBT for anxiety. Cost currently ranges from roughly $100-$250 per session out of pocket depending on location and therapist experience, with insurance coverage varying widely. If cost is the real barrier, look at community mental health centers, university training clinics (which often offer sliding-scale fees starting around $20-40/session), and platforms like Open Path Collective.
 
 ## What If You Want to Do Something Between Sessions?
 
-This is where I'll put in a practical word for self-directed tools, not as a replacement for therapy, but as a legitimate complement.
+This is where a practical word for self-directed tools fits, not as a replacement for therapy, but as a legitimate complement.
 
-A good CBT workbook can meaningfully accelerate your progress if you're already in therapy. *The Anxiety and Worry Workbook* by Clark and Beck is one I'd recommend to anyone starting CBT. For ACT, *The Happiness Trap* by Russ Harris is accessible and practical. Both are available on Amazon (disclosure: this site may earn a commission on purchases made through affiliate links). Mindfulness tools like the Insight Timer app or a simple guided meditation practice have decent evidence behind them for reducing baseline anxiety, even if they're not a substitute for structured treatment.
+A good CBT workbook can meaningfully accelerate your progress if you're already in therapy. *The Anxiety and Worry Workbook* by Clark and Beck is a strong choice for anyone starting CBT. For ACT, *The Happiness Trap* by Russ Harris is accessible and practical. Both are available on Amazon (disclosure: this site may earn a commission on purchases made through affiliate links). Mindfulness tools like the Insight Timer app or a simple guided meditation practice have decent evidence behind them for reducing baseline anxiety, even if they're not a substitute for structured treatment.
 
-One thing I'd skip: most anxiety apps that aren't built on CBT or ACT principles. They're often dressed-up mood trackers with no therapeutic engine underneath.
+One thing worth skipping: most anxiety apps that aren't built on CBT or ACT principles. They're often dressed-up mood trackers with no therapeutic engine underneath.
 
 ## Sources
 

@@ -12,7 +12,7 @@ faqs:
  - q: "Is calling 988 really confidential? Will they send police?"
    a: "Calls to 988 are confidential. Counselors operate under the same confidentiality principles as licensed therapists. Emergency services are only contacted in situations where a counselor determines there is an imminent risk of harm and no other option is available. This represents a very small percentage of calls. The vast majority of conversations stay between you and the counselor."
  - q: "Can I get real therapy for free, or is it always a compromise?"
-   a: "Community mental health centers and university training clinics offer genuinely structured, ongoing therapy at no cost. University clinics in particular provide evidence-based treatment under licensed supervision. It's not a lesser product. It's a different delivery model, and for many people it works well."
+   a: "Community mental health centers and university training clinics offer structured, ongoing therapy at no cost. University clinics in particular provide evidence-based treatment under licensed supervision. It's not a lesser product. It's a different delivery model, and for many people it works well."
  - q: "What if I don't want to talk, I just need information?"
    a: "SAMHSA's National Helpline (1-800-662-4357) is specifically designed as an information and referral service. You don't have to be in crisis. You can call to ask: 'What options exist for someone in my situation?' They'll help you find local services."
  - q: "Are mental health apps actually effective?"
@@ -59,11 +59,11 @@ Here's what you actually need to know: you don't have to give your name. They wo
 
 Beyond crisis support, there's a whole tier of actual therapy options that most people have no idea exists.
 
-**[Community Mental Health Centers](/how-to-find-an-affordable-therapist-near-me/)** might be the single most underused resource in America. These are state-funded clinics that have to provide services whether you can pay or not. They use sliding scale fees, meaning you pay based on your income. If you're at or below the poverty line, it genuinely costs zero. Find your local center at findtreatment.gov using SAMHSA's locator tool.
+**[Community Mental Health Centers](/how-to-find-an-affordable-therapist-near-me/)** might be the single most underused resource in America. These are state-funded clinics that have to provide services whether you can pay or not. They use sliding scale fees, meaning you pay based on your income. If you're at or below the poverty line, it costs zero. Find your local center at findtreatment.gov using SAMHSA's locator tool.
 
 **Federally Qualified Health Centers (FQHCs)** work similarly. They get federal funding and are legally required to serve everyone on a sliding scale. Many have mental health staff integrated with primary care, so you can see a therapist alongside your regular doctor. Search by zip code at findahealthcenter.hrsa.gov.
 
-**University training clinics** are something I wish everyone knew about. Psychology and counseling graduate programs train students by having them work with real clients under supervision from licensed clinicians. Sessions run free to extremely cheap. The supervision is actually pretty rigorous. If you're okay with your therapist being in training, this is legit solid for ongoing support.
+**University training clinics** are an option that more people could benefit from knowing about. Psychology and counseling graduate programs train students by having them work with real clients under supervision from licensed clinicians. Sessions run free to extremely cheap. The supervision is actually pretty rigorous. For people who are okay with their therapist being in training, this can be a solid option for ongoing support.
 
 **Open Path Collective** (openpathcollective.org) isn't free, but it's close: $30 to $80 per session. It matters because it actually closes the gap between "I can't afford therapy" and real access. Therapists on the platform agreed to charge reduced rates.
 

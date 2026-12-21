@@ -53,7 +53,7 @@ Schema therapy also introduced the concept of "schema modes," which are emotiona
 | EMDR | 6-12 sessions typical | Traumatic memories and processing | Bilateral stimulation, memory processing |
 | Somatic Therapy | Variable | Mind-body connection and trauma | Body awareness, movement, somatic techniques |
 
-This is where schema therapy diverges most noticeably from other approaches, and honestly, it's where I think it earns its reputation.
+This is where schema therapy diverges most noticeably from other approaches, and it is where the approach earns its reputation.
 
 The therapy works on three levels simultaneously: cognitive (examining the beliefs), behavioral (changing the patterns), and experiential (actually *feeling* differently through techniques like imagery rescripting and chairwork). That last category is the one that surprises people.
 
@@ -71,7 +71,7 @@ A session-by-session look at how this progresses:
 
 **Healthy adult development:** The long-term goal of schema therapy isn't just insight. It's building what Young called the "healthy adult mode," an internal capacity to meet your own emotional needs, set limits with yourself and others, and engage with life from a less defended place.
 
-The typical treatment length is longer than CBT. Realistically, schema therapy often runs 50 to 100+ sessions for complex presentations. For people with borderline personality disorder or significant childhood trauma, two to four years isn't unusual. That's a real commitment of time and money, and I'd rather be straight with you about that than have you feel blindsided at session twelve.
+The typical treatment length is longer than CBT. Realistically, schema therapy often runs 50 to 100+ sessions for complex presentations. For people with borderline personality disorder or significant childhood trauma, two to four years isn't unusual. That's a real commitment of time and money, and it is better to be upfront about that than to leave anyone feeling blindsided at session twelve.
 
 ## Who It's Designed For (and Who It Might Not Suit)
 
@@ -81,7 +81,7 @@ It has the strongest evidence base for borderline personality disorder. A landma
 
 Beyond BPD, schema therapy is used for chronic depression and dysthymia, eating disorders (particularly those connected to shame or control schemas), relationship difficulties where the same painful pattern repeats, anxiety disorders with deep-seated perfectionism or defectiveness schemas, and complex PTSD.
 
-Where I'd be more hesitant: if you're dealing with a discrete, recent-onset problem (say, anxiety that developed after a specific stressful event in the last year), schema therapy might be more than you need. Standard CBT or EMDR might get you there faster. Schema therapy's power comes from going back to the root. If there isn't a deep root driving the current problem, that excavation process might not be the most efficient path.
+Where more hesitation is warranted: if the problem is discrete and recent-onset (say, anxiety that developed after a specific stressful event in the last year), schema therapy might be more than is needed. Standard CBT or EMDR might get there faster. Schema therapy's power comes from going back to the root. If there isn't a deep root driving the current problem, that excavation process might not be the most efficient path.
 
 What most people don't realize when they start is that schema therapy is also a *relational* therapy. The therapeutic relationship itself is considered a vehicle for healing. Young used the term "limited reparenting," meaning the therapist intentionally provides within appropriate professional limits some of the emotional experiences the client didn't get enough of in childhood: consistency, warmth, genuine care, honest feedback. This makes the fit between client and therapist unusually important. A technically skilled schema therapist who isn't a good interpersonal match for you is less effective than you'd want.
 
@@ -97,7 +97,7 @@ As of June 2026, a typical schema therapy session runs roughly $150 to $300+ per
 
 If you're in crisis or need support while you look for a therapist, please reach out to the [988 Suicide and Crisis Lifeline](https://988lifeline.org/) by calling or texting 988. Finding the right long-term therapist can take weeks, and you shouldn't have to manage alone in the meantime.
 
-If you want to understand schemas before your first session, or supplement your work with a therapist, Reinventing Your Life by Jeffrey Young and Janet Klosko is genuinely readable and has helped many people identify their own patterns outside of session. (Available [on Amazon here](https://www.amazon.com/Reinventing-Your-Life-Breakthrough-Program/dp/0452272041); the site may earn a small commission on purchases.) It's not a replacement for therapy, but it's a solid orienting text.
+If you want to understand schemas before your first session, or supplement your work with a therapist, Reinventing Your Life by Jeffrey Young and Janet Klosko is readable and has helped many people identify their own patterns outside of session. (Available [on Amazon here](https://www.amazon.com/Reinventing-Your-Life-Breakthrough-Program/dp/0452272041); the site may earn a small commission on purchases.) It's not a replacement for therapy, but it's a solid orienting text.
 
 Three worked examples from referral experience:
 

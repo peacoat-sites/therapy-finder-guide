@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people figure that once a therapist accepts their insurance, the hard part is done. It usually isn't. "In-network" isn't a guarantee that you can book an appointment. It's more like a starting point, and a frustrating one. Before you count on a name from your insurer's list, confirm that the therapist is still in your network, is taking new clients, and offers the type of therapy you need.
 
-Here's what actually woke me up to this: a 2022 Senate Finance Committee report found that nearly half of in-network mental health providers listed by major insurers were unreachable, not taking new patients, or not actually offering the services they claimed to have. There's even a name for it now: the ghost network problem. You call the number on your insurance card, get a list of providers, and a huge chunk of those names lead nowhere. That's the situation you're actually working with.
+A 2022 Senate Finance Committee report found that nearly half of in-network mental health providers listed by major insurers were unreachable, not taking new patients, or not actually offering the services they claimed to have. There's even a name for it now: the ghost network problem. You call the number on your insurance card, get a list of providers, and a huge chunk of those names lead nowhere. That's the situation you're actually working with.
 
 ## What "In-Network" Actually Means (and What It Doesn't)
 
@@ -39,7 +39,7 @@ Most states only require insurers to update directories every 90 days. Federal r
 
 ## How to Actually Find a Working In-Network Therapist
 
-This process genuinely requires more legwork than it should. But there's an actual sequence that works.
+This process requires more legwork than it should. But there's an actual sequence that works.
 
 **Step 1: Call your insurance member services line first.**
 

@@ -52,7 +52,7 @@ The strongest research supports it for children ages three to twelve. A 2001 met
 
 Adolescents can benefit too, though by thirteen or fourteen most teens do better with talk therapy or modalities like DBT. Don't rule it out for a mature eleven-year-old who still plays enthusiastically, and don't force it on a twelve-year-old who'd find it embarrassing.
 
-Some parents bring kids in for behavioral issues: hitting at school, tantrums way past the developmental norm, defiance that's escalating. Play therapy can help, but I'd encourage a full evaluation first to rule out sensory processing issues, ADHD, or learning differences driving the behavior. Play therapy and a diagnostic workup aren't mutually exclusive.
+Some parents bring kids in for behavioral issues: hitting at school, tantrums way past the developmental norm, defiance that's escalating. Play therapy can help, but a full evaluation is encouraged first to rule out sensory processing issues, ADHD, or learning differences driving the behavior. Play therapy and a diagnostic workup aren't mutually exclusive.
 
 Children who've experienced trauma, especially complex or developmental trauma, often do exceptionally well with Trauma-Focused Cognitive Behavioral Therapy (TF-CBT), which incorporates structured play and expressive activities. If your child has a trauma history, ask specifically whether a potential therapist is TF-CBT trained. The APT's [therapist finder](https://www.a4pt.org/search/custom.asp?id=1955) lets you filter by specialty.
 
@@ -82,7 +82,7 @@ If your family is in crisis or you're worried about a child's safety, don't wait
 
 You don't have to stay out of it. Parents who do their own reading and make small changes at home can reinforce what's happening in therapy sessions.
 
-If your child's therapist uses an expressive or feelings-based approach, a simple feelings journal or a workbook like *A Terrible Thing Happened* by Margaret M. Holmes can be genuinely helpful at home for kids processing scary events. For parents wanting to understand the theory better, *The Whole-Brain Child* by Daniel J. Siegel and Tina Payne Bryson is worth your time (affiliate link: the site may earn a small commission if you purchase through our links).
+If your child's therapist uses an expressive or feelings-based approach, a simple feelings journal or a workbook like *A Terrible Thing Happened* by Margaret M. Holmes can be helpful at home for kids processing scary events. For parents wanting to understand the theory better, *The Whole-Brain Child* by Daniel J. Siegel and Tina Payne Bryson is worth your time (affiliate link: the site may earn a small commission if you purchase through our links).
 
 Neither replaces therapy, but both extend the work. Ask the therapist what you can do. A good one will tell you.
 

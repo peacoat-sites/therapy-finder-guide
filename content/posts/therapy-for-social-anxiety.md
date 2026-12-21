@@ -49,7 +49,7 @@ Not all therapy is the same. When it comes to social anxiety specifically, the r
 
 **Exposure therapy** is part of CBT but worth its own mention. For social anxiety, exposure means deliberately entering feared situations in a gradual, planned way, starting with lower-stakes scenarios and working up. This isn't about throwing yourself into your worst nightmare and hoping for the best. A skilled therapist will build an "exposure hierarchy" with you, and you'll move through it at a pace that's challenging but not overwhelming.
 
-**Acceptance and Commitment Therapy (ACT)** works if traditional CBT feels too clinical. ACT doesn't try to eliminate anxious thoughts; it helps you change your relationship to them. You learn to notice the thought "everyone thinks I'm awkward," hold it loosely, and move toward what matters to you anyway. Some people find this framing genuinely liberating, especially those who've already done rounds of CBT with partial results.
+**Acceptance and Commitment Therapy (ACT)** works if traditional CBT feels too clinical. ACT doesn't try to eliminate anxious thoughts; it helps you change your relationship to them. You learn to notice the thought "everyone thinks I'm awkward," hold it loosely, and move toward what matters to you anyway. Some people find this framing liberating, especially those who've already done rounds of CBT with partial results.
 
 **Group therapy** is underutilized for social anxiety, and honestly, brilliant for it. The idea of sharing your fears with a room full of strangers can feel terrifying. But for social anxiety specifically, the group setting becomes an exposure opportunity built right into the treatment. Group therapy's real-time social interaction can produce breakthroughs that individual sessions may not, since the exposure happens in the moment.
 
@@ -116,7 +116,7 @@ Telehealth platforms have expanded access meaningfully for many people, though q
 
 ---
 
-The anxiety that makes you dread your own voice on a Zoom call, that narrows your world one avoided situation at a time, is genuinely treatable. Not managed-into-corners treatable. Meaningfully better, living-a-fuller-life treatable. The first step is usually the hardest one, not because the process is overwhelming, but because asking for help feels like the exact kind of thing social anxiety makes terrifying. You don't have to feel ready. You just have to start.
+The anxiety that makes you dread your own voice on a Zoom call, that narrows your world one avoided situation at a time, is treatable. Not managed-into-corners treatable. Meaningfully better, living-a-fuller-life treatable. The first step is usually the hardest one, not because the process is overwhelming, but because asking for help feels like the exact kind of thing social anxiety makes terrifying. You don't have to feel ready. You just have to start.
 
 ---
 

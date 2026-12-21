@@ -33,7 +33,7 @@ Let's sort this out properly.
 
 ## What Support Groups and Therapy Actually Are (and Why People Mix Them Up)
 
-The confusion is understandable. Both involve talking about hard things, often in a room (or a Zoom call) with other people who care. But the structure, the goal, and what you actually walk away with are genuinely different.
+The confusion is understandable. Both involve talking about hard things, often in a room (or a Zoom call) with other people who care. But the structure, the goal, and what you actually walk away with are different.
 
 A support group is a gathering of people who share a common experience. Grief. Addiction recovery. Chronic illness. Anxiety. Postpartum struggles. The loss of a child. Most support groups are peer-led, meaning there's no licensed clinician running the room. Some are facilitated by a trained volunteer or a social worker, but the emphasis is on shared experience rather than clinical treatment. You hear someone say exactly what you've been feeling but couldn't articulate, and something loosens in your chest. That's real. That's not nothing.
 
@@ -71,7 +71,7 @@ You should prioritize individual therapy when:
 - You want to understand specific patterns in your thinking and change them systematically
 - You've tried peer support and still feel stuck
 
-Finding a therapist can feel like a second job. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, specialty, location, and therapy type, which genuinely cuts the search time down. You're not just looking for a warm person who listens. You're looking for someone trained in the modality that matches what you're dealing with.
+Finding a therapist can feel like a second job. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, specialty, location, and therapy type, which cuts the search time down. You're not just looking for a warm person who listens. You're looking for someone trained in the modality that matches what you're dealing with.
 
 ## Support Group vs. Therapy: A Side-by-Side Comparison
 
@@ -109,9 +109,9 @@ Finding a therapist can feel like being told to "just apply for jobs." Here's ho
 3. When you contact a therapist, ask one practical question upfront: "Are you accepting new clients?" This saves time.
 4. Ask about their primary treatment approach and whether they have experience with your specific concern (trauma, OCD, relationship issues, grief, etc.).
 5. If cost is a barrier, ask about sliding scale fees. Many therapists offer them. Community mental health centers provide income-based services. Training clinics at universities often offer reduced-rate therapy with supervised graduate students.
-6. Give it at least four to six sessions before deciding a therapist isn't a good fit, unless something feels genuinely wrong or unsafe.
+6. Give it at least four to six sessions before deciding a therapist isn't a good fit, unless something feels wrong or unsafe.
 
-If you want to do some structured self-work in parallel while you're getting set up with professional care, CBT-based workbooks can be genuinely useful bridges. A book like *Mind Over Mood* by Greenberger and Padesky has solid evidence behind it.
+If you want to do some structured self-work in parallel while you're getting set up with professional care, CBT-based workbooks can be useful bridges. A book like *Mind Over Mood* by Greenberger and Padesky has solid evidence behind it.
 
 There's no single right answer here, and the "best" option is simply the one you'll actually use. A support group you attend consistently will do more for you than a therapist you cancel on three times out of anxiety. Starting somewhere, even imperfectly, matters. You don't have to have it all figured out before you take the first step. Most people who eventually find real relief started by making one small, imperfect attempt to reach out. Yours can be today.
 

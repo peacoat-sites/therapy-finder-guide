@@ -23,7 +23,7 @@ faqs:
   - q: "How do I find a therapist if I don't know where to start?"
     a: "The NAMI helpline (1-800-950-6264) can help point you toward local resources. Psychology Today's therapist finder lets you filter by specialty, insurance, and location. If cost is a barrier, look specifically for therapists who offer sliding-scale fees, or check whether your employer has an Employee Assistance Program (EAP), which often includes free sessions."
   - q: "Is online therapy as effective as in-person therapy?"
-    a: "The research here is genuinely mixed, but more positive than most people expect. For conditions like depression and anxiety, multiple studies have found online CBT to be roughly comparable in effectiveness to in-person delivery. It's probably not the right fit for everyone, particularly for trauma work or more severe presentations, but for many people, the accessibility advantage makes it the option they'll actually use, which matters more than theoretical comparisons."
+    a: "The research here is mixed, but more positive than most people expect. For conditions like depression and anxiety, multiple studies have found online CBT to be roughly comparable in effectiveness to in-person delivery. It's probably not the right fit for everyone, particularly for trauma work or more severe presentations, but for many people, the accessibility advantage makes it the option they'll actually use, which matters more than theoretical comparisons."
 ---
 
 Most people wait an average of 11 years between the first signs that something's wrong and the first time they actually sit down with a therapist. Eleven years. That figure comes from research cited by the National Alliance on Mental Illness, and it is a long time to carry something that might have responded to earlier help.
@@ -86,7 +86,7 @@ Note that insurance, community mental health centers, and sliding-scale fees can
 
 ## The "I've Tried Everything Else" Threshold
 
-Some people have genuinely put in real effort to feel better and just haven't gotten there. They've read the books (if you're in that camp, something like [The Cognitive Behavioral Workbook for Anxiety by William Knaus](https://www.amazon.com/dp/1572249447?tag=contentportfo-20) is a solid starting point, though it works best alongside professional support, not instead of it). They've tried meditation apps. They exercise, eat well, maintain their social connections. And they still feel like something is off.
+Some people have put in real effort to feel better and just haven't gotten there. They've read the books (if you're in that camp, something like [The Cognitive Behavioral Workbook for Anxiety by William Knaus](https://www.amazon.com/dp/1572249447?tag=contentportfo-20) is a solid starting point, though it works best alongside professional support, not instead of it). They've tried meditation apps. They exercise, eat well, maintain their social connections. And they still feel like something is off.
 
 If you've done everything right and still feel stuck, it's easy to assume the problem must be unusually severe. More often, "doing everything right and still struggling" points to something specific and treatable, such as a particular anxiety pattern, a sleep disorder, or an attachment wound that self-help tools simply aren't designed to reach. It's not a failure of effort. It's a signal that you need a different kind of tool.
 
@@ -102,7 +102,7 @@ Teenager, 16, increasing school avoidance that parents initially attributed to "
 
 In one situation, waiting isn't the right call. If you're experiencing thoughts of self-harm or suicide, even passively ("I just don't want to be here"), please don't wait. The [988 Suicide and Crisis Lifeline](https://988lifeline.org/) is available by call or text, right now, and it's a real resource with real trained people on the other end. That's not a dramatic escalation; it's a first step.
 
-The research on untreated depression and anxiety is not ambiguous: duration matters. Conditions that might have responded quickly to early intervention can become more entrenched over time. Not always, and I don't want to catastrophize, but the eleven-year gap I mentioned at the start has real costs attached to it.
+The research on untreated depression and anxiety is not ambiguous: duration matters. Conditions that might have responded quickly to early intervention can become more entrenched over time. This is not always the case, and the point is not to catastrophize, but the eleven-year gap mentioned at the start has real costs attached to it.
 
 ## Sources
 

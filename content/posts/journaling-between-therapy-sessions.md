@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-If you've recently started therapy, or you're thinking about it, there's a good chance you've wondered what to do with the six days between sessions. An hour a week is genuinely not a lot of time. You and your therapist can only get so far before the session ends and you're back in your car, half-processed, sitting with things that didn't quite get resolved. That gap is real, and it matters.
+If you've recently started therapy, or you're thinking about it, there's a good chance you've wondered what to do with the six days between sessions. An hour a week is not a lot of time. You and your therapist can only get so far before the session ends and you're back in your car, half-processed, sitting with things that didn't quite get resolved. That gap is real, and it matters.
 
 Journaling between sessions can extend therapy's benefits beyond the session. It keeps the work going when your therapist isn't in the room.
 
@@ -52,15 +52,15 @@ A few things that tend to work well:
 
 Write immediately after something emotionally notable happens. Not an hour later, not the next morning. Right in the moment, even if it's just a few sentences on your phone. That raw version is almost always more useful to bring to therapy than the tidied-up retrospective version.
 
-Write after your therapy session, not just before it. This is genuinely underused. You just spent an hour going into difficult territory. Something will surface on the drive home, or at dinner, or right before you fall asleep. Write that down. Those after-session reactions often contain the most important material.
+Write after your therapy session, not just before it. This is underused. You just spent an hour going into difficult territory. Something will surface on the drive home, or at dinner, or right before you fall asleep. Write that down. Those after-session reactions often contain the most important material.
 
 If you're doing CBT (cognitive behavioral therapy), your therapist is probably already having you track thought patterns. A journal plugs directly into that work. You can use something like [The Cognitive Behavioral Workbook for Anxiety](https://www.amazon.com/s?k=CBT+journal+anxiety+workbook) (Amazon link, site may earn a commission) as a structured framework if open-ended writing feels too unguided. Some people do much better with prompts. There's no shame in that.
 
 ## The thing no one tells you about journaling and therapy
 
-Here's an opinion a lot of people push back on: I think journaling without therapy can actually be counterproductive for some people.
+Here's an opinion a lot of people push back on: journaling without therapy can actually be counterproductive for some people.
 
-Hear me out. Unguided rumination, where you turn a painful thought over and over without any new perspective entering the loop, looks an awful lot like journaling, and it doesn't help. If every journal entry is just you confirming how bad things are, or constructing elaborate explanations for why your childhood shaped you in exactly this way, you may be doing a lot of writing without much actual processing. You're rehearsing your story rather than examining it.
+Consider this: unguided rumination, where you turn a painful thought over and over without any new perspective entering the loop, looks an awful lot like journaling, and it doesn't help. If every journal entry is just you confirming how bad things are, or constructing elaborate explanations for why your childhood shaped you in exactly this way, you may be doing a lot of writing without much actual processing. You're rehearsing your story rather than examining it.
 
 This is exactly why journaling works better as a companion to therapy than as a replacement for it. Your therapist is the person who can look at what you've written (if you choose to share it) and notice the thing you can't see because you're too close to it. The journal creates the material. The therapist helps you interpret it.
 
@@ -72,7 +72,7 @@ The number one way journaling fails is when people decide they're supposed to do
 
 Write when something happens. Write when you're confused about how you feel. Write after sessions. That's it. Three targeted entries a week will do more for your therapy than seven dutiful morning pages about your coffee and your vague sense of unease.
 
-If you want a guided option, there are some genuinely good therapy-companion journals out there, including CBT-based workbooks and mindfulness journals that offer structured prompts specifically designed to support therapeutic work. Something like a [mindfulness and self-reflection journal](https://www.amazon.com/s?k=mindfulness+self+reflection+therapy+journal) (Amazon, site may earn a commission) can take the pressure off having to generate everything from scratch. Especially early on, that structure is a gift.
+If you want a guided option, there are some good therapy-companion journals out there, including CBT-based workbooks and mindfulness journals that offer structured prompts specifically designed to support therapeutic work. Something like a [mindfulness and self-reflection journal](https://www.amazon.com/s?k=mindfulness+self+reflection+therapy+journal) (Amazon, site may earn a commission) can take the pressure off having to generate everything from scratch. Especially early on, that structure is a gift.
 
 Keep entries short enough that you'll actually write them. A paragraph is fine. Really.
 

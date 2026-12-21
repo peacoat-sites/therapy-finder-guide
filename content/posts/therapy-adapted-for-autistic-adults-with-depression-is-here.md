@@ -21,11 +21,11 @@ That's starting to change. In June 2026, the *American Journal of Psychotherapy*
 
 ## Why Autistic Adults With Depression Have Been So Poorly Served
 
-Autistic adults experience depression at rates far higher than the general population. That's not surprising when you consider the cumulative weight of social stress, masking, sensory overload, and the exhaustion of spending decades in a world that reads your communication style as a problem to be fixed. What *is* surprising, and genuinely frustrating, is how little the clinical field has adapted to meet that reality.
+Autistic adults experience depression at rates far higher than the general population. That's not surprising when you consider the cumulative weight of social stress, masking, sensory overload, and the exhaustion of spending decades in a world that reads your communication style as a problem to be fixed. What *is* surprising, and frustrating, is how little the clinical field has adapted to meet that reality.
 
 Standard therapy protocols, including IPT in its original form, assume a set of social and interpersonal skills that autistic individuals may not share, or may experience very differently. Asking someone to identify and repair a "role dispute" with a partner sounds straightforward on paper. For an autistic person who processes social information in a fundamentally different way, that same exercise can feel abstract, shame-inducing, or simply inaccessible without modification.
 
-What most people don't realize is that therapists themselves have been stuck. Adult autism assessment is described by researchers as "a new and fast-growing clinical area" in which professionals often feel ill-equipped. Many clinicians who genuinely want to help autistic adults don't have adapted protocols to work from. That's the gap the June 2026 framework is designed to fill.
+What most people don't realize is that therapists themselves have been stuck. Adult autism assessment is described by researchers as "a new and fast-growing clinical area" in which professionals often feel ill-equipped. Many clinicians who want to help autistic adults don't have adapted protocols to work from. That's the gap the June 2026 framework is designed to fill.
 
 ## What the New IPT Adaptation Actually Does
 

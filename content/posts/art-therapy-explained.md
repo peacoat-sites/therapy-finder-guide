@@ -42,7 +42,7 @@ The theoretical underpinnings draw from psychodynamic theory, attachment theory,
 
 ## Who It's Actually For
 
-You might be wondering if art therapy is only for people who are "artistic." It's not, and I'd push back hard on that assumption. Many people who benefit most from art therapy have never considered themselves creative. This makes sense. People who rely heavily on language and rational thought may find the experience of making marks without judgment genuinely disorienting. That disruption is often where the therapeutic work occurs.
+You might be wondering if art therapy is only for people who are "artistic." It's not, and that assumption deserves strong pushback. Many people who benefit most from art therapy have never considered themselves creative. This makes sense. People who rely heavily on language and rational thought may find the experience of making marks without judgment disorienting. That disruption is often where the therapeutic work occurs.
 
 Art therapy is used clinically with:
 
@@ -53,7 +53,7 @@ Art therapy is used clinically with:
 - Oncology patients managing fear, identity disruption, and grief during treatment
 - Individuals with eating disorders working on body image and self-perception
 
-One thing I want to be specific about: art therapy is not a replacement for psychiatric medication when medication is indicated. It's often most effective as part of a broader treatment plan. Best outcomes typically occur when a prescribing psychiatrist, a talk therapist, and an art therapist work in loose coordination. That's not always possible logistically or financially, but it's the ideal.
+One point worth stating specifically: art therapy is not a replacement for psychiatric medication when medication is indicated. It's often most effective as part of a broader treatment plan. Best outcomes typically occur when a prescribing psychiatrist, a talk therapist, and an art therapist work in loose coordination. That's not always possible logistically or financially, but it's the ideal.
 
 ## What a Session Actually Looks Like
 
@@ -71,9 +71,9 @@ That's not magic. That's a clinical tool working as intended.
 
 ## Finding a Qualified Art Therapist
 
-This is where I want to be practical with you, because the referral landscape is genuinely confusing.
+This is where practical guidance helps, because the referral landscape is confusing.
 
-Start with the ATCB's directory at the Art Therapy Credentials Board website (atcb.org), which lists credentialed practitioners by location. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) also lets you filter by "art therapy" as a specialty, though I'd still verify credentials directly, since the listing process doesn't verify specialization claims independently.
+Start with the ATCB's directory at the Art Therapy Credentials Board website (atcb.org), which lists credentialed practitioners by location. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) also lets you filter by "art therapy" as a specialty, though credentials should still be verified directly, since the listing process doesn't verify specialization claims independently.
 
 Cost, as of July 2026, varies widely. Private-pay art therapy sessions typically run anywhere from $100 to $200 per session depending on location and experience level. Some art therapists accept insurance; many don't. Community mental health centers sometimes offer art therapy groups, which are significantly more affordable. If cost is a barrier, ask directly. Many clinicians offer sliding scale fees, and they'd rather work with you than not at all.
 
@@ -89,7 +89,7 @@ Group art therapy is underutilized and underappreciated. Worth asking about.
 
 Self-guided art-making is not a substitute for clinical art therapy. But it can be a meaningful complement, particularly between sessions or while you're waiting to get connected with a therapist.
 
-There are solid workbooks worth considering. *The Art Therapy Sourcebook* by Cathy Malchiodi (one of the field's most recognized figures) is a genuinely useful introduction (available on Amazon, and yes, this site may earn a small commission if you purchase through our links). There are also CBT-integrated art journaling guides that combine cognitive restructuring prompts with visual exercises, which some people find easier to engage with than traditional thought records.
+There are solid workbooks worth considering. *The Art Therapy Sourcebook* by Cathy Malchiodi (one of the field's most recognized figures) is a useful introduction (available on Amazon, and yes, this site may earn a small commission if a purchase is made through its links). There are also CBT-integrated art journaling guides that combine cognitive restructuring prompts with visual exercises, which some people find easier to engage with than traditional thought records.
 
 If you're in a moment of crisis, please don't try to self-therapize through art. Reach out to [the 988 Suicide and Crisis Lifeline](https://988lifeline.org/) by calling or texting 988. That's what it's there for.
 

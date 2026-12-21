@@ -16,7 +16,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people assume eating disorders are about vanity. That assumption does more damage than almost anything else in this space, and it's the reason so many people wait years before asking for help.
 
-Start with this fact: eating disorders have one of the highest mortality rates of any psychiatric condition. Not anxiety. Not depression. A 2011 meta-analysis in *Archives of General Psychiatry* put the crude mortality rate for anorexia nervosa at around 5.9% per decade. These aren't vanity issues. They're serious, medically complex conditions that require genuinely different therapy approaches than what works for, say, generalized anxiety.
+Start with this fact: eating disorders have one of the highest mortality rates of any psychiatric condition. Not anxiety. Not depression. A 2011 meta-analysis in *Archives of General Psychiatry* put the crude mortality rate for anorexia nervosa at around 5.9% per decade. These aren't vanity issues. They're serious, medically complex conditions that require different therapy approaches than what works for, say, generalized anxiety.
 
 So let's get into what actually works, what's overhyped, and what you should realistically expect if you or someone you love is trying to find good care.
 
@@ -28,7 +28,7 @@ The research here is messier than most people realize. A lot of the strongest ev
 
 **Family-Based Treatment (FBT):** Also called the Maudsley Approach, is the gold standard for adolescents with anorexia. It feels deeply counterintuitive to most families at first, so expect some resistance, from parents and teens alike. The model temporarily puts parents in charge of refeeding, which can feel infantilizing to a teenager. But the reasoning is sound. You can't do meaningful psychological work when someone's brain is malnourished. Weight restoration comes first. Therapy for autonomy and identity work comes after. A 2010 study in the *Journal of the American Academy of Child and Adolescent Psychiatry* showed FBT outperforming individual therapy for adolescents with anorexia at a five-year follow-up. That matters.
 
-**Dialectical Behavior Therapy (DBT)** is increasingly used, especially when eating disorders co-occur with emotional dysregulation, self-harm, or borderline personality disorder. DBT's skill-building around distress tolerance and emotional regulation can be genuinely useful for people who use food (or restriction) as a way of coping with overwhelming feelings. The research is still accumulating, but clinically, many treatment teams swear by it for the right patients.
+**Dialectical Behavior Therapy (DBT)** is increasingly used, especially when eating disorders co-occur with emotional dysregulation, self-harm, or borderline personality disorder. DBT's skill-building around distress tolerance and emotional regulation can be useful for people who use food (or restriction) as a way of coping with overwhelming feelings. The research is still accumulating, but clinically, many treatment teams swear by it for the right patients.
 
 **Acceptance and Commitment Therapy (ACT)** is worth knowing about too. It takes a different angle entirely. Instead of challenging distorted thoughts, it helps people clarify their values and change their relationship with difficult internal experiences rather than fighting them. The theoretical framework is compelling, though the evidence base is thinner than CBT-E right now.
 
@@ -38,13 +38,13 @@ A common frustration: the continuum of care often goes unexplained. A lot of peo
 
 The levels go like this: outpatient therapy (once a week or so), intensive outpatient programs (IOP, typically three or more hours a day several days a week), partial hospitalization programs (PHP, which is a full day program but you go home at night), residential treatment, and inpatient hospitalization for medical stabilization.
 
-Where you enter that continuum depends on medical stability, weight status, how long the disorder has been active, and what your support system looks like at home. If someone's heart rate is dangerously low or their electrolytes are unstable, outpatient therapy is not the right starting point regardless of what they prefer. I'd push back gently against the instinct to go with the least intensive option possible. Eating disorders are notorious for progressive restriction of care. Families often underestimate severity because the person with the disorder is minimizing it.
+Where you enter that continuum depends on medical stability, weight status, how long the disorder has been active, and what your support system looks like at home. If someone's heart rate is dangerously low or their electrolytes are unstable, outpatient therapy is not the right starting point regardless of what they prefer. It is worth gently pushing back against the instinct to go with the least intensive option possible. Eating disorders are notorious for progressive restriction of care. Families often underestimate severity because the person with the disorder is minimizing it.
 
 SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) is a solid starting point for finding eating disorder programs, including residential and PHP options, by zip code.
 
 ## The Role of Medication (and Why It's Usually Not the Lead Treatment)
 
-Fluoxetine (Prozac) is the only FDA-approved medication for bulimia nervosa, and it works best when combined with therapy, not as a replacement for it. For BED, lisdexamfetamine (Vyvanse) received FDA approval in 2015 specifically for moderate to severe cases. For anorexia, the medication picture is genuinely murky. No drug has proven reliably effective at restoring weight or changing outcomes, though some are used to manage co-occurring anxiety or depression once weight is restored.
+Fluoxetine (Prozac) is the only FDA-approved medication for bulimia nervosa, and it works best when combined with therapy, not as a replacement for it. For BED, lisdexamfetamine (Vyvanse) received FDA approval in 2015 specifically for moderate to severe cases. For anorexia, the medication picture is murky. No drug has proven reliably effective at restoring weight or changing outcomes, though some are used to manage co-occurring anxiety or depression once weight is restored.
 
 You need a psychiatrist or physician here, not just a therapist. The medical components of eating disorder treatment are significant enough that solo outpatient therapy without any medical oversight can be inadequate or even dangerous depending on severity.
 
@@ -66,7 +66,7 @@ Eating disorders can have acute medical emergencies. The 988 Suicide and Crisis 
 
 #### Can therapy alone treat an eating disorder without medical involvement?
 
-For mild to moderate presentations, outpatient therapy coordinated with a primary care physician can work. But for any level of medical compromise, significant weight suppression, or severe restriction, therapy without medical oversight is genuinely insufficient and potentially dangerous. A team approach is the standard of care.
+For mild to moderate presentations, outpatient therapy coordinated with a primary care physician can work. But for any level of medical compromise, significant weight suppression, or severe restriction, therapy without medical oversight is insufficient and potentially dangerous. A team approach is the standard of care.
 
 #### How long does therapy for eating disorders usually take?
 

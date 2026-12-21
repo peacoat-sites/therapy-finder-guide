@@ -22,7 +22,7 @@ faqs:
   - q: "How long does it usually take to see results?"
     a: "Six to eight sessions is diagnostic; you'll know if the method is clicking. Real change (less frequent Four Horsemen patterns, better repair attempts when conflict happens) usually takes 12 to 16 sessions over three to four months. Some couples need 20+."
   - q: "What if I can't afford Gottman therapy at full price?"
-    a: "Ask the therapist about sliding scale (many offer it). Look for therapists in training (supervised but less expensive). Some therapists offer group workshops on Gottman principles, which cost much less. If access is genuinely impossible, reading a Gottman book and practicing the techniques yourself is better than nothing, though a therapist's in-the-moment feedback accelerates everything."
+    a: "Ask the therapist about sliding scale (many offer it). Look for therapists in training (supervised but less expensive). Some therapists offer group workshops on Gottman principles, which cost much less. If access is impossible, reading a Gottman book and practicing the techniques yourself is better than nothing, though a therapist's in-the-moment feedback accelerates everything."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
@@ -64,7 +64,7 @@ None of this is mystical. It's mechanical. You learn the pattern, you practice t
 
 [The Gottman method can create real change](/does-marriage-counseling-actually-work/). For example, when one partner's contempt is reframed as anxiety and expressed directly rather than as judgment, the other partner often stops defending and the dynamic shifts. Within months, couples frequently report renewed connection.
 
-But it doesn't work for everyone. Gottman research is honest about this. If there's active infidelity and the unfaithful partner isn't genuinely remorseful, the method will surface that fact quickly but won't fix it. If one person is actively abusive, Gottman method isn't the answer; safety comes first. If one partner has checked out entirely and doesn't want to be there, the techniques won't resurrect motivation that isn't present.
+But it doesn't work for everyone. Gottman research is honest about this. If there's active infidelity and the unfaithful partner isn't remorseful, the method will surface that fact quickly but won't fix it. If one person is actively abusive, Gottman method isn't the answer; safety comes first. If one partner has checked out entirely and doesn't want to be there, the techniques won't resurrect motivation that isn't present.
 
 Say a couple is in session two, and one partner says, "I'm here because I told him I'd try therapy, but I'm not staying either way." A good Gottman therapist does not pretend the method will save that marriage. A fair response would be: "Gottman method is effective for couples who want to repair their relationship but don't know how. That's not your situation. Let's talk about whether you're looking for couples therapy or something else." In a case like that, separate individual therapy may be the better fit. If you are unsure where you stand, say so early. A therapist who names a mismatch honestly is saving you time and money.
 

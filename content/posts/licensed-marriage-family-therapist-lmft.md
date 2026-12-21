@@ -19,7 +19,7 @@ faqs:
   - q: "Is there a difference between marriage counseling and couples therapy with an LMFT?"
     a: "Technically yes. 'Marriage counseling' often refers to shorter-term, advice-oriented work, sometimes through religious or community organizations with no clinical licensure required. Couples therapy with a licensed LMFT is clinically structured, often follows an evidence-based model like Gottman or EFT, and involves a trained clinician who can also address underlying mental health issues affecting the relationship."
   - q: "How long does therapy with an LMFT usually take?"
-    a: "It genuinely depends on what you're working on. Short-term solution-focused work might wrap up in 8 to 12 sessions. Deeper relational or trauma work can continue for a year or more. Most therapists will give you a rough sense of the expected timeframe after the first one to two sessions."
+    a: "It depends on what you're working on. Short-term solution-focused work might wrap up in 8 to 12 sessions. Deeper relational or trauma work can continue for a year or more. Most therapists will give you a rough sense of the expected timeframe after the first one to two sessions."
   - q: "Does insurance cover LMFT sessions?"
     a: "Many insurance plans do cover LMFT sessions, but coverage varies significantly. As of 2026, most major commercial insurers recognize LMFTs as covered providers for 'outpatient psychotherapy.' Couples therapy specifically can be trickier to get covered because it may require a mental health diagnosis attached to a specific individual. Always verify with your insurance before your first appointment."
   - q: "What should I ask an LMFT before starting therapy?"
@@ -68,13 +68,13 @@ If cost is a real barrier, the [National Alliance on Mental Illness (NAMI)](http
 
 ## Finding the Right Fit
 
-Here's what most people don't realize: the therapeutic relationship itself predicts outcomes more than the specific technique a therapist uses. A 2018 meta-analysis in *Psychotherapy* (Flückiger et al.) put the effect size of the therapeutic alliance at around 0.57, which is a strong effect in psychological research. What that means practically: a so-so therapist you genuinely connect with will probably help you more than a technically excellent therapist you dread seeing.
+Here's what most people don't realize: the therapeutic relationship itself predicts outcomes more than the specific technique a therapist uses. A 2018 meta-analysis in *Psychotherapy* (Flückiger et al.) put the effect size of the therapeutic alliance at around 0.57, which is a strong effect in psychological research. What that means practically: a so-so therapist you connect with will probably help you more than a technically excellent therapist you dread seeing.
 
 So how do you find someone you'll actually connect with?
 
 Start with Psychology Today's therapist finder (psychologytoday.com/us/therapists), which lets you filter specifically by LMFT credential, insurance accepted, specialty, and format (in-person vs. telehealth). Therapy Den is another good option and tends to include more therapists who are affirming of LGBTQ+ identities and diverse family structures. For telehealth specifically, platforms like Alma, Headway, and TherapyDen have expanded their LMFT networks considerably over the past few years.
 
-I'd also strongly encourage doing a consultation call before committing. Most LMFTs offer 15-20 minute free consultations. Use them. Come with a sentence or two about what you're dealing with and a direct question: "Have you worked with couples dealing with a trust rupture?" or "What's your approach with blended families?" Their answer tells you a lot about their style.
+Doing a consultation call before committing is also strongly encouraged. Most LMFTs offer 15-20 minute free consultations. Use them. Come with a sentence or two about what you're dealing with and a direct question: "Have you worked with couples dealing with a trust rupture?" or "What's your approach with blended families?" Their answer tells you a lot about their style.
 
 Here's a realistic example of how this plays out:
 

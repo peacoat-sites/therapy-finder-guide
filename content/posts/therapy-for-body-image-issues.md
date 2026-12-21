@@ -18,24 +18,24 @@ faqs:
  - q: "What if I can't afford regular therapy?"
    a: "Look into community mental health centers, sliding-scale therapists (Psychology Today's filter includes this), university training clinics where supervised graduate students offer lower-cost sessions, and Open Path Collective, which connects clients to therapists at reduced rates. Your insurance may also cover more than you think."
  - q: "Is it worth trying online therapy apps for body image issues?"
-   a: "Apps like BetterHelp or Talkspace can provide access to licensed therapists and have lower barriers to entry. The evidence on their effectiveness compared to traditional therapy is still developing. I'd think of them as a reasonable starting point, especially if they get you talking to someone when you otherwise wouldn't, but for more severe body image distress or BDD, an in-person therapist with specific training is preferable if you can access one."
+   a: "Apps like BetterHelp or Talkspace can provide access to licensed therapists and have lower barriers to entry. The evidence on their effectiveness compared to traditional therapy is still developing. They can be considered a reasonable starting point, especially if they get you talking to someone when you otherwise wouldn't, but for more severe body image distress or BDD, an in-person therapist with specific training is preferable if you can access one."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people who start therapy for body image issues don't think they're "sick enough" to be there. That's the first thing worth saying out loud, because it keeps a lot of people out of the room who genuinely need to be in it.
+Most people who start therapy for body image issues don't think they're "sick enough" to be there. That's the first thing worth saying out loud, because it keeps a lot of people out of the room who really need to be in it.
 
 Body image distress exists on a spectrum. At one end: someone who winces at photos but moves on with their day. At the other: clinical eating disorders, body dysmorphic disorder (BDD), conditions that make leaving the house feel impossible. Therapy works across almost the entire range. Not just at the severe end. People who seek therapy early, before patterns become rigid rituals or medical crises, often progress faster and need fewer sessions.
 
-So if you've been quietly wondering whether your relationship with your body is bad enough to warrant professional help, I'd say: yes, probably.
+So if you've been quietly wondering whether your relationship with your body is bad enough to warrant professional help, the answer is: yes, probably.
 
 ## What's Actually Happening in Body Image Therapy
 
-Here's where I want to push back against a common misconception: therapy for body image issues is not primarily about convincing you that you look fine.
+Here's where a common misconception deserves pushback: therapy for body image issues is not primarily about convincing you that you look fine.
 
-That framing drives me a little crazy, because it sets up therapy as something that fails if you leave still disliking your appearance. The real work is more interesting than that. It's about the relationship between the thoughts you have about your body and what those thoughts are doing to your life. Are they stopping you from dating? Making you cancel plans? Keeping you stuck in a two-hour morning routine you resent? Causing you to restrict food in ways that are affecting your energy and concentration?
+That framing is misleading, because it sets up therapy as something that fails if you leave still disliking your appearance. The real work is more interesting than that. It's about the relationship between the thoughts you have about your body and what those thoughts are doing to your life. Are they stopping you from dating? Making you cancel plans? Keeping you stuck in a two-hour morning routine you resent? Causing you to restrict food in ways that are affecting your energy and concentration?
 
 The goal is functional, not cosmetic. Therapists in this space are trying to reduce the suffering and the behavioral fallout, not hand you a mirror and tell you to appreciate what you see.
 
@@ -63,15 +63,15 @@ A few filters: look for therapists who specifically mention CBT for BDD, eating 
 
 Ask prospective therapists directly: "Have you worked with clients specifically on body image and not just eating disorders?" A good therapist won't be offended. Their answer will tell you what you need to know.
 
-Telehealth has genuinely changed access here. Platforms like Alma and Headway work with insurance and have decent filtering by specialty. Out-of-pocket costs vary widely depending on location and insurance. It's worth calling your insurance to ask about "outpatient mental health" benefits before assuming you can't afford it.
+Telehealth has changed access here. Platforms like Alma and Headway work with insurance and have decent filtering by specialty. Out-of-pocket costs vary widely depending on location and insurance. It's worth calling your insurance to ask about "outpatient mental health" benefits before assuming you can't afford it.
 
 ## Working on This Between Sessions
 
 Therapy is an hour a week, at best. What happens in the other 167 hours matters.
 
-A lot of therapists working on body image assign homework, and it's worth taking seriously even when it feels awkward. Thought records, behavioral experiments, values clarification exercises. If you want to support this work on your own, a structured CBT workbook can be genuinely helpful, not as a replacement for therapy but as scaffolding around it.
+A lot of therapists working on body image assign homework, and it's worth taking seriously even when it feels awkward. Thought records, behavioral experiments, values clarification exercises. If you want to support this work on your own, a structured CBT workbook can be helpful, not as a replacement for therapy but as scaffolding around it.
 
-*The Body Image Workbook* by Thomas Cash has gone through multiple editions and is grounded in CBT principles. It's not a magic fix, but it gives you something concrete to do. Mindfulness-based tools, even basic guided meditation apps, can help interrupt the rumination loops fueling body image distress. The research on mindfulness for this specific application is mixed, so I wouldn't make it the centerpiece of your plan, but as a daily practice it has real low-risk upside.
+*The Body Image Workbook* by Thomas Cash has gone through multiple editions and is grounded in CBT principles. It's not a magic fix, but it gives you something concrete to do. Mindfulness-based tools, even basic guided meditation apps, can help interrupt the rumination loops fueling body image distress. The research on mindfulness for this specific application is mixed, so it works best as a supporting element rather than the centerpiece of a plan, but as a daily practice it has real low-risk upside.
 
 If you're in acute distress, the 988 Suicide and Crisis Lifeline (988lifeline.org) is available 24/7 by call or text, not only for suicidality but for any mental health crisis.
 

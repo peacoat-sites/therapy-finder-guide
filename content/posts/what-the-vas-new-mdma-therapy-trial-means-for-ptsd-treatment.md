@@ -13,7 +13,7 @@ author_bio: "Therapy Finder Guide Editorial Team is the single byline for every 
 slug: "what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment"
 affiliate_disclosure: true
 ---
-If you're a veteran living with PTSD, or you love someone who is, you've probably learned to hold cautious hope. Treatments come and go. Headlines promise breakthroughs. And the waiting room stays full. So when news broke on May 26, 2026 that the VA had launched the first federally sponsored MDMA-assisted therapy trial for veterans, it made sense to feel two things at once: genuinely curious, and a little skeptical. Both responses are reasonable. Here's what's actually happening, what the research does and doesn't tell us, and what it might mean for veterans seeking help right now.
+If you're a veteran living with PTSD, or you love someone who is, you've probably learned to hold cautious hope. Treatments come and go. Headlines promise breakthroughs. And the waiting room stays full. So when news broke on May 26, 2026 that the VA had launched the first federally sponsored MDMA-assisted therapy trial for veterans, it made sense to feel two things at once: curious, and a little skeptical. Both responses are reasonable. Here's what's actually happening, what the research does and doesn't tell us, and what it might mean for veterans seeking help right now.
 
 ## What Just Happened and Why It Moved This Fast
 
@@ -55,7 +55,7 @@ If you're a veteran struggling with PTSD today and can't wait for research to ma
 
 The Veterans Crisis Line is always reachable at 988, then press 1. You can also text 838255. Those lines exist for exactly the weight you might be carrying while waiting for treatment options to catch up with need.
 
-What's happening with this trial is genuinely significant. It represents a shift in how the federal government is approaching treatment-resistant PTSD, and it may open doors that have been closed for a long time. But significant and proven aren't the same word yet, and the most honest thing anyone can tell you is that this story is still being written. Stay close to it. Talk to a VA provider about where things stand. And don't let the headline be the only thing you read.
+What's happening with this trial is significant. It represents a shift in how the federal government is approaching treatment-resistant PTSD, and it may open doors that have been closed for a long time. But significant and proven aren't the same word yet, and the most honest thing anyone can say is that this story is still being written. Stay close to it. Talk to a VA provider about where things stand. And don't let the headline be the only thing read.
 
 ---
 

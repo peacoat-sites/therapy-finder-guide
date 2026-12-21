@@ -14,7 +14,7 @@ faqs:
  - q: "Is it better to see a therapist who identifies as LGBTQ themselves?"
    a: "Not necessarily, though for some people it matters a lot and that's a completely valid preference. A non-LGBTQ therapist with genuine training, lived curiosity, and consistent affirming practice can be just as effective. The research here is mixed on whether shared identity improves outcomes, but therapeutic alliance (how safe and understood you feel) is one of the strongest predictors of progress, so your gut response in early sessions matters."
  - q: "What if I live somewhere with very few affirming therapists nearby?"
-   a: "Telehealth has genuinely changed this. Many licensed therapists can work across state lines, and directories like the NQTTCN and Open Path Collective specifically include therapists who offer remote sessions. NAMI's helpline can also point you toward regional resources you might not find through a standard Google search."
+   a: "Telehealth has changed this. Many licensed therapists can work across state lines, and directories like the NQTTCN and Open Path Collective specifically include therapists who offer remote sessions. NAMI's helpline can also point you toward regional resources you might not find through a standard Google search."
  - q: "Can therapy help with the effects of conversion therapy or religious trauma?"
    a: "Yes, and this is an area where working with a specifically trained therapist matters a great deal. Trauma from conversion practices or religiously-motivated rejection requires careful, evidence-based approaches. Look for therapists who list 'religious trauma' or 'conversion therapy recovery' in their specialties, and don't be shy about asking a potential therapist directly whether they have experience in this area."
  - q: "What if my therapist says something that feels off, even if they're listed as affirming?"
@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Finding an LGBTQ-affirming therapist should not be this hard. And yet, for a lot of people, it is.
 
-Many people assume that "affirming" is a pretty low bar: be respectful, don't pathologize someone's identity, move on. But the gap between a therapist who is *tolerant* and a therapist who is genuinely *affirming* is much wider than most mental health directories will tell you.
+Many people assume that "affirming" is a pretty low bar: be respectful, don't pathologize someone's identity, move on. But the gap between a therapist who is *tolerant* and a therapist who is *affirming* is much wider than most mental health directories will tell you.
 
 That gap can be the difference between real progress and quietly quitting therapy after three sessions.
 
@@ -51,7 +51,7 @@ Some people spend years in therapy circling the same issues without getting bett
 
 ## How to Actually Find an Affirming Therapist
 
-The search is genuinely better than it was even five years ago.
+The search is better than it was even five years ago.
 
 **Start with directories designed for this.** [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by "LGBTQ+" under the Issues tab, and it's a reasonable starting point. But don't stop there. Directories like the GLMA (now known as the Health Professionals Advancing LGBTQ+ Equality) maintain their own provider lists, and the National Queer and Trans Therapists of Color Network (NQTTCN) specifically connects clients with therapists who hold both queer-affirming and anti-racist frameworks. If you're specifically looking for a trans therapist or a therapist who specializes in gender dysphoria, the World Professional Association for Transgender Health (WPATH) has a provider search as well.
 
@@ -65,7 +65,7 @@ A therapist who hedges, gets defensive, or gives you a vague "I work with everyo
 
 **Ask about their training.** LGBTQ-affirming therapy isn't a single modality. Many affirming therapists draw on approaches like Minority Stress Theory (developed by Ilan Meyer in the early 2000s, with significant updates since), Queer Affirmative CBT, or trauma-informed care adapted for LGBTQ populations. A therapist who can name the frameworks they work from is a better sign than one who just says they're "supportive."
 
-**Don't underestimate geography and telehealth.** If you're in a rural area or a state where LGBTQ-affirming care is harder to access, telehealth has genuinely expanded options. Many affirming therapists can practice across state lines with appropriate licensure. [The National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has a helpline (1-800-950-NAMI) that can help you find resources in your specific region, including low-cost and sliding-scale options.
+**Don't underestimate geography and telehealth.** If you're in a rural area or a state where LGBTQ-affirming care is harder to access, telehealth has expanded options. Many affirming therapists can practice across state lines with appropriate licensure. [The National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has a helpline (1-800-950-NAMI) that can help you find resources in your specific region, including low-cost and sliding-scale options.
 
 ## The Insurance and Cost Problem
 
@@ -85,7 +85,7 @@ A lot of LGBTQ clients come in carrying what's sometimes called minority stress:
 
 For clients working through coming out, identity consolidation, family rejection, or gender-affirming care decisions, an affirming therapist will approach these as legitimate life experiences that deserve serious clinical attention, not as problems to be solved quickly or, worse, as symptoms of something else.
 
-Self-guided tools can complement the work you do with a therapist. Workbooks built on CBT principles, like *The Mindfulness and Acceptance Workbook for Anxiety* or resources adapted specifically for LGBTQ individuals, can be genuinely helpful. That said, self-help tools aren't a substitute for the right therapeutic relationship, especially when identity-related trauma is part of the picture.
+Self-guided tools can complement the work you do with a therapist. Workbooks built on CBT principles, like *The Mindfulness and Acceptance Workbook for Anxiety* or resources adapted specifically for LGBTQ individuals, can be helpful. That said, self-help tools aren't a substitute for the right therapeutic relationship, especially when identity-related trauma is part of the picture.
 
 The process of finding the right therapist is imperfect and sometimes exhausting, especially when you're already dealing with the thing you're trying to get help with. But the difference between the right fit and the wrong one is real, and it's worth the extra effort.
 

@@ -44,7 +44,7 @@ The other mistake? Treating journaling like a feelings-only exercise. Cognitive 
 
 ## Prompts Organized By What You're Actually Trying to Do
 
-Different situations call for different entry points. Here's how I'd sort them:
+Different situations call for different entry points. Here's one way to sort them:
 
 **For anxiety and spiral-breaking:**
 - "What's the worst realistic outcome of what I'm worried about, and what's the most likely outcome?" (These are almost never the same thing.)
@@ -100,7 +100,7 @@ A common pitfall is writing long entries without reviewing them. It's easy to ci
 
 ## How This Fits (And Doesn't Replace) Professional Support
 
-Journaling is not therapy. Let me be direct about that.
+Journaling is not therapy. That distinction is worth stating plainly.
 
 It can absolutely reduce distress between sessions. It can help you show up to therapy having already identified what you want to work on, which makes sessions more efficient. Some therapists actively assign journaling homework. But it doesn't process trauma the way EMDR does, it doesn't provide the relational healing of a good therapeutic relationship, and it won't catch clinical depression or a psychiatric condition you might be attributing to garden-variety stress.
 

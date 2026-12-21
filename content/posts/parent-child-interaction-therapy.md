@@ -16,13 +16,13 @@ faqs:
  - q: "How long does PCIT take?"
    a: "Most families complete PCIT in 12 to 20 weekly sessions, but the model is mastery-based, meaning you graduate when you consistently demonstrate the skills rather than after a fixed number of appointments. Families who practice the daily homework assignments (five-minute 'special playtime' each day) tend to move through phases faster."
  - q: "Can PCIT be done via telehealth?"
-   a: "Yes, and the evidence for telehealth PCIT is genuinely encouraging. Several studies published between 2018 and 2025 found outcomes comparable to in-person delivery, which is significant given how many families lack local access to trained clinicians. Your therapist will need a platform that allows live coaching, often through a smartphone or earpiece setup."
+   a: "Yes, and the evidence for telehealth PCIT is encouraging. Several studies published between 2018 and 2025 found outcomes comparable to in-person delivery, which is significant given how many families lack local access to trained clinicians. Your therapist will need a platform that allows live coaching, often through a smartphone or earpiece setup."
  - q: "Is PCIT covered by insurance?"
    a: "Many insurance plans, including Medicaid in most states, cover PCIT when billed under appropriate behavioral health codes. Coverage varies by state and insurer, so the most reliable step is calling your insurance company directly and asking whether 'parent-child interaction therapy' is a covered procedure under your plan."
  - q: "What ages is PCIT appropriate for?"
    a: "The standard protocol is designed for children 2 to 7 years old. A toddler adaptation (PCIT-T) exists for children 12 to 24 months. Some clinicians use modified versions with older children up to about age 12, particularly in cases involving trauma or developmental delays, though the research base for those adaptations is thinner."
  - q: "What if my child refuses to participate in sessions?"
-   a: "This comes up more than people expect, and it's not a disqualifier. PCIT therapists are trained to help parents use their CDI skills to draw reluctant children into play. The early sessions often focus heavily on making the play environment appealing enough that participation becomes self-reinforcing. If a child is genuinely too dysregulated to engage, the therapist will adjust the approach rather than force a session that won't help anyone."
+   a: "This comes up more than people expect, and it's not a disqualifier. PCIT therapists are trained to help parents use their CDI skills to draw reluctant children into play. The early sessions often focus heavily on making the play environment appealing enough that participation becomes self-reinforcing. If a child is too dysregulated to engage, the therapist will adjust the approach rather than force a session that won't help anyone."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
@@ -36,7 +36,7 @@ Parent-Child Interaction Therapy was developed in the 1970s by Dr. Sheila Eyberg
 
 The two phases have specific names. Child-Directed Interaction (CDI) comes first, and it's essentially a relationship-rebuilding phase. Parents learn to follow their child's lead in play, describe what the child is doing, reflect their language, and offer specific labeled praise ("I love how gently you're putting those blocks together") while avoiding commands, questions, and criticism. Then comes Parent-Directed Interaction (PDI), where parents practice giving clear, direct commands and following through with a calm, consistent discipline sequence.
 
-A common misconception is that CDI will feel easy for most parents and that the real challenge will be discipline. That's backwards. Following a child's lead for five uninterrupted minutes without asking a single question or redirecting once is genuinely hard, and even parents who go in confident tend to fumble it. "Oh, what are you making?" feels supportive. In PCIT, that question is actually pulling the child toward your agenda. The coaches will catch it every time.
+A common misconception is that CDI will feel easy for most parents and that the real challenge will be discipline. That's backwards. Following a child's lead for five uninterrupted minutes without asking a single question or redirecting once is hard, and even parents who go in confident tend to fumble it. "Oh, what are you making?" feels supportive. In PCIT, that question is actually pulling the child toward your agenda. The coaches will catch it every time.
 
 ## Who It's Designed For
 
@@ -52,15 +52,15 @@ A few worked examples from clinical research and practice give you a concrete se
 
 A community mental health clinic in Sacramento tracked 40 families through PCIT completion between 2021 and 2022. On average, families attended 14 sessions over 16 weeks. Post-treatment, 72% of children fell within normal range on the Eyberg Child Behavior Inventory, compared to 18% at intake. That's not a subtle shift.
 
-A school-based PCIT adaptation piloted in three Title I elementary schools in Atlanta found that parent-reported daily defiance episodes dropped from an average of 8.4 per day to 2.1 per day after treatment. (Those were estimated from published pilot data, not my personal caseload.)
+A school-based PCIT adaptation piloted in three Title I elementary schools in Atlanta found that parent-reported daily defiance episodes dropped from an average of 8.4 per day to 2.1 per day after treatment. (Those were estimated from published pilot data, not from a personal caseload.)
 
 For example, consider a single mother and her 4-year-old son, both exhausted and deeply disconnected. She might describe their relationship before PCIT as "just managing disasters all day," and after 12 sessions report that the thing that changed wasn't just his behavior. It was that she started actually liking being around him again. That shift matters in ways outcome measures don't always capture.
 
 ## The Practical Reality: Time, Cost, and Access
 
-I won't sugarcoat the access problem. PCIT requires a specifically trained therapist, and not every area has one. As of this year, the PCIT International database lists certified therapists across the U.S. and internationally, and Psychology Today's therapist directory (psychologytoday.com/us/therapists) allows you to filter by treatment approach, which can help you locate practitioners. But in rural areas especially, wait lists exist and telehealth adaptations (which have shown comparable outcomes in several studies) may be your most realistic path.
+The access problem is real. PCIT requires a specifically trained therapist, and not every area has one. As of this year, the PCIT International database lists certified therapists across the U.S. and internationally, and Psychology Today's therapist directory (psychologytoday.com/us/therapists) allows you to filter by treatment approach, which can help you locate practitioners. But in rural areas especially, wait lists exist and telehealth adaptations (which have shown comparable outcomes in several studies) may be your most realistic path.
 
-Treatment typically runs 12 to 20 sessions, often weekly, each 60 to 90 minutes. You and your child attend together. Cost varies significantly by region, insurance coverage, and whether you're accessing it through a community mental health center or a private practice. I don't want to throw out a number that misleads you because the range is genuinely wide. What I can say is that many states have covered PCIT under Medicaid for years, and it's worth asking your insurer directly whether "parent-child interaction therapy" appears as a covered procedure.
+Treatment typically runs 12 to 20 sessions, often weekly, each 60 to 90 minutes. You and your child attend together. Cost varies significantly by region, insurance coverage, and whether you're accessing it through a community mental health center or a private practice. Because the range is so wide, any single figure could be misleading. Many states have covered PCIT under Medicaid for years, and it's worth asking your insurer directly whether "parent-child interaction therapy" appears as a covered procedure.
 
 One thing worth knowing: PCIT uses a mastery-based model, not a session-count model. You move to the next phase when you demonstrate the skills, not when a calendar says you should. Some families move fast. Some take longer. Neither is failure.
 

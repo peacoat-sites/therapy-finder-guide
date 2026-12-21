@@ -93,7 +93,7 @@ Mindfulness practices can help create distance from intrusive thoughts, though t
 
 ---
 
-Living with OCD is genuinely hard. The doubt, the rituals, the exhaustion of fighting your own mind every day are not small things. But this is also one of the areas in mental health where treatment science is unusually strong. ERP works. It works for a lot of people, including people who have been struggling for years. If you've been wondering whether it's worth trying, it is. Reach out to your doctor, search a therapist directory, or start with a single consultation call. That first step doesn't require certainty. It just requires one small act despite the doubt.
+Living with OCD is hard. The doubt, the rituals, the exhaustion of fighting your own mind every day are not small things. But this is also one of the areas in mental health where treatment science is unusually strong. ERP works. It works for a lot of people, including people who have been struggling for years. If you've been wondering whether it's worth trying, it is. Reach out to your doctor, search a therapist directory, or start with a single consultation call. That first step doesn't require certainty. It just requires one small act despite the doubt.
 
 ## Sources & References
 

@@ -27,7 +27,7 @@ Here's what that looks like in practice. Say someone's got [social anxiety](/the
 
 The timeframe is usually shorter. We're talking 12 to 20 sessions on average, though it can extend longer. There's measurement built in. You might track anxiety scores week to week or count panic attacks. That specificity is partly why CBT shows up so often in research, you can measure whether it worked.
 
-One thing to know is how much CBT relies on the assumption that your thoughts are distorted or unhelpful. That's powerful for some problems (panic disorder, specific phobias, some depression patterns), but it can feel reductive if your distress isn't really about a thought error. If you're grieving someone or you've survived something genuinely dangerous, telling yourself "think differently" can feel tone-deaf. A useful question for a prospective CBT therapist is how they work when the pain is a reasonable response to real events rather than a faulty thought.
+One thing to know is how much CBT relies on the assumption that your thoughts are distorted or unhelpful. That's powerful for some problems (panic disorder, specific phobias, some depression patterns), but it can feel reductive if your distress isn't really about a thought error. If you're grieving someone or you've survived something truly dangerous, telling yourself "think differently" can feel tone-deaf. A useful question for a prospective CBT therapist is how they work when the pain is a reasonable response to real events rather than a faulty thought.
 
 ## Psychodynamic therapy operates completely differently
 
@@ -53,7 +53,7 @@ These two approaches tend to produce different reports. CBT clients often descri
 | **Measurement** | Built-in (anxiety scores, symptom tracking) | Longer-term outcomes (meaning, self-understanding, relational capacity) |
 | **Research Strength** | Anxiety disorders, depression, specific phobias | Complex issues, personality patterns, chronic conditions with identity components |
 
-Here's where I need to be straight with you: the research is genuinely mixed, and anyone claiming one is clearly better is selling something.
+The research is mixed, and anyone claiming one approach is clearly better is selling something.
 
 Both work. That's the starting point. For specific anxiety disorders and depression, CBT shows strong evidence. A 2022 meta-analysis in *JAMA Psychiatry* found CBT effective for panic disorder, generalized anxiety disorder, and social anxiety, clear wins. Psychodynamic therapy shows up in research too, but often in studies on longer-term outcomes and quality of life, not just symptom reduction.
 
@@ -89,7 +89,7 @@ Using [SAMHSA's treatment locator](https://findtreatment.gov/) can help you find
 
 Here's what gets lost in the "which therapy is best" debate: the therapist matters more than the modality.
 
-Studies on therapy effectiveness show consistently that the quality of the therapeutic relationship, whether you feel understood, whether there's trust, whether the therapist is genuinely tracking what you're saying, predicts outcomes as much as the specific technique. A mediocre psychodynamic therapist won't help you as much as a skilled CBT therapist you don't fully trust, and the reverse holds too. So when you compare options, weigh the fit as heavily as the label on the approach.
+Studies on therapy effectiveness show consistently that the quality of the therapeutic relationship, whether you feel understood, whether there's trust, whether the therapist is tracking what you're saying, predicts outcomes as much as the specific technique. A mediocre psychodynamic therapist won't help you as much as a skilled CBT therapist you don't fully trust, and the reverse holds too. So when you compare options, weigh the fit as heavily as the label on the approach.
 
 That means your first session is actually important. You're not just learning about their approach; you're checking whether they seem like someone who gets it. If they don't, keep looking.
 

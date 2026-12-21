@@ -89,7 +89,7 @@ Workbooks designed around Cognitive Behavioral Therapy (CBT) principles can help
 
 [The Seven Principles for Making Marriage Work](https://www.amazon.com/Seven-Principles-Making-Marriage-Work/dp/0553447718) by John Gottman is the clearest lay-reader version of research-backed relationship science. It's not a substitute for a therapist, but it offers research-backed guidance couples can work through together. For couples interested in mindfulness-based approaches, Jon Kabat-Zinn's work on stress reduction can apply to relationship contexts; audiobook versions suit busy schedules. A structured CBT journal like [The Couples Therapy Workbook](https://www.amazon.com/Couples-Therapy-Workbook-Relationship-Strengthening/dp/1623155800) can give partners concrete exercises to practice between sessions.
 
-Marriage is genuinely hard, in the best possible way, in the way that anything worth doing is hard. Couples who benefit most from premarital counseling aren't necessarily those with the most problems. Those most willing to be honest with themselves and their partner tend to see the most value. That's the actual prerequisite.
+Marriage is hard, in the best possible way, in the way that anything worth doing is hard. Couples who benefit most from premarital counseling aren't necessarily those with the most problems. Those most willing to be honest with themselves and their partner tend to see the most value. That's the actual prerequisite.
 
 ## Sources & References
 

@@ -42,7 +42,7 @@ The rest of this article covers the research and its limits, when counseling ten
 
 ## The Research Is Good, With Caveats
 
-[Emotionally Focused Therapy (EFT)](/emotionally-focused-therapy-eft/), one of the most studied approaches to couples work, shows about a 70-75% success rate in terms of significant improvement, with roughly 90% of couples reporting some positive change after treatment. Those numbers come from research largely developed by Sue Johnson, whose work on attachment theory in couples has been published extensively since the 1980s. That's genuinely impressive for any psychological intervention.
+[Emotionally Focused Therapy (EFT)](/emotionally-focused-therapy-eft/), one of the most studied approaches to couples work, shows about a 70-75% success rate in terms of significant improvement, with roughly 90% of couples reporting some positive change after treatment. Those numbers come from research largely developed by Sue Johnson, whose work on attachment theory in couples has been published extensively since the 1980s. That's impressive for any psychological intervention.
 
 [The Gottman Method](/gottman-method-couples-therapy/), the other major player in couples therapy, has decades of longitudinal research behind it. John Gottman's lab at the University of Washington spent years literally watching couples argue in a research apartment and measuring physiological stress responses. His ability to predict divorce with over 90% accuracy (based on patterns like contempt, stonewalling, defensiveness, and criticism) became famous after it was covered in Malcolm Gladwell's *Blink*. The therapeutic method built on that research has solid evidence backing it.
 
@@ -52,15 +52,13 @@ So yes, couples therapy works. The catch: most studies track outcomes at 3-6 mon
 
 ## When Counseling Tends Not to Work
 
-This is what nobody wants to say clearly, so I will.
-
 Marriage counseling doesn't work when one partner has already mentally left and hasn't told anyone, sometimes not even themselves. Therapists call this a "secret exit." The person shows up, sessions feel stuck or performative, and six months later someone files papers. If you're sitting in a therapist's office wondering whether your partner even wants to be there, that's worth naming out loud. Good therapists will ask directly.
 
 It also struggles when there's active addiction that isn't being treated separately. Couples therapy isn't addiction treatment. A therapist can help two people communicate, but if one of them is drinking a bottle of wine every night and calling it "just how I decompress," the relational work can't get traction. Same goes for untreated severe depression or undiagnosed ADHD, both of which dramatically change how relationship conflict actually functions.
 
 Domestic violence gets trickier. Most couples therapists screen for it, and most ethical ones decline to do conjoint therapy when there's coercive control or physical danger. Couples therapy in a domestic violence context can actually make things worse by giving an abusive partner new language to manipulate with. If this applies to you, [NAMI](https://www.nami.org/) has resources that point toward appropriate support, and calling the [988 Suicide and Crisis Lifeline](https://988lifeline.org/) is an option if things feel dangerous.
 
-One more honest thing: timing matters more than most people acknowledge. Couples tend to wait an average of six years after problems begin before seeking help. Six years. By then, negative interaction patterns are deeply grooved, resentment has compounded, and sometimes the emotional connection that makes repair feel worth it has eroded significantly. Earlier is genuinely better, and that's not just a therapy-industry talking point.
+Timing matters more than most people acknowledge. Couples tend to wait an average of six years after problems begin before seeking help. Six years. By then, negative interaction patterns are deeply grooved, resentment has compounded, and sometimes the emotional connection that makes repair feel worth it has eroded significantly. Earlier is better, and that's not just a therapy-industry talking point.
 
 ---
 
@@ -84,7 +82,7 @@ Practically: ask any therapist you're considering what their primary modality is
 
 A skilled therapist using a decent-but-not-perfect method will typically outperform a mediocre therapist using the gold-standard approach. The therapeutic relationship, the degree to which both partners feel heard and not ganged-up-on, accounts for a substantial chunk of outcome variance.
 
-Bad couples therapists exist. The specific failure mode to watch for is the therapist who subtly takes sides. It usually looks like slightly more empathy toward whichever partner presents as the more sympathetic victim in session one. Both partners need to feel the therapist is genuinely neutral and curious about their perspective. If after three sessions one of you consistently feels like the defendant, find a different therapist.
+Bad couples therapists exist. The specific failure mode to watch for is the therapist who subtly takes sides. It usually looks like slightly more empathy toward whichever partner presents as the more sympathetic victim in session one. Both partners need to feel the therapist is neutral and curious about their perspective. If after three sessions one of you consistently feels like the defendant, find a different therapist.
 
 Also watch for a therapist who lets sessions turn into unstructured venting. Some conflict airing is necessary. A skilled couples therapist should be an active moderator, not a passive witness. If you're paying $150-$250 a session to just repeat the same fight in front of someone who nods, the session isn't moving toward change.
 
@@ -96,7 +94,7 @@ Credentials worth knowing: Licensed Marriage and Family Therapists (LMFTs) are s
 
 Therapy once a week is roughly 50 minutes out of 10,080. What happens in the other 10,030 minutes matters.
 
-A few things that genuinely help: The Gottman Institute's *Eight Dates* book (around $15 on Amazon) structures eight specific conversations couples often avoid, like sex, money, and family of origin. It's not therapy, but it's a useful supplement and a concrete way to keep engagement going between sessions. For the more individually-minded partner who wants to understand their own role in relational patterns, *Hold Me Tight* by Sue Johnson is the lay reader's version of EFT and it's genuinely clarifying. *(This site may earn a small commission on purchases made through these links.)*
+A few things that help: The Gottman Institute's *Eight Dates* book (around $15 on Amazon) structures eight specific conversations couples often avoid, like sex, money, and family of origin. It's not therapy, but it's a useful supplement and a concrete way to keep engagement going between sessions. For the more individually-minded partner who wants to understand their own role in relational patterns, *Hold Me Tight* by Sue Johnson is the lay reader's version of EFT and it's clarifying. *(This site may earn a small commission on purchases made through these links.)*
 
 Journaling between sessions helps too, especially if you tend to go blank during conflict or come out of sessions realizing you forgot to say something important. A simple CBT-oriented journal can help you track what triggered a reaction during the week so you bring something concrete to session rather than trying to reconstruct a Tuesday fight on Friday.
 

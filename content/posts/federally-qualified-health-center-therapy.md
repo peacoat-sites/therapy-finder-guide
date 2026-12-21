@@ -16,7 +16,7 @@ faqs:
  - q: "What if my income is above the poverty level? Can I still use the sliding scale?"
    a: "Yes. The sliding scale covers a range of incomes, not just those at or near the poverty line. Many FQHCs use a scale that extends to 200 percent of the Federal Poverty Level or higher. Even above that threshold, you can still use the FQHC and pay based on your insurance coverage or a reduced self-pay rate."
  - q: "Can I choose my therapist at an FQHC?"
-   a: "Sometimes. Larger sites with multiple behavioral health providers may give you some choice. Smaller sites may have one or two therapists and no alternatives. If the fit genuinely isn't working after a few sessions, it's worth asking whether a different provider is available."
+   a: "Sometimes. Larger sites with multiple behavioral health providers may give you some choice. Smaller sites may have one or two therapists and no alternatives. If the fit isn't working after a few sessions, it's worth asking whether a different provider is available."
  - q: "Is FQHC therapy confidential?"
    a: "Yes. The same HIPAA protections that apply to any licensed clinical setting apply here. Your therapy records are kept separate from your general medical records in most systems, and sharing between providers within the same FQHC requires your consent except in specific clinical situations. Ask the intake coordinator about records practices if this is a concern."
  - q: "What mental health services do FQHCs offer?"

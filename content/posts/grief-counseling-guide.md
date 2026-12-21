@@ -64,13 +64,13 @@ Grief counseling isn't one-size-fits-all. Different therapeutic approaches work 
 
 **Acceptance and Commitment Therapy (ACT):** Instead of fighting painful emotions, ACT teaches you to accept them while reconnecting with what actually matters in your life, even while grieving.
 
-**Group Therapy:** Grief groups get overlooked. Something genuinely shifts when you're sitting with other people who understand your experience in a way few others can. GriefShare and local hospice bereavement programs often offer these for free or low cost.
+**Group Therapy:** Grief groups get overlooked. Something shifts when you're sitting with other people who understand your experience in a way few others can. GriefShare and local hospice bereavement programs often offer these for free or low cost.
 
 For a lot of people, individual counseling paired with a support group works better than either alone.
 
 ## How to Find a Grief Counselor: A Step-by-Step Approach
 
-Finding a therapist when you're already exhausted by grief is genuinely hard. Here's a realistic, manageable process.
+Finding a therapist when you're already exhausted by grief is hard. Here's a realistic, manageable process.
 
 **Step 1: Clarify what you're looking for.** Do you want someone who specializes in death and bereavement specifically? Or are you dealing with a non-death loss like divorce or job loss? This filters your search considerably.
 
@@ -108,7 +108,7 @@ A good grief counselor will work at your pace. They won't push you to "accept" o
 
 Most people find meaningful relief in 8 to 16 sessions, though this varies enormously. Some people do shorter-term work and return during anniversaries or difficult periods. Others benefit from longer-term support, especially with complicated grief.
 
-Grief is one of the most universal human experiences, and one of the loneliest. Asking for help doesn't mean the loss mattered less or that you're not strong enough to handle it on your own. It means you understand that some things are genuinely too heavy to carry without support, and that getting that support is an act of care for yourself and for everyone in your life who needs you. If you're not sure where to start, start small: one phone call, one email, one honest conversation with your doctor. That's enough.
+Grief is one of the most universal human experiences, and one of the loneliest. Asking for help doesn't mean the loss mattered less or that you're not strong enough to handle it on your own. It means you understand that some things are too heavy to carry without support, and that getting that support is an act of care for yourself and for everyone in your life who needs you. If you're not sure where to start, start small: one phone call, one email, one honest conversation with your doctor. That's enough.
 
 ## Sources & References
 

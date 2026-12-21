@@ -58,7 +58,7 @@ And if you're considering leaving, that's a valid choice. The therapeutic relati
 
 ## The Broader Stakes
 
-The mental health field has spent years working to reduce barriers to care, to make therapy feel safer, more accessible, and less stigmatized. AI note-taking tools, handled well, could genuinely help with that by reducing therapist burnout and administrative load. Handled badly, they erode the one thing therapy actually runs on.
+The mental health field has spent years working to reduce barriers to care, to make therapy feel safer, more accessible, and less stigmatized. AI note-taking tools, handled well, could help with that by reducing therapist burnout and administrative load. Handled badly, they erode the one thing therapy actually runs on.
 
 The APA's 67% of worried psychologists aren't Luddites. They're practitioners who understand that a patient disclosing abuse or suicidal ideation or addiction in a session is extending an enormous amount of trust, and that trust has a data trail now. The profession is figuring out how to hold both things at once: the efficiency gains and the ethical weight. Patients deserve to be part of that conversation, not surprised by it mid-session.
 

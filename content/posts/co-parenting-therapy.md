@@ -12,7 +12,7 @@ faqs:
  - q: "Can co-parenting therapy be court-ordered?"
    a: "Yes, and it often is. Judges in custody cases sometimes order co-parenting counseling as a condition of a parenting plan, particularly in high-conflict divorces. If it's court-ordered, make sure the therapist is familiar with producing documentation if the court requests updates."
  - q: "What if my ex refuses to participate?"
-   a: "This is genuinely common. Some therapists will work with one parent alone on co-parenting skills, which can still shift the dynamic even if the other parent never shows up. It's not ideal, but it's not worthless either."
+   a: "This is common. Some therapists will work with one parent alone on co-parenting skills, which can still shift the dynamic even if the other parent never shows up. It's not ideal, but it's not worthless either."
  - q: "Is co-parenting therapy confidential?"
    a: "Generally yes, but with important exceptions. If the case is court-involved, the therapist may be asked to submit reports. Some parenting coordinators operate without the usual confidentiality protections. Ask your specific therapist to explain their confidentiality limits before you say anything you'd want protected."
  - q: "How is this different from family therapy?"
@@ -86,7 +86,7 @@ Mindfulness tools also show up a lot in co-parenting work, specifically for that
 
 ---
 
-The real truth: co-parenting therapy works when at least one parent enters genuinely willing to change their own behavior, not just to document the other person's failures. You can't control whether your co-parent shows up ready. You can control whether you do. That's where the work actually starts.
+The real truth: co-parenting therapy works when at least one parent enters willing to change their own behavior, not just to document the other person's failures. You can't control whether your co-parent shows up ready. You can control whether you do. That's where the work actually starts.
 
 ## Sources & References
 

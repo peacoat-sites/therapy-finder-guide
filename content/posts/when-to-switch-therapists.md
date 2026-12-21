@@ -14,7 +14,7 @@ faqs:
  - q: "Is it normal to feel worse after starting therapy?"
    a: "Yes, and this surprises a lot of people. When you start talking about things you've been avoiding, it can temporarily increase distress. This is sometimes called a 'symptom spike,' and it's not automatically a sign something is wrong. The key question is whether the distress feels productive and has some movement to it, or whether it feels like stagnation and confusion with no sense of direction."
  - q: "Can I see two therapists at once?"
-   a: "Technically yes, though most therapists prefer to be the only one you're working with in individual therapy, and for good reason. Mixed messages and conflicting approaches can be genuinely confusing. If you're in a specialized program (like a DBT skills group alongside individual therapy), that's a structured exception. Outside of that, it's better to make a clean transition."
+   a: "Technically yes, though most therapists prefer to be the only one you're working with in individual therapy, and for good reason. Mixed messages and conflicting approaches can be confusing. If you're in a specialized program (like a DBT skills group alongside individual therapy), that's a structured exception. Outside of that, it's better to make a clean transition."
  - q: "What if my new therapist isn't covered by insurance?"
    a: "Out-of-pocket therapy is a real barrier, and it shouldn't be minimized. Options to explore include: therapists who offer sliding scale fees (ask directly, many don't advertise this), community mental health centers, university training clinics where supervised graduate students offer reduced-rate sessions, and Employee Assistance Programs through work, which often cover a set number of free sessions per year."
  - q: "Do I need to tell my new therapist why I left my last one?"
@@ -29,9 +29,9 @@ You've been seeing your therapist for eight months. You don't dread the appointm
 
 ## The Difference Between a Rough Patch and a Real Problem
 
-Therapy isn't supposed to feel good all the time. I want to be direct about that upfront, because A common mistake is leaving a therapist right when the work is about to get real. Discomfort is often a sign you're getting somewhere. Crying, feeling frustrated, sitting with something hard between sessions: all of that is normal, even productive.
+Therapy isn't supposed to feel good all the time. This is worth stating directly upfront, because a common mistake is leaving a therapist right when the work is about to get real. Discomfort is often a sign progress is happening. Crying, feeling frustrated, sitting with something hard between sessions: all of that is normal, even productive.
 
-What's different is a persistent, weeks-long sense that you're not moving. Or a feeling that your therapist doesn't quite see you. Or moments where you leave the session feeling genuinely worse with no sense of why that's useful.
+What's different is a persistent, weeks-long sense that you're not moving. Or a feeling that your therapist doesn't quite see you. Or moments where you leave the session feeling worse with no sense of why that's useful.
 
 A rough patch usually has texture to it. You're uncomfortable because you touched something real. A real problem tends to feel flat, repetitive, or even a little lonely. Knowing the difference matters, because switching therapists isn't free (financially or emotionally), and doing it too quickly can actually become its own pattern, one that keeps you from doing the deeper work.
 
@@ -41,7 +41,7 @@ That said, staying too long with the wrong fit is one of the most common reasons
 
 These aren't vague "trust your gut" platitudes. These are concrete signals worth taking seriously.
 
-**You've addressed your original concerns and feel stuck at a ceiling.** If you came in for anxiety, and anxiety is genuinely better, but now you sense there are deeper patterns you want to explore, some therapists aren't trained for that next layer. A good match at one stage of your life isn't automatically the right match for the next.
+**You've addressed your original concerns and feel stuck at a ceiling.** If you came in for anxiety, and anxiety is better, but now you sense there are deeper patterns you want to explore, some therapists aren't trained for that next layer. A good match at one stage of your life isn't automatically the right match for the next.
 
 **Your therapist's specialty doesn't match your current needs.** Specialties matter enormously. A therapist skilled in grief counseling may not be the right person to treat OCD or trauma. If your needs have shifted, or if you've received a clearer diagnosis since you started, it's entirely reasonable to seek someone with specific training in that area.
 
@@ -63,7 +63,7 @@ A good therapist will appreciate this. They won't get defensive. They might offe
 
 What you're listening for is whether they engage with your concern or deflect it. A therapist who dismisses your feedback about your own experience in their office is giving you important information.
 
-If you raise it and genuinely nothing changes across the next few sessions, you've done your due diligence. You can move on without guilt.
+If you raise it and nothing changes across the next few sessions, you've done your due diligence. You can move on without guilt.
 
 ## Step-by-Step: How to Actually Switch Therapists
 
@@ -95,7 +95,7 @@ If you want to do some grounding work between sessions while you're in transitio
 
 ## A Note on Guilt, and Why You Should Let It Go
 
-Many people stay in a therapeutic relationship that isn't working because they don't want to hurt the therapist's feelings. Let me say this plainly: your therapist is a licensed professional. Clients come and go. A well-adjusted therapist understands this, and a truly good one will want you to find the right fit, even if that's not them.
+Many people stay in a therapeutic relationship that isn't working because they don't want to hurt the therapist's feelings. To put it plainly: a therapist is a licensed professional. Clients come and go. A well-adjusted therapist understands this, and a truly good one will want a client to find the right fit, even if that's not them.
 
 Guilt can also show up as second-guessing. "What if I'm just being avoidant?" Maybe. But avoidance usually looks like quitting therapy altogether, not actively seeking a better match. The fact that you're still invested enough to look for someone new says something good about where you are.
 

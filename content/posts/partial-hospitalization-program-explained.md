@@ -53,7 +53,7 @@ Age matters. Adult PHPs, adolescent PHPs, senior-focused programs. Mixing those 
 
 Picture a Monday morning in a typical adult PHP: morning check-in where you rate symptoms and set goals for the day. Then a 90-minute dialectical behavior therapy (DBT) skills group. A break. A cognitive processing group (maybe focusing on distorted thinking patterns that week). Lunch. An individual check-in with your case manager or therapist. An afternoon group on coping skills or mindfulness. You're home by 3.
 
-The individual therapy piece varies a lot, and I want to flag this because it surprises people. In some PHPs, you might only see your individual therapist once or twice a week for 30 to 45 minutes. The program leans heavily on group therapy as the primary treatment. If you're expecting six hours of one-on-one attention, that's not what you're getting.
+The individual therapy piece varies a lot, and this is worth flagging because it surprises people. In some PHPs, you might only see your individual therapist once or twice a week for 30 to 45 minutes. The program leans heavily on group therapy as the primary treatment. If you're expecting six hours of one-on-one attention, that's not what you're getting.
 
 Psychiatry is usually included, which actually matters. Medication adjustments happen in real time with a prescriber watching your progress daily rather than seeing you once a month for 15 minutes. For people who've been trying to dial in the right medication regimen for years, this level of monitoring can legitimately change things.
 
@@ -71,7 +71,7 @@ The research on long-term outcomes is mixed, and no program offers a perfect sol
 
 They also require real logistical capacity. You need transportation to and from the program every day. You need housing stability. If you're in a domestic violence situation or don't have safe housing to return to each night, a PHP might not be appropriate regardless of your clinical profile. That practical reality gets glossed over in clinical discussions.
 
-Some people find the group therapy format frustrating initially. Spending five hours a day in groups with strangers talking about your mental health is genuinely hard if you're private. Most people adjust. Some don't, and that's legitimate information about whether that modality fits you.
+Some people find the group therapy format frustrating initially. Spending five hours a day in groups with strangers talking about your mental health is hard if you're private. Most people adjust. Some don't, and that's legitimate information about whether that modality fits you.
 
 Building skills between sessions helps significantly. Workbooks designed for CBT or DBT practice, like [The DBT Skills Workbook by Matthew McKay](https://www.amazon.com/Dialectical-Behavior-Therapy-Skills-Workbook/dp/1572245131?tag=contentportfo-20) (affiliate link, small commission if you buy), can extend what you're doing in groups into your evenings at home. Not required. Genuinely useful.
 

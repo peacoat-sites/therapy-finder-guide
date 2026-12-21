@@ -15,7 +15,7 @@ affiliate_disclosure: true
 lastmod: 2026-07-08
 ---
 
-Something unusual happened in the world of psychiatric treatment at the end of June 2026, and I think it deserves more attention than it's getting outside of clinical circles. BrainsWay, the company behind Deep Transcranial Magnetic Stimulation technology, released results from what they're calling the largest real-world study ever conducted on Deep TMS in patients dealing with both PTSD and major depressive disorder at the same time. The numbers were striking. But here's the catch that most headlines glossed over: Deep TMS still isn't FDA-cleared for PTSD. So what do patients and clinicians actually do with this information? That question is genuinely complicated, and I want to try to answer it honestly.
+Something unusual happened in the world of psychiatric treatment at the end of June 2026, and it deserves more attention than it's getting outside of clinical circles. BrainsWay, the company behind Deep Transcranial Magnetic Stimulation technology, released results from what they're calling the largest real-world study ever conducted on Deep TMS in patients dealing with both PTSD and major depressive disorder at the same time. The numbers were striking. But here's the catch that most headlines glossed over: Deep TMS still isn't FDA-cleared for PTSD. So what do patients and clinicians actually do with this information? That question is complicated, and the sections below try to answer it honestly.
 
 ## What the Study Actually Found
 
@@ -23,7 +23,7 @@ The data, announced on June 29, 2026, came from a retrospective analysis of 462 
 
 The PTSD response rate was 83.5%, meaning that proportion of patients showed at least a 50% reduction in their PCL-5 scores. The PCL-5 is a well-validated self-report scale for PTSD symptom severity, so a 50% reduction isn't a small shift. The average symptom reduction across the group was 52%. On the depression side, the response rate came in at 66.6%, the remission rate was 27.3%, and PHQ-9 scores dropped by an average of 50%. As Psychiatric Times reported on June 29, these figures represent meaningful clinical movement across both conditions simultaneously, which has historically been one of the hardest treatment challenges in psychiatry.
 
-The comorbidity angle gets little attention in public conversations about PTSD treatment, and it deserves more. Roughly 48% of people with PTSD will also meet criteria for major depressive disorder at some point in their lives. That's not a niche overlap. That's nearly half. When you're treating one condition and ignoring the other, you're often not getting very far, which is why a treatment that appears to move both simultaneously is genuinely interesting to researchers. If you have PTSD, ask your clinician whether depression has been screened for too, and whether your treatment plan addresses both.
+The comorbidity angle gets little attention in public conversations about PTSD treatment, and it deserves more. Roughly 48% of people with PTSD will also meet criteria for major depressive disorder at some point in their lives. That's not a niche overlap. That's nearly half. When one condition is treated and the other ignored, progress is often limited, which is why a treatment that appears to move both simultaneously is of real interest to researchers. People with PTSD may want to ask their clinician whether depression has been screened for too, and whether the treatment plan addresses both.
 
 ## Why the FDA Status Matters More Than You'd Think
 
@@ -47,11 +47,11 @@ Whether that depth advantage translates reliably into better outcomes is still a
 
 ## What This Means If You're a Patient Right Now
 
-If you're living with comorbid PTSD and depression and you're reading this hoping for a clear answer about whether to seek out Deep TMS, I want to give you a realistic picture rather than false hope or unnecessary caution.
+If you're living with comorbid PTSD and depression and you're reading this hoping for a clear answer about whether to seek out Deep TMS, the aim here is to give a realistic picture rather than false hope or unnecessary caution.
 
-The data from this study is genuinely encouraging. An 83.5% response rate for PTSD in a real-world sample is a number that clinical researchers don't see often. But retrospective studies have limitations: there's no control group, so we can't rule out placebo effects or spontaneous improvement, and the sites involved may not represent the full range of clinical settings where you'd receive treatment. Full peer review could sharpen or complicate the picture.
+The data from this study is encouraging. An 83.5% response rate for PTSD in a real-world sample is a number that clinical researchers don't see often. But retrospective studies have limitations: there's no control group, so placebo effects or spontaneous improvement can't be ruled out, and the sites involved may not represent the full range of clinical settings where you'd receive treatment. Full peer review could sharpen or complicate the picture.
 
-What I'd suggest, practically, is bringing this research to a psychiatrist who specializes in trauma or treatment-resistant mood disorders. The conversation is worth having. Some academic medical centers and specialized clinics are already treating PTSD off-label with TMS-based approaches, and a knowledgeable provider can help you weigh costs, access, and whether it fits your specific situation. PTSD and depression together are serious, often debilitating conditions, and no one should feel like they need to wait indefinitely for the perfect evidence before exploring options.
+A practical step is bringing this research to a psychiatrist who specializes in trauma or treatment-resistant mood disorders. The conversation is worth having. Some academic medical centers and specialized clinics are already treating PTSD off-label with TMS-based approaches, and a knowledgeable provider can help weigh costs, access, and whether it fits a specific situation. PTSD and depression together are serious, often debilitating conditions, and no one should feel like they need to wait indefinitely for the perfect evidence before exploring options.
 
 The field of neuromodulation is moving faster than most people outside psychiatry realize. The gap between promising data and accessible, covered treatment remains frustratingly wide, and that's a policy problem as much as a science problem. But studies like this one, flaws and all, are how that gap eventually closes.
 

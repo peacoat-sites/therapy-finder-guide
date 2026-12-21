@@ -47,7 +47,7 @@ The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) is solid
 
 ## How to Actually Find and Access a Center
 
-This is where good intentions usually stall. People want help but can't figure out where to start, and the system feels genuinely confusing. Here's a practical approach that works:
+This is where good intentions usually stall. People want help but can't figure out where to start, and the system feels confusing. Here's a practical approach that works:
 
 **Step 1: Find your county's mental health authority.**
 Search "[your county name] behavioral health" or "[your county name] mental health services." Most counties have a designated department or contracted CMHC network. This is your entry point.
@@ -94,11 +94,11 @@ If you're struggling while you wait, don't white-knuckle it alone. The [988 Suic
 | Wait times | Variable, can be long | Variable | Often long |
 | Integrated care coordination | Yes, often | No | No |
 
-Your local options will vary. But this shows where CMHCs genuinely stand out: integrated services, Medicaid acceptance, and crisis access are real advantages that private practice doesn't offer in the same package.
+Your local options will vary. But this shows where CMHCs stand out: integrated services, Medicaid acceptance, and crisis access are real advantages that private practice doesn't offer in the same package.
 
 ---
 
-Getting mental health support shouldn't require decoding bureaucratic puzzles. CMHCs aren't perfect, but for a lot of people they're genuinely accessible, comprehensive, and worth a phone call. If you're hesitating, find your county's intake number today and make that call. You don't need everything figured out first. That's what intake is for.
+Getting mental health support shouldn't require decoding bureaucratic puzzles. CMHCs aren't perfect, but for a lot of people they're accessible, comprehensive, and worth a phone call. If you're hesitating, find your county's intake number today and make that call. You don't need everything figured out first. That's what intake is for.
 
 ---
 

@@ -18,7 +18,7 @@ faqs:
  - q: "What if my prescriber and therapist disagree about my treatment?"
    a: "It happens. You're allowed to ask both providers to explain their reasoning, and you're allowed to facilitate a conversation between them. If they're deeply at odds and neither can explain their position clearly, that's useful information about the quality of your care."
  - q: "Is online therapy effective when combined with antidepressants?"
-   a: "The data on teletherapy quality is genuinely encouraging. A 2020 review in Journal of Affective Disorders found outcomes comparable to in-person CBT for depression and anxiety. The platform matters less than the therapist's training and the consistency of your attendance."
+   a: "The data on teletherapy quality is encouraging. A 2020 review in Journal of Affective Disorders found outcomes comparable to in-person CBT for depression and anxiety. The platform matters less than the therapist's training and the consistency of your attendance."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -50,8 +50,6 @@ The combination works because they operate on different timelines and different 
 
 ## The Practical Gap Nobody Talks About
 
-Here's where most articles on this topic get soft and vague. Let me be direct.
-
 Getting a psychiatrist who does both medication management AND regular therapy is rare and expensive. Most psychiatrists in the US now do 15-to-30-minute "med checks" every month or two, not weekly therapy. That's not a failure; it's economics. What it means practically is that most people need two separate providers: a prescriber (psychiatrist, NP, or primary care doctor) and a therapist.
 
 That coordination is often left entirely to the patient. Your prescriber probably won't call your therapist. Your therapist probably won't call your prescriber. You're the person holding both threads. It matters more than people think, because medication adjustments can significantly affect therapy progress, and vice versa. If you're starting a new antidepressant and experiencing two weeks of increased anxiety (a real and common side effect of many SSRIs at initiation), your therapist should know that. If your therapy is surfacing something heavy and your sleep has collapsed, your prescriber should know that.
@@ -62,7 +60,7 @@ Keep both providers minimally informed. Even a brief note at the start of a sess
 
 Not all therapy is equal as a partner to antidepressants. For depression and generalized anxiety, CBT has the most evidence, full stop. For trauma-related depression, EMDR and trauma-focused CBT have strong research backing. For people with depression rooted in relational patterns, interpersonal therapy (IPT) or psychodynamic approaches sometimes land better, even though they take longer.
 
-I'd be skeptical of anyone who tells you there's one universal answer here. The research is genuinely mixed on which specific combination of therapy type and medication class produces the best outcomes across all populations. What's not mixed is that combining them beats going solo on either.
+Skepticism is warranted toward anyone who claims there's one universal answer here. The research is mixed on which specific combination of therapy type and medication class produces the best outcomes across all populations. What's not mixed is that combining them beats going solo on either.
 
 If you're looking for a therapist who works in CBT specifically, [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by modality, insurance, and specialty. It's not a perfect system, but it's the most functional public tool we have. For people who also need substance use support alongside depression treatment, [SAMHSA's treatment locator](https://findtreatment.gov/) is worth a look.
 

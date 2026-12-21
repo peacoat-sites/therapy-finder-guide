@@ -36,7 +36,7 @@ Inner child work is one of the more misunderstood modalities in therapy today, n
 
 ## What "The Inner Child" Actually Means Clinically
 
-Here's where I have to push back on how this gets described online. The "inner child" isn't a mystical concept. It's a shorthand for the emotional memory system: the parts of your nervous system and identity that were shaped during early attachment, particularly in childhood experiences where your emotional needs went unmet, were punished, or were responded to inconsistently.
+Here's where the common online description needs pushback. The "inner child" isn't a mystical concept. It's a shorthand for the emotional memory system: the parts of your nervous system and identity that were shaped during early attachment, particularly in childhood experiences where your emotional needs went unmet, were punished, or were responded to inconsistently.
 
 The theoretical backbone comes from several directions at once. John Bradshaw popularized the term in the late 1980s, but the clinical grounding predates him. Object relations theory (Winnicott, Fairbairn) talks about internalized representations of early caregivers. Jeffrey Young's [schema therapy](/schema-therapy-explained/), developed in the 1990s, formalized the idea of "child modes," describing how adults regress into childlike emotional states under stress. Richard Schwartz's Internal Family Systems (IFS) model, which has seen a significant research surge in recent years, explicitly works with "exiled" child parts that carry unprocessed pain.
 

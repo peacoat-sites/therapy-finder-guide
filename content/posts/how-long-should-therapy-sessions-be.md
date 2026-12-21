@@ -27,7 +27,7 @@ faqs:
 
 Most therapy sessions are 50 minutes long. That's not an arbitrary number, and it's not going to change because you feel like you need more time. It became the default for practical reasons, and for most people working through most things, it works. But "most" isn't "all," and understanding why the standard exists, and when to break from it, will help you make a smarter decision before you ever book your first appointment.
 
-The 50-minute "therapy hour" dates back to Freudian psychoanalysis. Analysts scheduled patients back-to-back, using the remaining 10 minutes to write notes and reset. That structure stuck. Insurance companies then standardized reimbursement around it, clinicians trained around it, and the field calcified. Today it's both a billing convenience and a genuinely reasonable amount of time for most talk therapy approaches.
+The 50-minute "therapy hour" dates back to Freudian psychoanalysis. Analysts scheduled patients back-to-back, using the remaining 10 minutes to write notes and reset. That structure stuck. Insurance companies then standardized reimbursement around it, clinicians trained around it, and the field calcified. Today it's both a billing convenience and a reasonable amount of time for most talk therapy approaches.
 
 What nobody tells you upfront: the right session length depends less on how much pain you're carrying and more on what kind of therapy you're doing, how your nervous system handles sustained emotional work, and whether your insurance cares.
 

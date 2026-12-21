@@ -32,7 +32,7 @@ The rest of this article covers where to find sliding scale providers, what diff
 
 ## What Sliding Scale Actually Means
 
-At its core, sliding scale therapy means the therapist charges you a fee based on your income and financial circumstances rather than a fixed rate. The "scale" part is literal: the lower your income, the lower your session fee. A therapist might set their standard rate at $175 per session but accept anywhere from $40 to $175 depending on what a client can genuinely afford.
+At its core, sliding scale therapy means the therapist charges you a fee based on your income and financial circumstances rather than a fixed rate. The "scale" part is literal: the lower your income, the lower your session fee. A therapist might set their standard rate at $175 per session but accept anywhere from $40 to $175 depending on what a client can afford.
 
 The therapist sets the range themselves. There's no federal regulation dictating what the scale looks like. Some use a simple tiered system (think: three income brackets, three prices). Others do a true calculation based on your monthly take-home pay, family size, and fixed expenses. The process varies significantly across providers. Every practice, every community mental health center, and every training clinic handles sliding scales differently.
 
@@ -46,7 +46,7 @@ This is where people get stuck. "Sliding scale" isn't a directory category the s
 
 **Community mental health centers** typically operate on sliding scale by design. These are publicly funded agencies, and fees are frequently calculated as a percentage of your income. Session costs of $5 to $20 are not unusual here. The tradeoff is that waitlists can run 4 to 8 weeks in many cities, sometimes longer.
 
-**Training clinics** at accredited universities are genuinely underused. Graduate students in supervised clinical training see clients for $0 to $30 per session, often in very well-equipped facilities. The students are supervised by licensed clinicians, which means you're getting a team, not just one inexperienced person.
+**Training clinics** at accredited universities are underused. Graduate students in supervised clinical training see clients for $0 to $30 per session, often in very well-equipped facilities. The students are supervised by licensed clinicians, which means clients get a team, not just one inexperienced person.
 
 **Open Path Collective** is a vetted network of licensed therapists who agree to charge $30 to $80 per session to members. You pay a one-time $65 membership fee to access the directory. Because every therapist in the network is licensed, you can filter by specialty and location and expect the same credentials you would find in any private practice. Check the current fee on the Open Path site before you join.
 
@@ -54,7 +54,7 @@ This is where people get stuck. "Sliding scale" isn't a directory category the s
 
 ## What You'll Actually Pay: A Real Comparison
 
-The range is wide, and I don't want to give you false expectations in either direction. Here's a clearer picture of how session costs break down across provider types, current as of July 2026:
+The range is wide, and false expectations in either direction are worth avoiding. Here's a clearer picture of how session costs break down across provider types, current as of July 2026:
 
 | Provider Type | Typical Sliding Scale Range | Waitlist | Insurance Accepted? |
 |---|---|---|---|
@@ -84,7 +84,7 @@ If you're in acute crisis, this process of emailing and waiting for responses is
 
 ## Does Sliding Scale Mean Lower Quality Care?
 
-Bluntly: no, and the assumption that it does is one I'd push back on hard. A therapist who offers reduced fees isn't one who couldn't fill their practice otherwise. Many clinicians reserve sliding scale spots because it aligns with their values, not because they need the business. At training clinics, you're getting close, intensive supervision on your case from a licensed professional, sometimes more than a solo private practitioner would receive.
+Bluntly: no, and that assumption deserves strong pushback. A therapist who offers reduced fees isn't one who couldn't fill their practice otherwise. Many clinicians reserve sliding scale spots because it aligns with their values, not because they need the business. At training clinics, you're getting close, intensive supervision on your case from a licensed professional, sometimes more than a solo private practitioner would receive.
 
 The research on therapeutic outcomes consistently shows that the quality of the therapist relationship, not the type of therapy or the fee paid, is the strongest predictor of positive results. A 2021 meta-analysis published in Psychotherapy (the APA journal) found that the therapeutic alliance accounted for roughly 7.5% of therapy outcome variance. That's not a number that cares about what you paid per session.
 

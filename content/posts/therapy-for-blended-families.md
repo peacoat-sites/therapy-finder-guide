@@ -20,7 +20,7 @@ faqs:
   - q: "What if my ex-partner refuses to cooperate with therapy or actively undermines it?"
     a: "This is one of the hardest variables in blended family therapy, and it's more common than people admit before they're in it. Therapy can still help your household even without cooperation from the other household. The goal becomes building resilience and consistency within your own family unit, and helping children hold two different sets of rules without feeling torn apart by them."
   - q: "Can telehealth work for blended family therapy?"
-    a: "Yes, genuinely. Some formats work better in person, particularly play therapy with younger children. But couple therapy and family talk therapy via video have shown outcomes comparable to in-person in several studies. As of July 2026, most states allow therapists to provide telehealth services across state lines under certain conditions, so geographic flexibility has improved considerably."
+    a: "Yes. Some formats work better in person, particularly play therapy with younger children. But couple therapy and family talk therapy via video have shown outcomes comparable to in-person in several studies. As of July 2026, most states allow therapists to provide telehealth services across state lines under certain conditions, so geographic flexibility has improved considerably."
   - q: "How do I know if a therapist is actually trained in stepfamily dynamics versus just listing it as a specialty?"
     a: "Ask them directly what training they've done. Names to listen for: Papernow's work, the National Stepfamily Resource Center's training, or Ron Deal's Smart Stepfamily programs. A therapist who mentions first-family concepts without acknowledging that stepfamilies operate differently is a sign to look elsewhere. It's not rude to ask. It's how you protect your time and your family."
 lastmod: 2026-11-16T16:00:00Z
@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Many people who seek out blended family therapy start the same way: "We're not in crisis or anything, we're just... struggling." Then, often within minutes, they describe something that absolutely is a crisis. A teenager who refuses to eat dinner with her stepfather. A dad who's quietly fueling his kids' resentment of their stepmom. Two adults who love each other deeply and are watching that love get sandpapered away, week by week, by a family structure nobody prepared them for. If that sounds familiar, struggling is reason enough to get help.
 
-Blended family stress often signals not that the relationship is wrong, but that you're attempting something genuinely hard without a roadmap, while also managing school pickups and two sets of holiday schedules.
+Blended family stress often signals not that the relationship is wrong, but that you're attempting something hard without a roadmap, while also managing school pickups and two sets of holiday schedules.
 
 Let's talk about what therapy can actually do here, who you need in the room, and how to find someone who's done this work before.
 
@@ -36,7 +36,7 @@ Let's talk about what therapy can actually do here, who you need in the room, an
 
 ## Why Generic Couples Therapy Often Falls Short
 
-Here's where I'll push back on the obvious advice: if you're in a blended family, please don't just Google "couples therapy near me" and book the first available person. This is a common mistake blended families make. A family might be referred to an excellent therapist who specializes in attachment and has strong couples credentials. That therapist may be great. That therapist may still be completely out of her depth with stepfamily dynamics, particularly around loyalty binds (where kids feel like loving a stepparent means betraying their biological parent) and co-parenting conflict with an ex who was still very much in the picture.
+Here's where the obvious advice deserves pushback: if you're in a blended family, don't just Google "couples therapy near me" and book the first available person. This is a common mistake blended families make. A family might be referred to an excellent therapist who specializes in attachment and has strong couples credentials. That therapist may be great. That therapist may still be completely out of her depth with stepfamily dynamics, particularly around loyalty binds (where kids feel like loving a stepparent means betraying their biological parent) and co-parenting conflict with an ex who was still very much in the picture.
 
 Blended families have structural features that don't show up in first-family dynamics at all. There's no shared history. The children didn't choose this. Stepparents often enter with wildly unrealistic expectations, set in part by the cultural mythology that love conquers all, and in part by a partner who said "my kids are great, you'll love them." (They are great. It's still hard.)
 
@@ -52,19 +52,19 @@ The research on blended families is honest about how hard this is. Stepfamily sy
 
 What the research also shows, somewhat counterintuitively, is that the couple relationship is the engine of the whole system. A 2015 study in the *Journal of Family Psychology* found that stepfamily cohesion was far more predicted by the quality of the couple's alliance than by any direct relationship between stepparent and stepchildren. Which means, practically speaking: couple therapy may matter more than family therapy, at least in the early years.
 
-I don't have clean numbers on exactly how many blended families use therapy versus how many would benefit from it, so I won't pretend to. Family therapists who work in this area consistently report that blended family cases are among the most complex they see, and also among the most rewarding when the family commits to the process.
+Clean numbers on exactly how many blended families use therapy versus how many would benefit from it are not available, so none are claimed here. Family therapists who work in this area consistently report that blended family cases are among the most complex they see, and also among the most rewarding when the family commits to the process.
 
 ---
 
 ## The Different Formats, and When Each One Makes Sense
 
-Therapy for blended families rarely looks like one thing. Here's how I'd think about the options:
+Therapy for blended families rarely looks like one thing. Here's one way to think about the options:
 
 **Couple therapy** is usually the best starting point, particularly if the presenting issue is conflict between partners about parenting or the kids. This is private, relatively contained, and lets the adults get aligned before bringing children into a room with a therapist.
 
 **Family therapy with select members** is worth considering when there's a specific relationship that needs direct attention. Maybe it's a stepparent and one particular stepchild. Maybe it's two stepsiblings who are in open conflict. You don't always need the whole household in one session.
 
-**Individual therapy for the stepparent** often gets overlooked. Stepparents carry an enormous amount of unspoken grief and resentment, partly because they feel like they're not allowed to complain. They signed up for this, right? The truth is, stepparenting is one of the most emotionally demanding roles in family life, and having your own space to process it, without worrying about how it lands with your partner, can be genuinely protective.
+**Individual therapy for the stepparent** often gets overlooked. Stepparents carry an enormous amount of unspoken grief and resentment, partly because they feel like they're not allowed to complain. They signed up for this, right? The truth is, stepparenting is one of the most emotionally demanding roles in family life, and having your own space to process it, without worrying about how it lands with your partner, can be protective.
 
 **Child therapy** becomes important if a child is showing behavioral changes, school problems, or significant withdrawal. Younger children especially may not have the language to express loyalty conflicts or grief about their parents' divorce, and play therapy can reach places that talk therapy can't.
 
@@ -74,7 +74,7 @@ For example, consider a mother of two (ages 9 and 13) who remarries and moves in
 
 ## Finding the Right Person (Without Wasting Three Months)
 
-[Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by specialty, including "blended families" and "divorce and separation." It's imperfect but genuinely useful as a starting point. As of July 2026, most major metro areas have at least a handful of therapists listing stepfamily work as a specialty. Smaller towns are harder, but telehealth has made geography much less limiting than it used to be.
+[Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by specialty, including "blended families" and "divorce and separation." It's imperfect but useful as a starting point. As of July 2026, most major metro areas have at least a handful of therapists listing stepfamily work as a specialty. Smaller towns are harder, but telehealth has made geography much less limiting than it used to be.
 
 [The National Alliance on Mental Illness (NAMI)](https://www.nami.org/) also maintains resources for families in transition, including a helpline that can sometimes point you toward local referrals.
 
@@ -104,7 +104,7 @@ This is more common than most people expect. The [National Alliance on Mental Il
 
 Therapy once a week or once a month isn't enough time to practice everything. Some approaches that work well between sessions:
 
-For couples working on communication around parenting, *The Smart Stepfamily* by Ron Deal is genuinely good, evidence-informed, and not preachy. For stepparents specifically, Patricia Papernow's *Surviving and Thriving in Stepfamily Relationships* is thorough in a way that might feel like a textbook but also might make you feel, for the first time, like someone actually gets what you're going through.
+For couples working on communication around parenting, *The Smart Stepfamily* by Ron Deal is good, evidence-informed, and not preachy. For stepparents specifically, Patricia Papernow's *Surviving and Thriving in Stepfamily Relationships* is thorough in a way that might feel like a textbook but also might make you feel, for the first time, like someone actually gets what you're going through.
 
 If one or both partners are working on their own reactivity or stress, a structured mindfulness practice can help. Something like a guided mindfulness journal (you can find a range of options [on Amazon](https://www.amazon.com/s?k=mindfulness+journal), note the site may earn a small commission on purchases) won't replace therapy, but it gives you somewhere to put the feelings that accumulate between sessions.
 

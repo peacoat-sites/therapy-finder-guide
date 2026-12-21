@@ -17,7 +17,7 @@ affiliate_disclosure: true
 
 Picture this: your psychiatrist hands you a prescription at the end of your appointment, but instead of a pharmacy, she tells you to download an app. You're not sure whether to feel relieved or vaguely suspicious. Is this real treatment, or is she just pointing you toward something she saw in a conference brochure?
 
-That confusion is completely reasonable, and it's exactly what millions of people are starting to bump into as prescription digital therapeutics move from clinical curiosity into mainstream psychiatric care. In July 2026, the American Psychiatric Association's Council on Research published formal recommendations on FDA- and CMS-regulated PDTs in the *American Journal of Psychiatry*, a signal that the professional establishment is taking this seriously enough to draw clear lines. Those lines matter, because they separate a genuinely new category of evidence-based treatment from the ocean of wellness apps that have been making vague mental health promises for years.
+That confusion is completely reasonable, and it's exactly what millions of people are starting to bump into as prescription digital therapeutics move from clinical curiosity into mainstream psychiatric care. In July 2026, the American Psychiatric Association's Council on Research published formal recommendations on FDA- and CMS-regulated PDTs in the *American Journal of Psychiatry*, a signal that the professional establishment is taking this seriously enough to draw clear lines. Those lines matter, because they separate a new category of evidence-based treatment from the ocean of wellness apps that have been making vague mental health promises for years.
 
 ## What Makes a Prescription Digital Therapeutic Actually Different
 
@@ -29,7 +29,7 @@ The July 2026 APA journal batch actually published a companion paper alongside t
 
 ## The Coverage Situation, Right Now
 
-Here's where things got genuinely important in the last several months. For a long time, PDTs existed in a reimbursement dead zone: FDA-cleared, clinically validated, and completely uncovered by insurance, which meant the cost fell entirely on patients. That's been changing fast.
+Here's where things became important in the last several months. For a long time, PDTs existed in a reimbursement dead zone: FDA-cleared, clinically validated, and completely uncovered by insurance, which meant the cost fell entirely on patients. That's been changing fast.
 
 In September 2025, Cigna Healthcare announced it would begin covering FDA-approved prescription digital therapeutics, becoming one of the first major commercial insurers to open that door. Then in November 2025, CMS expanded its digital mental health treatment billing codes to include FDA-authorized digital therapeutics for ADHD, with those codes taking effect in 2026. For Medicare patients especially, this is a real shift.
 
@@ -48,7 +48,7 @@ That last row matters. The Society for Digital Mental Health is actively pushing
 
 If your provider mentions a PDT, the first question to ask is simple: is this FDA-cleared? That's not skepticism, it's just good self-advocacy. FDA clearance means someone other than the company making it has reviewed the evidence.
 
-The second question is coverage. Before you download anything, confirm with your insurer whether your specific plan covers the product being prescribed. Even within Cigna, coverage can vary by employer plan. CMS codes apply to Medicare, not Medicaid or CHIP, so those populations are still waiting on broader access. As the APA's Council on Research noted in their July 2026 recommendations, reimbursement pathways are genuinely opening, but they're opening unevenly.
+The second question is coverage. Before you download anything, confirm with your insurer whether your specific plan covers the product being prescribed. Even within Cigna, coverage can vary by employer plan. CMS codes apply to Medicare, not Medicaid or CHIP, so those populations are still waiting on broader access. As the APA's Council on Research noted in their July 2026 recommendations, reimbursement pathways are opening, but they're opening unevenly.
 
 The third thing to know is that PDTs are not designed to replace therapy or medication. They're mostly designed to work alongside them, delivering structured, evidence-based interventions like CBT modules or cognitive training between clinical appointments. Think of them less as a substitute and more as an extension of care that can reach you at 11pm on a Tuesday when your therapist's office is closed.
 
@@ -60,7 +60,7 @@ The FDA clearance requirement for PDTs exists precisely to protect against that.
 
 The APA's formal recommendations arriving in July 2026 are useful partly because they give clinicians guidance on how to think about prescribing these tools and partly because they help patients know what questions to ask. The full recommendations are available through the *American Journal of Psychiatry* and are worth reading if you're navigating a conversation with your provider about digital options.
 
-This is a genuinely promising moment for mental health care access. PDTs won't work for everyone, and they're not a solution to the clinician shortage or the cost of care broadly. But for someone who can't get an appointment for six weeks, or who needs structured support between sessions, an FDA-cleared app prescribed by a real provider and covered by insurance is meaningfully different from downloading something with a calming logo and hoping for the best. The distinction is finally starting to matter in ways that affect your wallet and your care.
+This is a promising moment for mental health care access. PDTs won't work for everyone, and they're not a solution to the clinician shortage or the cost of care broadly. But for someone who can't get an appointment for six weeks, or who needs structured support between sessions, an FDA-cleared app prescribed by a real provider and covered by insurance is meaningfully different from downloading something with a calming logo and hoping for the best. The distinction is finally starting to matter in ways that affect your wallet and your care.
 
 ## Sources
 

@@ -50,13 +50,13 @@ For divorce and separation specifically, a few modalities have real evidence beh
 
 **Grief-focused therapy** (sometimes called complicated grief treatment) is worth asking about specifically if the separation involves trauma, sudden loss, or a relationship that ended without closure.
 
-**Co-parenting counseling** is a separate thing entirely and often misunderstood. The focus is on developing a functional framework for raising kids together, separate from the relationship with your ex. Some therapists specialize in exactly this. If children are involved, I'd honestly recommend pursuing co-parenting counseling as a parallel track, not a replacement for individual work.
+**Co-parenting counseling** is a separate thing entirely and often misunderstood. The focus is on developing a functional framework for raising kids together, separate from the relationship with your ex. Some therapists specialize in exactly this. If children are involved, pursuing co-parenting counseling as a parallel track, not a replacement for individual work, is often recommended.
 
-A note on couples therapy post-separation: some former partners do engage in what's called "discernment counseling" or "divorce mediation therapy" to reach a more peaceful separation. This can be genuinely useful, but it requires both people to show up in good faith, which isn't always possible.
+A note on couples therapy post-separation: some former partners do engage in what's called "discernment counseling" or "divorce mediation therapy" to reach a more peaceful separation. This can be useful, but it requires both people to show up in good faith, which isn't always possible.
 
 ## What it costs, and how to actually afford it
 
-Let me be straightforward here, because the cost of therapy stops a lot of people.
+To be straightforward, the cost of therapy stops a lot of people.
 
 As of July 2026, individual therapy in the United States ranges considerably depending on where you live, your insurance, and what type of provider you see. Here's a realistic snapshot:
 
@@ -69,7 +69,7 @@ As of July 2026, individual therapy in the United States ranges considerably dep
 | University training clinic | $0-$40 | Rarely, but often very good quality |
 | Employee Assistance Program (EAP) | $0 (through employer) | Yes, typically 3-8 sessions free |
 
-The EAP option is genuinely underused. Many people forget their employer offers it until they're already paying out-of-pocket for months. Check your HR portal before you spend anything.
+The EAP option is underused. Many people forget their employer offers it until they're already paying out-of-pocket for months. Check your HR portal before you spend anything.
 
 Psychology Today's therapist directory is one of the better starting points for finding someone in your area who lists "divorce" as a specialty, and you can filter by insurance, fee, and modality. It's not perfect (some listings are outdated), but it's practical.
 
@@ -87,7 +87,7 @@ Here is a hypothetical example of how this plays out. Say a mom is convinced her
 
 ## How to actually find someone good
 
-This is where most advice fails people, so I'll be specific.
+This is where most advice fails people, so specifics matter here.
 
 Start with NAMI's resource page, which has a helpline (1-800-950-6264) and state-by-state directory of support services. They can point you toward affordable options in your area even if a private therapist isn't financially realistic right now.
 
@@ -97,7 +97,7 @@ Therapist-client fit matters more than most people expect. For example, choosing
 
 ## A few resources worth having
 
-If you're in between sessions or not yet in therapy, structured workbooks can provide a surprising amount of grounding. *The Grief Recovery Handbook* by John W. James and Russell Friedman addresses relationship loss specifically and has been used in clinical settings for decades. You can find it on Amazon (affiliate link, the site may earn a commission). For mindfulness tools during acute stress, the Calm or Insight Timer apps are genuinely useful and mostly free, though I don't have good data on which format works better for divorce-specific anxiety versus general stress. Worth experimenting.
+If you're in between sessions or not yet in therapy, structured workbooks can provide a surprising amount of grounding. *The Grief Recovery Handbook* by John W. James and Russell Friedman addresses relationship loss specifically and has been used in clinical settings for decades. You can find it on Amazon (affiliate link, the site may earn a commission). For mindfulness tools during acute stress, the Calm or Insight Timer apps are useful and mostly free, though there is no good data on which format works better for divorce-specific anxiety versus general stress. Worth experimenting.
 
 ## Sources
 

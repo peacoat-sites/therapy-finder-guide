@@ -22,12 +22,12 @@ faqs:
   - q: "How do I know if my therapist is actually trained in EFT?"
     a: "Ask directly about their training path. Legitimate EFT training through ICEEFT involves a core skills training, an externship (usually a four-day intensive), and ongoing supervision. Completing one workshop does not make someone an EFT therapist. Certified therapists can be searched through the ICEEFT directory at iceeft.com."
   - q: "Is EFT appropriate if my partner refuses to come to sessions?"
-    a: "The couples model requires both partners, so if your partner won't participate, EFT as designed for couples isn't an option. That said, EFIT, the individual version, can still address your own attachment patterns and how you show up in relationships. Working on your side of the dynamic can sometimes shift things even without your partner in the room, though I'd be cautious about overstating how much."
+    a: "The couples model requires both partners, so if your partner won't participate, EFT as designed for couples isn't an option. That said, EFIT, the individual version, can still address your own attachment patterns and how you show up in relationships. Working on your side of the dynamic can sometimes shift things even without your partner in the room, though it is wise to be cautious about overstating how much."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Emotionally Focused Therapy is often dismissed as just "talking about your feelings." In reality, the approach is far more precise and structured than that description suggests. The therapy rests on specific research about how emotion and attachment shape relationships, and it uses targeted techniques to help couples understand and shift their interaction patterns.
 
-EFT was developed in the 1980s by Dr. Sue Johnson and Les Greenberg, and it's built on attachment theory, the idea that humans are hardwired to need secure emotional bonds and that a huge proportion of our suffering comes from when those bonds feel threatened or broken. Johnson went on to focus the approach specifically on couples; Greenberg took it in a more individual direction. Both streams are genuinely useful, but they've evolved into somewhat different practices. I'll focus primarily on the couples model here, because that's where the bulk of the clinical research exists and where EFT has become particularly well-established.
+EFT was developed in the 1980s by Dr. Sue Johnson and Les Greenberg, and it's built on attachment theory, the idea that humans are hardwired to need secure emotional bonds and that a huge proportion of our suffering comes from when those bonds feel threatened or broken. Johnson went on to focus the approach specifically on couples; Greenberg took it in a more individual direction. Both streams are useful, but they've evolved into somewhat different practices. The focus here is primarily on the couples model, because that's where the bulk of the clinical research exists and where EFT has become particularly well-established.
 
 EFT is one of the most rigorously studied approaches in couples therapy. A 2019 meta-analysis published in *Journal of Marital and Family Therapy* found that roughly 70-75% of couples who completed EFT moved from distress to recovery, with about 90% showing significant improvement. Those numbers are, frankly, unusual for any psychotherapy outcome study. Most therapy modalities, when you look at the hard data, show more modest effects. EFT is something of an outlier.
 
@@ -45,13 +45,13 @@ The therapy typically runs 8-20 sessions depending on the level of distress, tho
 
 The individual version, officially called Emotionally Focused Individual Therapy or EFIT, draws on the same attachment framework. It looks at how early relational experiences shaped your internal working model of relationships, and how that model may be driving current anxiety, depression, or relational patterns. If you've ever found yourself in therapy talking endlessly about your childhood without it seeming to change anything, EFIT would take a different approach: it's more experiential, focused on what's happening in the body and in the emotional experience in real time during the session.
 
-The research base for EFIT is thinner than for EFT couples work. I don't want to overstate it. There are promising studies, particularly around depression and trauma, but this is an area where more controlled trials are still needed. If you're drawn to attachment-based individual work, ask any prospective therapist directly about their training and what the evidence currently shows. A good therapist won't be defensive about that question.
+The research base for EFIT is thinner than for EFT couples work, and it should not be overstated. There are promising studies, particularly around depression and trauma, but this is an area where more controlled trials are still needed. For anyone drawn to attachment-based individual work, it helps to ask any prospective therapist directly about their training and what the evidence currently shows. A good therapist won't be defensive about that question.
 
 Emotionally Focused Family Therapy (EFFT) extends the model to parent-child relationships. It's particularly used when adolescents are struggling and family communication has broken down. The same principles apply: find the cycle, access the underlying attachment needs, create new bonding moments.
 
 ## What EFT Is Not Good For
 
-I think it's worth being straightforward here, because therapist directories don't always tell you this.
+It is worth being straightforward here, because therapist directories don't always provide this information.
 
 EFT is not typically the starting point when there's active domestic violence in a relationship. Couples therapy of any modality in the presence of violence can actually increase risk, because the less powerful partner may be less safe disclosing honestly when the other person is in the room. Individual safety planning comes first. If you're uncertain about your situation, the National Alliance on Mental Illness (NAMI) at nami.org has resources and a helpline that can help you think through your options without pressure.
 
@@ -67,9 +67,9 @@ Certification through ICEEFT requires significant supervised clinical hours beyo
 2. How do you handle it when the therapy seems stuck?
 3. What would make you refer us out?
 
-The third question is the most revealing. Therapists who can answer it clearly and without defensiveness are generally the ones I'd trust.
+The third question is the most revealing. Therapists who can answer it clearly and without defensiveness are generally the ones worth trusting.
 
-Session costs vary widely by location and provider. Telehealth has expanded access considerably, though some EFT therapists prefer in-person for the reason that nonverbal attunement is part of the work. The research comparing EFT via telehealth to in-person is genuinely limited right now, and I don't have good numbers on outcome equivalence. Worth asking your prospective therapist directly what their experience has been.
+Session costs vary widely by location and provider. Telehealth has expanded access considerably, though some EFT therapists prefer in-person for the reason that nonverbal attunement is part of the work. The research comparing EFT via telehealth to in-person is limited right now, and good numbers on outcome equivalence are not available. Worth asking your prospective therapist directly what their experience has been.
 
 ## Three Real Scenarios Worth Walking Through
 
@@ -83,7 +83,7 @@ These aren't cherry-picked success stories. EFT doesn't have a 100% success rate
 
 ## A Note on Supplementing Therapy
 
-If you're in EFT or considering it, some people find it helpful to work with structured reading or exercises outside sessions. Sue Johnson's book *Hold Me Tight* is the most accessible introduction to the attachment-based framework she developed; it's essentially EFT for lay readers and includes guided conversation exercises for couples. (Amazon link here, and yes, the site may earn a small commission.) For individual work, journaling prompts organized around attachment themes can support between-session processing. Something like a structured CBT or emotionally focused journal can help, though I'd run any specific workbook by your therapist first to make sure it fits what you're working on.
+If you're in EFT or considering it, some people find it helpful to work with structured reading or exercises outside sessions. Sue Johnson's book *Hold Me Tight* is the most accessible introduction to the attachment-based framework she developed; it's essentially EFT for lay readers and includes guided conversation exercises for couples. (Amazon link here, and yes, the site may earn a small commission.) For individual work, journaling prompts organized around attachment themes can support between-session processing. Something like a structured CBT or emotionally focused journal can help, though any specific workbook is best run past a therapist first to make sure it fits what is being worked on.
 
 ---
 

@@ -61,7 +61,7 @@ If you're newer to exploring options and not sure where to start, understanding 
 
 For people in state-legal markets like Oregon or Colorado where facilitated psilocybin services already exist, some access is available now, but costs are entirely out-of-pocket and the regulatory and clinical structures differ from what an FDA-approved drug pathway would look like. That distinction matters. State-legal facilitated services and an FDA-approved prescription medication are not the same product, even if they use the same molecule.
 
-This is a genuinely unusual moment in mental health treatment. A therapy that was classified as having no accepted medical use for over fifty years is days or weeks away from federal approval review. The science got here faster than the coverage infrastructure. That gap is real, and it's worth taking seriously before the headlines move on.
+This is an unusual moment in mental health treatment. A therapy that was classified as having no accepted medical use for over fifty years is days or weeks away from federal approval review. The science got here faster than the coverage infrastructure. That gap is real, and it's worth taking seriously before the headlines move on.
 
 ## Sources
 - [Compass Pathways Sees Potential Fast FDA Review for Psilocybin Depression Treatment](https://www.marketbeat.com/instant-alerts/event-compass-pathways-sees-potential-fast-fda-review-for-psilocybin-depression-treatment-2026-11-22/) (November 22, 2026)

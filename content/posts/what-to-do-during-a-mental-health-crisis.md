@@ -14,9 +14,9 @@ faqs:
  - q: "Is it okay to call 988 if I'm not suicidal?"
    a: "Yes, completely. The 988 Lifeline handles a wide range of emotional crises, not just suicidality. If you're in acute distress and need someone to talk to right now, that's what it's there for."
  - q: "What if someone refuses help during a crisis?"
-   a: "This is genuinely one of the harder situations. If there's no immediate safety risk, you generally can't force an adult into treatment, and trying to can sometimes make things worse. Stay calm, stay present, keep the door open, and call 988 yourself for guidance on how to handle the specific situation. If there is immediate danger, emergency services can authorize an involuntary psychiatric hold in most U.S. states."
+   a: "This is one of the harder situations. If there's no immediate safety risk, you generally can't force an adult into treatment, and trying to can sometimes make things worse. Stay calm, stay present, keep the door open, and call 988 yourself for guidance on how to handle the specific situation. If there is immediate danger, emergency services can authorize an involuntary psychiatric hold in most U.S. states."
  - q: "How do I know when to call 911 vs. 988?"
-   a: "Call 988 when someone is in emotional crisis, overwhelmed, or expressing suicidal thoughts without immediate, active danger. Call 911 when there's an immediate threat to life, active self-harm in progress, or someone is unconscious or has ingested something harmful. The line isn't always clean, and if you're genuinely unsure, call 988 first and they'll tell you if 911 is needed."
+   a: "Call 988 when someone is in emotional crisis, overwhelmed, or expressing suicidal thoughts without immediate, active danger. Call 911 when there's an immediate threat to life, active self-harm in progress, or someone is unconscious or has ingested something harmful. The line isn't always clean, and if you're unsure, call 988 first and they'll tell you if 911 is needed."
  - q: "Can a mental health crisis happen to someone with no history of mental illness?"
    a: "Absolutely. Grief, trauma, extreme stress, medical events, and substance interactions can all precipitate a crisis in someone who has never had a prior mental health diagnosis. History helps predict risk, but it doesn't gatekeep who can experience one."
 author: "Therapy Finder Guide Editorial Team"
@@ -59,11 +59,11 @@ This is where most crisis guides fall apart, because they list resources without
 
 **Mobile Crisis Teams:** Many cities now have these. They're mental health professionals who respond to crises in the community, without police involvement, which matters for a lot of people. You can find out if your county has one by calling 988 and asking, or searching "[your county] mobile crisis team."
 
-**Emergency Room:** Use this for psychiatric emergencies you genuinely can't manage otherwise: active psychosis, a suicide attempt, inability to keep yourself safe. ERs aren't ideal mental health environments, and waiting times can be brutal, but they're equipped for medical stabilization. If you or someone you know has ingested something harmful or injured themselves, go immediately.
+**Emergency Room:** Use this for psychiatric emergencies that can't be managed otherwise: active psychosis, a suicide attempt, inability to keep yourself safe. ERs aren't ideal mental health environments, and waiting times can be brutal, but they're equipped for medical stabilization. If you or someone you know has ingested something harmful or injured themselves, go immediately.
 
 **911:** If someone is in immediate physical danger and other options aren't viable, call 911. If you're concerned about how police might respond, you can request a mental health co-responder when you call; availability depends on your city.
 
-Knowing these distinctions ahead of time, before a crisis, is one of the more useful things you can do for yourself. I'd genuinely recommend saving 988 in your phone right now.
+Knowing these distinctions ahead of time, before a crisis, is one of the more useful things you can do for yourself. Saving 988 in your phone right now is a practical step.
 
 ## If You're the One in Crisis
 
@@ -81,7 +81,7 @@ If journaling helps you process, a structured option like the [Cognitive Behavio
 
 Crises don't end cleanly. There's usually a day or two, sometimes a week, of feeling wrung out, fragile, and raw. People often make the mistake of treating "not actively in crisis" as "fine," and skipping the follow-up that would actually prevent the next episode.
 
-Contact a therapist if you don't already have one. Even one session with a professional who can help you debrief what happened and build better coping structures is worth it. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, location, specialty, and therapy type, and it's genuinely one of the better starting points. If cost is a barrier, look for therapists who offer sliding scale fees; many do, and it's always worth asking directly.
+Contact a therapist if you don't already have one. Even one session with a professional who can help you debrief what happened and build better coping structures is worth it. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, location, specialty, and therapy type, and it's one of the better starting points. If cost is a barrier, look for therapists who offer sliding scale fees; many do, and it's always worth asking directly.
 
 Tell someone you trust what happened. Not for sympathy necessarily, but so you have another person watching for signs you might be slipping again. Isolation is one of the most reliable predictors of crisis recurrence.
 

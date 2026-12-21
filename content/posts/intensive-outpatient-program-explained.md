@@ -70,7 +70,7 @@ Many programs have sliding scale or financial assistance options, but you usuall
 
 ## Virtual vs. In-Person IOPs
 
-This is the contrarian take I'll commit to: virtual IOPs are genuinely good, and the reflex to assume in-person is always superior isn't supported by the evidence we have so far.
+A contrarian position is warranted here: virtual IOPs are good, and the reflex to assume in-person is always superior isn't supported by the evidence available so far.
 
 Telehealth IOP expanded fast during 2020 and has stayed. For people with transportation barriers, childcare constraints, or social anxiety that makes walking into a group room nearly impossible, virtual can be the difference between accessing care and not accessing it at all. Studies comparing the two have found comparable outcomes for many diagnoses. That's not a minor finding.
 

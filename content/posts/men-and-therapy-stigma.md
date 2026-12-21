@@ -23,7 +23,7 @@ faqs:
   - q: "Will anyone find out I'm in therapy?"
     a: "Therapy is confidential under HIPAA, with narrow exceptions (imminent danger to yourself or others, or a court order). Your employer cannot access your therapy records. If you use an EAP, those sessions are typically handled separately from your standard health insurance claims, adding another layer of privacy."
   - q: "How long does therapy usually take to work?"
-    a: "This genuinely depends on what you're working on. For specific, situational issues like grief, work stress, or anxiety around a particular event, many men notice meaningful shifts within 6 to 10 sessions. For longer-standing patterns or more complex presentations, a realistic timeframe is often 3 to 6 months of weekly sessions. There's no universal answer, but 'I'll try it for 8 sessions and reassess' is a reasonable approach for someone who's skeptical."
+    a: "This depends on what you're working on. For specific, situational issues like grief, work stress, or anxiety around a particular event, many men notice meaningful shifts within 6 to 10 sessions. For longer-standing patterns or more complex presentations, a realistic timeframe is often 3 to 6 months of weekly sessions. There's no universal answer, but 'I'll try it for 8 sessions and reassess' is a reasonable approach for someone who's skeptical."
 ---
 
 Most men don't book their [first therapy](/what-to-expect-first-therapy-session/) appointment because they want to. They book it because something finally gets bad enough that they don't see another option. A divorce. A job loss. Waking up at 3am for the fourteenth night in a row. By the time they're sitting across from a therapist, they've usually spent months, sometimes years, talking themselves out of it.
@@ -36,7 +36,7 @@ Many men arrive at therapy convinced their hesitation is unique. It isn't. The r
 
 ## Where the Stigma Actually Comes From
 
-It would be easy to blame toxic masculinity and leave it there. But that framing, as accurate as it is in some respects, doesn't give men anything useful to work with. Let me be more specific.
+It would be easy to blame toxic masculinity and leave it there. But that framing, as accurate as it is in some respects, doesn't give men anything useful to work with. A more specific look is needed.
 
 The stigma around men and therapy has at least three distinct layers, and they operate differently. The first is external: what men fear other people will think. The second is internal: what they think about themselves for considering it. The third, and most underrated, is institutional: the ways that mental health systems historically weren't designed with men in mind.
 
@@ -44,7 +44,7 @@ The external fear is real but often overestimated. When researchers have asked m
 
 The internal stigma is trickier. This is the voice that says therapy is for people who can't handle things themselves, that talking about feelings is self-indulgent, that a real adult just gets on with it. These beliefs don't come from nowhere. They come from upbringing, from modeling, from a thousand small messages absorbed over decades. You can't argue someone out of that in a single conversation.
 
-The institutional piece is something I don't hear discussed enough. Historically, a lot of therapy was developed and delivered in styles that map more naturally onto how women tend to communicate: emotionally exploratory, relationship-focused, comfortable with ambiguity. That's not inherently wrong, but it does mean that some men walk into a therapy office and immediately feel like the space wasn't built for them. The good news is that this has genuinely shifted. More therapists today are trained in structured, goal-oriented approaches that tend to fit better with how a lot of men prefer to engage.
+The institutional piece is something that does not get discussed enough. Historically, a lot of therapy was developed and delivered in styles that map more naturally onto how women tend to communicate: emotionally exploratory, relationship-focused, comfortable with ambiguity. That's not inherently wrong, but it does mean that some men walk into a therapy office and immediately feel like the space wasn't built for them. The good news is that this has shifted. More therapists today are trained in structured, goal-oriented approaches that tend to fit better with how a lot of men prefer to engage.
 
 ## What the Numbers Actually Look Like
 
@@ -52,7 +52,7 @@ The institutional piece is something I don't hear discussed enough. Historically
 
 These numbers matter because they show the gap isn't marginal. As of 2026, men account for roughly 75% to 80% of deaths by suicide in the United States, while being far less likely to be in active mental health treatment. That's not a coincidence. It's a crisis that's been hiding in plain sight for a long time.
 
-Cost is a real barrier too, worth being honest about. Here's a general look at what therapy options tend to run, because I think the fear of cost sometimes stops men before they've even checked:
+Cost is a real barrier too, and worth addressing honestly. Here's a general look at what therapy options tend to run, because the fear of cost sometimes stops men before they've even checked:
 
 | Option | Estimated cost per session | Notes |
 |---|---|---|
@@ -82,7 +82,7 @@ If you're reading this not for yourself but because you're worried about someone
 
 The research on how to approach this is pretty clear, and most people do it wrong at first. Leading with "you should see a therapist" almost always activates defensiveness. What works better is specific, observational language: "I've noticed you seem exhausted lately" or "you haven't seemed like yourself since X." You're not diagnosing. You're reflecting back something concrete.
 
-From there, offering to help with logistics matters more than people expect. Finding a therapist is genuinely tedious. Insurance verification, waitlists, the awkward first call. If you offer to sit with someone while they make that first call, or help them look through a directory, you're removing friction at exactly the moment it's highest. [NAMI, the National Alliance on Mental Illness](https://www.nami.org/), has a helpline (1-800-950-6264) that can help connect people to local resources, and it's a genuinely useful first call for family members who aren't sure where to start.
+From there, offering to help with logistics matters more than people expect. Finding a therapist is tedious. Insurance verification, waitlists, the awkward first call. If you offer to sit with someone while they make that first call, or help them look through a directory, you're removing friction at exactly the moment it's highest. [NAMI, the National Alliance on Mental Illness](https://www.nami.org/), has a helpline (1-800-950-6264) that can help connect people to local resources, and it's a useful first call for family members who aren't sure where to start.
 
 One more thing, and this is the part that's easy to skip: don't disappear after the suggestion. Following up a week later with "did you ever look into that?" keeps the door open without pressure.
 
@@ -94,7 +94,7 @@ One more thing, and this is the part that's easy to skip: don't disappear after 
 
 ---
 
-If you're looking for structured support between sessions, some men find CBT workbooks useful for building skills. One option worth knowing about: *Mind Over Mood* by Greenberger and Padesky is a clinically grounded CBT workbook that a lot of therapists actually assign to clients. (Disclosure: links to products on Amazon may earn this site a commission.) It's not a substitute for professional support, but it's a genuinely practical tool.
+If you're looking for structured support between sessions, some men find CBT workbooks useful for building skills. One option worth knowing about: *Mind Over Mood* by Greenberger and Padesky is a clinically grounded CBT workbook that a lot of therapists actually assign to clients. (Disclosure: links to products on Amazon may earn this site a commission.) It's not a substitute for professional support, but it's a practical tool.
 
 The first appointment is the hardest part. Everything that comes after it is more manageable than the months you spend avoiding it.
 

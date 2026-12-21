@@ -18,17 +18,15 @@ faqs:
   - q: "Is grief therapy different from regular talk therapy?"
     a: "Yes, meaningfully so. Generic supportive therapy can help, but grief-specific approaches like CGT use structured protocols, including techniques like imaginal revisiting, that standard supportive counseling doesn't include. If you've tried regular therapy for grief without progress, asking specifically about grief-trained therapists is worth it."
   - q: "Can therapy help even if the loss happened years ago?"
-    a: "Absolutely, and this is one area where I'd push back on the cultural assumption that you 'should be over it' by a certain point. Prolonged or complicated grief can persist for years and still responds well to treatment. There's no expiration date on seeking help."
+    a: "Absolutely, and this is one area where the cultural assumption that you 'should be over it' by a certain point deserves pushback. Prolonged or complicated grief can persist for years and still responds well to treatment. There's no expiration date on seeking help."
   - q: "What's the difference between grief and depression, and why does it matter for treatment?"
     a: "Grief tends to come in waves, often triggered by reminders, and typically preserves the capacity for positive emotion at least intermittently. Depression is more pervasive and tends to flatten mood more consistently. They overlap and co-occur, but a therapist who treats pure depression without addressing the loss itself will often miss the most important work."
   - q: "Should I try medication alongside grief therapy?"
-    a: "That's a question for a psychiatrist or your prescribing physician, not me. What the research does show is that antidepressants alone are less effective for complicated grief than for standard depression, and they work best when combined with grief-specific therapy rather than used as a standalone treatment. Worth a direct conversation with your doctor."
+    a: "That's a question for a psychiatrist or a prescribing physician. What the research does show is that antidepressants alone are less effective for complicated grief than for standard depression, and they work best when combined with grief-specific therapy rather than used as a standalone treatment. Worth a direct conversation with your doctor."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
 Grief doesn't follow a schedule. And if you're here reading this, you're probably somewhere in that disorienting middle space where you know something is very wrong, you've heard that "therapy helps," but you have no idea what that actually looks like or whether it would even work for you.
-
-That's exactly where I want to start.
 
 ---
 
@@ -50,11 +48,11 @@ A lot of people assume there's one kind of grief therapy. There isn't. And hones
 
 But CBT isn't always the right tool first.
 
-**Prolonged Grief Disorder (PGD) treatment:** Sometimes called Complicated Grief Treatment (CGT), developed by Dr. Katherine Shear at Columbia University, is specifically designed for people whose grief hasn't moved at all after roughly a year, or who experience grief so intense it's preventing basic functioning. It incorporates imaginal revisiting of the loss alongside work on rebuilding life goals. In clinical trials, it outperformed interpersonal therapy for complicated grief specifically, which surprised a lot of clinicians. This is the treatment I'd push for if you've been in regular therapy for months and feel completely stuck.
+**Prolonged Grief Disorder (PGD) treatment:** Sometimes called Complicated Grief Treatment (CGT), developed by Dr. Katherine Shear at Columbia University, is specifically designed for people whose grief hasn't moved at all after roughly a year, or who experience grief so intense it's preventing basic functioning. It incorporates imaginal revisiting of the loss alongside work on rebuilding life goals. In clinical trials, it outperformed interpersonal therapy for complicated grief specifically, which surprised a lot of clinicians. This is the treatment often worth pursuing for people who have been in regular therapy for months and feel completely stuck.
 
 **EMDR (Eye Movement Desensitization and Reprocessing)** often surprises people in grief work. It's better known for trauma, but many losses carry a traumatic component, sudden death, witnessing suffering, accidents, and EMDR can help process intrusive images or memories that keep the nervous system in a state of alarm. It's not a good starting place for everyone, and the research specifically on grief is thinner than for PTSD, but for clients where loss and trauma are intertwined? It can help when talk therapy alone feels ineffective.
 
-**[Grief support groups](/grief-counseling-guide/)** deserve a mention that isn't dismissive. They're not therapy, but the research on peer support in grief is genuinely strong. For many people, being witnessed by others who've lost similarly is the piece individual therapy can't provide. If you try one, give it a few sessions before deciding, since the first meeting is often the hardest. Ask whether the group is led by a trained facilitator and whether it focuses on a specific type of loss, such as a child, a spouse, or a suicide loss.
+**[Grief support groups](/grief-counseling-guide/)** deserve a mention that isn't dismissive. They're not therapy, but the research on peer support in grief is strong. For many people, being witnessed by others who've lost similarly is the piece individual therapy can't provide. If you try one, give it a few sessions before deciding, since the first meeting is often the hardest. Ask whether the group is led by a trained facilitator and whether it focuses on a specific type of loss, such as a child, a spouse, or a suicide loss.
 
 ---
 
@@ -66,7 +64,7 @@ This is where people often go wrong. They search "therapist near me," find someo
 - Are you familiar with Complicated Grief Treatment (CGT) or Prolonged Grief Disorder treatment protocols?
 - How do you think about the difference between grief and depression?
 
-That last question is genuinely diagnostic of a therapist's sophistication on this topic. Grief and depression overlap, but they're different, and treatment differs accordingly. A therapist who blurs them together without nuance is going to treat the wrong thing.
+That last question is diagnostic of a therapist's sophistication on this topic. Grief and depression overlap, but they're different, and treatment differs accordingly. A therapist who blurs them together without nuance is going to treat the wrong thing.
 
 [SAMHSA's treatment locator](https://findtreatment.gov/) can help you find licensed mental health professionals in your area, including those who accept Medicaid or offer sliding scale fees. As of July 2026, most states have also expanded telehealth access significantly, which matters because the best grief-specialized therapist near you might be 90 miles away, and telehealth closes that gap.
 
@@ -94,7 +92,7 @@ Therapy works better with support around it. A few things support grief work:
 
 A structured grief journal can help organize the emotional chaos into something examinable. Something like *The Grief Journal* by Michael Leunig or a more structured workbook like *The Grief Recovery Handbook* by John W. James and Russell Friedman (around $15 on Amazon, and yes, this site may earn a commission if you purchase through a link) give you a place to put thoughts that feel too raw to carry around in your head. Journaling alone won't treat complicated grief, but it keeps the process alive between sessions.
 
-Mindfulness-based tools are genuinely useful here, not because grief needs to be "managed" but because the body needs somewhere to put the activation. Apps like Insight Timer have free guided meditations specifically for grief and loss. Ten minutes before bed doesn't fix anything. It can, however, lower the physiological alarm enough to sleep.
+Mindfulness-based tools are useful here, not because grief needs to be "managed" but because the body needs somewhere to put the activation. Apps like Insight Timer have free guided meditations specifically for grief and loss. Ten minutes before bed doesn't fix anything. It can, however, lower the physiological alarm enough to sleep.
 
 ---
 

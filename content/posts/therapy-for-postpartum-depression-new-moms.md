@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 You're three weeks postpartum, you haven't slept more than two hours in a stretch, and everyone keeps asking if you're "just loving every minute." You're not. You feel hollowed out, anxious in a way that sits in your chest, and maybe a little frightened by how little you feel toward the baby you spent nine months waiting for. You search "postpartum depression" at 2 a.m. and immediately feel overwhelmed by how many tabs you have to open before you find anything useful.
 
-That's exactly the situation I want to help you cut through.
+That's exactly the situation this guide aims to help cut through.
 
 Postpartum depression (PPD) affects roughly 1 in 7 new mothers, and what most people don't realize is how wide that range of experience is. For some women it looks like the weeping, withdrawn picture you'd expect. For others it looks like rage, or numbness, or a hypervigilant anxiety that makes sleep impossible even when the baby is finally down. All of it counts. All of it responds to treatment. And the fastest route to feeling like yourself again, in most cases, involves therapy, sometimes alongside medication and sometimes not.
 
@@ -39,7 +39,7 @@ Postpartum depression (PPD) affects roughly 1 in 7 new mothers, and what most pe
 
 Many new moms assume that therapy means going somewhere and crying for fifty minutes while someone nods. That's not really what evidence-based postpartum therapy looks like.
 
-The gold standard, backed by solid research, is Cognitive Behavioral Therapy (CBT). A 2015 trial published in *The Lancet* found that CBT specifically adapted for PPD produced significant symptom reduction compared to usual care. What CBT does in practice: it helps you notice the thought patterns that are feeding your anxiety or depression ("I'm a terrible mother," "something is wrong with me," "I'll never feel normal again"), examine whether they're actually accurate, and gradually replace them with responses that are grounded in reality rather than postpartum-brain catastrophizing. Sessions are usually structured. There are often workbooks involved. If you like having something concrete to work on, CBT suits many new moms well. (If you want to start doing some of this work between sessions, a resource like [The Postpartum Stress Card](https://www.amazon.com/s?k=postpartum+depression+CBT+workbook) or a CBT-based journal can be a useful complement. The site may earn a small commission on purchases like those, which I mention only because it's the honest thing to do.)
+The gold standard, backed by solid research, is Cognitive Behavioral Therapy (CBT). A 2015 trial published in *The Lancet* found that CBT specifically adapted for PPD produced significant symptom reduction compared to usual care. What CBT does in practice: it helps you notice the thought patterns that are feeding your anxiety or depression ("I'm a terrible mother," "something is wrong with me," "I'll never feel normal again"), examine whether they're actually accurate, and gradually replace them with responses that are grounded in reality rather than postpartum-brain catastrophizing. Sessions are usually structured. There are often workbooks involved. If you like having something concrete to work on, CBT suits many new moms well. (If you want to start doing some of this work between sessions, a resource like [The Postpartum Stress Card](https://www.amazon.com/s?k=postpartum+depression+CBT+workbook) or a CBT-based journal can be a useful complement. The site may earn a small commission on purchases like those, which is disclosed here for transparency.)
 
 Interpersonal Therapy (IPT) is the other big one for PPD specifically. IPT focuses on role transitions, which is exactly what becoming a mother is: a massive, often jarring shift in identity, relationship dynamics, and daily life. The choice between CBT and IPT often depends on whether the core pain is "my thoughts are spiraling" versus "my entire sense of self just got upended and my relationship is suffering." Both things can be true at once, of course.
 
@@ -51,7 +51,7 @@ There's also a newer category worth knowing: psychotherapy delivered via telehea
 
 Here's the part that frustrates people most, and understandably. Not every therapist has specific training in perinatal mental health. A well-intentioned therapist without that background might give you generic coping strategies that feel hollow when you're three weeks into the worst experience of your life.
 
-What you want is a therapist who either specializes in perinatal mental health or has significant experience with it. Postpartum Support International (PSI) maintains a provider directory at postpartum.net that filters specifically for perinatal specialists. This is the most targeted starting point I know of. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) also lets you filter by "postpartum depression" as an issue, and it lists insurance accepted, which saves a lot of phone calls.
+What you want is a therapist who either specializes in perinatal mental health or has significant experience with it. Postpartum Support International (PSI) maintains a provider directory at postpartum.net that filters specifically for perinatal specialists. This is the most targeted starting point available. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) also lets you filter by "postpartum depression" as an issue, and it lists insurance accepted, which saves a lot of phone calls.
 
 When you're looking, ask directly: "Have you worked with postpartum depression specifically? What approaches do you use?" A therapist who answers that confidently, names a method, and asks you about your experience in return is a better sign than vague reassurance.
 
@@ -61,7 +61,7 @@ On insurance: most plans currently cover mental health services, including thera
 
 ## Therapy, Medication, or Both?
 
-I'll say what some people are reluctant to say clearly: for moderate to severe PPD, therapy alone often isn't enough. That's not a failing. It's just biology. Several antidepressants, particularly SSRIs, have a strong safety record during breastfeeding and are commonly prescribed alongside therapy for PPD. Your OB or midwife can start this conversation. So can a psychiatrist, ideally one with perinatal experience.
+Some people are reluctant to say it clearly, but for moderate to severe PPD, therapy alone often isn't enough. That's not a failing. It's just biology. Several antidepressants, particularly SSRIs, have a strong safety record during breastfeeding and are commonly prescribed alongside therapy for PPD. An OB or midwife can start this conversation. So can a psychiatrist, ideally one with perinatal experience.
 
 Therapy and medication together outperform either alone for moderate to severe cases. The research on this is consistent. If a therapist or well-meaning family member tells you to "just try therapy first" and you're barely functional, please also talk to your doctor. Getting better faster is better for you and better for your baby.
 

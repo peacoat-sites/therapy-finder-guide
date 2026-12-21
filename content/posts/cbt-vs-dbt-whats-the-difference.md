@@ -55,7 +55,7 @@ Standard DBT has four components that CBT doesn't:
 3. Phone coaching (between-session crisis calls to your therapist)
 4. Therapist consultation team (therapists meet weekly to support each other, so burnout doesn't tank your care)
 
-That last one is invisible to clients but genuinely affects quality of care. A therapist who's supported is a better therapist. Phone coaching is the part you will feel directly. It is designed to give you skills support during high-risk moments between sessions, so you are not left to cope alone until the next appointment. When you vet a DBT program, ask how phone coaching works: what hours it covers, how quickly the therapist typically calls back, and what kinds of situations it is meant for.
+That last one is invisible to clients but affects quality of care. A therapist who's supported is a better therapist. Phone coaching is the part you will feel directly. It is designed to give you skills support during high-risk moments between sessions, so you are not left to cope alone until the next appointment. When you vet a DBT program, ask how phone coaching works: what hours it covers, how quickly the therapist typically calls back, and what kinds of situations it is meant for.
 
 ## Side-by-Side: The Numbers That Matter
 
@@ -76,11 +76,9 @@ These are ranges, not guarantees, and insurance coverage changes the math dramat
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Session count comparison: CBT vs DBT</div><div class="sc-row"><span class="sc-label">CBT (minimum)</span><span class="sc-track"><span class="sc-bar" style="width:12%"></span></span><span class="sc-val">12 sessions</span></div><div class="sc-row"><span class="sc-label">CBT (typical)</span><span class="sc-track"><span class="sc-bar" style="width:17%"></span></span><span class="sc-val">16 sessions</span></div><div class="sc-row"><span class="sc-label">DBT (6-month program)</span><span class="sc-track"><span class="sc-bar" style="width:50%"></span></span><span class="sc-val">48 sessions</span></div><div class="sc-row"><span class="sc-label">DBT (12-month program)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">96 sessions</span></div><div class="sc-src">Source: Clinical practice standards, multiple sources</div></div>
 
-That chart makes the commitment difference visceral in a way that prose doesn't. A 12-month DBT program means roughly 96 total sessions when you count group and individual combined. CBT at 16 sessions is a genuinely shorter course of treatment.
+That chart makes the commitment difference visceral in a way that prose doesn't. A 12-month DBT program means roughly 96 total sessions when you count group and individual combined. CBT at 16 sessions is a shorter course of treatment.
 
 ## Which One Fits Which Problem
-
-I want to be direct here because most articles hedge this into uselessness.
 
 Go toward CBT first if: you're dealing with depression, generalized anxiety, social anxiety, panic, OCD, PTSD, or insomnia without significant emotional dysregulation or self-harm history. CBT has the broadest evidence base and shorter treatment course.
 
@@ -98,7 +96,7 @@ That third case is worth dwelling on. DBT-informed therapy (not full DBT, just a
 
 ## Finding the Right Fit Without Getting Lost
 
-Here's where people go wrong: they spend three hours researching therapy types and then call one therapist who has a six-week wait, get discouraged, and don't follow up. The research phase should be short. The follow-through is where most people drop the ball, and I say that with full empathy because the mental health system makes follow-through genuinely hard.
+Here's where people go wrong: they spend three hours researching therapy types and then call one therapist who has a six-week wait, get discouraged, and don't follow up. The research phase should be short. The follow-through is where most people drop the ball, and that is understandable because the mental health system makes follow-through hard.
 
 NAMI (the National Alliance on Mental Illness) runs a helpline at 1-800-950-NAMI that can help you figure out which type of care fits your situation, including navigating insurance. They're not just for crisis calls.
 

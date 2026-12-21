@@ -33,7 +33,7 @@ The Emerge study enrolled 149 adults between 18 and 74 years old with DSM-5-conf
 
 To put that in context: a 3-point difference on the MADRS is generally considered clinically meaningful. An 8.1-point difference is the kind of number that stops a room full of psychiatrists. As Psychiatric Times reported on June 22, the trial results represent "positive topline results" across the board, with no new safety signals identified.
 
-Here's the part that makes this more than just an impressive efficacy number. At week 12, six weeks after that single dose, participants still showed a 7.3-point placebo-adjusted improvement. The antidepressant effect didn't evaporate after the drug cleared their system. It held. For a field in which most medications require daily adherence and often lose effectiveness over time, that durability is genuinely new territory.
+Here's the part that makes this more than just an impressive efficacy number. At week 12, six weeks after that single dose, participants still showed a 7.3-point placebo-adjusted improvement. The antidepressant effect didn't evaporate after the drug cleared their system. It held. For a field in which most medications require daily adherence and often lose effectiveness over time, that durability is new territory.
 
 Jefferies analysts reviewed the data and stated plainly that DT120 "beat the effect size of all approved therapies" for MDD. That's a meaningful claim from a financial analysis team whose job it is to be precise, because overstating clinical results has consequences for their credibility. When analysts use language like that, it's worth paying attention.
 
@@ -63,7 +63,7 @@ The hype version says this is a cure and it's coming next year. It's not. FDA re
 
 The cynical version says we've heard this before with psychedelics. That's fair, historically. MDMA-assisted therapy for PTSD had a setback in 2024 when the FDA rejected MAPS's application, citing concerns about trial design and blinding methodology. But DT120's Emerge trial used a different design, achieved a larger effect size, and cleared its endpoints cleanly. These are not identical situations, and treating them as such undersells what happened on June 22.
 
-What I'd encourage is this: stay engaged with your treatment, keep the door open with your provider about what's in the pipeline, and let yourself feel whatever this news stirs up, whether that's cautious hope or frustration that it isn't here yet. Both responses are completely reasonable. The mental health treatment landscape looked very different five years ago than it does right now, and it may look very different again by the time you're reading this a year from now.
+The best approach is this: stay engaged with your treatment, keep the door open with your provider about what's in the pipeline, and let yourself feel whatever this news stirs up, whether that's cautious hope or frustration that it isn't here yet. Both responses are completely reasonable. The mental health treatment landscape looked very different five years ago than it does right now, and it may look very different again by the time you're reading this a year from now.
 
 If you're struggling with depression and not currently connected to care, please reach out to a mental health professional. The Substance Abuse and Mental Health Services Administration (SAMHSA) helpline is available at 1-800-662-4357, and the 988 Suicide and Crisis Lifeline is available by calling or texting 988.
 

@@ -22,13 +22,13 @@ faqs:
   - q: "What if my therapist is also a people pleaser and never challenges me?"
     a: "This is a real issue, not a hypothetical. Therapist countertransference is documented. If sessions feel consistently comfortable, like your therapist always agrees with your framing, that's worth raising directly, or seeking a consultation with a different provider. Good therapy for people pleasing should include some productive discomfort."
   - q: "Will therapy make me selfish or uncaring?"
-    a: "This is the fear most people don't say out loud but clearly have. Clinically, no. People pleasers often become more genuinely kind after treatment because their helpfulness shifts from anxiety-driven to chosen. The research on assertiveness training consistently shows that appropriate boundary-setting improves relationship quality rather than damaging it. You stop being endlessly agreeable; you don't stop caring."
+    a: "This is the fear most people don't say out loud but clearly have. Clinically, no. People pleasers often become more kind after treatment because their helpfulness shifts from anxiety-driven to chosen. The research on assertiveness training consistently shows that appropriate boundary-setting improves relationship quality rather than damaging it. You stop being endlessly agreeable; you don't stop caring."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
 Most writing about people pleasing treats it like a quirky personality trait you can fix with a few assertiveness tips. "Just say no more often!" That advice is about as useful as telling someone with a broken leg to walk it off.
 
-People pleasing is, at its core, a learned survival strategy. For a lot of people, being agreeable, invisible, or endlessly accommodating genuinely kept them safe at some point. A critical parent, an unpredictable household, a school environment where standing out meant getting hurt. The brain filed it away: *make people happy, stay safe*. The problem is that strategy tends to outlive its usefulness by decades, quietly wrecking relationships and careers and self-worth long after the original threat is gone.
+People pleasing is, at its core, a learned survival strategy. For a lot of people, being agreeable, invisible, or endlessly accommodating kept them safe at some point. A critical parent, an unpredictable household, a school environment where standing out meant getting hurt. The brain filed it away: *make people happy, stay safe*. The problem is that strategy tends to outlive its usefulness by decades, quietly wrecking relationships and careers and self-worth long after the original threat is gone.
 
 Therapy for people pleasing isn't about becoming selfish. It's about learning that your needs are real, your discomfort matters, and disagreement doesn't automatically mean abandonment. That's a bigger cognitive shift than most people expect, and it usually requires actual clinical support, not just a self-help book and good intentions.
 
@@ -51,13 +51,13 @@ Many people can articulate boundary problems perfectly after extensive reading, 
 | EMDR | Processing trauma memories tied to fawn response | Varies | Identifiable trauma; paired with relational work |
 | Acceptance and Commitment Therapy (ACT) | Values clarification and psychological flexibility | Varies | Clarifying personal values; reducing emotional reactivity |
 
-Not all approaches are equally useful here, and I'd rather just rank them than pretend they're all equivalent.
+Not all approaches are equally useful here, and a clear ranking is more helpful than pretending they are all equivalent.
 
 **Cognitive Behavioral Therapy (CBT)** is typically the starting point, and it earns that position. It's good at identifying the specific thoughts driving people-pleasing behavior: "If I disappoint them, they'll leave." "My needs are less important than theirs." "Conflict always ends badly." CBT helps you test those beliefs against reality and build new behavioral patterns. A 2017 meta-analysis in *Behaviour Research and Therapy* found CBT produced significant reductions in submissive behavior across social anxiety populations, which overlaps heavily with people pleasing. Timeframe is usually 12 to 20 sessions for measurable change.
 
 **Schema Therapy** goes deeper. Developed by Jeffrey Young, it targets the core belief systems (schemas) that CBT sometimes only skims. For people pleasers, the relevant schemas usually involve subjugation ("my needs don't matter"), approval seeking, or self-sacrifice. [Schema therapy](/schema-therapy-explained/) is slower and more intensive, often running six months to over a year, but it's better suited to cases where people pleasing is entrenched across all relationships and has roots in early childhood dynamics.
 
-**EMDR (Eye Movement Desensitization and Reprocessing)** is the right tool when there's identifiable trauma underneath the pattern. If the fawn response is wired to specific memories, EMDR can process those memories in a way that reduces their grip on present behavior. I'd be cautious about recommending EMDR as a standalone treatment here, but paired with a therapist who also does relational work, it can move things that years of talk therapy didn't.
+**EMDR (Eye Movement Desensitization and Reprocessing)** is the right tool when there's identifiable trauma underneath the pattern. If the fawn response is wired to specific memories, EMDR can process those memories in a way that reduces their grip on present behavior. Caution is warranted about relying on EMDR as a standalone treatment here, but paired with a therapist who also does relational work, it can move things that years of talk therapy didn't.
 
 **Acceptance and Commitment Therapy (ACT)** deserves more attention in this context than it gets. ACT focuses on values clarification and psychological flexibility rather than directly challenging thoughts. For someone who's spent years organizing their entire life around other people's emotional states, asking "what do *you* actually value?" is quietly radical. ACT-based workbooks like Russ Harris's *The Confidence Gap* (available [on Amazon](https://www.amazon.com/Confidence-Gap-Guide-Overcoming-Self-Doubt/dp/1590309235), and yes, this site may earn a small commission on that link) can supplement therapy well between sessions.
 
@@ -81,7 +81,7 @@ As of July 2026, the therapist shortage in the U.S. is still real. Wait times fo
 
 A practical mindfulness workbook can help you build self-awareness while you're waiting for an appointment. Something like *The Mindfulness and Acceptance Workbook for Anxiety* by John P. Forsyth (also [on Amazon](https://www.amazon.com/Mindfulness-Acceptance-Workbook-Anxiety-Relationship/dp/1626253local), commission note applies) is a reasonable bridge, not a replacement for therapy.
 
-One honest caveat: I don't have strong data on digital-only therapy platforms for this specific issue. Asynchronous text-based therapy seems underpowered for nervous system work, and the research on video-based CBT for relational issues is still thin. My instinct is that in-person or synchronous video beats text, but I'd be overstating my certainty if I called that settled.
+One honest caveat: strong data on digital-only therapy platforms for this specific issue is limited. Asynchronous text-based therapy seems underpowered for nervous system work, and the research on video-based CBT for relational issues is still thin. In-person or synchronous video may outperform text, but that is not settled, and claiming certainty would overstate the evidence.
 
 ## Sources
 

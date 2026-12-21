@@ -20,7 +20,7 @@ faqs:
  - q: "Is it offensive to ask a therapist directly about their cultural competence?"
    a: "No. It's a clinical question, the same as asking about their training in anxiety or trauma. Any therapist worth your time will take it seriously. If they seem defensive or dismissive, that's your answer."
  - q: "Can a therapist from a different background still be a good fit?"
-   a: "Yes, genuinely. What matters most is whether the therapist approaches your cultural context with curiosity and respect rather than assumption. Shared background helps, but it's not a guarantee of cultural competence, and its absence isn't disqualifying."
+   a: "Yes. What matters most is whether the therapist approaches your cultural context with curiosity and respect rather than assumption. Shared background helps, but it's not a guarantee of cultural competence, and its absence isn't disqualifying."
  - q: "What's the difference between cultural competence and cultural humility?"
    a: "Cultural competence implies a fixed skill set you achieve. Cultural humility acknowledges that this is ongoing: a therapist should be continuously learning, self-examining, and open to being corrected. Most thoughtful clinicians today prefer the humility framing because it's more honest about how much there is to know."
 lastmod: 2026-11-16T16:00:00Z

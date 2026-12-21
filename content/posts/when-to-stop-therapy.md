@@ -29,7 +29,7 @@ Most people spend a lot of time wondering when to *start* therapy. Far fewer thi
 
 Stopping therapy isn't quitting. That's a misconception worth naming directly, because guilt keeps a lot of people in sessions they've outgrown. Therapy has a job to do, and when it's done, leaving is the right call. The more complicated truth is that "done" looks different depending on why you started, what modality you've been using, and how your life has changed since session one.
 
-There's also the opposite problem: people who stop too early. Not because they're feeling better, but because progress feels uncomfortable, the cost adds up, or life gets busy. Premature termination (the clinical term for stopping before treatment goals are met) is genuinely common and worth flagging, because it's easy to confuse "this is hard" with "this isn't working."
+There's also the opposite problem: people who stop too early. Not because they're feeling better, but because progress feels uncomfortable, the cost adds up, or life gets busy. Premature termination (the clinical term for stopping before treatment goals are met) is common and worth flagging, because it's easy to confuse "this is hard" with "this isn't working."
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Therapy ending is appropriate when original goals are met and coping tools are in place.</li><li style="margin:5px 0">"Feeling better" alone isn't sufficient reason to stop, stability should be tested across varied life circumstances.</li><li style="margin:5px 0">Premature termination is common and often mistaken for natural completion; check in with your therapist before deciding.</li><li style="margin:5px 0">A planned "step-down" (reducing session frequency before stopping) lowers relapse risk for most people.</li><li style="margin:5px 0">Stopping can always be temporary, returning to therapy later is not a failure.</li></ul></div>
 
@@ -49,7 +49,7 @@ Your therapist has said, explicitly or implicitly, that you're approaching the e
 
 ## Signs You're Stopping for the Wrong Reasons
 
-Stopping because you're uncomfortable is not the same as stopping because you're done. These are genuinely easy to confuse.
+Stopping because you're uncomfortable is not the same as stopping because you're done. These are easy to confuse.
 
 Therapy often gets harder before it gets easier. Cognitive Behavioral Therapy (CBT), for example, requires you to actively challenge beliefs you've held for years. Trauma-focused approaches like EMDR or Prolonged Exposure ask you to revisit painful material. Feeling worse in week six is not a sign the therapy isn't working; it can be a sign you're doing real work.
 
@@ -97,7 +97,7 @@ For people who want to continue the kind of reflection they've been doing in the
 
 ## Returning to Therapy Later
 
-Stopping isn't permanent, and that reframe genuinely helps. Therapy is a resource, not a one-time event. Many people do a round of therapy, stop, live their lives for a few years, and come back when something new surfaces. That's not a relapse. That's how it's supposed to work for a lot of people.
+Stopping isn't permanent, and that reframe helps. Therapy is a resource, not a one-time event. Many people do a round of therapy, stop, live their lives for a few years, and come back when something new surfaces. That's not a relapse. That's how it's supposed to work for a lot of people.
 
 If you're not sure where to find a therapist if and when you decide to return, [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by location, insurance, and specialty. For broader support, information on types of mental health care, and help finding local resources, [the National Alliance on Mental Illness (NAMI)](https://www.nami.org/) is a solid starting point, particularly if cost or access is a barrier.
 

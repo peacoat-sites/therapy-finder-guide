@@ -16,7 +16,7 @@ faqs:
   - q: "Is person-centered therapy evidence-based?"
     a: "Yes, though the evidence base looks different from, say, CBT's. Meta-analyses of client-centered and emotionally supportive therapies show consistent positive effects for depression and interpersonal difficulties. It's less studied for specific anxiety disorders, where protocol-based treatments have more trials."
   - q: "How is person-centered therapy different from just talking to a supportive friend?"
-    a: "A trained therapist brings clinical skill to the listening. They're tracking emotional patterns, noticing avoidance, and reflecting in ways that build self-awareness rather than simply validating. A good friend is valuable; it's genuinely not the same thing."
+    a: "A trained therapist brings clinical skill to the listening. They're tracking emotional patterns, noticing avoidance, and reflecting in ways that build self-awareness rather than simply validating. A good friend is valuable, but it's not the same thing."
   - q: "Will my therapist give me advice or tell me what to do?"
     a: "Rarely, in a pure person-centered approach. The philosophy holds that you're the expert on your own experience, and advice-giving can undermine that. If you want concrete guidance, it's worth asking upfront how directive a particular therapist tends to be."
   - q: "How long does person-centered therapy usually take?"
@@ -34,11 +34,11 @@ The rest of this article explains the three core conditions, what sessions look 
 
 ## The Three Conditions Rogers Insisted On
 
-Rogers described three therapist qualities he considered non-negotiable. He called them the "necessary and sufficient conditions" for therapeutic change, which was a genuinely bold claim. Many researchers have since questioned whether they're *sufficient* on their own, but the evidence for their necessity is strong across therapy types.
+Rogers described three therapist qualities he considered non-negotiable. He called them the "necessary and sufficient conditions" for therapeutic change, which was a bold claim. Many researchers have since questioned whether they're *sufficient* on their own, but the evidence for their necessity is strong across therapy types.
 
 **Unconditional positive regard** means the therapist accepts you without conditions, without communicating that you're more acceptable when you act a certain way. This doesn't mean the therapist thinks every choice you make is wise. It means they don't retract warmth when you say something unflattering about yourself or admit to something you're ashamed of.
 
-**Empathic understanding** goes beyond nodding along. Rogers meant that the therapist actively tries to perceive your internal world as closely as possible and then reflects that back, so you feel genuinely understood rather than categorized.
+**Empathic understanding** goes beyond nodding along. Rogers meant that the therapist actively tries to perceive your internal world as closely as possible and then reflects that back, so you feel understood rather than categorized.
 
 **Congruence** (sometimes called genuineness or authenticity) means the therapist shows up as a real person. No mask of clinical neutrality. Rogers thought a therapist who was visibly human, present, and honest was more therapeutic than a detached expert.
 
@@ -58,7 +58,7 @@ Sessions are typically 50 minutes, weekly, with no fixed end date. Some people w
 
 Person-centered therapy has a solid track record for depression, low self-esteem, relationship difficulties, grief, and life transitions. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) recognizes it as one of several evidence-supported psychotherapy approaches for depression and anxiety.
 
-It's a genuinely good fit if:
+It's a good fit if:
 
 - You feel like you've spent your life performing for other people's approval
 - You've lost touch with what you actually want or value

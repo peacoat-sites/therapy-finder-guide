@@ -51,7 +51,7 @@ Those numbers sting? There are concrete ways to get quality therapy without payi
 
 **Open Path Collective** deserves real attention. Licensed therapists in this network charge $30 to $80 per session for people who qualify by income. Same training, same credentials, same care. They're doing it at reduced rates because they believe mental health shouldn't be gatekept by money.
 
-**[Community mental health centers](/community-mental-health-center-access/)** (CMHCs) are publicly funded. They serve anyone, sliding scale based on income. Earn $25,000 a year? You might pay $5 per session or nothing. Earn $80,000? You'll pay more, but it's still reasonable. Quality varies by location. Some are genuinely excellent.
+**[Community mental health centers](/community-mental-health-center-access/)** (CMHCs) are publicly funded. They serve anyone, sliding scale based on income. Earn $25,000 a year? You might pay $5 per session or nothing. Earn $80,000? You'll pay more, but it's still reasonable. Quality varies by location. Some are excellent.
 
 **University training clinics** offer therapy from graduate students in clinical psychology, social work, or counseling for $0 to $20 per session. Supervisors review every case. The therapist is still training, but the oversight is real, the work is clinically sound, and there's zero pressure to spend money you don't have. Most universities have waiting lists, but it's worth checking.
 

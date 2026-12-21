@@ -16,7 +16,7 @@ lastmod: 2026-07-08
 ---
 If you're reading this, you've probably already Googled "equine therapy" at least once and ended up more confused than when you started. Maybe you saw a feel-good news segment, or a friend mentioned it helped their kid, or your therapist brought it up as something worth considering. And now you're sitting here wondering: is this actually legitimate, or is it just an expensive way to pet horses?
 
-Fair question. The short answer: equine therapy is real, it's evidence-supported, and it's genuinely not for everyone. That last part matters, because a lot of wellness content will sell you on something without being honest about who it actually helps. Here's the full picture.
+Fair question. The short answer: equine therapy is real, it's evidence-supported, and it's not for everyone. That last part matters, because a lot of wellness content will sell you on something without being honest about who it actually helps. Here's the full picture.
 
 ## What Equine Therapy Actually Is (and Isn't)
 
@@ -38,13 +38,13 @@ For people who have learned to intellectualize their feelings, or who have spent
 
 ## Who Benefits Most
 
-The research base is strongest for a few specific populations, and I think it's worth being honest about that rather than claiming equine therapy fixes everything.
+The research base is strongest for a few specific populations, and it is worth being honest about that rather than claiming equine therapy fixes everything.
 
 Trauma survivors, especially those with complex PTSD, tend to respond well. A 2018 paper in the Journal of Trauma & Dissociation found significant reductions in PTSD symptom severity in veterans following equine-assisted psychotherapy, and this lines up with what clinicians report anecdotally. The non-verbal, body-based nature of EAP fits with what we know about trauma: it's stored somatically, and talk therapy alone sometimes can't reach it.
 
 Adolescents with behavioral issues, people in addiction recovery, and individuals on the autism spectrum are also populations where there's meaningful clinical evidence. [NAMI](https://www.nami.org/) acknowledges animal-assisted therapy as a complementary intervention for several mental health conditions, though they're appropriately careful about calling it a standalone treatment.
 
-I want to be direct about something that sometimes gets pushback: equine therapy works best as part of a broader treatment plan, not as a replacement for it. If someone is managing severe depression or a serious mood disorder, EAP alongside medication management and individual therapy is a reasonable combination. EAP instead of everything else is not something I'd recommend.
+A point that sometimes gets pushback: equine therapy works best as part of a broader treatment plan, not as a replacement for it. If someone is managing severe depression or a serious mood disorder, EAP alongside medication management and individual therapy is a reasonable combination. EAP instead of everything else is not recommended.
 
 ## What a Session Actually Looks Like
 
@@ -65,7 +65,7 @@ Sessions are typically 50 to 90 minutes, and they're often outdoors, which itsel
 
 ## Finding a Legitimate Program
 
-This is where I'd encourage you to slow down and be a little skeptical. Equine therapy has attracted some providers who are more interested in the pastoral aesthetic than the clinical rigor. Warm barn, friendly horses, and a practitioner whose credentials are vague? That's not therapy. That's a trail ride with feelings.
+This is where it helps to slow down and be a little skeptical. Equine therapy has attracted some providers who are more interested in the pastoral aesthetic than the clinical rigor. Warm barn, friendly horses, and a practitioner whose credentials are vague? That's not therapy. That's a trail ride with feelings.
 
 When you're vetting a program, ask specifically: Is the mental health clinician licensed in your state? What are their credentials beyond the equine certification? How do they handle clients who have experienced trauma? What does their intake process look like?
 
@@ -75,7 +75,7 @@ If you're working with a therapist already, asking them for a referral is often 
 
 ## A Note on Complementary Resources
 
-For people who are drawn to the body-based, present-moment aspects of equine therapy, there are good supporting tools to use between sessions. Somatic awareness practices, guided mindfulness, and structured journaling around body sensations can all reinforce what EAP is trying to do. Something like *The Body Keeps the Score Workbook* or a trauma-informed mindfulness guide (you can find several on [Amazon](https://www.amazon.com/s?k=trauma+informed+mindfulness+workbook), where this site may earn a small commission on purchases) can be genuinely useful companions to this kind of work.
+For people who are drawn to the body-based, present-moment aspects of equine therapy, there are good supporting tools to use between sessions. Somatic awareness practices, guided mindfulness, and structured journaling around body sensations can all reinforce what EAP is trying to do. Something like *The Body Keeps the Score Workbook* or a trauma-informed mindfulness guide (you can find several on [Amazon](https://www.amazon.com/s?k=trauma+informed+mindfulness+workbook), where this site may earn a small commission on purchases) can be useful companions to this kind of work.
 
 ---
 

@@ -25,7 +25,7 @@ faqs:
     a: "Out-of-pocket rates vary widely by region and therapist experience, typically ranging from $100 to $250 per session. Community mental health centers and FQHCs offer sliding-scale options that can bring that cost significantly lower. Always ask about fee structures in the initial consultation before assuming a number."
 ---
 
-Most families hit a wall somewhere between a child's thirteenth and eighteenth birthday. The arguments get sharper, the silences longer, and everyone starts wondering whether this is just normal turbulence or something that actually needs outside help. If you're asking that question, family therapy is probably worth a serious look, and the research on its effectiveness for parent-teen conflict is genuinely encouraging.
+Most families hit a wall somewhere between a child's thirteenth and eighteenth birthday. The arguments get sharper, the silences longer, and everyone starts wondering whether this is just normal turbulence or something that actually needs outside help. If that question sounds familiar, family therapy is probably worth a serious look, and the research on its effectiveness for parent-teen conflict is encouraging.
 
 Family therapy doesn't treat one person in isolation. It treats the relationship system, which is exactly the right target when the problem is a collision between two people (or five people) living under the same roof. For most parent-teen conflicts, that distinction matters more than any other.
 
@@ -73,7 +73,7 @@ The research on dropout is clear: families who attend fewer than four sessions a
 
 ## Finding the Right Therapist
 
-This is where most families lose momentum. The logistics of finding a family therapist are genuinely annoying, and the system does not make it easy.
+This is where most families lose momentum. The logistics of finding a family therapist are frustrating, and the system does not make it easy.
 
 A few concrete steps that work:
 

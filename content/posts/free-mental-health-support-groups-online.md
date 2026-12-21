@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Maybe you've been sitting with something heavy for a few weeks, or maybe it's been years. You know you probably need to talk to someone, but the idea of finding a therapist, scheduling an appointment, and paying $150 to $250 a session feels like a whole other problem on top of the one you already have. So you've been Googling, half-hoping something free exists, half-suspecting it doesn't really.
 
-It does. And some of it is genuinely good.
+It does. And some of it is good.
 
 Free online support groups aren't therapy, and it's worth being clear about that from the start. They won't replace a skilled clinician in a real crisis. But for the gap between "I'm struggling" and "I'm in a therapist's office," they can be an actual lifeline. Many people use these groups to get stable enough to start therapy, to maintain their progress between sessions, and sometimes to sustain themselves through periods when they simply couldn't afford anything else. That's real value.
 
@@ -35,7 +35,7 @@ Free online support groups aren't therapy, and it's worth being clear about that
 
 When you search for "online support group," what you'll find spans a wide spectrum.
 
-Some are facilitated, meaning a trained peer specialist or mental health professional leads the session, keeps the conversation on track, and makes sure nobody's being harmful to the group. Others are more self-directed, more like a moderated community chat or forum. Both can work, but they work differently. If you're in a vulnerable place, I'd steer you toward facilitated groups first. The structure matters more when you're raw.
+Some are facilitated, meaning a trained peer specialist or mental health professional leads the session, keeps the conversation on track, and makes sure nobody's being harmful to the group. Others are more self-directed, more like a moderated community chat or forum. Both can work, but they work differently. For people in a vulnerable place, facilitated groups are often a better starting point. The structure matters more when emotions are raw.
 
 Peer support, specifically, is something the [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has championed for decades, and the evidence behind it is solid. People who have lived through depression, anxiety, grief, or addiction have a particular credibility when they say "I know what this feels like." It's different from talking to a therapist who understands your experience academically. Neither is better in every situation, but peer support fills a specific emotional gap that clinical support sometimes doesn't.
 
@@ -45,13 +45,13 @@ If you're starting from scratch, don't just search "free support group" and clic
 
 **NAMI's online programs** are a good starting point. NAMI Connection Recovery Support Groups are free, peer-led, and held multiple times a week on video. They're designed for adults living with mental health conditions (so not specifically caregiver-focused), and the group facilitators go through real training. You can find the schedule on NAMI's website. They also offer Family Support Groups for people supporting a loved one, which often goes completely unaddressed in the support world.
 
-**7 Cups** is interesting. It's a platform where trained volunteer "listeners" have text-based conversations with people who need to talk. They host community forums and group chat rooms organized by topic (anxiety, depression, grief, loneliness), though the one-on-one conversations aren't group therapy. Completely free for the basic service. User experiences vary: some find listeners who are genuinely compassionate, while others encounter responses that feel scripted. Given that the listeners are volunteers, not professionals, the inconsistency isn't surprising. But the forums, particularly the longer-running community ones, often have real depth.
+**7 Cups** is interesting. It's a platform where trained volunteer "listeners" have text-based conversations with people who need to talk. They host community forums and group chat rooms organized by topic (anxiety, depression, grief, loneliness), though the one-on-one conversations aren't group therapy. Completely free for the basic service. User experiences vary: some find listeners who are compassionate, while others encounter responses that feel scripted. Given that the listeners are volunteers, not professionals, the inconsistency isn't surprising. But the forums, particularly the longer-running community ones, often have real depth.
 
 **Mental Health America (MHA)** runs an online peer support community called MHA Screening's peer support section, and they offer a wide network of affiliate programs in different states that host virtual groups. Worth checking their site to see what's available in your state specifically.
 
 **The Depression and Bipolar Support Alliance (DBSA)** operates [free online support groups](/samhsa-mental-health-resources/) multiple times a week through their HealthUnlocked platform. They're specifically peer-led and specifically focused on mood disorders, which means the people in the room are dealing with something close to what you are. Facilitation quality still varies from group to group, so judge it for yourself in the first session or two. If depression or bipolar disorder is what's bringing you here, start here.
 
-For addiction and recovery, **SMART Recovery** holds hundreds of free online meetings weekly. It's secular and science-based, which makes it a better fit than AA or NA for a lot of people, though I'll acknowledge that's a slightly contrarian take since the 12-step world has helped millions. SMART's approach uses CBT and rational emotive behavior therapy tools, so if you want to understand why you do what you do as part of recovery, it clicks differently.
+For addiction and recovery, **SMART Recovery** holds hundreds of free online meetings weekly. It's secular and science-based, which makes it a better fit than AA or NA for a lot of people, though that's a slightly contrarian take since the 12-step world has helped millions. SMART's approach uses CBT and rational emotive behavior therapy tools, so if you want to understand why you do what you do as part of recovery, it clicks differently.
 
 ## A Realistic Walk Through Your First Week
 
@@ -69,7 +69,7 @@ A peer support group should not be your only resource if you're in crisis. If yo
 
 Beyond acute crisis: if your symptoms are severe or significantly impairing your daily life, a support group is a complement to professional care, not a substitute. [SAMHSA's treatment locator](https://findtreatment.gov/) can help you find low-cost or sliding-scale mental health services in your area. Many community mental health centers offer therapy on a sliding scale starting as low as $0, and that option is radically underused because people don't know it exists.
 
-For between-session support or self-guided work alongside a group, a structured CBT workbook can genuinely help. Something like [The Cognitive Behavioral Workbook for Depression by William Knaus](https://www.amazon.com/Cognitive-Behavioral-Workbook-Depression-Step/dp/1572245999/?tag=contentportfo-20) gives you actual tools, not just encouragement. (Note: this site may earn a small commission from qualifying Amazon purchases.)
+For between-session support or self-guided work alongside a group, a structured CBT workbook can help. Something like [The Cognitive Behavioral Workbook for Depression by William Knaus](https://www.amazon.com/Cognitive-Behavioral-Workbook-Depression-Step/dp/1572245999/?tag=contentportfo-20) gives you actual tools, not just encouragement. (Note: this site may earn a small commission from qualifying Amazon purchases.)
 
 If none of this feels like enough right now, that's okay. Sometimes the right next step is just finding one group, checking the schedule, and writing down when it meets. You don't have to be ready. Just show up once.
 

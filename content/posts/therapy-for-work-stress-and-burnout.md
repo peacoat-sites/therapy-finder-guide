@@ -57,7 +57,7 @@ No single approach is right for everyone. A good therapist will often blend tech
 
 ## How to Know If You Need Therapy vs. Something Else
 
-This question comes up a lot. Some people ask it because they're genuinely unsure. Some ask it because they're looking for a reason to wait.
+This question comes up a lot. Some people ask it because they're unsure. Some ask it because they're looking for a reason to wait.
 
 A few honest markers that therapy is likely the right next step: Your burnout's lasted more than a few weeks and hasn't responded to obvious interventions like taking time off, sleeping more, or cutting back on commitments. You've noticed it affecting your relationships outside of work. Your body is involved. Persistent headaches, getting sick more often than usual, disrupted sleep, or a heaviness that doesn't lift. You've started thinking about work in ways that feel hopeless rather than just tired. Or you're using alcohol, food, screens, or other numbing behaviors more than you used to, and you know why.
 
@@ -93,7 +93,7 @@ You're allowed to decide a therapist isn't the right fit. One session doesn't bi
 
 Research suggests most people start noticing meaningful benefit from CBT within 8 to 16 sessions. If you've attended 8 or more sessions and nothing's moving, have an honest conversation with your therapist. A good one will welcome it.
 
-Between sessions, some people find structured tools helpful. CBT workbooks can help you practice what you're learning with a therapist, or give you a framework while you wait for an appointment. [*The CBT Workbook for Mental Health*](https://www.amazon.com/dp/1648765815?tag=contentportfo-20) or a dedicated [mindfulness journal](https://www.amazon.com/s?k=mindfulness+journal+for+stress&tag=contentportfo-20) can be genuinely useful companions to the process. (Disclosure: this site may earn a small commission from qualifying purchases, at no extra cost to you.)
+Between sessions, some people find structured tools helpful. CBT workbooks can help you practice what you're learning with a therapist, or give you a framework while you wait for an appointment. [*The CBT Workbook for Mental Health*](https://www.amazon.com/dp/1648765815?tag=contentportfo-20) or a dedicated [mindfulness journal](https://www.amazon.com/s?k=mindfulness+journal+for+stress&tag=contentportfo-20) can be useful companions to the process. (Disclosure: this site may earn a small commission from qualifying purchases, at no extra cost to you.)
 
 ## The Fears That Keep People From Starting
 

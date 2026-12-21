@@ -41,7 +41,7 @@ The therapist's role shifts by format. In a process group, they often step back,
 
 Individual therapy can't give you this: the experience of being truly seen by multiple people at once, none of them paid to care about you.
 
-Psychologist Irvin Yalom identified what he called the "therapeutic factors" that make group therapy work, and several are completely unique to groups. One is universality, the realization that you're not uniquely broken. Sitting near someone who has the same intrusive thoughts, the same relationship patterns, or the same crushing self-doubt is genuinely therapeutic in a way that a therapist saying "this is very common" can't fully match. You feel it rather than just hearing it.
+Psychologist Irvin Yalom identified what he called the "therapeutic factors" that make group therapy work, and several are completely unique to groups. One is universality, the realization that you're not uniquely broken. Sitting near someone who has the same intrusive thoughts, the same relationship patterns, or the same crushing self-doubt is therapeutic in a way that a therapist saying "this is very common" can't fully match. You feel it rather than just hearing it.
 
 Another is altruism. When you help someone else in the group, you benefit too. A lot of people arrive at therapy with a demolished sense of self-worth. Being useful to another person, offering perspective, reflecting something back they couldn't see, rebuilds something essential. Hard to quantify. Easy to recognize once you've watched it.
 
@@ -91,7 +91,7 @@ The process is simpler than you'd think.
 
 **Step 6: Commit to at least four to six sessions before deciding.** The first session is almost always uncomfortable. You don't know the norms, the people, or the rhythm. Discomfort early doesn't mean it's not working. Give it real time.
 
-If you're looking for tools between sessions, structured journals can be genuinely useful. Titles like *The CBT Workbook for Mental Health* by Simon Rego and Sarah Fader are available on Amazon and can help you process group work between meetings. (Disclosure: this site may earn a commission on qualifying purchases.)
+If you're looking for tools between sessions, structured journals can be useful. Titles like *The CBT Workbook for Mental Health* by Simon Rego and Sarah Fader are available on Amazon and can help you process group work between meetings. (Disclosure: this site may earn a commission on qualifying purchases.)
 
 ---
 

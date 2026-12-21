@@ -48,7 +48,7 @@ Cost differences reflect credential requirements and session structure. DBT sess
 
 For someone with depression or generalized anxiety who wants relief in three to six months, CBT is the first-line choice. The data here is unambiguous. Twelve to twenty sessions, structured homework, and strong evidence. Cost-effective. Clients know what to expect.
 
-If someone has PTSD from a specific incident, a car accident, assault, combat deployment, EMDR belongs in your conversation. Six to twelve sessions is dramatically faster than open-ended work, and the evidence for PTSD is genuinely strong. Research shows EMDR can produce meaningful shifts in trauma symptoms within three months.
+If someone has PTSD from a specific incident, a car accident, assault, combat deployment, EMDR belongs in your conversation. Six to twelve sessions is dramatically faster than open-ended work, and the evidence for PTSD is strong. Research shows EMDR can produce meaningful shifts in trauma symptoms within three months.
 
 Borderline personality disorder and chronic self-harm require DBT. This is a consistent finding across the clinical literature. The evidence is strongest here, and the structured combination of skills training and individual therapy addresses both the emotion dysregulation and the behavioral crises. It demands time and commitment, six to twelve months, but it works when other approaches have failed.
 

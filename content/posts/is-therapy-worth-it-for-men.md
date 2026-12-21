@@ -79,7 +79,7 @@ If you can't decide, [Which Therapy Type](/which-therapy-type/) on this site wal
 
 ## What it costs, and how to bring it down
 
-Cost is a legitimate barrier, so don't brush it off. Fees vary a lot by location, credentials, and whether you use insurance. I won't quote a "typical" price because it would mislead you more than help. What you can do is check these routes, roughly in this order:
+Cost is a legitimate barrier, so it should not be brushed off. Fees vary a lot by location, credentials, and whether insurance is used. A "typical" price is not quoted here because it would mislead more than help. These routes are worth checking, roughly in this order:
 
 {{< ib "steps" >}}
 1. **Call the number on the back of your insurance card** and ask for behavioral health benefits: your copay for outpatient therapy, your deductible, and whether you need a referral or in-network provider list.

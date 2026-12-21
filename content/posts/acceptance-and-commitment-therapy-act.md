@@ -42,7 +42,7 @@ The rest of this article explains how ACT compares with CBT, walks through its s
 
 ## What ACT Actually Is (And Why It's Different)
 
-ACT (you pronounce it like the word "act," not the letters) is a form of psychotherapy developed by psychologist Steven Hayes back in the 1980s. It's part of what researchers call the "third wave" of behavioral therapies, a generation that moved past just changing thought patterns and started focusing on changing your *relationship* with your thoughts instead. The whole approach sits on a foundation called Relational Frame Theory, and the evidence backing it up is genuinely substantial.
+ACT (you pronounce it like the word "act," not the letters) is a form of psychotherapy developed by psychologist Steven Hayes back in the 1980s. It's part of what researchers call the "third wave" of behavioral therapies, a generation that moved past just changing thought patterns and started focusing on changing your *relationship* with your thoughts instead. The whole approach sits on a foundation called Relational Frame Theory, and the evidence backing it up is substantial.
 
 Here's what separates ACT from most therapy you've probably heard of: it doesn't ask you to argue with negative thoughts or swap them for positive ones. Instead, it says painful thoughts and feelings are just part of being human, and you're going to take meaningful action based on your values anyway. The goal isn't to feel better. It's to live better, even when you don't feel great.
 
@@ -121,7 +121,7 @@ If you want structured exercises to do between sessions, *The Happiness Trap* by
 
 ## Finding an ACT Therapist and What to Expect
 
-Not every therapist listing ACT on their profile actually knows it well. The Association for Contextual Behavioral Science (ACBS) keeps a therapist directory at contextualscience.org, which is a solid starting point for someone genuinely trained.
+Not every therapist listing ACT on their profile actually knows it well. The Association for Contextual Behavioral Science (ACBS) keeps a therapist directory at contextualscience.org, which is a solid starting point for someone trained in the approach.
 
 You might ask directly: "How do you typically use ACT in your work?" A good answer names specific processes like defusion or values clarification instead of just calling it "mindfulness-based."
 

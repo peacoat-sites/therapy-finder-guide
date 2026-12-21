@@ -52,9 +52,9 @@ This research is promising but still developing. Brain imaging studies tend to h
 
 Here's the part that gets undersold in most explainers about therapy and the brain. It's not just the techniques. The therapeutic relationship, the actual human connection between therapist and client, does something to the brain that worksheets and self-help apps can't fully replicate.
 
-When you feel genuinely seen and safe with another person, your brain releases oxytocin, sometimes called the bonding hormone. More than that, safety itself down-regulates the sympathetic nervous system (the fight-or-flight machinery) and activates the parasympathetic system. You can think, feel, and process more effectively when your nervous system isn't treating the conversation like a threat.
+When you feel seen and safe with another person, your brain releases oxytocin, sometimes called the bonding hormone. More than that, safety itself down-regulates the sympathetic nervous system (the fight-or-flight machinery) and activates the parasympathetic system. You can think, feel, and process more effectively when your nervous system isn't treating the conversation like a threat.
 
-Cozolino's work on the "social brain" makes the case that humans evolved to regulate each other's nervous systems, that we literally co-regulate through eye contact, tone of voice, and attunement. A skilled therapist is doing this constantly, often without either person naming it. This is why I've always been skeptical of the idea that therapy is just about gaining insight. Insight helps. But the felt experience of being safe with another person is doing something biochemical that insight alone doesn't.
+Cozolino's work on the "social brain" makes the case that humans evolved to regulate each other's nervous systems, that we literally co-regulate through eye contact, tone of voice, and attunement. A skilled therapist is doing this constantly, often without either person naming it. This is why the idea that therapy is just about gaining insight deserves skepticism. Insight helps. But the felt experience of being safe with another person is doing something biochemical that insight alone doesn't.
 
 This is also why finding a therapist you actually click with isn't a nice-to-have. It's mechanistically important. A mismatched therapeutic relationship isn't just unpleasant, it may actively limit how much neurological change is possible.
 
@@ -66,13 +66,13 @@ Psychodynamic therapy is slower and harder to study with brain scans, but don't 
 
 If you're not sure where to start, [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by specialty and therapy type. [SAMHSA's treatment locator](https://findtreatment.gov/) is the right starting point if cost or access is the barrier.
 
-One contrarian take I'll defend: in-person therapy, when you can access it, is probably neurologically superior to video therapy for most people. Not because the content differs, but because the in-person embodied experience, reading micro-expressions, sharing physical space, hearing the actual resonance of someone's voice, activates more of the brain's social processing systems. Telehealth is genuinely valuable and has helped millions of people who couldn't otherwise access care. But if someone tells you there's zero difference between formats for the brain, I don't think the evidence supports that yet.
+One contrarian take worth defending: in-person therapy, when it is accessible, is probably neurologically superior to video therapy for most people. Not because the content differs, but because the in-person embodied experience, reading micro-expressions, sharing physical space, hearing the actual resonance of someone's voice, activates more of the brain's social processing systems. Telehealth is valuable and has helped millions of people who couldn't otherwise access care. But if someone claims there's zero difference between formats for the brain, the evidence does not support that yet.
 
 Between sessions, certain practices can reinforce what's happening neurologically. CBT-based journals (like the [Feeling Good Handbook by David Burns](https://www.amazon.com/Feeling-Good-Handbook-David-Burns/dp/0452281326?tag=contentportfo-20) (affiliate link)) help you practice the thought-challenging skills your therapist is teaching. Mindfulness tools and guided meditation, particularly apps or [guided mindfulness workbooks](https://www.amazon.com/s?k=mindfulness+workbook+CBT&tag=contentportfo-20) (affiliate link), can build the prefrontal regulation muscle between appointments. These aren't replacements. They're what makes the sessions compound.
 
 ---
 
-The fact that a conversation can physically reshape the organ you use to have the conversation is, when you stop and think about it, genuinely remarkable. Therapy isn't magic and it isn't fast. But it's not just talking either. It's one of the few tools we have that changes not just how you feel right now, but how your brain processes the world for years afterward. That's worth taking seriously.
+The fact that a conversation can physically reshape the organ you use to have the conversation is, when you stop and think about it, remarkable. Therapy isn't magic and it isn't fast. But it's not just talking either. It's one of the few tools available that changes not just how you feel right now, but how your brain processes the world for years afterward. That's worth taking seriously.
 
 ---
 

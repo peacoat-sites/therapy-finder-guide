@@ -63,7 +63,7 @@ VR therapy is delivered in a few different formats, and the cost varies consider
 | Telehealth with VR component | Therapist-guided via video; patient uses home headset | $100–$200+ therapy fee; headset cost separate | Limited platforms currently offer this |
 | Research trial | Structured protocol | Often free for participants | Search ClinicalTrials.gov for current studies |
 
-Insurance coverage is inconsistent and genuinely confusing right now. Some plans cover it as part of a covered therapy modality; others don't distinguish VR from standard exposure therapy (which can work in your favor); others reject it explicitly as "experimental." Call the number on the back of your insurance card and ask specifically whether "virtual reality exposure therapy" is covered under your behavioral health benefits, and ask for the clinical policy number if they say no.
+Insurance coverage is inconsistent and confusing right now. Some plans cover it as part of a covered therapy modality; others don't distinguish VR from standard exposure therapy (which can work in your favor); others reject it explicitly as "experimental." Call the number on the back of your insurance card and ask specifically whether "virtual reality exposure therapy" is covered under your behavioral health benefits, and ask for the clinical policy number if they say no.
 
 ## Finding a Provider
 

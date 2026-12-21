@@ -48,9 +48,9 @@ Here's roughly how the major players stack up in 2026.
 
 **Talkspace** positions itself more directly as a clinical service and has invested significant energy into insurance integration. As of 2026, they've expanded their insurance partnerships considerably, which makes them worth checking first if you have coverage. The interface feels more clinical than warm, some people prefer that, others find it off-putting.
 
-**Cerebral** took a hard turn after their 2022 controversies around stimulant prescribing, and they've tightened clinical protocols considerably. They're primarily focused on medication management plus therapy for anxiety, depression, and ADHD. If you need medication alongside therapy, they're back in the conversation, but I'd still recommend thorough research and reading their current clinical policies before signing up.
+**Cerebral** took a hard turn after their 2022 controversies around stimulant prescribing, and they've tightened clinical protocols considerably. They're primarily focused on medication management plus therapy for anxiety, depression, and ADHD. If medication alongside therapy is needed, they're back in the conversation, but thorough research and a read of their current clinical policies before signing up are still advisable.
 
-**Brightside** is one I think is genuinely underrated in these roundups. They specialize specifically in depression and anxiety, and their combination of CBT-based therapy with psychiatric medication management (if needed) is well-structured. Their intake assessment is more rigorous than most. They accept some insurance and have clear pricing: around $95 to $349 a month depending on whether you want therapy, medication, or both. For someone with moderate-to-severe depression, this focused approach often makes more sense than a generalist platform.
+**Brightside** is often considered underrated in these roundups. They specialize specifically in depression and anxiety, and their combination of CBT-based therapy with psychiatric medication management (if needed) is well-structured. Their intake assessment is more rigorous than most. They accept some insurance and have clear pricing: around $95 to $349 a month depending on whether therapy, medication, or both are wanted. For someone with moderate-to-severe depression, this focused approach often makes more sense than a generalist platform.
 
 **Teladoc Health** is worth mentioning because it's not therapy-only but a full telehealth system. If your employer's benefits include Teladoc, mental health visits may be covered at very low or no cost. A surprising number of people don't realize they already have this option.
 
@@ -68,13 +68,13 @@ My honest recommendation: treat your first therapist on any platform as a trial.
 
 ## Insurance, Cost, and the Things They Don't Advertise Upfront
 
-Cost remains the biggest barrier, and I want to be direct about this because the marketing language around "affordability" can be misleading.
+Cost remains the biggest barrier, and it is worth stating this directly because the marketing language around "affordability" can be misleading.
 
 Most subscription platforms are not cheap. Depending on your plan, you might pay somewhere in the $200 to $400 a month range. Some people find that workable; for others, it's not. Insurance coverage for telehealth therapy has expanded since 2022, but it's patchwork. Before you sign up for any subscription platform, call your insurance and ask specifically whether they cover telehealth behavioral health visits and through which providers.
 
 Open Path Collective is a resource more people should know about. It's a nonprofit network where therapists offer sliding-scale sessions (typically $30 to $80 per session) to people who meet income criteria. The therapists are real, licensed clinicians, and the savings are substantial, though the process is less automated than subscription apps.
 
-If cost is genuinely prohibitive and you're in crisis, [the National Alliance on Mental Illness (NAMI)](https://www.nami.org/) maintains a helpline and resources for finding low-cost and no-cost mental health care. And if you're in acute crisis, [the 988 Suicide and Crisis Lifeline](https://988lifeline.org/) is available by call or text 24 hours a day. That's not a therapy substitute, but it's a critical lifeline too many people don't know exists.
+If cost is prohibitive and you're in crisis, [the National Alliance on Mental Illness (NAMI)](https://www.nami.org/) maintains a helpline and resources for finding low-cost and no-cost mental health care. And if you're in acute crisis, [the 988 Suicide and Crisis Lifeline](https://988lifeline.org/) is available by call or text 24 hours a day. That's not a therapy substitute, but it's a critical lifeline too many people don't know exists.
 
 ## What Type of Therapy Are You Actually Getting?
 
@@ -86,11 +86,11 @@ But CBT isn't the right tool for everything. Trauma often responds better to EMD
 
 When you're evaluating a platform, ask specifically what modalities their therapists are trained in. Many platforms list this in therapist profiles. If someone has "DBT" listed as a specialty, verify in your first session what that actually means for their practice.
 
-If you want to supplement your therapy work at home, structured workbooks can genuinely help. The [CBT Workbook for Mental Health](https://www.amazon.com/s?k=CBT+workbook+mental+health&tag=contentportfo-20) by Simon Rego and Sarah Fader is widely recommended by therapists. Mindfulness journals like [52-Week Mindfulness Journal](https://www.amazon.com/s?k=52+week+mindfulness+journal&tag=contentportfo-20) can support the reflective work you do between sessions. *(As an Amazon Associate this site earns from qualifying purchases.)*
+If you want to supplement your therapy work at home, structured workbooks can help. The [CBT Workbook for Mental Health](https://www.amazon.com/s?k=CBT+workbook+mental+health&tag=contentportfo-20) by Simon Rego and Sarah Fader is widely recommended by therapists. Mindfulness journals like [52-Week Mindfulness Journal](https://www.amazon.com/s?k=52+week+mindfulness+journal&tag=contentportfo-20) can support the reflective work you do between sessions. *(As an Amazon Associate this site earns from qualifying purchases.)*
 
 ## Getting Started Without Getting Stuck
 
-Decision paralysis around choosing a platform is real, and it delays care in a way that genuinely costs people. The practical approach is to pick a reasonable option and start.
+Decision paralysis around choosing a platform is real, and it delays care in a way that costs people. The practical approach is to pick a reasonable option and start.
 
 Check your insurance first. Spend twenty minutes on the phone or the insurance portal. If telehealth mental health is covered, narrow your search to platforms that accept it. Talkspace and Teladoc are good starting points for insurance integration.
 
