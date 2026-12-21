@@ -98,7 +98,7 @@ Search terms matter. "Grief counselor" is not a protected title in most places, 
 
 The Center for Complicated Grief at Columbia offers training and information on its approach, and its site can help you look for trained clinicians. [SAMHSA's treatment locator](https://findtreatment.gov/) can help with sliding-scale and community options, and [the National Alliance on Mental Illness (NAMI)](https://www.nami.org/) offers a helpline and local resources. If you want to prepare, the [First Session Checklist](/first-therapy-session-checklist/) covers what to ask.
 
-Cost varies widely. If your [insurance covers therapy](/does-insurance-cover-therapy/), call the number on the back of your card and ask for in-network providers who treat grief or PTSD. If it doesn't, ask about sliding-scale fees, and look at hospice bereavement programs, which are frequently free.
+Cost varies widely. If your insurance covers therapy, call the number on the back of your card and ask for in-network providers who treat grief or PTSD. If it doesn't, ask about sliding-scale fees, and look at hospice bereavement programs, which are frequently free.
 
 A few books and workbooks can help between sessions, though they're a supplement, not a replacement. If you buy through links to retailers like Amazon on this site, we may earn a commission.
 

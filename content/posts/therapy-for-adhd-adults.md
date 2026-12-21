@@ -98,7 +98,7 @@ When you're searching, look for therapists who:
 
 [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by specialty, insurance, and location, which makes initial screening much less overwhelming. If cost or insurance access is a barrier, [SAMHSA's treatment locator at findtreatment.gov](https://findtreatment.gov/) connects people with community mental health resources, including sliding-scale and low-cost options.
 
-For the full walkthrough, [how to find the right therapist](/how-to-find-a-therapist/) covers what questions to ask, red flags to watch for, and how to make the most of a first consultation. And if you're concerned about coverage and out-of-pocket costs, [understanding whether insurance covers therapy](/does-insurance-cover-therapy/) will give you clarity on how that works.
+For the full walkthrough, [how to find the right therapist](/how-to-find-a-therapist/) covers what questions to ask, red flags to watch for, and how to make the most of a first consultation. And if you're concerned about coverage and out-of-pocket costs, understanding whether insurance covers therapy will give you clarity on how that works.
 
 A few ADHD-specific tools can also support what you're doing in therapy. Structured journals designed around CBT principles, like the [Cognitive Behavioral Therapy Workbook for Adults](https://www.amazon.com/s?k=CBT+workbook+for+adults+ADHD) (Amazon, and yes, this site may earn a small commission on purchases), give you a between-session anchor. Mindfulness apps like Headspace or Calm can reinforce the distress tolerance skills you build in DBT-based work. They're not replacements for therapy, but they help you practice.
 
