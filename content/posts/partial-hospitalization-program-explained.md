@@ -2,7 +2,7 @@
 title: "Partial Hospitalization Program Explained: What to Expect"
 date: 2026-06-16T18:21:35.435534+00:00
 draft: false
-description: "Learn what a partial hospitalization program is, how it works, who it helps, and what to expect during treatment in this clear, complete overview."
+description: "A partial hospitalization program (PHP) is daytime mental health treatment, usually 5 to 6 hours, Monday to Friday, with you sleeping at home each night."
 image: "/img/heroes/5711032.jpg"
 categories: ["Level of Care"]
 tags: ["therapy types", "crisis support"]
@@ -23,11 +23,25 @@ faqs:
    a: "Most people attend for two to four weeks, though programs vary and insurance utilization review plays a role. Clinical need drives the decision, and some people step down to an IOP after two weeks while others continue in PHP longer."
  - q: "What happens after I finish a PHP?"
    a: "Most programs have a discharge plan built in. You'll typically transition to either an IOP, a standard outpatient therapy schedule with a community therapist, or both. The goal is to avoid a cliff-drop back to weekly (or less frequent) care."
-lastmod: 2026-07-08
+lastmod: 2026-12-22T16:00:00Z
 ---
 Most people don't hear about partial hospitalization programs until they're already in crisis. You're sitting across from a psychiatrist who just told you that you're "too stable for inpatient but too unwell for weekly outpatient." That gap is real. PHPs fill it.
 
 The name of this care level confuses a lot of people, and it sounds scarier than the reality. "Partial hospitalization" conjures hospital beds, gowns, locked doors. None of that applies. You attend during the day and sleep at home. Because the option is often explained poorly, people who need it may never hear about it, so ask your psychiatrist or therapist directly whether a PHP fits your situation.
+
+## What is a partial hospitalization program?
+
+A partial hospitalization program (PHP) is a structured, intensive mental health treatment program that runs during the day, typically five to six hours, Monday through Friday. You go home each night, so there is no overnight stay.
+
+Key facts at a glance:
+
+- **Schedule:** Most programs run about 9 AM to 3 PM, though this varies by facility.
+- **Treatment:** Group therapy, individual therapy, psychiatric medication management, and sometimes skills-based workshops, all in one place.
+- **Who it is for:** People who are stable enough not to need 24-hour supervision but too unwell for weekly outpatient therapy. It is used either as a step-down after inpatient care or as a direct alternative to admission during a non-life-threatening crisis.
+- **Conditions treated:** Major depressive disorder, bipolar disorder, anxiety disorders, PTSD, eating disorders, and psychotic disorders that have stabilized but still need close monitoring.
+- **Intensity:** Weekly therapy adds up to about 50 hours per year, while four weeks of full PHP attendance is roughly 100 hours.
+
+Despite the name, a PHP does not involve hospital beds or locked doors. Programs are also divided by age, so adult, adolescent, and senior-focused options differ. Coverage varies, so checking benefits and any pre-authorization requirements with the insurer first is wise.
 
 ## What a PHP Actually Is
 

@@ -2,7 +2,7 @@
 title: "Does Marriage Counseling Work? What the Research Shows"
 date: 2026-06-10T16:51:20.178339+00:00
 draft: false
-description: "Marriage counseling can work, depending on timing, both partners' commitment and therapist fit. See what research shows, when it fails, and how to choose."
+description: "Marriage counseling often helps. EFT studies show 70-75% of couples improve significantly, but timing, commitment and therapist fit shape the results."
 image: "/img/heroes/4098223.jpg"
 categories: ["Relationship"]
 tags: ["couples therapy", "therapy types"]
@@ -19,11 +19,13 @@ faqs:
    a: "Mostly just terminology. In practice, the terms are used interchangeably. 'Marriage counseling' sometimes implies a shorter, more advice-oriented approach, while 'couples therapy' often suggests a deeper therapeutic process, but there's no standardized distinction. What matters is the therapist's training and approach, not what they call it on their website."
  - q: "Should we try marriage counseling before deciding to divorce?"
    a: "It depends on whether ambivalence is real on both sides. If it is, discernment counseling (mentioned above) is a better fit than jumping into process therapy. If one person has emotionally checked out, therapy can clarify that faster than more years of limping along. Either outcome is information."
+ - q: "What is the success rate of marriage counseling?"
+   a: "Studies of Emotionally Focused Therapy report about 70-75% of couples improving significantly and roughly 90% noticing some positive change. Most of these studies follow couples for only 3-6 months, so long-term success rates are less certain."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 ---
 **Marriage counseling can work, but whether it does depends on timing, both partners' commitment, and the fit with the therapist.** Research on approaches like Emotionally Focused Therapy and the Gottman Method is strong, though most studies track outcomes only months after treatment, and couples who stop practicing the skills tend to slide back. It tends to struggle when one partner has already mentally left, when addiction is untreated, or when domestic violence is present.
 
@@ -49,6 +51,27 @@ The rest of this article covers the research and its limits, when counseling ten
 So yes, couples therapy works. The catch: most studies track outcomes at 3-6 months post-treatment. Long-term follow-up data is thinner. A 2018 review in *Family Process* noted that while short-term gains are well-documented, relapse rates are real, especially when the underlying attachment injuries or communication patterns weren't fully resolved. Couples who do well in therapy and then never practice what they learned tend to slide back.
 
 ---
+
+## Does marriage counseling actually work?
+
+Yes, for many couples. Research on Emotionally Focused Therapy shows about 70-75% of couples improving significantly, and roughly 90% reporting some positive change. Results depend heavily on the couple's situation, not just the method.
+
+**It tends to work best when:**
+
+- Help is sought within 1-2 years of persistent problems, rather than the average wait of 6 years
+- Both partners actively want the relationship to improve
+- Disagreements stay focused on issues instead of turning into contempt, mockery, or character attacks
+- Any affair has been disclosed and ended, and both partners are willing to work through it
+- Both partners complete between-session homework at least 70% of the time
+- Both partners feel heard by the third or fourth session
+
+**It tends to struggle when:**
+
+- One partner has already mentally left
+- Addiction is untreated
+- Domestic violence is present, in which case individual support comes first
+
+Two limits are worth knowing. Most studies track outcomes only 3-6 months after treatment, so long-term data is thinner. Couples who stop practicing the skills they learned tend to slide back.
 
 ## When Counseling Tends Not to Work
 

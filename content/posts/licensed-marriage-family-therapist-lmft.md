@@ -1,9 +1,9 @@
 ---
 title: "What Is an LMFT? Meaning, Training, and When to See One"
 date: 2026-08-16T13:55:11.207112+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 draft: false
-description: "An LMFT is a licensed marriage and family therapist trained in relational therapy. Learn what they treat, how they differ from other therapists, and costs."
+description: "LMFT stands for Licensed Marriage and Family Therapist, a master's-level therapist trained in relational therapy. See what they treat and cost."
 image: "/img/heroes/7176286.jpg"
 categories: ["Finding Help"]
 tags: ["therapist credentials", "couples therapy", "family therapy"]
@@ -24,6 +24,8 @@ faqs:
     a: "Many insurance plans do cover LMFT sessions, but coverage varies significantly. As of 2026, most major commercial insurers recognize LMFTs as covered providers for 'outpatient psychotherapy.' Couples therapy specifically can be trickier to get covered because it may require a mental health diagnosis attached to a specific individual. Always verify with your insurance before your first appointment."
   - q: "What should I ask an LMFT before starting therapy?"
     a: "Ask about their specific training and the models they use (Gottman, EFT, IFS, CBT, etc.), their experience with your particular issue, their cancellation policy, and how they handle it if you feel like things aren't working. A good therapist welcomes that last question; it's actually a sign of a healthy therapeutic stance."
+  - q: "Can an LMFT prescribe medication?"
+    a: "No. LMFTs are trained in talk therapy, not medication management. If medication may help, a psychiatrist (an MD or DO) can prescribe it and work alongside an LMFT."
 ---
 
 **An LMFT is a Licensed Marriage and Family Therapist, a mental health professional trained in relational and systemic therapy.** LMFTs can treat individuals, couples, families, and children, so no marriage or family is required to see one. Licensure in most U.S. states requires a master's degree and 3,000 or more supervised clinical hours, though exact requirements vary by state.
@@ -31,6 +33,21 @@ faqs:
 The rest of this article covers how LMFTs differ from LCSWs, LPCs, psychologists, and psychiatrists, what sessions cost and how insurance applies, how to find a good fit, and when a different type of provider may be better suited.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">LMFTs specialize in relational and systemic therapy, not just individual mental health treatment.</li><li style="margin:5px 0">They complete 3,000+ supervised clinical hours before licensure in most U.S. states.</li><li style="margin:5px 0">LMFTs can treat individuals, couples, families, and children, despite the name suggesting otherwise.</li><li style="margin:5px 0">Session costs range roughly $100-$250 out of pocket; many accept insurance as of 2026.</li><li style="margin:5px 0">An LMFT is often the better choice over a general therapist for relationship conflict, divorce, or family dynamics issues.</li></ul></div>
+
+## What does LMFT stand for?
+
+**LMFT stands for Licensed Marriage and Family Therapist, a mental health professional trained in relational and systemic therapy.** Despite the name, LMFTs can treat individuals, couples, families, and children, so no marriage or family is required.
+
+Key facts at a glance:
+
+- **Training:** A master's degree in marriage and family therapy, typically two to three years.
+- **Supervised experience:** Between 3,000 and 4,000 clinical hours before the licensure exam, depending on the state. California, where LMFT licensing originated, requires 3,000.
+- **Exam:** A national written exam through the Association of Marital and Family Therapy Regulatory Boards (AMFTRB).
+- **Approach:** Problems are viewed as part of relationships and family systems, not only as individual symptoms.
+- **Medication:** LMFTs do not prescribe. A psychiatrist handles medication management.
+- **Cost:** Out-of-pocket sessions typically run between $100 and $250 per hour, and many LMFTs accept insurance.
+
+The credential is most useful when the main concern involves a relationship, divorce, parenting conflict, or family dynamics.
 
 ## What an LMFT Actually Does (and the Name Is Misleading)
 

@@ -2,7 +2,7 @@
 title: "How to Know if Therapy Is Working: Signs to Look For"
 date: 2026-05-29T12:49:28.167265+00:00
 draft: false
-description: "Wondering if therapy is actually helping you? Learn the key signs that therapy is working, from improved mood to better relationships, and when to reassess your"
+description: "Therapy is working if you notice small shifts: more space before reacting, catching patterns, milder symptoms. Learn the signs and how to check your progress."
 image: "/img/heroes/23496501.jpg"
 categories: ["Getting Started"]
 tags: ["therapy types", "finding a therapist"]
@@ -23,13 +23,29 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 ---
 Maybe you've been going to therapy for six weeks, or six months, and you're sitting in the parking lot before a session wondering: *Is this actually doing anything?* You're not sure if what you're feeling is progress or just… talking. You don't want to seem ungrateful, and you're not ready to quit, but the question is sitting there, quietly, and it won't leave.
 
 That question is one of the most common ones people have about therapy, and it deserves a real answer.
 
 Therapy isn't like a broken arm. There's no X-ray to confirm the healing. Progress is often invisible before it becomes obvious, and the markers that actually matter aren't always the ones people expect. For anyone trying to figure this out, a good place to start is this: the answer lives in small moments between sessions, not in some dramatic turning point.
+
+## How do you know if therapy is working?
+
+Therapy is usually working if you can point to small, real changes in how you think, react or cope, even when symptoms haven't disappeared. Progress is often quiet and shows up between sessions rather than in one dramatic moment.
+
+The clearest signs:
+
+- **More space between trigger and reaction.** You pause before reacting, or recover faster.
+- **Catching patterns as they happen.** You notice a pattern while you're in it, not only afterward.
+- **Less intense symptoms.** They don't need to be gone to count as progress.
+- **Greater tolerance of discomfort.** You face hard things instead of avoiding them.
+- **Feedback from your therapist.** They may reflect growth you hadn't noticed.
+
+To check for yourself, write down why you started, rate those concerns on a 1-10 scale now versus then, and list three moments in the last month you handled something differently. You can also ask your therapist what progress they have observed. Look for an overall trajectory rather than steady improvement, since progress is rarely linear.
+
+If there has been no change after about three to six months and no explanation, or you feel worse for months with no direction, it is time for a direct conversation about fit or approach.
 
 ## What Progress in Therapy Actually Looks Like
 

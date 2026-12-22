@@ -2,7 +2,7 @@
 title: "What Are the Exceptions to Confidentiality in Therapy?"
 date: 2026-11-24T01:12:00.582981+00:00
 draft: false
-description: "Therapists must break confidentiality for imminent danger to self or others, child or elder abuse, and valid court orders. Rules vary by state and situation."
+description: "Counseling confidentiality has exceptions: imminent danger to self or others, current child or elder abuse, and court orders. State rules vary."
 image: "/img/heroes/7699530.jpg"
 categories: ["Getting Started"]
 tags: ["therapist credentials", "finding a therapist"]
@@ -23,7 +23,9 @@ faqs:
     a: "Crisis lines like the 988 Suicide and Crisis Lifeline operate under their own confidentiality policies, not a standard therapist-client relationship. Most follow confidentiality practices similar to therapy but can dispatch emergency services if they believe you're in immediate danger. The 988 Lifeline's privacy policy is posted on their website."
   - q: "If my employer pays for my Employee Assistance Program (EAP) therapy, can they see what I discuss?"
     a: "No. EAP counseling is confidential, and your employer cannot access what you discuss in sessions. The employer typically receives only aggregate, anonymous data about how many employees used the service, nothing individual. This is true even though the employer funds the benefit."
-lastmod: 2026-12-14T16:00:00Z
+  - q: "Will my therapist report me if I say I'm angry enough to hurt someone?"
+    a: "Not usually. Venting frustration or processing anger is different from expressing a specific, credible plan to harm an identifiable person. The duty to warn and protect applies to the latter, and therapists are trained to tell the difference."
+lastmod: 2026-12-22T16:00:00Z
 ---
 
 **Therapy is confidential, with a few exceptions.** Therapists must break confidentiality when there is imminent danger to self or others, when current child or elder abuse is disclosed, or when a valid court order requires it. Outside those situations, your records cannot be shared with employers, family, or insurers without your written consent (with narrow exceptions). The exact rules, including those for minors and court cases, vary by state.
@@ -50,7 +52,7 @@ This is where most articles get vague. Let's be specific.
 
 **Suicidality.** If your therapist believes you're in imminent danger of harming yourself, they can contact emergency services or family members even without your consent. "Imminent" is the operative word here. Processing suicidal ideation, talking about past attempts, or exploring those feelings doesn't automatically trigger this exception.
 
-**Mandatory reporting of abuse.** Therapists are mandatory reporters in every state. If you disclose current abuse of a child, an elder, or a dependent adult, your therapist is legally required to report it, regardless of whether you want them to. They can't negotiate with you about this or promise to stay quiet. This applies to abuse you're witnessing or perpetrating, not just what happened to you in childhood.
+**Mandatory reporting of abuse.** Therapists must report suspected child abuse in every state, regardless of whether you want them to. Most states also require them to report abuse of an elder or dependent adult. They can't negotiate with you about this or promise to stay quiet. This applies to abuse you're witnessing or perpetrating, not just what happened to you in childhood.
 
 **Court orders and legal proceedings.** A judge can, in some circumstances, order your therapist to disclose records. This happens most often in custody disputes, criminal proceedings where mental health is a central issue, and cases where you've put your mental health at issue (for example, by suing someone for emotional damages). Notably, the privilege can protect you in many civil cases if you haven't waived it. The specifics vary enormously by state.
 
@@ -72,6 +74,19 @@ Here's a summary of when confidentiality holds versus when it doesn't:
 | Court order in a custody dispute | Depends | Privilege may be overridden; varies by state and case specifics |
 | Parents requesting adult child's records | No | Adult patients control their own records |
 | Employer requesting records | No | Cannot be released without your written authorization |
+
+## What are the exceptions to confidentiality in counseling?
+
+Confidentiality in counseling has three main exceptions: imminent danger to self or others, current child or elder abuse, and valid court orders. Outside those, session content stays private unless you give written consent.
+
+- **Danger to others:** A specific, credible plan to harm an identifiable person can require the therapist to warn the person, contact law enforcement, or seek an involuntary hold in most states.
+- **Danger to yourself:** If a therapist believes suicide risk is imminent, they can contact emergency services or family members without your consent.
+- **Abuse reporting:** Suspected child abuse must be reported in every state, even if you object. Most states also require reports of abuse of an elder or dependent adult.
+- **Court orders:** A judge can sometimes order records disclosed, most often in custody disputes or cases where mental health is central.
+
+**What is not an exception:** Venting anger, saying something like "I could kill my boss," talking about past suicidal thoughts, or discussing past attempts does not automatically break confidentiality. The word that matters is "imminent."
+
+Treatment consultation with another provider, such as a prescribing psychiatrist, is generally allowed. Rules for minors and court cases vary by state, so ask your therapist about their specific policies before your first session.
 
 ## What Insurance Complicates
 
