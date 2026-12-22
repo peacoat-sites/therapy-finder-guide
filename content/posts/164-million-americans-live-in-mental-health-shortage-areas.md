@@ -3,7 +3,7 @@ title: "164 Million Americans Live in Mental Health Shortage Areas"
 date: 2026-12-18T18:22:39.692635+00:00
 draft: false
 description: "164 million Americans face barriers to mental health care in shortage areas. Learn about the crisis, its impact on communities, and solutions to improve access."
-image: ""
+image: "/img/heroes/23495753.jpg"
 categories: ["trending"]
 tags: ["finding a therapist", "insurance"]
 author: "Therapy Finder Guide Editorial Team"

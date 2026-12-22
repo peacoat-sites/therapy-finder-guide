@@ -3,7 +3,7 @@ title: "Mindfulness-Based Relapse Prevention: Breaking the Addiction Cycle"
 date: 2026-12-15T11:04:22.974349+00:00
 draft: false
 description: "Learn how MBRP combines mindfulness meditation with addiction recovery strategies to help prevent relapse and build lasting sobriety."
-image: ""
+image: "/img/heroes/36729377.jpg"
 categories: ["Therapy Types"]
 tags: ["addiction", "mindfulness", "therapy types"]
 author: "Therapy Finder Guide Editorial Team"

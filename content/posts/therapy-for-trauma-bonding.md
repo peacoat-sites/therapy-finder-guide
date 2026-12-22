@@ -3,7 +3,7 @@ title: "Breaking Trauma Bonds: Steps to Reclaim Your Independence"
 date: 2026-12-17T18:40:58.841513+00:00
 draft: false
 description: "Learn how to recognize trauma bonding patterns and use evidence-based therapy techniques to heal and rebuild healthy relationships with yourself."
-image: ""
+image: "/img/heroes/8964945.jpg"
 categories: ["Conditions"]
 tags: ["trauma", "therapy types"]
 author: "Therapy Finder Guide Editorial Team"

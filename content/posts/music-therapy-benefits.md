@@ -4,7 +4,7 @@ date: 2026-08-13T14:39:25.898131+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Discover how music therapy improves sleep quality, reduces anxiety, and enhances mental health. Learn the science-backed benefits and costs."
-image: "https://images.pexels.com/photos/374888/pexels-photo-374888.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+image: "/img/heroes/7915416.jpg"
 categories: ["Therapy Types"]
 tags: ["anxiety", "stress", "cost"]
 author: "Therapy Finder Guide Editorial Team"
@@ -97,8 +97,6 @@ One honest caveat: the research on music therapy is solid in specific population
 - [American Music Therapy Association](https://www.musictherapy.org/): Professional association and practitioner directory for board-certified music therapists.
 
 ---
-
-*Photo: [Burst](https://www.pexels.com/@burst) via Pexels*
 
 ---
 

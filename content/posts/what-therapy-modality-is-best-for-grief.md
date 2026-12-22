@@ -3,7 +3,7 @@ title: "Grief Therapy: Which Approach Actually Works Best"
 date: 2026-12-20T17:58:08.561554+00:00
 draft: false
 description: "Compare major therapy modalities for grief processing. Learn which approaches therapists recommend most and how to find the right fit for your loss."
-image: ""
+image: "/img/heroes/37719875.jpg"
 categories: ["Conditions"]
 tags: ["grief", "therapy types", "finding a therapist"]
 author: "Therapy Finder Guide Editorial Team"
