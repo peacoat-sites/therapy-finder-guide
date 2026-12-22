@@ -44,6 +44,8 @@ The training pipeline is rigorous. A master's degree in marriage and family ther
 
 One of the most common questions people have is this: "What's the actual difference between an LMFT and an LCSW or an LPC?"
 
+![A family of four sitting in a circle of chairs with a counselor](/img/heroes/z2-licensed-marriage-family-therapist-lmft.jpg)
+
 In day-to-day practice there's more overlap than the licensing categories suggest. A skilled LCSW can absolutely do couples therapy. An LPC can work with family systems. But the *training emphasis* is different, and that matters when you're picking someone for a specific problem.
 
 | Credential | Full Title | Training Focus | Can Prescribe Meds? | Typical Specialty |

@@ -56,6 +56,8 @@ What raises the price: a psychiatrist (a medical doctor who can prescribe medica
 
 Private-pay therapy without insurance spans an enormous range. In major metropolitan areas like New York City or San Francisco, licensed therapists in private practice often charge between $150 and $300 per session. In mid-sized cities and suburban areas, $100 to $180 is more typical. Rural areas? You might find rates starting around $75 to $100.
 
+![A jar of coins beside two empty armchairs and a small plant](/img/heroes/z2-how-much-does-therapy-cost-without-insurance.jpg)
+
 Those are standard private-pay rates. They're not what everyone pays.
 
 A few things drive the price differences. Therapist credentials matter: a psychiatrist (medical doctor, can prescribe medication) charges significantly more than a licensed clinical social worker or licensed professional counselor. Years of experience, specialization (trauma-informed EMDR or eating disorder treatment tends to run higher than general talk therapy), and practice overhead all factor in.

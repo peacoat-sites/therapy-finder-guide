@@ -42,6 +42,8 @@ One thing you might be wondering: do I have to prove my income? Sometimes, yes. 
 
 ## Who Offers Sliding Scale, and Where to Find Them
 
+![A wooden plank balancing coins on one end and a heart on the other](/img/heroes/z2-sliding-scale-therapy-how-does-it-work.jpg)
+
 This is where people get stuck. "Sliding scale" isn't a directory category the same way "in-network" is. Here's a practical breakdown of where it actually exists:
 
 **Private practice therapists** often quietly offer sliding scale spots without advertising them. You have to ask. Directly, specifically: "Do you have any sliding scale openings?" Many therapists hold a handful of reduced-fee slots for clients who need them, but those spots go to people who ask.

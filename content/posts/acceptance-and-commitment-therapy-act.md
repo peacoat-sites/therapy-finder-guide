@@ -54,6 +54,8 @@ That's pretty different from Cognitive Behavioral Therapy, which zeroes in on fi
 
 ACT helps with anxiety by changing your relationship with anxious thoughts and feelings rather than trying to eliminate them. Instead of arguing with worry, you learn to notice it, make room for it, and keep acting on what matters to you.
 
+![A person sitting on a riverbank watching leaves float by](/img/heroes/z2-acceptance-and-commitment-therapy-act.jpg)
+
 In practice, ACT works on anxiety through a few specific skills:
 
 - **Acceptance:** Letting anxious thoughts, feelings, and body sensations exist without struggling against them. Fighting your own experience tends to make it louder, so dropping the struggle frees up energy for your actual life.

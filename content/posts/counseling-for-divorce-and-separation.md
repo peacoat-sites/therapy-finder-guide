@@ -44,6 +44,8 @@ You might be wondering whether you need counseling if the divorce was your choic
 
 A framework matters here, because a lot of people pick a therapist without one and end up frustrated.
 
+![Two separate small houses on two hills with an empty path curving between them](/img/heroes/z2-counseling-for-divorce-and-separation.jpg)
+
 For divorce and separation specifically, a few modalities have real evidence behind them:
 
 **Cognitive Behavioral Therapy (CBT)** is probably the most researched and the most commonly available. It's useful when divorce is generating thought patterns like "I'm unlovable" or "I ruined my children's lives." A 2019 meta-analysis in the *Journal of Consulting and Clinical Psychology* found CBT significantly reduced depression and anxiety in adults experiencing major life transitions, including relationship dissolution. The catch: it's skills-focused and present-oriented, so if you need to process deep history, it can feel a little surface-level. Worth knowing before you start.

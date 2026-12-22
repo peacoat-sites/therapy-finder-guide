@@ -51,6 +51,8 @@ Schema therapy is a long-term psychotherapy developed by Dr. Jeffrey Young that 
 
 Schema therapy was developed by psychologist Dr. Jeffrey Young in the late 1980s and early 1990s, originally for clients with personality disorders who weren't responding to standard CBT. Young's core insight was that people develop rigid, self-defeating beliefs about themselves and the world very early in life, usually in response to unmet emotional needs during childhood. He called these beliefs "early maladaptive schemas."
 
+![A set of nested boxes with a small child's drawing of a sun in the smallest one](/img/heroes/z2-schema-therapy-explained.jpg)
+
 A schema isn't just a thought. It's more like an emotional lens, a deeply held worldview that operates almost automatically. Common examples include Abandonment (the expectation that people will leave), Defectiveness (the belief that you're fundamentally flawed and unlovable), or Subjugation (the pattern of suppressing your own needs to accommodate others). Young originally identified 18 core schemas, grouped into five categories called "schema domains."
 
 Here's the part that trips people up at first: schemas feel true. They don't feel like distortions. When someone has an abandonment schema, their partner being 20 minutes late doesn't just trigger mild worry. It triggers a full-blown emotional flashback to being a child whose parent was unpredictable. The emotional response is wildly disproportionate to the present situation, but it makes perfect sense when you understand the schema driving it.

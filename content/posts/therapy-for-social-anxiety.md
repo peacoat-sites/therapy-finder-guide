@@ -48,6 +48,8 @@ The rest of this article explains how social anxiety differs from shyness and in
 
 Before we talk about getting help, let's get clear on what we're dealing with, because a lot of people misidentify their own experience.
 
+![A person standing at the edge of a warmly lit room where a small group is chatting](/img/heroes/z2-therapy-for-social-anxiety.jpg)
+
 Social anxiety isn't shyness. Shy people may prefer smaller groups or need time to warm up, but shyness doesn't typically hijack your nervous system before a routine phone call or leave you lying awake afterward dissecting everything you said. Social anxiety isn't introversion either. Introverts find social interaction draining and prefer solitude, but they don't necessarily dread it or feel consumed by fear of judgment.
 
 Social anxiety is a clinical condition where social situations trigger significant fear, specifically fear of being scrutinized, judged, embarrassed, or humiliated. The anxiety doesn't match the situation. You know logically that the barista doesn't care about your order. Your body and brain aren't convinced, and that gap between what you know and what you feel is exhausting to live in.

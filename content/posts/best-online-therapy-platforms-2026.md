@@ -60,6 +60,8 @@ Here's roughly how the major players stack up in 2026.
 
 The best online therapy is the platform that fits your diagnosis, insurance, budget and schedule, and a good therapist match matters as much as the brand. No single platform wins for everyone.
 
+![A laptop with a blank screen beside a mug and a soft blanket](/img/heroes/z2-best-online-therapy-platforms-2026.jpg)
+
 Here is how the platforms covered in this article tend to fit different needs:
 
 | Platform | Best suited for | Cost notes from this article |

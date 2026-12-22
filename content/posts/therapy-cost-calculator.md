@@ -36,6 +36,8 @@ Good news: quality therapy exists at basically every price point. The calculator
 
 Plug in your insurance details, how often you'd go, and how long you think you'll need therapy. This gives you per-session costs, monthly, and the full picture over time.
 
+![A calm waiting room with two armchairs, a lamp and a clock](/img/heroes/z2-therapy-cost-calculator.jpg)
+
 {{< therapy-cost-calc >}}
 
 ## Making Therapy Affordable: What You Need to Know

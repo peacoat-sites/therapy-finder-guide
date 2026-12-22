@@ -52,6 +52,8 @@ Get connected with a clinician who lists first responder experience specifically
 
 Not all therapy modalities are equal for trauma, and the research on this is pretty settled at this point.
 
+![A yellow firefighter helmet resting on an empty armchair](/img/heroes/z2-therapy-for-first-responders.jpg)
+
 **EMDR (Eye Movement Desensitization and Reprocessing)** consistently shows up as one of the most effective treatments for first responder PTSD. A 2021 meta-analysis published in the *Journal of Anxiety Disorders* reviewed 26 randomized controlled trials and found EMDR produced significant reductions in PTSD symptom severity, often in fewer sessions than traditional talk therapy. For someone who can't take six months off the job to do deep therapeutic work, that matters.
 
 **CPT (Cognitive Processing Therapy)** was originally developed for combat veterans and sexual assault survivors, but the research on its effectiveness with law enforcement and firefighters is solid. Dr. Patricia Resick, who developed CPT at the University of Missouri, has described the therapy's core goal as helping people "get unstuck" from thoughts like "I should have done more" or "I'm broken." That particular thought pattern is epidemic among first responders, especially after line-of-duty deaths or pediatric calls.
