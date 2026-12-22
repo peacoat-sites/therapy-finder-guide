@@ -63,7 +63,7 @@ Your GAD-7 score gives you and your healthcare provider a shared language for ta
 
 A moderate or severe score means it's time to talk to someone qualified to do a real assessment and figure out what might help. Anxiety treatment comes in several flavors: cognitive-behavioral therapy, acceptance and commitment therapy, exposure therapy, medication, or combinations depending on what fits your situation.
 
-Our guide to finding a therapist walks you through what to look for, what a first session actually looks like, and how to handle the logistics, insurance, cost, whether you need a referral. Most therapists don't require referrals, and plenty do telehealth now.
+Our guide to [finding a therapist](/how-to-find-a-therapist/) walks you through what to look for, what a first session actually looks like, and how to handle the logistics, insurance, cost, whether you need a referral. Most therapists don't require referrals, and plenty do telehealth now.
 
 Anxiety is treatable. Millions of people have gotten real relief through therapy. You can too.
 

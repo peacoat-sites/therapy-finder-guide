@@ -68,7 +68,7 @@ For example, with a $200 session, a $130 allowable amount, and 60% reimbursement
 
 Before your first appointment, call the member services number on the back of your insurance card. Ask these questions. Write down the answers, the rep's name, and the call reference number.
 
-1. **Does my plan include out-of-network mental health benefits?**
+1. **Does my plan include [out-of-network mental health benefits](/does-insurance-cover-therapy/)?**
 2. **What is my out-of-network deductible, and how much have I met this year?**
 3. **After the deductible, what percentage does the plan reimburse?**
 4. **What is the allowable amount for CPT code 90837?** (That's the code for a standard 53-minute therapy session.)

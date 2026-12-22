@@ -14,7 +14,7 @@ slug: "illinois-law-expands-insurance-access-to-mental-health-care"
 affiliate_disclosure: true
 ---
 
-Starting Jan. 1, a new Illinois law changes how insurers pay for mental health care, and the changes could affect how easy it is to find a therapist who takes your plan. House Bill 1085, now Public Act 104-0446, takes full effect then. It's expected to reach roughly 2.4 million Illinoisans and thousands of behavioral health professionals.
+Starting Jan. 1, a new Illinois law changes how insurers pay for mental health care, and the changes could affect how easy it is to [find a therapist](/how-to-find-a-therapist/) who takes your plan. House Bill 1085, now Public Act 104-0446, takes full effect then. It's expected to reach roughly 2.4 million Illinoisans and thousands of behavioral health professionals.
 
 If you call down a list of in-network providers and hear "not accepting new clients" over and over, the reasoning behind this law may sound familiar. Low insurance payments are one reason some clinicians limit or skip insurance. The law tries to make insured care a more workable choice for them, and a more reachable one for you.
 

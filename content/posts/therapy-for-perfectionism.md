@@ -29,7 +29,7 @@ lastmod: 2026-12-21T16:00:00Z
 ---
 **Therapy for perfectionism usually centers on CBT, ACT, or ERP, and the best fit depends on the type of perfectionism and any related condition, such as anxiety, OCD, depression, or an eating disorder.** Perfectionism is not a DSM-5 diagnosis, so treatment targets the fear it protects against and the conditions it tends to travel with. CBT tests perfectionistic thoughts against reality, ACT teaches people to hold those thoughts more lightly, and ERP suits compulsive "just right" patterns.
 
-The rest of this article covers the three types of perfectionism, how each therapy approach works, how to find a therapist when "perfectionism" is rarely listed as a specialty, and what sessions involve, from early assessment to the uncomfortable middle phase.
+The rest of this article covers the three types of perfectionism, how each therapy approach works, [how to find a therapist](/how-to-find-a-therapist/) when "perfectionism" is rarely listed as a specialty, and what sessions involve, from early assessment to the uncomfortable middle phase.
 
 ## What You're Actually Treating
 

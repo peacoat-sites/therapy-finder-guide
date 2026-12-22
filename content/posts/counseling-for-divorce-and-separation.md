@@ -101,7 +101,7 @@ If you're a parent in this situation, keep this in mind: your therapy isn't self
 
 Child therapists who specialize in family transition can also be enormously helpful for children ages 5 and up, particularly if a child is showing behavioral changes, regressing (bedwetting, sleep disruption, clinginess), or expressing guilt about the divorce. Kids are not great at naming grief. They act it out instead.
 
-Here is a hypothetical example of how this plays out. Say a mom is convinced her 8-year-old son is "fine" because he isn't crying. But he has started fights at school after years of no behavioral issues. That change is the signal. In play therapy, a child like this might eventually say out loud that he thinks if he'd been better, his dad wouldn't have left. Kids often act out grief rather than name it, so a sudden shift in behavior is worth raising with a child therapist. That's the work.
+Here is a hypothetical example of how this plays out. Say a mom is convinced her 8-year-old son is "fine" because he isn't crying. But he has started fights at school after years of no behavioral issues. That change is the signal. In play therapy, a child like this might eventually say out loud that he thinks if he'd been better, his dad wouldn't have left. Kids often act out grief rather than name it, so a sudden shift in behavior is worth raising with a [child therapist](/child-therapy-guide-for-parents/). That's the work.
 
 ## How to actually find someone good
 

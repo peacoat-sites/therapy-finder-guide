@@ -87,7 +87,7 @@ Here's the order that tends to work, with where it commonly goes wrong.
 1. **Decide your payment route.** Insurance, [sliding scale](/sliding-scale-therapy-how-does-it-work/), or out of pocket. The mistake: booking first and discovering the therapist is out of network.
 2. **Search with filters.** [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, issue, and therapy type. Search "depression" and "CBT" or "behavioral activation" if you want a structured approach.
 3. **Contact three, not one.** Depression makes follow-through hard, and one unanswered email can stall you for weeks. Send a short message to several people at once.
-4. **Ask two questions on the first call.** What's your approach to treating depression? How will we know if it's working? A good clinician answers both plainly.
+4. **Ask two questions on the first call.** What's your approach to [treating depression](/therapy-for-depression/)? How will we know if it's working? A good clinician answers both plainly.
 5. **Give it three to five sessions.** Then judge fit. Do you feel heard? Is there a plan? If not, switch. The [First Session Checklist](/first-therapy-session-checklist/) covers what to ask.
 6. **Check progress around week 6 to 8.** Ask for a measure, often a questionnaire like the PHQ-9, so improvement isn't just a feeling. If nothing has shifted, talk to the therapist about changing the approach or adding a prescriber.
 {{< /ib >}}

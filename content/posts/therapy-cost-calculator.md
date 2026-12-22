@@ -63,6 +63,6 @@ The Mental Health Parity and Addiction Equity Act requires insurers to cover men
 
 Therapist offices often have someone who can verify your benefits before you walk in the door. Call the member services number on your insurance card and ask about outpatient mental health benefits, your deductible, copay or coinsurance, and whether you need pre-authorization. Ask specific questions. Get specific answers.
 
-Therapy is one of the best investments you can make in your future. Once you actually know what it costs, the first appointment stops feeling impossible. Our guide to finding a therapist walks you through the next steps.
+Therapy is one of the best investments you can make in your future. Once you actually know what it costs, the first appointment stops feeling impossible. Our guide to [finding a therapist](/how-to-find-a-therapist/) walks you through the next steps.
 
 *Cost estimates provided by this calculator are for general planning purposes only. Actual costs depend on your specific insurance plan, provider, and location. Always verify your benefits directly with your insurance company before beginning treatment.*

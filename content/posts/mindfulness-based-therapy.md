@@ -112,7 +112,7 @@ Now the practical part: a treatment that sounds good only helps if you can actua
 
 Not every therapist saying "I use mindfulness" has formal training in MBCT or MBSR. Those are structured programs with specific protocols. Ask directly: "Do you have training in MBCT or MBSR specifically, and have you completed a supervised training program?" Look for certification from the Center for Mindfulness at UMass Medical School, the Oxford Mindfulness Centre, or similar organizations.
 
-[SAMHSA's treatment locator](https://findtreatment.gov/) helps you search for licensed mental health providers in your area, many with specialty information listed. Our how to find a therapist guide walks through the full process.
+[SAMHSA's treatment locator](https://findtreatment.gov/) helps you search for licensed mental health providers in your area, many with specialty information listed. Our [how to find a therapist](/how-to-find-a-therapist/) guide walks through the full process.
 
 Insurance coverage is inconsistent. MBCT from a licensed professional is often billable under standard outpatient mental health benefits. Group MBSR through hospitals or wellness centers may not be. Contact your insurer to ask what mental health services they cover.
 

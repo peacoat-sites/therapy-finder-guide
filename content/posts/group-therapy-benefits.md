@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Sit in a circle with seven strangers, and nobody talks at first. Then someone admits something they've been too ashamed to say out loud, and your shoulders drop about two inches. That's group therapy. It's unglamorous, sometimes awkward, and wildly underrated in mental health care.
 
-Most people write it off before they've tried it. They picture a church basement, folding chairs, and terrible coffee in a Styrofoam cup. Some groups do meet exactly like that, and they still change lives. The dismissal usually comes from not understanding what group therapy actually does or how it differs from one-on-one counseling. The research says otherwise: a landmark meta-analysis in the *Journal of Consulting and Clinical Psychology* found group therapy as effective as individual therapy for depression, anxiety, and a bunch of other conditions. That's not a consolation prize. That's real clinical evidence.
+Most people write it off before they've tried it. They picture a church basement, folding chairs, and terrible coffee in a Styrofoam cup. Some groups do meet exactly like that, and they still change lives. The dismissal usually comes from not understanding what group therapy actually does or how it differs from one-on-one counseling. The research says otherwise: a landmark meta-analysis in the *Journal of Consulting and Clinical Psychology* found group therapy as effective as individual [therapy for depression](/therapy-for-depression/), anxiety, and a bunch of other conditions. That's not a consolation prize. That's real clinical evidence.
 
 ## What Actually Happens in a Therapy Group
 
@@ -57,7 +57,7 @@ Social anxiety is particularly interesting. For someone with social anxiety, bei
 
 Group therapy is also well-suited for grief. Our [grief counseling guide](/grief-counseling-guide/) covers individual counseling options, but grief groups provide something one-on-one therapy can't: the presence of others who have lost, who understand the strange, non-linear timeline of mourning without explanation needed.
 
-Worth noting who might not be ready initially. Someone in acute psychiatric crisis, someone actively psychotic, or someone whose trauma is so raw that hearing others' stories would cause retraumatization, these people may need individual stabilization first. A good therapist or psychiatrist can help you figure out the right order.
+Worth noting who might not be ready initially. Someone in acute psychiatric crisis, someone actively psychotic, or someone whose trauma is so raw that hearing others' stories would cause retraumatization, these people may need individual stabilization first. A good [therapist or psychiatrist](/therapist-vs-psychologist-vs-psychiatrist/) can help you figure out the right order.
 
 ## How Group Therapy Compares to Individual Therapy
 

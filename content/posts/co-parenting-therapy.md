@@ -70,7 +70,7 @@ Meaningful change usually takes 12 to 24 sessions, though some families keep mon
 
 ## When a Child Is Involved in the Process
 
-Sometimes a co-parenting therapist will bring the child into a session. Not to mediate or give opinions, but to observe how both parents interact with them present, or to understand how the child is processing the transition. That's different from individual child therapy, and a good clinician will be clear about the distinction.
+Sometimes a co-parenting therapist will bring the child into a session. Not to mediate or give opinions, but to observe how both parents interact with them present, or to understand how the child is processing the transition. That's different from individual [child therapy](/child-therapy-guide-for-parents/), and a good clinician will be clear about the distinction.
 
 If your child is showing real distress, anxiety, regression, behavioral changes, they need their own separate therapist. Co-parenting therapy doesn't replace that. Trying to do everything with one provider to save money typically backfires. The child needs their own neutral space.
 

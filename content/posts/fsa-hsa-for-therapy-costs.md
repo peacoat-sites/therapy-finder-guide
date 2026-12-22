@@ -44,7 +44,7 @@ Both accounts use pre-tax dollars. If you're in a 22% federal tax bracket, every
 
 ## Does Therapy Qualify? (Yes, With Some Specifics)
 
-The IRS treats mental health care the same as physical health care when it comes to FSA and HSA eligibility. Sessions with a licensed therapist, psychologist, or psychiatrist are qualified medical expenses. Inpatient mental health treatment qualifies. Substance use disorder treatment qualifies.
+The IRS treats mental health care the same as physical health care when it comes to FSA and HSA eligibility. Sessions with a licensed [therapist, psychologist, or psychiatrist](/therapist-vs-psychologist-vs-psychiatrist/) are qualified medical expenses. Inpatient mental health treatment qualifies. Substance use disorder treatment qualifies.
 
 Where it gets more nuanced is in the category of "general wellbeing." The IRS distinguishes between treatment for a diagnosed mental health condition and general wellness services. Therapy sessions you're attending to address depression, anxiety, PTSD, OCD, or another diagnosable condition? Covered. Coaching sessions with someone who isn't a licensed mental health professional? Generally not covered, even if those sessions feel therapeutic. Marriage counseling falls into a gray zone and is often not covered unless the provider is a licensed mental health clinician treating a specific condition.
 

@@ -25,7 +25,7 @@ faqs:
     a: "Less than in many talk therapies. You identify the memory and notice what comes up, but you don't have to narrate it in full. Some people find that a relief. This article is educational and isn't a substitute for an assessment by a licensed professional, who can give you a realistic estimate for your situation."
 ---
 
-Most people need somewhere between 6 and 12 EMDR sessions for a single, clearly defined traumatic event. Complex or repeated trauma often takes longer, sometimes many months. That's the honest range, and where you land depends less on how bad something was and more on how many distinct memories need work, how stable your life is right now, and how much preparation you need first.
+Most people need somewhere between 6 and 12 [EMDR](/what-is-emdr-therapy-used-for/) sessions for a single, clearly defined traumatic event. Complex or repeated trauma often takes longer, sometimes many months. That's the honest range, and where you land depends less on how bad something was and more on how many distinct memories need work, how stable your life is right now, and how much preparation you need first.
 
 EMDR (Eye Movement Desensitization and Reprocessing) is a structured therapy with eight defined phases, and the phases are what drive the timeline. Reprocessing a memory, the part people picture, is only one of them.
 

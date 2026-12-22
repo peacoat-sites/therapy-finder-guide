@@ -50,7 +50,7 @@ Play therapy works for a wider range of kids than most parents realize.
 
 The strongest research supports it for children ages three to twelve. A 2001 meta-analysis published in the *International Journal of Play Therapy* (Ray et al., covering 94 studies) found effect sizes comparable to those seen in adult CBT research. More recent work has continued supporting its effectiveness for anxiety, ADHD, trauma, attachment difficulties, grief, and adjustment issues like divorce or a new sibling.
 
-Adolescents can benefit too, though by thirteen or fourteen most teens do better with talk therapy or modalities like DBT. Don't rule it out for a mature eleven-year-old who still plays enthusiastically, and don't force it on a twelve-year-old who'd find it embarrassing.
+Adolescents can benefit too, though by thirteen or fourteen most [teens](/teen-therapy-options/) do better with talk therapy or modalities like DBT. Don't rule it out for a mature eleven-year-old who still plays enthusiastically, and don't force it on a twelve-year-old who'd find it embarrassing.
 
 Some parents bring kids in for behavioral issues: hitting at school, tantrums way past the developmental norm, defiance that's escalating. Play therapy can help, but a full evaluation is encouraged first to rule out sensory processing issues, ADHD, or learning differences driving the behavior. Play therapy and a diagnostic workup aren't mutually exclusive.
 

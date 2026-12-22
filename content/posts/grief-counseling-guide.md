@@ -88,7 +88,7 @@ Finding a therapist when you're already exhausted by grief is hard. Here's a rea
 
 Loss isn't uniform. A few situations deserve specific mention.
 
-**Losing a child or losing a parent when you're a child:** These are among the most painful and complex grief experiences. For parents who have experienced the death of a child, organizations like The Compassionate Friends offer peer support specifically designed for that kind of loss. For children who've lost a parent or sibling, our child therapy guide for parents covers how to find age-appropriate support.
+**Losing a child or losing a parent when you're a child:** These are among the most painful and complex grief experiences. For parents who have experienced the death of a child, organizations like The Compassionate Friends offer peer support specifically designed for that kind of loss. For children who've lost a parent or sibling, our [child therapy guide for parents](/child-therapy-guide-for-parents/) covers how to find age-appropriate support.
 
 **Traumatic or sudden loss:** If someone died by suicide, homicide, accident, or disaster, grief often intersects with trauma. Standard grief counseling may not be enough on its own. Look specifically for therapists trained in both trauma and bereavement, and ask about trauma-focused protocols.
 

@@ -46,7 +46,7 @@ One caveat worth naming: the meta-analysis pooled 11 trials with 858 participant
 
 ## How Bright Light Therapy Compares to Other Adjunct Options
 
-BLT is one of several adjunctive strategies that people use alongside primary depression treatment. Here's how it compares on a few practical dimensions, based on what's currently known:
+BLT is one of several adjunctive strategies that people use alongside primary [depression treatment](/therapy-for-depression/). Here's how it compares on a few practical dimensions, based on what's currently known:
 
 | Adjunct Option | Typical Cost | Requires Prescription | Level of Evidence for Nonseasonal MDD |
 |---|---|---|---|

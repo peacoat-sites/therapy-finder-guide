@@ -25,7 +25,7 @@ faqs:
     a: "A temporary rise in anxiety during early exposures is common and usually expected. If you feel overwhelmed, unsafe, or have thoughts of harming yourself, tell your therapist right away and use a crisis line such as 988 in the US if needed. Starting is the hard part, and it's reasonable to be nervous. The First Therapy Session checklist can help you walk in prepared, whether that 'walk in' is a doorway or a login screen. This article is general education, not medical advice. A licensed professional who knows OCD can assess your situation and recommend a plan that fits it."
 ---
 
-Yes, online therapy works for OCD, as long as it's the right kind of therapy. Format matters far less than content. Exposure and response prevention (ERP), the first-line psychotherapy for OCD, has been tested by video and in internet-delivered formats, and the results are broadly comparable to in-person care. A weekly video call with a clinician who doesn't do ERP, though, is likely to disappoint you.
+Yes, [online therapy](/online-therapy-vs-in-person/) works for OCD, as long as it's the right kind of therapy. Format matters far less than content. Exposure and response prevention (ERP), the first-line psychotherapy for OCD, has been tested by video and in internet-delivered formats, and the results are broadly comparable to in-person care. A weekly video call with a clinician who doesn't do ERP, though, is likely to disappoint you.
 
 That distinction is the whole game, so most of this article is about how to tell the difference.
 

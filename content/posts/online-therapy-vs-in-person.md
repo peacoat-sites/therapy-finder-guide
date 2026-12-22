@@ -1,144 +1,133 @@
 ---
-title: "Online Therapy vs In Person: How to Choose What Works"
+title: "Online Therapy vs In Person: How to Choose"
 date: 2026-05-22T04:57:50.458519+00:00
-googlebot_noindex: true
-draft: true
-description: "Discover the key differences between online therapy and in-person therapy to help you choose the best option for your mental health needs and lifestyle."
+description: "Studies found similar symptom results for video and in-person therapy. See the limits of that research and how to choose what fits your life."
 image: "/img/heroes/5905961.jpg"
 categories: ["Therapy Types"]
 tags: ["online therapy", "finding a therapist"]
 slug: "online-therapy-vs-in-person"
 affiliate_disclosure: true
 faqs:
- - q: "Is online therapy as effective as in-person therapy?"
-   a: "For mild to moderate depression, anxiety, and stress-related concerns, research consistently shows that online therapy, particularly video-based CBT, produces outcomes comparable to in-person therapy. The evidence is less clear for more severe conditions, complex trauma, and modalities that rely heavily on physical presence. When in doubt, discuss with a licensed professional what format makes sense for your specific situation."
- - q: "Can I switch from online to in-person therapy later?"
-   a: "Yes, and many people do. Some start online because it's accessible and later transition to in-person as circumstances change or as their needs evolve. Some do the reverse. A good therapist will work with you on what makes clinical sense, not what's most convenient for the practice."
- - q: "What if I don't have a private space at home for video therapy?"
-   a: "This is a real barrier worth solving before you start. Options include sitting in your parked car, booking a private room at a library, or using headphones to limit sound. Some therapists are flexible about doing a session via phone if video privacy isn't possible on a given day. It's worth raising directly with any therapist you're considering."
- - q: "How do I know if a therapist online is actually licensed?"
-   a: "Any legitimate therapist, whether you find them through an app or a directory, should be able to provide their license number and the state in which they're licensed. You can verify licenses through your state's professional licensing board website. Most reputable platforms, and all entries in Psychology Today's directory, require verified credentials for listing."
- - q: "What's the difference between online therapy platforms and independent therapists who do telehealth?"
-   a: "Platforms like BetterHelp or Talkspace employ or contract therapists directly and set the pricing model, often on a subscription basis. Independent therapists who offer telehealth are private practitioners who happen to conduct sessions via video rather than in person. The main differences tend to be in billing structure, insurance compatibility (platforms often don't accept insurance; independent telehealth therapists often do), and the continuity of the relationship. Many people find that working with an independent therapist, even via video, feels more like traditional therapy."
+  - q: "Does Medicare cover therapy by telehealth?"
+    a: "Medicare lists telehealth among the settings for outpatient mental health care under Part B. After the Part B deductible, you generally pay 20% of the Medicare-approved amount for visits to diagnose or treat your condition, so ask the provider what applies to your visit."
+  - q: "Can an online therapist prescribe medication?"
+    a: "It depends on the provider's profession and license, not just on whether you meet by video. Ask whether the therapist can prescribe, and if not, who handles medication questions."
+  - q: "What if I'm not getting better with video therapy?"
+    a: "Tell your therapist if you've been in therapy for what feels like a reasonable time and aren't improving. You can also look at other approaches or another mental health professional, including one you can see in person."
+  - q: "Where can I get help finding treatment?"
+    a: "SAMHSA's National Helpline at 1-800-662-4357 offers free, confidential treatment referrals 24 hours a day. Your health plan may also have a list of participating mental health professionals."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T21:40:00Z
+draft: false
 ---
-Deciding to try therapy is hard. Then comes the logistical question: do you find someone local? Use one of those apps? What's actually the difference? Many people stall right here, not because they don't want help, but because the logistics feel like a second obstacle course after the emotional hurdle of deciding to seek help. So let's cut through it.
+For many people, therapy by live video is a reasonable alternative to meeting in an office, since studies show similar results for symptoms. Your choice can largely turn on privacy, internet access, comfort and which qualified therapist you can actually see, though the research has limits worth knowing.
 
-## What Online and In-Person Therapy Actually Look Like Day to Day
+If you're in crisis, [call or text 988](https://www.nimh.nih.gov/health/topics/psychotherapies) for the Suicide & Crisis Lifeline. Call 911 for an immediate medical emergency.
 
-In-person therapy is what most people picture: a scheduled appointment, a waiting room, a dedicated office, a human sitting across from you in real time. Sessions typically run 45 to 50 minutes. You drive there, sit down, talk, and drive home.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Live video therapy and in-person therapy produced similar symptom results in pooled studies.</li><li style="margin:5px 0">The evidence on the client-therapist working relationship over video is less certain.</li><li style="margin:5px 0">These findings don't tell you whether text-based therapy or self-guided apps work as well.</li><li style="margin:5px 0">Before booking, ask about privacy, state licensing, cost and what happens if the call drops.</li></ul></div>
 
-Online therapy covers a wider range of formats than most people realize. It can mean a live video session with a licensed therapist that looks almost identical to in-person, just on a screen. It can also mean asynchronous text messaging through platforms like BetterHelp or Talkspace, where you send messages throughout the week and your therapist responds within a set window. Some platforms offer audio-only sessions. A few hybrid arrangements let you mix video and in-person appointments depending on the week.
+## What studies show about video therapy
 
-Neither format means you're getting watered-down care. Both can involve the same evidence-based approaches: cognitive behavioral therapy (CBT), dialectical behavior therapy (DBT), EMDR, acceptance and commitment therapy (ACT), and others. The delivery method changes. The clinical framework doesn't have to.
+A [2021 meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33826190/), which pools results from many studies, looked at live psychotherapy by video. People improved substantially from the start to the end of treatment. Video therapy also did better than being on a waiting list, and its results differed very little from in-person therapy.
 
-## The Real Advantages of Online Therapy
+The comparisons between video and other groups included 47 studies with 3,564 participants. A separate set of 56 studies tracked change in people getting video therapy.
 
-Access is the biggest one. For someone living 90 minutes from the nearest therapist who takes their insurance, online therapy isn't a convenience feature. It's the only realistic option. The same applies to people with physical disabilities, chronic illness, social anxiety that makes leaving the house genuinely difficult, or schedules that make a weekly midday appointment logistically impossible.
+There are some cautions. The size of the before-and-after improvement shrank when the authors adjusted for possible publication bias, which happens when positive results are more likely to get published. Before-and-after change also can't show that therapy caused all of the improvement.
 
-There's also something to be said about comfort. Some people open up faster when they're in their own space. I've heard clients say they feel less "on display" during a video call than sitting in a stranger's office. That sense of safety can accelerate the work, particularly in early sessions when trust is still being built.
+Improvement was most pronounced for cognitive behavioral therapy (CBT) and when treatment targeted anxiety, depression or post-traumatic stress disorder. That doesn't tell you every therapy or condition works equally well by video.
 
-Consistency is another underrated benefit. If you travel for work, if you're a parent with unpredictable childcare, or if you've historically let scheduling conflicts derail past therapy attempts, online therapy removes a lot of friction. A 2020 meta-analysis published in *Psychological Medicine* found that internet-delivered CBT produced outcomes comparable to face-to-face CBT for depression and anxiety, which should reassure anyone worried they're settling for less.
+## The working relationship is less settled
 
-Cost can vary widely, and I won't promise one option is always cheaper. What's true is that some online platforms offer subscription-style pricing that works well for people without mental health insurance coverage, while others accept insurance just like traditional practices do. Always verify coverage directly with your insurer before assuming anything.
+Therapists and researchers use the term "working alliance" for the working relationship between you and your therapist. In adult psychotherapy, a stronger alliance is [linked with better results](https://pubmed.ncbi.nlm.nih.gov/29792475/). This is an association, so it doesn't by itself prove the alliance causes the improvement.
 
-## Where In-Person Therapy Still Has an Edge
+A [2018 review of 12 studies](https://pubmed.ncbi.nlm.nih.gov/30014606/) compared video with face-to-face therapy on two things:
 
-Physical presence does things a screen can't fully replicate. A skilled therapist reads body language, notices when you're holding tension in your shoulders, picks up on the slight catch in your voice that you'd never consciously flag. That layer of nonverbal communication is richer in the same room.
+- **Symptoms:** Video met the researchers' standard for being "noninferior," meaning not worse than in-person care by more than a preset margin.
+- **Working alliance:** Video did not meet that standard. The estimate leaned toward in-person therapy, but the difference wasn't statistically significant.
 
-For certain diagnoses and treatment approaches, in-person is genuinely preferable or even required. EMDR (eye movement desensitization and reprocessing) for trauma can be done online, but many practitioners prefer the controlled environment of an office. Exposure therapy for specific phobias, particularly those involving real-world objects or spaces, often works better when a therapist can physically accompany someone through the exposure. Play therapy for children almost always happens in person.
+In plain terms, the alliance result is uncertain. It doesn't show that people can't connect over video, and the studies all reported a good working alliance for video therapy. It also doesn't show that the connection is just as strong. This was a small group of studies.
 
-There's also the ritual of it. Commuting to an appointment, sitting in a waiting room, stepping away from your home environment: for some people, that separation signals to their brain that this hour is different, that it's protected time. That psychological container can be meaningful. Therapy at home sometimes bleeds into everything else at home, and that boundary erosion is a real issue for some clients.
+## These findings are about live video
 
-If you're in crisis or dealing with active suicidal ideation or severe psychiatric symptoms, in-person care, often with a multidisciplinary team, is the appropriate starting point. Online platforms are not a substitute for emergency mental health services. If you're in immediate distress, please contact the 988 Suicide and Crisis Lifeline by calling or texting 988.
+The comparisons above involve talking with a therapist in real time on a screen. They don't tell you how well therapy by text message or chat works. They also don't cover phone-only sessions.
 
-## Side-by-Side: Choosing Based on Your Situation
+Some [web programs and apps work without a therapist](https://www.nimh.nih.gov/health/topics/psychotherapies). Don't assume video research applies to them. If a service is advertised as "online therapy," check whether you'll get scheduled live sessions, who leads them and what that person's license is.
 
-| Factor | Online Therapy | In-Person Therapy |
+## How the two options compare
+
+| Question | Live video | In person |
 |---|---|---|
-| **Location / Access** | Strong advantage if you're rural or transportation-limited | Requires proximity to providers |
-| **Schedule Flexibility** | Generally more flexible, some platforms offer evening/weekend slots | Typically office hours, though many private therapists offer evening slots |
-| **Tech Requirements** | Reliable internet, private space needed | None beyond getting there |
-| **Mild-to-Moderate Mental Health Concerns** | Well-supported by research | Well-supported by research |
-| **Severe Symptoms / Complex Trauma** | Less ideal; in-person recommended | Better suited; more clinical control |
-| **Social Anxiety** | Often easier | May feel intimidating |
-| **Nonverbal Communication** | Limited by screen | Full presence |
+| Symptom results in studies | Similar to in person | The usual comparison point |
+| Working alliance | Less certain | Estimate slightly favored it |
+| Travel | None | You need to get there |
+| Privacy | You arrange your own private spot | The office provides the room |
+| Technology | Device and steady connection needed | Little or none needed |
+| What to check | State licensing, platform, backup plan | Location, hours, access |
 
-Here's a practical comparison to help you match the format to what you're actually dealing with.
+The guide to [how telehealth sessions work](/telehealth-therapy-explained/) explains more about the video format.
 
-| Factor | Online Therapy | In-Person Therapy |
-|---|---|---|
-| **Location / Access** | Strong advantage if you're rural or transportation-limited | Requires proximity to providers |
-| **Schedule Flexibility** | Generally more flexible, some platforms offer evening/weekend slots | Typically office hours, though many private therapists offer evening slots |
-| **Tech Requirements** | Reliable internet, private space needed | None beyond getting there |
-| **Mild-to-Moderate Mental Health Concerns** | Well-supported by research | Well-supported by research |
-| **Severe Symptoms / Complex Trauma** | Less ideal; in-person recommended | Better suited; more clinical control |
-| **Social Anxiety** | Often easier entry point | Can be more challenging but also more therapeutic |
-| **Physical Disability / Chronic Illness** | Significant advantage | May involve accessibility barriers |
-| **Insurance / Cost** | Varies widely; check carefully | Varies widely; check carefully |
-| **Nonverbal Communication** | Limited | Rich and real-time |
-| **Children's Therapy** | Limited modalities | Much broader options |
+## When to lean toward in person
 
-No single row of this table should make the decision for you. Look at the full picture of your life right now.
+The studies above don't identify a clear list of people who should avoid video. These are practical reasons to prefer an office:
 
-## How to Actually Start: A Step-by-Step Process
+- You can't find a place where you can speak without being overheard.
+- Your internet connection or device often fails.
+- You find it hard to focus or open up on a screen.
+- You want help for a child, and the therapist thinks being in the room would work better. The findings above shouldn't be assumed to apply to children.
+- You've tried video and don't feel you're making progress.
 
-The biggest enemy here is the "I'll figure it out later" trap. Later doesn't happen. Here's a concrete path forward.
+If you're considering therapy for a child, ask about the therapist's [experience with that age group and condition](https://www.nimh.nih.gov/health/topics/psychotherapies), and how parents or caregivers will be involved.
 
-**Step 1: Get clear on what you're dealing with.**
+If safety is a concern, ask any therapist how they handle crises between and during sessions. For new changes in mood or concentration, consider seeing a health care provider too, since an exam can [help rule out a physical cause](https://www.nimh.nih.gov/health/topics/psychotherapies).
 
-You don't need a diagnosis before starting therapy. But having a rough sense of whether you're managing daily stress, processing grief, working through past trauma, or struggling with symptoms that interfere with basic functioning will help you find the right fit. If you're unsure, a general intake session with any licensed therapist can help clarify.
+## Set up privacy and technology first
 
-**Step 2: Check your insurance.**
+Ask the therapist these questions before your first video visit:
 
-Call the member services number on your insurance card and ask specifically: Does my plan cover outpatient mental health therapy? Are telehealth sessions covered at the same rate as in-person? Do I need a referral? Get names of in-network providers if possible.
+- Which video service do you use, and how is my information protected?
+- Are sessions recorded?
+- What are the limits to confidentiality?
+- What should we do if the call drops?
+- What happens if there's an emergency during a session?
 
-**Step 3: Decide on a format based on your actual life, not your ideal life.**
+Then check your own setup. Pick a room with a door if you can, use headphones and turn off notifications. Think twice about using a work device or work network, and check who can see your calendar, email and billing messages. You can read more about the [limits of confidentiality in therapy](/how-confidential-is-therapy/).
 
-If you have a 45-minute commute each way and two kids at home, in-person twice a week isn't realistic no matter how appealing it sounds. Be honest about what you'll actually sustain.
+## Ask about state licensing
 
-**Step 4: Search with the right tools.**
+Don't assume an online therapist can see you from anywhere. Ask: "Are you licensed to treat me in the state where I'll be during our sessions?"
 
-Psychology Today's therapist directory lets you filter by insurance, location, therapy type, and whether a provider offers telehealth. It's one of the most comprehensive public tools available. If you want additional support figuring out where to start, the National Alliance on Mental Illness (NAMI) offers a helpline (1-800-950-NAMI) and an online resource library that can point you toward local and national options.
+Ask again before traveling, moving or leaving for college. If the answer is unclear, contact the licensing board for that therapist's profession in the state where you'll be.
 
-**Step 5: Reach out to 2 to 3 therapists, not just one.**
+## Check cost for both formats
 
-Therapists have waitlists. Someone who looks perfect might not have availability for two months. Contact a few simultaneously so you're not left waiting on a single response.
+Don't assume video will cost less. Ask your health plan whether it covers video and office visits the same way, and whether the therapist is in network. See [whether insurance covers therapy](/does-insurance-cover-therapy/) for the questions to ask.
 
-**Step 6: Treat the first session as a mutual interview.**
+Medicare Part B covers [outpatient mental health care](https://www.medicare.gov/coverage/mental-health-care-outpatient), including through telehealth. Your cost can depend on the provider, setting and other insurance.
 
-A therapist is assessing whether they can help you. You're assessing whether you feel safe, heard, and capable of doing hard work with this person. If after two or three sessions something feels off, it's okay to try someone else. Fit matters.
+If you're uninsured or won't be using insurance, providers usually must give you a [good faith estimate](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance) when you schedule at least 3 business days ahead or ask for one. You may be able to dispute a bill that's at least $400 above that provider's estimate. You must start within 120 days of getting the first bill.
 
-**Step 7: Support the work between sessions.**
+## How to decide
 
-Therapy isn't a one-hour-a-week event. The days between sessions matter. Journaling, mindfulness practice, and working through CBT-based exercises on your own can significantly strengthen what happens in the room (or on the screen). If you want a structured place to start, CBT workbooks and guided mindfulness journals are widely available, including through Amazon (note: this site may earn a commission from qualifying purchases). These aren't replacements for professional care, but they can make sessions feel more grounded and productive.
+- **Choose video** if it gets you to a suitable therapist sooner or more easily, and you have privacy and a reliable connection.
+- **Choose in person** if home isn't private, technology gets in the way or you simply prefer sharing a room.
+- **Consider a mix** if a therapist offers both and you want flexibility.
+- **Keep looking** if the therapist can't explain their license, approach or privacy practices.
 
-## Common Fears About Starting (and What's Actually True)
+The therapist matters as well as the format. Ask about their credentials, their approach, the evidence for it and how you'll measure progress. These steps for [how to find a therapist](/how-to-find-a-therapist/) can help you build a short list.
 
-People avoid starting therapy for reasons that feel embarrassing to say out loud. Let's say them.
+Once you start, agree on a goal and a time to review it. Notice whether you feel able to speak honestly and whether the problems that brought you in are changing. These [signs that therapy is working](/how-to-know-if-therapy-is-working/) give you something concrete to discuss. If the screen seems to be getting in the way, tell your therapist and ask about meeting in person.
 
-"Therapy is for people who are really sick." This is probably the most pervasive myth. Therapy is for humans dealing with human problems. Grief, relationship patterns, career stress, identity questions, and low-grade anxiety that's been humming in the background for years are all legitimate reasons to go. You don't need to be in crisis.
+## Sources
 
-"The therapist will judge me." Therapists are trained specifically not to do this. That's not a marketing line. Nonjudgmental positive regard is a foundational clinical concept. You will almost certainly feel judged at some point by yourself during the process. That's actually useful material to work with.
-
-"I don't have time." The honest version of this is often "I don't think this will help enough to justify the time." That's a fair fear. But the research on therapy outcomes for common conditions like depression, anxiety, and PTSD is solid. A good therapist can make a measurable difference in 8 to 16 sessions for many people.
-
-"Online therapy feels fake." Video therapy can feel slightly awkward at first, especially if you've never done it. Most people adjust within a session or two. The therapeutic relationship forms online just as it does in person. It just takes a slightly different kind of presence on both sides.
-
----
-
-The decision between online and in-person therapy matters less than the decision to actually start. People thrive in both settings. The risk is spending so long weighing the options that another year slips by. Pick the format that removes the most barriers for you right now. You can always adjust. What you can't get back is the time spent waiting for the perfect setup before taking care of yourself.
-
-## Sources & References
-
-- [APA, What is Telepsychology?](https://www.apa.org/topics/telepsychology), supports evidence-based approaches work via telehealth
-- [NIMH, Psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies), explains CBT, DBT, and other evidence-based therapies
-
-*Photo: [Katerina Holmes](https://www.pexels.com/@katerina-holmes) via Pexels*
+- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Fernandez et al., 2021, live psychotherapy by video versus in person](https://pubmed.ncbi.nlm.nih.gov/33826190/)
+- [Flückiger et al., 2018, the alliance in adult psychotherapy](https://pubmed.ncbi.nlm.nih.gov/29792475/)
+- [Norwood et al., 2018, videoconferencing psychotherapy and working alliance](https://pubmed.ncbi.nlm.nih.gov/30014606/)
+- [Medicare.gov, outpatient mental health care](https://www.medicare.gov/coverage/mental-health-care-outpatient)
+- [CMS, medical bill rights when not using insurance](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance)
 
 ---
 
