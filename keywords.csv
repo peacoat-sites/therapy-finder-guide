@@ -1,28 +1,14 @@
 keyword,category,priority
-best therapy for panic attacks,Conditions,high
-can therapy make you worse,Therapy Types,high
-does insurance cover couples therapy,Cost & Access,high
-does insurance cover therapy for kids,Cost & Access,high
-does insurance cover therapy twice a week,Cost & Access,high
 how confidential is therapy,Getting Started,high
-is therapy confidential for minors,Getting Started,high
-how to afford therapy,Cost & Access,high
-how to choose a therapist,Finding Help,high
-how to switch therapists,Finding Help,high
-how often should therapy sessions be,Getting Started,high
-how many therapy sessions do i need,Getting Started,high
 how long does EMDR therapy take,Therapy Types,high
 how long should therapy sessions be,Getting Started,high
-is online therapy as effective as in person,Therapy Types,high
 is online therapy effective for OCD,Therapy Types,high
 is therapy worth it for anxiety,Conditions,high
 is therapy worth it for depression,Conditions,high
 is therapy worth it for men,Specialized,high
-is couples therapy worth it,Relationship,high
 therapy for panic attacks,Conditions,high
 therapy for trauma bonding,Conditions,high
 what therapy modality is best for me,Getting Started,high
-what therapy modality is best for addiction,Specialized,high
 what therapy modality is best for bipolar,Conditions,high
 what therapy modality is best for BPD,Conditions,high
 what therapy modality is best for grief,Conditions,high
@@ -30,7 +16,6 @@ can exposure therapy make anxiety worse,Therapy Types,high
 what is mindfulness based stress reduction,Therapy Types,high
 what is mindfulness based cognitive therapy,Therapy Types,high
 what is mindfulness based relapse prevention,Therapy Types,high
-i need therapy but can't afford it,Cost & Access,high
 how to find a therapist,Finding Help,high
 types of therapy explained,Therapy Types,high
 cognitive behavioral therapy explained,Therapy Types,high
@@ -135,24 +120,18 @@ gestalt therapy explained,Therapy Types,low
 solution-focused brief therapy,Therapy Types,low
 integrative therapy approach,Therapy Types,low
 evidence-based therapy explained,General Info,low
-therapy platform comparison,Cost & Access,low
-journal therapy benefits,Self-Help,low
 self-help vs therapy,Self-Help,low
 therapy app comparison,Cost & Access,low
 therapy access barriers rural,Cost & Access,low
 performance anxiety therapy,Specialized,low
 executive coaching vs therapy difference,Finding Help,low
-life coach vs therapist difference,Finding Help,low
 biofeedback therapy explained,Therapy Types,low
 neurofeedback therapy explained,Therapy Types,low
 virtual reality therapy,Therapy Types,low
 sand tray therapy children,Specialized,low
-wilderness therapy programs teens,Specialized,low
 sex therapy explained,Therapy Types,low
 therapy for sexual trauma,Conditions,low
 neurodivergent therapy options,Specialized,low
-autism therapy adults,Specialized,low
-therapy for bipolar disorder,Conditions,low
 therapy for schizophrenia,Conditions,low
 therapy for personality disorders,Conditions,low
 therapy for phobias,Conditions,low
@@ -161,7 +140,6 @@ therapy for gender dysphoria,Conditions,low
 narrative therapy approach,Therapy Types,low
 motivational interviewing therapy,Therapy Types,low
 dialectical behavior therapy skills,Therapy Types,low
-prolonged exposure therapy PTSD,Conditions,low
 cognitive processing therapy CPT,Conditions,low
 EMDR vs CPT comparison,Therapy Types,low
 internal family systems therapy IFS,Therapy Types,low
@@ -195,15 +173,50 @@ counseling for divorce and separation,Life Events,medium
 therapy for postpartum depression new moms,Life Events,medium
 inpatient vs outpatient mental health treatment,Level of Care,high
 what is a partial hospitalization program for mental health,Level of Care,medium
-intensive outpatient program for anxiety explained,Level of Care,low
 therapy vs medication for depression which is better,Treatment,high
 how does talk therapy change the brain,General Info,medium
 daily journaling prompts for mental health,Self-Help,medium
 how to find a therapist for anxiety,Finding Help,high
-how to find a therapist that takes insurance,Finding Help,high
 what type of therapy is best for anxiety,Therapy Types,high
 cbt vs dbt whats the difference,Therapy Types,medium
 free or low cost therapy options,Cost and Access,high
 signs you might need therapy,Signs and Symptoms,high
 signs of burnout vs depression,Signs and Symptoms,medium
 is it normal to feel anxious all the time,Signs and Symptoms,medium
+does tricare cover therapy sessions,Cost & Access,high
+does insurance cover emdr therapy,Cost & Access,high
+employee assistance program therapy,Cost & Access,high
+good faith estimate for therapy,Cost & Access,high
+therapist cancellation policy and no show fees,Cost & Access,high
+what not to say to a therapist,Getting Started,high
+can i bring someone to therapy with me,Getting Started,high
+can i text my therapist between sessions,Getting Started,high
+can you see two therapists at once,Getting Started,high
+is it normal to cry in therapy,Getting Started,high
+what to do after a heavy therapy session,Getting Started,high
+transference in therapy,Getting Started,high
+signs of a bad therapist,Finding Help,high
+how to check if a therapist is licensed,Finding Help,high
+how to file a complaint against a therapist,Finding Help,high
+can a therapist diagnose you,Finding Help,high
+can a therapist prescribe medication,Finding Help,high
+can therapists fill out fmla paperwork,Finding Help,high
+can a therapist write an esa letter,Finding Help,high
+how to convince someone to go to therapy,Finding Help,high
+school counselor vs therapist,Finding Help,high
+how to find an emdr therapist,Finding Help,high
+walk and talk therapy,Therapy Types,high
+therapy for health anxiety,Conditions,high
+therapy for driving anxiety,Conditions,high
+therapy for fear of flying,Conditions,high
+therapy for low self esteem,Conditions,high
+therapy for loneliness,Conditions,high
+couples therapy after infidelity,Relationship,high
+couples therapy when one partner wants to leave,Relationship,high
+couples therapy when one partner has adhd,Relationship,high
+therapy for caregivers,Specialized,high
+therapy for empty nest syndrome,Specialized,high
+therapy for college students,Specialized,high
+therapy for older adults,Specialized,high
+therapy for infertility,Specialized,high
+therapy for new dads,Specialized,high
