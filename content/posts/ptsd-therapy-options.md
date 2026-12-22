@@ -40,7 +40,7 @@ PTSD shows up in four main symptom categories:
 
 - **Re-experiencing:** Flashbacks, nightmares, intrusive memories
 - **Avoidance:** Staying away from people, places, or thoughts tied to the trauma
-- **Negative changes in mood and thinking:** Persistent guilt, shame, [emotional numbness, feeling disconnected](/therapy-for-depression-and-anxiety-together/)
+- **Negative changes in mood and thinking:** Persistent guilt, shame, [emotional numbness, feeling disconnected](/what-type-of-therapy-is-best-for-anxiety/)
 - **Hyperarousal:** Insomnia, irritability, constant edge, exaggerated startle response
 
 For a diagnosis to stick, symptoms have to last more than a month and actually wreck your daily life. Only a qualified mental health professional can determine that, so if you're wondering whether you have PTSD, get evaluated. Don't diagnose yourself.
@@ -86,7 +86,7 @@ This table helps you ask better questions. It's not a substitute for talking to 
 | DBT | Individual + group | Months to a year+ | Complex PTSD, emotional dysregulation, trauma + borderline PD | Teaches distress tolerance and emotion regulation skills |
 | Group Therapy | Group | Ongoing or time-limited | Those who thrive with peer connection and shared experience | Not a substitute for trauma processing; usually paired with individual therapy |
 
-DBT, or Dialectical Behavior Therapy, deserves special mention for complex PTSD (C-PTSD), which usually comes from prolonged or repeated trauma like childhood abuse or domestic violence. If that fits, check out [what DBT therapy is](/dbt-therapy-what-is-it/) and whether it could work for you.
+DBT, or Dialectical Behavior Therapy, deserves special mention for complex PTSD (C-PTSD), which usually comes from prolonged or repeated trauma like childhood abuse or domestic violence. If that fits, check out [what DBT therapy is](/cbt-vs-dbt-whats-the-difference/) and whether it could work for you.
 
 ## Finding the Right PTSD Therapist (And What to Ask Them)
 

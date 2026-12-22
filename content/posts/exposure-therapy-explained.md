@@ -49,7 +49,7 @@ Here's what I got wrong for a long time: I assumed exposure therapy began with e
 
 A therapist and client sit down and map out every fear-related situation, from mildly uncomfortable to intolerable. For someone with [social anxiety](/therapy-for-social-anxiety/), that might look like: imagining calling to make a restaurant reservation (SUDS: 30), actually making the call (55), attending a party where they know nobody (75), giving a toast at a wedding (95). Therapy then works through that hierarchy, usually from bottom to top, not jumping to the hardest items until lower ones are manageable.
 
-One reader, Marcus, a teacher from Portland, described it to me this way: "I thought I'd be asked to do something terrifying in the [first session](/questions-to-ask-a-therapist-before-first-session/). Instead my therapist spent an hour just asking me what I avoided on a Tuesday." That slow start is intentional. It's also where a lot of the trust-building happens.
+One reader, Marcus, a teacher from Portland, described it to me this way: "I thought I'd be asked to do something terrifying in the [first session](/first-therapy-session-checklist/). Instead my therapist spent an hour just asking me what I avoided on a Tuesday." That slow start is intentional. It's also where a lot of the trust-building happens.
 
 The therapist doesn't just design exposures. They also help you drop what are called "safety behaviors," the subtle avoidance moves that feel like coping but actually prevent learning. Checking your phone constantly at a party. Standing near the exit. Rehearsing what you'll say. These behaviors maintain the anxiety by preventing you from getting the full disconfirming experience.
 

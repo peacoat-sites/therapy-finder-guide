@@ -119,18 +119,16 @@ Check whether your department has a certified peer support team and introduce yo
 
 ---
 
+The culture is changing, slowly. Departments that wouldn't have acknowledged mental health a decade ago are now funding peer support teams and mandating post-incident check-ins. That's real progress. But it doesn't happen fast enough for the person sitting in their car after a shift, not ready to go inside yet.
+
+If that's where you are right now, you've already done something useful today. You read this. That's a real start.
+
 ## Sources
 
 - [Kirschman (2018), I Love a Cop: What Police Families Need to Know (3rd ed.)](https://www.guilford.com/books/I-Love-a-Cop/Ellen-Kirschman/9781462533855): Guilford Press book on police families
 - [Resick & Schnicke (1993), Cognitive Processing Therapy for Rape Victims: A Treatment Manual](https://books.google.co.uk/books/about/Cognitive_Processing_Therapy_for_Rape_Vi.html?id=6vp7vedC3Y4C): SAGE book presenting the original CPT framework.
 - [National Fallen Firefighters Foundation](https://www.firehero.org): Firefighter behavioral health programming and peer support resources.
 - [Safe Call Now](https://safecallnow.org): 24/7 confidential crisis line specifically for public safety personnel and families.
-
----
-
-The culture is changing, slowly. Departments that wouldn't have acknowledged mental health a decade ago are now funding peer support teams and mandating post-incident check-ins. That's real progress. But it doesn't happen fast enough for the person sitting in their car after a shift, not ready to go inside yet.
-
-If that's where you are right now, you've already done something useful today. You read this. That's a real start.
 
 ---
 

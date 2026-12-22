@@ -37,7 +37,7 @@ The usual objections are familiar. "I should be able to handle this." "Talking d
 
 Handling it yourself is a reasonable instinct for small problems. It stops working when the problem is persistent: weeks of low mood, sleep that's wrecked, a temper that's costing you relationships, drinking that's creeping up. Those aren't character flaws you can out-discipline. They're treatable conditions, and treating them early is usually easier than treating them late.
 
-"Talking doesn't fix anything" is half right. Open-ended venting alone often doesn't. But a lot of modern therapy isn't venting. [Cognitive behavioral therapy](/cognitive-behavioral-therapy-explained/) (CBT) is structured, has an agenda each session, and gives you homework. If that sounds more like a training program than a confessional, good. That's the point.
+"Talking doesn't fix anything" is half right. Open-ended venting alone often doesn't. But a lot of modern therapy isn't venting. [Cognitive behavioral therapy](/psychodynamic-therapy-vs-cognitive-behavioral-therapy/) (CBT) is structured, has an agenda each session, and gives you homework. If that sounds more like a training program than a confessional, good. That's the point.
 
 And the childhood thing? Some therapy does go there. Plenty doesn't. You can say up front that you want to focus on current problems and practical tools, and a competent therapist will work with that.
 

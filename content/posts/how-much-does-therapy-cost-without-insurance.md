@@ -109,17 +109,6 @@ Beyond individual private-pay therapists exists an entire tier of services most 
 | Online therapy platforms | Varies by plan | Often $60 to $100/week; subscription model |
 | EAP (through employer) | Free (3 to 8 sessions) | Check with HR; often overlooked |
 
-| Option | Typical Cost Per Session | Notes |
-|---|---|---|
-| Private practice, major city | $150 to $300 | Standard rate, no insurance |
-| Private practice, smaller market | $75 to $180 | Rates vary significantly |
-| Sliding scale therapist | $30 to $100 | Must ask; limited slots available |
-| Open Path Collective | $30 to $80 | Vetted directory of reduced-fee therapists |
-| Community mental health center | $0 to $60 | Income-based; use findtreatment.gov to search |
-| University training clinic | $0 to $40 | Supervised graduate students |
-| Online therapy platforms | Varies by plan | Often $60 to $100/week; subscription model |
-| EAP (through employer) | Free (3 to 8 sessions) | Check with HR; often overlooked |
-
 One honest note about [online therapy platforms](/best-online-therapy-platforms/): the research on their effectiveness is still developing, and they work better for some conditions and some people than others. They're particularly useful for mild to moderate anxiety and depression, for people in areas with limited local options, and for people whose schedules don't allow in-person appointments. They're generally not the right fit for people in acute crisis, those dealing with severe mental illness, or anyone needing medication management.
 
 ---

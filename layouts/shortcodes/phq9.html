@@ -142,10 +142,15 @@ function phq9Calculate(){
   else if(total<=19){ severity='Moderately Severe Depression'; cls='phq9-severity-3'; action='<b>Score 15–19:</b> Moderately severe depression symptoms. Professional mental health support is recommended. Please consider contacting a therapist or physician soon.'; range='Score 15–19'; }
   else { severity='Severe Depression'; cls='phq9-severity-4'; action='<b>Score 20–27:</b> Severe depression symptoms. Strongly recommend seeking immediate professional evaluation. Please contact a mental health professional or your doctor as soon as possible. If in crisis, call or text <strong>988</strong>.'; range='Score 20–27'; }
 
+  var q9 = parseInt(document.querySelector('input[name="phq9_q9"]:checked').value);
+  if(q9 > 0){
+    action = '<b>Please read this first:</b> you marked thoughts of being better off dead or of hurting yourself. That answer matters whatever your total score is. Call or text <a href="tel:988"><strong>988</strong></a> (Suicide and Crisis Lifeline, free, 24 hours a day), or call <strong>911</strong> if you are in immediate danger. If you are not in immediate danger, contact a doctor or mental health professional today and tell them about this answer.<br><br>' + action.replace('Minimal or no depression symptoms detected. Continue monitoring your mood and well-being. Consider talking to a healthcare provider if you notice changes.','Your other answers show few depression symptoms, but this screening does not measure your safety.');
+  }
+
   document.getElementById('phq9-total').textContent = total;
   var sevEl = document.getElementById('phq9-severity');
-  sevEl.textContent = severity;
-  sevEl.className = 'phq9-rv '+cls;
+  sevEl.textContent = (q9 > 0 && total <= 4) ? 'Talk to someone today' : severity;
+  sevEl.className = 'phq9-rv '+((q9 > 0 && total <= 4) ? 'phq9-severity-4' : cls);
   document.getElementById('phq9-range').textContent = range;
   document.getElementById('phq9-action').innerHTML = action;
   document.getElementById('phq9-results').style.display = 'block';

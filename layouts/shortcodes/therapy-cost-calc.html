@@ -37,8 +37,9 @@
         <select class="tcc-select" id="tcc-ins" onchange="tccUpdate()">
           <option value="none">No insurance</option>
           <option value="deductible">Insurance with deductible</option>
-          <option value="copay">Insurance — copay only</option>
-          <option value="medicaid">Medicaid / Medicare</option>
+          <option value="copay">Insurance, copay only</option>
+          <option value="medicare">Original Medicare (Part B)</option>
+          <option value="medicaid">Medicaid</option>
         </select>
       </label>
     </div>
@@ -82,9 +83,24 @@
       </div>
     </div>
 
+    <!-- Medicare -->
+    <div class="tcc-conditional" id="tcc-cond-medicare">
+      <div class="tcc-grid">
+        <label class="tcc-label">
+          Part B deductible left ($)
+          <input type="number" class="tcc-input" id="tcc-med-ded" value="292" min="0" oninput="tccUpdate()">
+        </label>
+        <label class="tcc-label">
+          Medicare-approved amount per session ($)
+          <input type="number" class="tcc-input" id="tcc-med-cost" value="150" min="0" oninput="tccUpdate()">
+        </label>
+      </div>
+      <p style="font-size:12px;color:var(--stone);margin:0 0 8px">The Part B deductible is $292 in 2027. After it, you pay 20% of the approved amount (<a href="https://www.medicare.gov/coverage/mental-health-care-outpatient" rel="noopener" target="_blank">medicare.gov</a>). A Medigap plan may pay the 20%. Medicare Advantage plans set their own copays, so use the copay option for those.</p>
+    </div>
+
     <!-- Medicaid -->
     <div class="tcc-conditional" id="tcc-cond-medicaid">
-      <p style="font-size:.9rem;color:var(--muted);margin:0 0 8px;padding:12px 14px;background:var(--surface2);border-radius:10px;border:1px solid var(--border)">Medicaid and Medicare typically cover mental health services at low or no cost to you. Costs vary by state and plan. Many plans have $0 copays for mental health visits. Check with your specific plan for exact coverage details.</p>
+      <p style="font-size:.9rem;color:var(--muted);margin:0 0 8px;padding:12px 14px;background:var(--surface2);border-radius:10px;border:1px solid var(--border)">Medicaid covers mental health services at low or no cost to you. Some states charge a small copay per visit. Check with your state plan for the exact amount.</p>
     </div>
 
     <div class="tcc-grid" style="margin-top:14px">
@@ -132,7 +148,7 @@
       <div class="tcc-option"><span class="tcc-option-icon">&#127968;</span><div><strong>Community Mental Health Centers:</strong> Sliding scale fees based on income. Often serve uninsured and underinsured clients.</div></div>
       <div class="tcc-option"><span class="tcc-option-icon">&#127979;</span><div><strong>University Training Clinics:</strong> Therapy provided by supervised graduate students for $0–$20/session. High-quality care at minimal cost.</div></div>
       <div class="tcc-option"><span class="tcc-option-icon">&#128241;</span><div><strong>Online Platforms (BetterHelp / Talkspace):</strong> Subscription-based therapy at $60–$100/week. Convenient and often more affordable than in-office sessions.</div></div>
-      <div class="tcc-option"><span class="tcc-option-icon">&#128188;</span><div><strong>Employee Assistance Program (EAP):</strong> Many employers offer 6 or more free therapy sessions annually. Check with your HR department — it's a benefit you may already have.</div></div>
+      <div class="tcc-option"><span class="tcc-option-icon">&#128188;</span><div><strong>Employee Assistance Program (EAP):</strong> Many employers offer 6 or more free therapy sessions annually. Check with your HR department. It's a benefit you may already have.</div></div>
     </div>
 
     <p class="tcc-note">Mental health parity laws (Mental Health Parity and Addiction Equity Act) require most insurers to cover mental health benefits at the same level as medical benefits. This calculator provides estimates only. Actual costs vary by provider, plan, and location. Always verify coverage directly with your insurance provider.</p>
@@ -145,42 +161,43 @@ function tccSlider(){
   document.getElementById('tcc-months-val').textContent=v;
   tccUpdate();
 }
+function num(id,d){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?d:Math.max(0,v);}
 function tccUpdate(){
   var ins=document.getElementById('tcc-ins').value;
   var sessions=parseInt(document.getElementById('tcc-sessions').value);
   var months=parseInt(document.getElementById('tcc-months').value);
   // show/hide conditional sections
-  ['none','deductible','copay','medicaid'].forEach(function(k){
+  ['none','deductible','copay','medicare','medicaid'].forEach(function(k){
     document.getElementById('tcc-cond-'+k).style.display=(k===ins)?'block':'none';
   });
   document.getElementById('tcc-months-val').textContent=months;
   var perSession=0, monthly=0, total=0, callout='';
   if(ins==='none'){
-    perSession=parseFloat(document.getElementById('tcc-no-ins-cost').value)||150;
+    perSession=num('tcc-no-ins-cost',150);
     monthly=perSession*sessions;
     total=monthly*months;
     if(total>2000) callout='<b>Tip:</b> Without insurance, costs add up quickly. Open Path Collective ($30–$80/session) or university clinics ($0–$20) could save you hundreds of dollars.';
-  } else if(ins==='deductible'){
-    var ded=parseFloat(document.getElementById('tcc-deductible').value)||0;
-    var coins=(parseFloat(document.getElementById('tcc-coinsurance').value)||20)/100;
-    perSession=parseFloat(document.getElementById('tcc-ded-cost').value)||150;
+  } else if(ins==='deductible'||ins==='medicare'){
+    var med=ins==='medicare';
+    var ded=num(med?'tcc-med-ded':'tcc-deductible',0);
+    var coins=med?0.2:Math.min(100,num('tcc-coinsurance',20))/100;
+    perSession=num(med?'tcc-med-cost':'tcc-ded-cost',150);
     var totalSessions=sessions*months;
     var costBeforeDed=Math.min(ded,totalSessions*perSession);
-    var sessionsBeforeDed=Math.min(totalSessions,Math.ceil(ded/perSession));
-    var sessionsAfterDed=Math.max(0,totalSessions-sessionsBeforeDed);
-    total=costBeforeDed+(sessionsAfterDed*perSession*coins);
+    var sessionsBeforeDed=perSession>0?Math.min(totalSessions,Math.ceil(ded/perSession)):0;
+    total=costBeforeDed+(totalSessions*perSession-costBeforeDed)*coins;
     monthly=total/months;
     var effPerSession=total/totalSessions;
     perSession=Math.round(effPerSession);
-    if(ded>0) callout='<b>Deductible note:</b> Your first ~'+sessionsBeforeDed+' sessions count toward your deductible (full cost). After that, you pay '+Math.round(coins*100)+'% coinsurance. Estimate based on your inputs.';
+    if(ded>0) callout='<b>Deductible note:</b> Your first ~'+sessionsBeforeDed+' session'+(sessionsBeforeDed===1?' counts':'s count')+' toward your deductible at full cost. After that, you pay '+Math.round(coins*100)+'%.';
   } else if(ins==='copay'){
-    perSession=parseFloat(document.getElementById('tcc-copay').value)||30;
+    perSession=num('tcc-copay',30);
     monthly=perSession*sessions;
     total=monthly*months;
     callout='<b>Copay plan:</b> Your plan covers most of the session cost. You pay $'+perSession.toFixed(0)+' per visit regardless of session length or therapist rate (above the negotiated rate).';
   } else if(ins==='medicaid'){
     perSession=0; monthly=0; total=0;
-    callout='<b>Medicaid/Medicare:</b> Your coverage typically includes mental health services at little or no cost. Contact your plan to find in-network therapists and confirm your specific benefits.';
+    callout='<b>Medicaid:</b> Your coverage typically includes mental health services at little or no cost. Contact your plan to find in-network therapists and confirm your specific benefits.';
   }
   var fmt=function(n){return '$'+Math.round(n).toLocaleString();};
   document.getElementById('tcc-per-session').textContent=fmt(perSession);

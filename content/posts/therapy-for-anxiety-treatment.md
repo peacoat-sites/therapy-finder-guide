@@ -50,7 +50,7 @@ Not all therapy is created equal. Sitting on a couch talking about your childhoo
 
 **EMDR (Eye Movement Desensitization and Reprocessing)** started out treating trauma, but now it's increasingly used when anxiety stems from past experiences. You recall distressing memories while engaging in bilateral stimulation (like following a therapist's finger with your eyes), which appears to help your brain reprocess that stored distress.
 
-**Mindfulness-Based Cognitive Therapy (MBCT)** combines CBT with mindfulness. It works particularly well for people with recurring anxiety or [anxiety alongside depression](/therapy-for-depression-and-anxiety-together/).
+**Mindfulness-Based Cognitive Therapy (MBCT)** combines CBT with mindfulness. It works particularly well for people with recurring anxiety or [anxiety alongside depression](/what-type-of-therapy-is-best-for-anxiety/).
 
 If you want to supplement your therapy with tools at home, [The Anxiety and Worry Workbook by Clark and Beck](https://www.amazon.com/dp/1606236253?tag=contentportfo-20) or a dedicated [CBT journal](https://www.amazon.com/s?k=CBT+journal+anxiety&tag=contentportfo-20) can reinforce what you're working on between sessions. *(This site may earn a commission from qualifying purchases.)*
 

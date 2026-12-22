@@ -37,16 +37,12 @@ enableEmoji = true
   cloudflare_analytics = ""
 
   # Authority theme
-  monthly_readers = 43000
-  research_hours  = 380
-  satisfaction    = 98
   trust_extra     = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id  = ""
   persona_name       = "Megan Strand"
   persona_title      = "Mental Wellness Editor"
   persona_bio        = "Megan is a mental wellness writer who has spent years researching access to mental health care,  how people find therapists, what different therapy types involve, and how to navigate insurance coverage for mental health services. She writes to make the process of starting therapy less overwhelming."
-  persona_initials   = "MS"
   disclaimer         = "This site provides general mental health information only and is not a substitute for professional mental health care. If you are in crisis, please contact the 988 Suicide & Crisis Lifeline by calling or texting 988."
 
 logo_text_1 = "Therapy"

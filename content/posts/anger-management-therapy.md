@@ -57,7 +57,7 @@ Anger management therapy isn't one-size-fits-all. Depending on your specific pat
 
 **Cognitive Behavioral Therapy (CBT)** has the most research behind it. The basic move: identify the automatic thoughts and twisted beliefs driving your anger. A lot of people who struggle with anger are running beliefs like "I have to retaliate for any disrespect" or "Not fighting back means I'm weak." CBT helps you actually examine these beliefs and ask whether they're helping you or hurting you.
 
-**Dialectical Behavior Therapy (DBT)** stacks skills training on top of that framework. It's particularly good if your anger escalates fast and hard. DBT means a lot of practice with distress tolerance, emotional regulation, and communicating clearly in tense moments. Our [DBT therapy overview](/dbt-therapy-what-is-it/) breaks down the full skill set.
+**Dialectical Behavior Therapy (DBT)** stacks skills training on top of that framework. It's particularly good if your anger escalates fast and hard. DBT means a lot of practice with distress tolerance, emotional regulation, and communicating clearly in tense moments. Our [DBT therapy overview](/cbt-vs-dbt-whats-the-difference/) breaks down the full skill set.
 
 **EMDR (Eye Movement Desensitization and Reprocessing)** becomes relevant if trauma is underneath the anger. A lot of people who were abused, neglected, or went through something acutely traumatic end up with anger that fires instantly, as a leftover survival reflex. EMDR works directly with the stored traumatic memories that keep your nervous system locked in threat mode. Read more in our [EMDR therapy explanation](/emdr-phases-explained/).
 
@@ -120,7 +120,7 @@ Consider this type of therapy if you:
 
 That last one matters. Kids who grow up with an angry parent are at higher risk for anxiety, depression, and their own emotion regulation problems down the line. If that's your situation, our [child therapy guide for parents](/child-therapy-guide-for-parents/) is worth reading alongside this.
 
-Sometimes when anger is mostly confined to one relationship, couples therapy can be more effective than individual work alone. Understanding how relational dynamics fuel escalation is the focus of our [couples therapy overview](/couples-therapy-how-it-works/).
+Sometimes when anger is mostly confined to one relationship, couples therapy can be more effective than individual work alone. Understanding how relational dynamics fuel escalation is the focus of our [couples therapy overview](/gottman-method-couples-therapy/).
 
 ---
 

@@ -85,15 +85,6 @@ If you're struggling while you wait, don't white-knuckle it alone. The [988 Suic
 | Wait times | Variable, can be long | Variable | Often long |
 | Integrated care coordination | Yes, often | No | No |
 
-| Feature | Community Mental Health Center | Private Practice Therapist | University Training Clinic |
-|---|---|---|---|
-| Cost if uninsured | Sliding scale / free | Often $100-200+ per session | Low-cost, often $20-50 |
-| Medicaid accepted | Almost always | Rarely | Varies |
-| Psychiatry available | Often yes | Separate referral usually needed | Rarely |
-| Crisis services | Yes | No | No |
-| Wait times | Variable, can be long | Variable | Often long |
-| Integrated care coordination | Yes, often | No | No |
-
 Your local options will vary. But this shows where CMHCs stand out: integrated services, Medicaid acceptance, and crisis access are real advantages that private practice doesn't offer in the same package.
 
 ---

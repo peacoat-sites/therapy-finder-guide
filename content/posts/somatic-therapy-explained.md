@@ -72,7 +72,7 @@ This pendulating between difficulty and safety is central to somatic work. It's 
 
 Somatic therapy has shown particular promise for people dealing with:
 
-- **Post-traumatic stress.** Both single-incident trauma (like a car accident) and complex, relational trauma (like childhood neglect or abuse) respond well to body-based approaches. For a broader look at trauma treatment options, the [guide to PTSD therapy options](/ptsd-therapy-options/) covers the full spectrum.
+- **Post-traumatic stress.** Both single-incident trauma (like a car accident) and complex, relational trauma (like childhood neglect or abuse) respond well to body-based approaches. For a broader look at trauma treatment options, the [guide to PTSD therapy options](/what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/) covers the full spectrum.
 - **Chronic anxiety and panic.** When anxiety is wired into the nervous system, cognitive strategies alone sometimes can't reach it. Somatic work can help regulate the physiological response itself.
 - **Somatic complaints without clear medical cause.** Chronic pain, tension headaches, irritable bowel syndrome, and fatigue sometimes have strong nervous system components.
 - **Grief.** Loss is a full-body experience, and somatic work can help people move through grief rather than around it. The [grief counseling guide](/grief-counseling-guide/) on this site pairs well with this perspective.
@@ -110,7 +110,7 @@ Between sessions, some people find it helpful to use supportive tools for body a
 | EMDR | Trauma memory processing | Bilateral stimulation | PTSD, single-incident trauma |
 | Psychodynamic | Unconscious patterns | Insight and relationship | Long-standing emotional patterns |
 
-These aren't competing therapies. Many clinicians integrate somatic elements into CBT, psychodynamic work, or DBT. If you're curious about how CBT specifically works, this breakdown of cognitive behavioral therapy is genuinely useful. And [DBT therapy is explained in detail here](/dbt-therapy-what-is-it/) if that's something you're considering alongside somatic work.
+These aren't competing therapies. Many clinicians integrate somatic elements into CBT, psychodynamic work, or DBT. If you're curious about how CBT specifically works, this breakdown of cognitive behavioral therapy is genuinely useful. And [DBT therapy is explained in detail here](/cbt-vs-dbt-whats-the-difference/) if that's something you're considering alongside somatic work.
 
 ## The Bottom Line
 

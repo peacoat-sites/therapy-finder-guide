@@ -98,7 +98,6 @@ Finding a therapist who can actually hold the full complexity of who you are isn
 ## Sources
 
 - [findtreatment.gov](https://findtreatment.gov/)
-- [Gustavo Fring](https://www.pexels.com/@gustavo-fring)
 
 ---
 

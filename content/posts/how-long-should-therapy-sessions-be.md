@@ -46,7 +46,7 @@ Here's how session lengths typically break down across different therapy types a
 | Group therapy | 60-90 min | Peer support, skills groups (DBT, etc.) | Lower cost per person |
 | Intensive outpatient (IOP) | 3+ hours/day | Crisis stabilization, addiction recovery | Multiple sessions bundled daily |
 
-One thing worth knowing: when a therapist bills for a "90806" or "90837" CPT code, they're telling your insurance the session was 53 minutes or more. A "90834" is 38-52 minutes. This matters because your insurance's explanation of benefits will show which code was used, and that determines your reimbursement. If your therapist is billing 90837 but only seeing you for 40 minutes, that's a discrepancy worth raising.
+One thing worth knowing: when a therapist bills with CPT code "90837", they're telling your insurance the session was 53 minutes or more. A "90834" is 38-52 minutes. This matters because your insurance's explanation of benefits will show which code was used, and that determines your reimbursement. If your therapist is billing 90837 but only seeing you for 40 minutes, that's a discrepancy worth raising.
 
 ## Why 50 Minutes Is Usually Enough (But Not Always)
 

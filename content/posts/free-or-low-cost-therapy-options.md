@@ -101,6 +101,8 @@ Group therapy costs roughly 40% to 60% less than individual therapy per session,
 
 And if you're managing anxiety or depression alongside therapy, or waiting for your first appointment, working through a structured workbook can be remarkably useful. The *Mind Over Mood* workbook by Greenberger and Padesky is used by CBT clinicians worldwide and sells for around $24 on [Amazon](https://www.amazon.com/Mind-Over-Mood-Second-Edition/dp/1462520421) (note: this site may earn a commission from qualifying purchases). It's not a replacement for professional care, but it's something concrete you can do this week while you wait for an appointment.
 
+The key takeaway: the cost of therapy is a real obstacle, but it's not as absolute as it feels at 2am when looking at private practice rates and quietly closing the tab. There are specific, legitimate paths to care at $0 to $80 a month. The work is in knowing where to look and making one phone call. Start with the EAP question, or with findtreatment.gov. That's enough for today.
+
 ## Sources
 
 - [SAMHSA National Survey on Drug Use and Health (2023)](https://www.samhsa.gov/data/): Annual federal data on mental health service use and barriers to access, including cost and wait time data
@@ -108,10 +110,6 @@ And if you're managing anxiety or depression alongside therapy, or waiting for y
 - [Health Resources & Services Administration, HRSA](https://findahealthcenter.hrsa.gov/): Federal locator for Federally Qualified Health Centers with integrated behavioral health services
 - [Wang et al. (2005), Archives of General Psychiatry: Twelve-Month Use of Mental Health Services in the United States](https://doi.org/10.1001/archpsyc.62.6.629): Research on mental health service use in the US
 - [Bishop et al. (2014), JAMA Psychiatry: Acceptance of Insurance by Psychiatrists and the Implications for Access to Mental Health Care](https://doi.org/10.1001/jamapsychiatry.2013.2862): Study of psychiatrist insurance acceptance and access to care
-
----
-
-The key takeaway: the cost of therapy is a real obstacle, but it's not as absolute as it feels at 2am when looking at private practice rates and quietly closing the tab. There are specific, legitimate paths to care at $0 to $80 a month. The work is in knowing where to look and making one phone call. Start with the EAP question, or with findtreatment.gov. That's enough for today.
 
 ---
 

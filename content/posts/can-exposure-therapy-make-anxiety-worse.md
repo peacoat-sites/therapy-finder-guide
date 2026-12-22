@@ -35,7 +35,7 @@ So the useful question isn't "will it hurt?" It's "which kind of worse is this?"
 
 Anxiety runs on avoidance. You feel afraid, you escape or dodge the thing, the fear drops, and your brain files that away as proof the escape was necessary. Over months or years that loop shrinks your life.
 
-[Exposure therapy](/exposure-therapy-explained/) interrupts the loop on purpose. You approach the feared thing (a situation, a sensation, a memory, a thought) in planned steps and stay with it without the usual escape. The anxiety shows up, often strongly, because you've just removed the thing you normally do to make it go away.
+[Exposure therapy](/therapy-for-ocd/) interrupts the loop on purpose. You approach the feared thing (a situation, a sensation, a memory, a thought) in planned steps and stay with it without the usual escape. The anxiety shows up, often strongly, because you've just removed the thing you normally do to make it go away.
 
 Then something useful can happen. You find out the feared outcome didn't occur, or that you could tolerate it better than predicted. Therapists often describe this as learning something new that competes with the old fear, rather than the old fear being erased. That framing matters, because it explains why the process is uncomfortable. You can't gather new evidence about a situation you never enter.
 

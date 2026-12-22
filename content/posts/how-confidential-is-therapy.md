@@ -108,6 +108,8 @@ Group therapy confidentiality is worth addressing directly because it's often mi
 
 [Online therapy platforms](/best-online-therapy-platforms/) (like BetterHelp or Talkspace) operate under the same HIPAA requirements as in-person providers, but their business models involve more data infrastructure. Their privacy policies, the actual legal documents, are worth reading. Some platforms have faced scrutiny over data-sharing practices with third parties. This isn't a reason to avoid telehealth, which expands access to care, but it is a reason to look at the platform's current privacy policy rather than assuming it matches a traditional therapy office.
 
+Confidentiality in therapy is a lot stronger than most people fear, and the exceptions exist for real reasons. Understanding both the protection and its limits lets you walk into a first session with a clearer head, and with better questions to ask. If you're still figuring out what kind of support you're looking for, [NAMI's website](https://www.nami.org/) has plain-language guidance on finding care and understanding your rights as a patient.
+
 ## Sources
 
 - [U.S. Department of Health and Human Services (HHS)](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html): HIPAA Privacy Rule, including rules specific to psychotherapy notes
@@ -117,8 +119,6 @@ Group therapy confidentiality is worth addressing directly because it's often mi
 - [Substance Abuse and Mental Health Services Administration (SAMHSA)](https://www.samhsa.gov/): Resources on 42 CFR Part 2, the stricter confidentiality rules that apply to substance use disorder treatment specifically
 
 ---
-
-Confidentiality in therapy is a lot stronger than most people fear, and the exceptions exist for real reasons. Understanding both the protection and its limits lets you walk into a first session with a clearer head, and with better questions to ask. If you're still figuring out what kind of support you're looking for, [NAMI's website](https://www.nami.org/) has plain-language guidance on finding care and understanding your rights as a patient.
 
 *Photo: [MART  PRODUCTION](https://www.pexels.com/@mart-production) via Pexels*
 

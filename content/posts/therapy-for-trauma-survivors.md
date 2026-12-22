@@ -64,7 +64,7 @@ Developed by Dr. Peter Levine, somatic experiencing focuses on bodily sensations
 
 **DBT (Dialectical Behavior Therapy)**
 
-Originally developed for borderline personality disorder, DBT has proven extremely useful for trauma survivors, especially those dealing with intense emotional dysregulation, self-harm urges, or suicidal ideation. It builds concrete skills in distress tolerance and emotional regulation. Our [guide on what DBT therapy is](/dbt-therapy-what-is-it/) explains the skills framework in plain language.
+Originally developed for borderline personality disorder, DBT has proven extremely useful for trauma survivors, especially those dealing with intense emotional dysregulation, self-harm urges, or suicidal ideation. It builds concrete skills in distress tolerance and emotional regulation. Our [guide on what DBT therapy is](/cbt-vs-dbt-whats-the-difference/) explains the skills framework in plain language.
 
 **Prolonged Exposure Therapy**
 

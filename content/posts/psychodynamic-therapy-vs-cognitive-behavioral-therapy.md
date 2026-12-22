@@ -110,15 +110,13 @@ It depends on your plan and your provider. CBT is covered more consistently. Psy
 **What if I start one and realize I need the other?**
 That's normal. People sometimes try CBT, feel like something's missing, then add or switch to psychodynamic work. Or the reverse. Therapy isn't a permanent commitment; you can change directions.
 
+The real take-home: you don't have to choose between them as abstract concepts. You're choosing a therapist, a timeline, and an approach that matches what you're trying to work through right now. Sometimes that's CBT's focused problem-solving. Sometimes it's psychodynamic therapy's deeper exploration. And sometimes it's finding out what actually helps once you start talking to someone who listens.
+
 ## Sources
 
 - [Leichsenring & Rabung (2011), Psychodynamic Psychotherapy Research: Effectiveness of Long-Term Psychodynamic Psychotherapy: First Meta-Analytic Evidence and Its Discussion](https://doi.org/10.1007/978-1-60761-792-1_3): Discussion of meta-analytic evidence on long-term psychodynamic therapy
 - [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): searchable directory for finding therapists, psychologists and counselors
 - [FindTreatment.gov](https://findtreatment.gov/): SAMHSA locator for mental health and substance use treatment providers
-
----
-
-The real take-home: you don't have to choose between them as abstract concepts. You're choosing a therapist, a timeline, and an approach that matches what you're trying to work through right now. Sometimes that's CBT's focused problem-solving. Sometimes it's psychodynamic therapy's deeper exploration. And sometimes it's finding out what actually helps once you start talking to someone who listens.
 
 ---
 

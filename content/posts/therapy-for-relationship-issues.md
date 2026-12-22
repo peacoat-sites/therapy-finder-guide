@@ -32,7 +32,7 @@ That's the counterintuitive part. Relationship therapy works best as a growth to
 
 ## What Relationship Therapy Actually Is (And What It Isn't)
 
-People constantly confuse two things. They think relationship therapy automatically means [couples therapy](/couples-therapy-how-it-works/), and couples therapy means sitting across from someone who keeps score of who's wrong. That's not it at all.
+People constantly confuse two things. They think relationship therapy automatically means [couples therapy](/gottman-method-couples-therapy/), and couples therapy means sitting across from someone who keeps score of who's wrong. That's not it at all.
 
 Relationship therapy covers a lot of ground. You might work one-on-one with a therapist to understand your patterns, your attachment style, why you keep having the same conflicts. You might do couples therapy, sure, but also family therapy, premarital counseling, or sessions focused strictly on co-parenting after a split.
 

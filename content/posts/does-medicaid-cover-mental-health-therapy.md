@@ -37,7 +37,7 @@ Let me walk you through what I know, and where the real friction points are.
 
 ## What Medicaid Is Actually Required to Cover
 
-Here's what most people get wrong: they assume Medicaid mental health coverage is optional or bare-bones. It isn't. The [Mental Health Parity](/mental-health-parity-law-explained/) and Addiction Equity Act (MHPAEA), strengthened most recently by regulations that went into effect in 2024, requires Medicaid managed care plans to cover mental health and substance use disorder services at the same level as physical health services. That means if your plan covers unlimited primary care visits, it can't cap you at 20 therapy sessions a year without a comparable restriction on medical visits.
+Here's what most people get wrong: they assume Medicaid mental health coverage is optional or bare-bones. It isn't. The [Mental Health Parity](/illinois-law-expands-insurance-access-to-mental-health-care/) and Addiction Equity Act (MHPAEA), strengthened most recently by regulations that went into effect in 2024, requires Medicaid managed care plans to cover mental health and substance use disorder services at the same level as physical health services. That means if your plan covers unlimited primary care visits, it can't cap you at 20 therapy sessions a year without a comparable restriction on medical visits.
 
 In practice, this law has real teeth, though enforcement has historically been uneven. The federal requirement covers things like:
 

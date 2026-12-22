@@ -86,6 +86,10 @@ From there, offering to help with logistics matters more than people expect. Fin
 
 One more thing, and this is the part that's easy to skip: don't disappear after the suggestion. Following up a week later with "did you ever look into that?" keeps the door open without pressure.
 
+If you're looking for structured support between sessions, some men find CBT workbooks useful for building skills. One option worth knowing about: *Mind Over Mood* by Greenberger and Padesky is a clinically grounded CBT workbook that a lot of therapists actually assign to clients. (Disclosure: links to products on Amazon may earn this site a commission.) It's not a substitute for professional support, but it's a practical tool.
+
+The first appointment is the hardest part. Everything that comes after it is more manageable than the months you spend avoiding it.
+
 ## Sources
 
 - [SAMHSA (2025), Key Substance Use and Mental Health Indicators in the US: Results from the 2024 NSDUH](https://www.samhsa.gov/data/sites/default/files/reports/rpt56287/2024-nsduh-annual-national/2024-nsduh-annual-national-html-071425-edited/2024-nsduh-annual-national.htm): Annual national report covering mental health treatment
@@ -93,10 +97,6 @@ One more thing, and this is the part that's easy to skip: don't disappear after 
 - [Addis & Mahalik (2003), American Psychologist: Men, masculinity, and the contexts of help seeking](https://doi.org/10.1037/0003-066x.58.1.5): foundational paper on men's help seeking
 
 ---
-
-If you're looking for structured support between sessions, some men find CBT workbooks useful for building skills. One option worth knowing about: *Mind Over Mood* by Greenberger and Padesky is a clinically grounded CBT workbook that a lot of therapists actually assign to clients. (Disclosure: links to products on Amazon may earn this site a commission.) It's not a substitute for professional support, but it's a practical tool.
-
-The first appointment is the hardest part. Everything that comes after it is more manageable than the months you spend avoiding it.
 
 *Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*
 

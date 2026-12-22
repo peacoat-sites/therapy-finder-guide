@@ -34,7 +34,7 @@ Medication gets most of the attention in ADHD treatment, and for good reason. St
 
 Therapy addresses what medication can't: the behavioral patterns, emotional wounds, and skill deficits that build up over a lifetime of untreated or under-treated ADHD. Many people start medication in their 30s or 40s and find that it clears the fog, but they still have no idea how to actually organize their day. That's where structured, evidence-based therapy comes in.
 
-A meaningful percentage of adults with ADHD also have at least one co-occurring condition: [anxiety, depression, sleep disorders](/therapy-for-depression-and-anxiety-together/). In many cases, therapy is the primary tool for addressing those layers even when medication handles core ADHD symptoms.
+A meaningful percentage of adults with ADHD also have at least one co-occurring condition: [anxiety, depression, sleep disorders](/what-type-of-therapy-is-best-for-anxiety/). In many cases, therapy is the primary tool for addressing those layers even when medication handles core ADHD symptoms.
 
 ## The Most Effective Therapy Types for ADHD Adults
 
@@ -46,7 +46,7 @@ CBT is the most studied psychotherapy for adult ADHD and the one with the strong
 
 **Dialectical Behavior Therapy (DBT)**
 
-Originally developed for borderline personality disorder, DBT has shown real promise for ADHD adults, particularly those who struggle with emotional dysregulation. You know the moment: calm one second, furious the next over something that logically shouldn't matter. That's emotional dysregulation. DBT teaches distress tolerance, mindfulness, and interpersonal effectiveness in a skills-based format that most ADHD adults find practical and concrete. For the specifics of how it works, [what DBT therapy actually involves](/dbt-therapy-what-is-it/) can help you figure out if it fits.
+Originally developed for borderline personality disorder, DBT has shown real promise for ADHD adults, particularly those who struggle with emotional dysregulation. You know the moment: calm one second, furious the next over something that logically shouldn't matter. That's emotional dysregulation. DBT teaches distress tolerance, mindfulness, and interpersonal effectiveness in a skills-based format that most ADHD adults find practical and concrete. For the specifics of how it works, [what DBT therapy actually involves](/cbt-vs-dbt-whats-the-difference/) can help you figure out if it fits.
 
 **ADHD Coaching vs. Therapy**
 
