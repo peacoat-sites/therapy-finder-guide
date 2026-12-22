@@ -2,7 +2,7 @@
 title: "How Long Does Therapy Actually Take to Work?"
 date: 2026-05-23T21:44:36.811630+00:00
 draft: false
-description: "Wondering how long therapy takes? Discover the key factors that affect treatment length, from therapy type to your personal goals, and what to realistically exp"
+description: "How long does therapy take? Roughly 12 to 20 sessions for CBT, 6 to 12 for single-incident EMDR, and a year or more for deeper work. See what shapes it."
 image: "/img/heroes/5699473.jpg"
 categories: ["Getting Started"]
 tags: ["therapy types", "finding a therapist"]
@@ -19,15 +19,34 @@ faqs:
    a: "Ask directly. A good therapist won't be put off by the question. Ask about their specific training and experience with your presenting concern, whether anxiety, trauma, grief, relationship issues, or anything else. Look for specific credentials, additional training certifications like EMDR, CBT, or DBT, and experience with your population. Licensure (LCSW, LPC, PhD, PsyD, MFT) indicates a baseline of training, but specialty experience matters on top of that. If your therapist can't articulate why their approach is suited to your needs, that's worth investigating."
  - q: "What if I can't afford long-term therapy?"
    a: "This is a real and legitimate concern. A few options worth exploring: community mental health centers often offer sliding-scale fees. University training clinics provide supervised therapy at reduced cost. Many employers offer Employee Assistance Programs (EAPs) with free sessions. Open Path Collective is one organization that connects people with affordable therapists. NAMI's helpline at nami.org can help you identify local resources. Insurance parity laws also mean that mental health benefits should be comparable to physical health benefits, so it's worth pushing your insurance provider if y"
+ - q: "How many therapy sessions do most people need?"
+   a: "A frequently cited meta-analysis found about 50% of clients improved meaningfully after roughly 15 to 20 sessions, and closer to 75% by session 50. Short-term approaches like CBT often run 12 to 20 sessions, while deeper work can take a year or more."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 ---
 Most people walk into their first therapy session secretly hoping someone will hand them a timeline. Six weeks, maybe eight, and you'll feel better. The real picture varies widely from person to person. Therapy does take time, but the bigger surprise is how much the *type* of problem, the *type* of therapy, and a handful of factors most people never think to ask about can shrink or stretch that timeline dramatically.
 
 There is no universal answer, and anyone who gives you one with total confidence is oversimplifying. But that doesn't mean you're flying blind. There's actually a lot of solid research on what predicts shorter versus longer treatment, and knowing it before you start can help you set realistic expectations, ask better questions, and avoid quitting too early because progress felt too slow.
+
+## How long does therapy take on average?
+
+There is no single number, but research gives a rough guide. A frequently cited meta-analysis found that about 50% of clients showed clinically significant improvement after roughly 15 to 20 sessions, and another analysis found closer to 75% had improved by session 50. These are averages across many people with very different concerns, so individual timelines can look quite different.
+
+Typical lengths by approach:
+
+| Approach | Typical length |
+| --- | --- |
+| CBT (panic disorder, phobias, mild to moderate depression) | 12 to 20 sessions |
+| EMDR (single-incident trauma) | 6 to 12 sessions |
+| DBT | About 12 months |
+| Psychodynamic therapy | Often years, no set timeline |
+
+The first 8 to 12 sessions are often the most telling. Noticing even a small shift, such as slightly less anxiety, better sleep, or feeling less alone with your thoughts, is a good sign. If nothing seems to be changing by then, it is worth raising directly with the therapist rather than quitting.
+
+Severity and length of symptoms, trauma history, life stability, consistent attendance, and how well you connect with your therapist all affect where you land in these ranges.
 
 ## Why "How Long Will This Take?" Is the Wrong First Question
 
