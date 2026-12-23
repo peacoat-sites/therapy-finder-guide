@@ -1,0 +1,20 @@
+{
+ "steps": {
+  "title": "Talk with someone about therapy",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "2": "Vague worry (\"you've been off\") is easy to wave away.",
+   "4": "Describe behavior, never label it.",
+   "7": "If they say no, the conversation hasn't failed."
+  }
+ }
+}
