@@ -49,7 +49,7 @@ Here is what that typically involves:
 - **Work on underlying patterns.** These include perfectionism, difficulty delegating, fear of disappointing others, and tying self-worth to productivity.
 - **A fit-based approach.** CBT is the most well-researched option, but ACT, somatic therapy, mindfulness-based stress reduction, and psychodynamic therapy can also be used or blended.
 
-On timing, research suggests most people begin noticing meaningful benefit from CBT within 8 to 16 sessions. If 8 or more sessions have passed and nothing is changing, it is worth raising that directly with the therapist.
+On timing, many people begin noticing benefit from CBT after a number of sessions rather than right away. If several sessions have passed and nothing is changing, it is worth raising that directly with the therapist.
 
 Therapy is not a last resort, and no crisis is required. It tends to work best when it starts before things reach a breaking point.
 
@@ -107,7 +107,7 @@ You're allowed to decide a therapist isn't the right fit. One session doesn't bi
 
 **Step 6: Give it time, but not forever.**
 
-Research suggests most people start noticing meaningful benefit from CBT within 8 to 16 sessions. If you've attended 8 or more sessions and nothing's moving, have an honest conversation with your therapist. A good one will welcome it.
+CBT often takes a number of sessions before the benefit is noticeable. If you've attended several sessions and nothing's moving, have an honest conversation with your therapist. A good one will welcome it.
 
 Between sessions, some people find structured tools helpful. CBT workbooks can help you practice what you're learning with a therapist, or give you a framework while you wait for an appointment. [*The CBT Workbook for Mental Health*](https://www.amazon.com/dp/1648765815?tag=contentportfo-20) or a dedicated [mindfulness journal](https://www.amazon.com/s?k=mindfulness+journal+for+stress&tag=contentportfo-20) can be useful companions to the process. (Disclosure: this site may earn a small commission from qualifying purchases, at no extra cost to you.)
 

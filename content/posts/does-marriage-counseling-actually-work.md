@@ -48,7 +48,7 @@ The rest of this article covers the research and its limits, when counseling ten
 
 [The Gottman Method](/gottman-method-couples-therapy/), the other major player in couples therapy, has decades of longitudinal research behind it. John Gottman's lab at the University of Washington spent years literally watching couples argue in a research apartment and measuring physiological stress responses. His ability to predict divorce with over 90% accuracy (based on patterns like contempt, stonewalling, defensiveness, and criticism) became famous after it was covered in Malcolm Gladwell's *Blink*. The therapeutic method built on that research has solid evidence backing it.
 
-So yes, couples therapy works. The catch: most studies track outcomes at 3-6 months post-treatment. Long-term follow-up data is thinner. A 2018 review in *Family Process* noted that while short-term gains are well-documented, relapse rates are real, especially when the underlying attachment injuries or communication patterns weren't fully resolved. Couples who do well in therapy and then never practice what they learned tend to slide back.
+So yes, couples therapy works. The catch: most studies track outcomes at 3-6 months post-treatment. Long-term follow-up data is thinner. While short-term gains are well-documented, relapse is a real risk, especially when the underlying attachment injuries or communication patterns weren't fully resolved. Couples who do well in therapy and then never practice what they learned tend to slide back.
 
 ---
 

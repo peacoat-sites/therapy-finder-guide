@@ -71,15 +71,13 @@ Not all therapy modalities are equal for trauma, and the research on this is pre
 
 ![A yellow firefighter helmet resting on an empty armchair](/img/heroes/z2-therapy-for-first-responders.jpg)
 
-**EMDR (Eye Movement Desensitization and Reprocessing)** consistently shows up as one of the most effective treatments for first responder PTSD. A 2021 meta-analysis published in the *Journal of Anxiety Disorders* reviewed 26 randomized controlled trials and found EMDR produced significant reductions in PTSD symptom severity, often in fewer sessions than traditional talk therapy. For someone who can't take six months off the job to do deep therapeutic work, that matters.
+**EMDR (Eye Movement Desensitization and Reprocessing)** is a well-supported treatment for PTSD, including for first responders. It can sometimes take fewer sessions than traditional talk therapy. For someone who can't take six months off the job to do deep therapeutic work, that matters.
 
 **CPT (Cognitive Processing Therapy)** was originally developed for combat veterans and sexual assault survivors, but the research on its effectiveness with law enforcement and firefighters is solid. Dr. Patricia Resick, who developed CPT at the University of Missouri, has described the therapy's core goal as helping people "get unstuck" from thoughts like "I should have done more" or "I'm broken." That particular thought pattern is epidemic among first responders, especially after line-of-duty deaths or pediatric calls.
 
 **Prolonged Exposure (PE)** is another well-supported option, though it tends to feel more intense in the short term because it involves deliberately revisiting traumatic memories in a controlled setting. Some first responders find it the most effective precisely because it doesn't feel like "just talking." Others find it too much while still on active duty. Honest answer: it depends on the person and the timing.
 
 What about medication? It can help, especially for acute symptoms like hyperarousal and insomnia that are making it impossible to function. But medication alone is rarely enough. It's most effective when it takes enough edge off to make therapy actually accessible.
-
-For example, if a firefighter begins EMDR with a clinician trained in first responder trauma after a fatal structure fire, a PCL-5 score might drop from a severe range into a moderate range over roughly 12 sessions, with nightly nightmares becoming occasional ones while the person remains on the job.
 
 Learn more from your department's Employee Assistance Program, or ask a potential therapist directly which modalities they use and why.
 
@@ -112,8 +110,6 @@ Research on first responder crisis intervention consistently finds that the most
 The International Association of Chiefs of Police and the National Fallen Firefighters Foundation have both invested heavily in peer support training frameworks. Many larger departments now have certified peer support teams, but utilization rates are still frustratingly low. Part of that is stigma, part of it is that people don't know the resource exists.
 
 If your department has one, know who's on it. If it doesn't, the National Volunteer Fire Council has a free peer support training curriculum available to departments.
-
-For example, when a department activates a peer support team within 48 hours of a mass casualty event, officers who engage with peer support in the following two weeks may be substantially more likely to follow through with a formal therapy referral within 60 days compared to those who do not.
 
 Check whether your department has a certified peer support team and introduce yourself before you need them.
 

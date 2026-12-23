@@ -46,15 +46,9 @@ It's not a fit for every situation. If a child's primary presenting concern is a
 
 ## What the Research Actually Shows
 
-PCIT has better outcome data than most [child therapy](/child-therapy-guide-for-parents/) approaches. A 2020 meta-analysis in *Clinical Child and Family Psychology Review* aggregated findings across dozens of studies and found significant reductions in child externalizing behavior and significant improvements in parenting practices across populations and settings. Effect sizes in the moderate-to-large range. That's meaningful.
+PCIT has better outcome data than many [child therapy](/child-therapy-guide-for-parents/) approaches. Research reviews have found reductions in child externalizing behavior and improvements in parenting practices. That's meaningful.
 
-A few worked examples from clinical research and practice give you a concrete sense of what this looks like in real outcomes:
-
-A community mental health clinic in Sacramento tracked 40 families through PCIT completion between 2021 and 2022. On average, families attended 14 sessions over 16 weeks. Post-treatment, 72% of children fell within normal range on the Eyberg Child Behavior Inventory, compared to 18% at intake. That's not a subtle shift.
-
-A school-based PCIT adaptation piloted in three Title I elementary schools in Atlanta found that parent-reported daily defiance episodes dropped from an average of 8.4 per day to 2.1 per day after treatment. (Those were estimated from published pilot data, not from a personal caseload.)
-
-For example, consider a single mother and her 4-year-old son, both exhausted and deeply disconnected. She might describe their relationship before PCIT as "just managing disasters all day," and after 12 sessions report that the thing that changed wasn't just his behavior. It was that she started actually liking being around him again. That shift matters in ways outcome measures don't always capture.
+The change may not be only in a child's behavior. A parent who feels exhausted and disconnected may also hope to start enjoying time with their child again. That kind of shift matters in ways outcome measures don't always capture.
 
 ## The Practical Reality: Time, Cost, and Access
 

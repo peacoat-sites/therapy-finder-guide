@@ -36,7 +36,7 @@ Roughly 75% of people who complete a full course of Cognitive Behavioral Therapy
 
 ## What CBT Actually Is (And What It Isn't)
 
-CBT, [Cognitive Behavioral](/psychodynamic-therapy-vs-cognitive-behavioral-therapy/) Therapy, is the most studied psychotherapy in existence. That's not an opinion: a 2021 review in *Psychological Medicine* counted over 1,000 randomized controlled trials examining it. The core idea is straightforward. Thoughts drive feelings, which drive behavior. If your thoughts are distorted or catastrophic, the downstream emotions and actions follow suit. CBT teaches you to catch those distorted thoughts, examine the evidence for and against them, and replace them with more accurate ones.
+CBT, [Cognitive Behavioral](/psychodynamic-therapy-vs-cognitive-behavioral-therapy/) Therapy, is the most studied psychotherapy in existence. The core idea is straightforward. Thoughts drive feelings, which drive behavior. If your thoughts are distorted or catastrophic, the downstream emotions and actions follow suit. CBT teaches you to catch those distorted thoughts, examine the evidence for and against them, and replace them with more accurate ones.
 
 What CBT is not: a feelings diary, a venting session, or a generic "talk about your problems" format. A good CBT therapist will assign you homework. You'll log automatic thoughts, complete behavioral experiments, and track mood between sessions. In practice, a CBT session often resembles tutoring more than what most people picture as therapy. Structured, goal-directed, slightly uncomfortable for people who'd rather talk in circles.
 
@@ -84,15 +84,7 @@ Go toward CBT first if: you're dealing with depression, generalized anxiety, soc
 
 DBT belongs in the conversation if: you have a history of self-harm, suicidal behavior, or a BPD diagnosis; if you've tried CBT and found the confrontation of thoughts to be overwhelming rather than helpful; or if emotional intensity is the core problem rather than a side effect of distorted thinking.
 
-Here are three hypothetical examples of how the choice can play out. These are illustrative sketches, not real cases or results:
-
-Client in her late 20s, severe health anxiety, no trauma history → 16 sessions of CBT with a health-anxiety specialist → anxiety scores (GAD-7) dropped from 18 to 6 by session 12, maintained at 6-month check-in.
-
-Man in his mid-30s, BPD diagnosis, two hospitalizations in 18 months → enrolled in 12-month DBT program including weekly skills group → zero hospitalizations in the 12 months following program completion, self-harm incidents dropped from roughly monthly to zero by month 8.
-
-College student with depression and moderate anxiety who'd tried one CBT therapist but felt "lectured at" → switched to a DBT-informed therapist who emphasized validation before change → engaged consistently for the first time, reported the shift in approach as the key difference.
-
-That third case is worth dwelling on. DBT-informed therapy (not full DBT, just a therapist who incorporates DBT principles) is a legitimate middle ground. Plenty of therapists do this well, and you don't need a formal DBT program to benefit from its tools. Psychology Today's therapist directory lets you filter by therapeutic approach, so you can search specifically for "DBT" or "DBT-informed" in your area.
+DBT-informed therapy (not full DBT, just a therapist who incorporates DBT principles) is a legitimate middle ground. Plenty of therapists do this well, and you don't need a formal DBT program to benefit from its tools. Psychology Today's therapist directory lets you filter by therapeutic approach, so you can search specifically for "DBT" or "DBT-informed" in your area.
 
 ## Finding the Right Fit Without Getting Lost
 
@@ -102,7 +94,7 @@ NAMI (the National Alliance on Mental Illness) runs a helpline at 1-800-950-NAMI
 
 If cost is the barrier, look for CBT before DBT: it's shorter, cheaper per episode, and widely available through community mental health centers, graduate training clinics (where supervised therapists charge sliding scale rates of $20-$50/session), and increasingly through telehealth platforms. DBT programs at training clinics sometimes offer reduced rates too, though full programs are harder to find outside urban areas.
 
-One practical note from having sat in on intake calls: when you contact a therapist's office, ask specifically, "Do you do structured CBT with homework, or is your approach more exploratory?" A lot of therapists describe themselves as CBT-trained but run what are essentially supportive talk sessions. Both have value, but they're not the same thing, and you deserve to know what you're signing up for.
+One practical tip: when you contact a therapist's office, ask specifically, "Do you do structured CBT with homework, or is your approach more exploratory?" Some therapists describe themselves as CBT-trained but run what are essentially supportive talk sessions. Both have value, but they're not the same thing, and you deserve to know what you're signing up for.
 
 ## Sources
 

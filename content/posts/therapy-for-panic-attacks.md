@@ -92,7 +92,7 @@ For finding providers, [SAMHSA's treatment locator](https://findtreatment.gov/) 
 
 It's not a straight line. Early in treatment, deliberately triggering sensations can feel worse before it feels better. That's expected, not a sign it's failing.
 
-**Example:** Say you have attacks about four times a week and you track them. After six weeks of treatment you're at two a week, and by week twelve you're at one every couple of weeks, and the ones that happen peak lower and pass faster. That's a typical-looking pattern (this is a hypothetical, not a promise). The numbers matter less than the trend and whether you're getting back into avoided places.
+Progress often shows up gradually: attacks may come less often, peak lower, or pass faster, though this isn't a promise. What matters is the overall trend and whether you're getting back into avoided places.
 
 Keep a simple log: date, intensity from 0 to 10, what you did, how long it lasted. It gives your therapist data and gives you proof when your brain insists nothing's changing.
 

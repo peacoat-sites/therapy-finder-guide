@@ -40,7 +40,7 @@ Here's where the common online description needs pushback. The "inner child" isn
 
 The theoretical backbone comes from several directions at once. John Bradshaw popularized the term in the late 1980s, but the clinical grounding predates him. Object relations theory (Winnicott, Fairbairn) talks about internalized representations of early caregivers. Jeffrey Young's [schema therapy](/schema-therapy-explained/), developed in the 1990s, formalized the idea of "child modes," describing how adults regress into childlike emotional states under stress. Richard Schwartz's Internal Family Systems (IFS) model, which has seen a significant research surge in recent years, explicitly works with "exiled" child parts that carry unprocessed pain.
 
-None of these are fringe. A 2021 meta-analysis published in *Psychological Medicine* found schema therapy produced large effect sizes for personality disorders and chronic depression, conditions that are frequently rooted in exactly these early-patterning mechanisms. That's not a miracle stat, but it's meaningful.
+None of these are fringe. Schema therapy in particular has research support for personality disorders and has also been studied for chronic depression, conditions that are often linked to exactly these early-patterning mechanisms. That doesn't make it a miracle, but it's meaningful.
 
 What most people don't realize is that you don't need a diagnosable condition to benefit from this work. You need a pattern you can't think your way out of.
 
@@ -94,11 +94,11 @@ Inner child work done without professional guidance can open old pain without ad
 
 If cost is the barrier (and it often is), SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) can help you find community mental health centers with sliding-scale fees. University training clinics often offer trauma-informed therapy at $25-$45 per session with supervised graduate students who are frequently excellent.
 
-## Real Examples, Real Outcomes
+## How This Work Can Look
 
 For example, someone in CBT for anxiety might feel "better on paper" but still experience freezing responses around certain people. Shifting to schema therapy with a child mode focus can help develop an "internal adult" response that feels both real and functional, even when progress isn't easily quantifiable.
 
-For example, consider someone who has done talk therapy for a decade and knows their patterns intellectually backward and forward. With a therapist using IFS, a client might access a part described as "the seven-year-old who learned that needing anything was dangerous" within just a few sessions. After twelve sessions total, self-reported anxiety scores on the GAD-7 might drop from a 16 (severe) to an 8 (moderate). Not cured. Meaningfully shifted.
+For example, consider someone who has done talk therapy for a long time and knows their patterns intellectually backward and forward. With a therapist using IFS, that person might come to notice a young part that learned needing anything was dangerous. Working with that part could offer a different way into a familiar pattern, though it wouldn't guarantee a particular result.
 
 **Group schema therapy pilot (referenced in a 2022 paper in the *Journal of Behavior Therapy and Experimental Psychiatry*):** 47 participants with chronic emotional dysregulation completed a 30-session group protocol. By end of treatment, 64% showed reliable improvement on schema-related distress measures. That's not a clean 100%, but for this population, it's a real finding.
 

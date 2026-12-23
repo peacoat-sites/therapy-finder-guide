@@ -1,9 +1,9 @@
 ---
-title: "7 Signs You Actually Need to See a Therapist"
+title: "Signs You Actually Need to See a Therapist"
 date: 2026-07-10T16:00:13.968140+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Wondering if therapy is right for you? These 7 telling signs suggest it might be time to talk to a mental health professional."
+description: "Wondering if therapy is right for you? These telling signs suggest it might be time to talk to a mental health professional."
 image: "/img/heroes/23496577.jpg"
 categories: ["Conditions"]
 tags: ["finding a therapist", "stress"]
@@ -90,13 +90,7 @@ Some people have put in real effort to feel better and just haven't gotten there
 
 If you've done everything right and still feel stuck, it's easy to assume the problem must be unusually severe. More often, "doing everything right and still struggling" points to something specific and treatable, such as a particular anxiety pattern, a sleep disorder, or an attachment wound that self-help tools simply aren't designed to reach. It's not a failure of effort. It's a signal that you need a different kind of tool.
 
-Some common patterns:
-
-Woman in her late 30s, high-functioning by any external measure, exercising daily, solid career, good friends. Feeling persistently flat and disconnected. Tried three different apps, two self-help books. Started CBT-focused therapy at her company's EAP (free, eight sessions). By session five, she'd identified a grief pattern connected to her father's illness that she'd been intellectually "handling" for two years. The flatness had a name. Progress followed.
-
-Man in his mid-40s, anxiety spiking around work performance. Had been white-knuckling through it for six years. Started EMDR after a therapist identified a trauma connection he'd never made. Reported significant relief after twelve sessions, which at $150 a session wasn't cheap, but was, as he put it, "less than I was spending trying to drink the anxiety down."
-
-Teenager, 16, increasing school avoidance that parents initially attributed to "teenage stuff." Say this is followed by ten weeks of CBT focused on social anxiety, and attendance climbs from roughly 60% to consistent. This is a hypothetical example, but the pattern is common: when a teen avoids school for weeks, it is worth asking about anxiety early rather than waiting for it to pass.
+For example, suppose a teenager starts avoiding school more and more, and the parents put it down to "teenage stuff." When a teen avoids school for weeks, it is worth asking about anxiety early rather than waiting for it to pass.
 
 ## When "Wait and See" Is the Wrong Call
 

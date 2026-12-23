@@ -64,11 +64,11 @@ Not every licensed therapist has meaningful training in addiction. A general pra
 
 [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) is useful for finding individual therapists and lets you filter by "substance use" as a specialty. The profiles also show insurance accepted, which saves a lot of phone tag.
 
-For example, suppose a 34-year-old man in Ohio with alcohol use disorder tried a general therapist for 6 months with minimal progress. He was then referred to a CADC-certified counselor (Certified Alcohol and Drug Counselor) who added naltrexone in coordination with his prescriber. Within 4 months, his drinking days dropped from 25 per month to fewer than 5. In a case like this, the specific credential matters.
+For example, suppose someone with alcohol use disorder has been seeing a general therapist and isn't making progress. It may make sense to ask for a referral to a counselor with addiction-specific credentials, such as a CADC (Certified Alcohol and Drug Counselor), and to ask a prescriber whether medication such as naltrexone is appropriate. In a case like this, the specific credential matters.
 
-A woman in her late 40s dealing with opioid dependence post-surgery was told by her first program she'd need 30 days of residential treatment. She couldn't take leave from work. She found an intensive outpatient program (IOP) instead: 9 hours of therapy per week, MAT included, while keeping her job. At 12 months, she remained in recovery. IOP works. Don't let anyone tell you it's the lesser option by default.
+Residential treatment isn't the only option. If you can't take leave from work, ask whether an intensive outpatient program (IOP), which may include MAT, is appropriate for you. IOP works. Don't let anyone tell you it's the lesser option by default.
 
-A college student struggling with cannabis and alcohol was referred through his university's counseling center to four sessions of Motivational Interviewing before deciding on next steps. He didn't want to label himself as having an "addiction" and wasn't ready for a formal program. The MI helped him move from ambivalence to enrolling in outpatient CBT on his own terms. Sometimes meeting someone where they are is the whole intervention.
+If you aren't ready for a formal program or don't want to label yourself as having an "addiction," a few sessions of Motivational Interviewing can be a place to start. It's designed to help people work through ambivalence and decide on next steps on their own terms. Sometimes meeting someone where they are is the whole intervention.
 
 ---
 

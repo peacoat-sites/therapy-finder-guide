@@ -50,13 +50,13 @@ Severity and length of symptoms, trauma history, life stability, consistent atte
 
 ## Why "How Long Will This Take?" Is the Wrong First Question
 
-**"Therapy means something is wrong with you"**: Most people assume therapy is a last resort, something you do only when you're broken or in crisis. But research shows 90% of therapy clients report therapy as beneficial for general life improvement, not just symptom relief. The American Psychological Association found that therapy-goers cite goals like "personal growth," "relationship skills," and "life direction" just as often as treating diagnosed conditions. Therapy isn't a diagnostic stamp; it's a tool. Athletes use coaches to improve already-good performance. Executives use therapists the same way, to optimize mental performance and navigate life's normal complexity.
+**"Therapy means something is wrong with you"**: Many people assume therapy is a last resort, something you do only when you're broken or in crisis. But people also go to therapy for general life improvement, not just symptom relief, with goals like personal growth, relationship skills, and life direction. Therapy isn't a diagnostic stamp; it's a tool. Athletes use coaches to improve already-good performance. People can use therapists in a similar way, to support mental well-being and navigate life's normal complexity.
 
 That may sound a little harsh, but the reasoning is worth considering.
 
 The question assumes therapy is like a course of antibiotics. Take the full round, problem solved. Therapy is closer to physical rehabilitation after an injury. A sprained ankle and a torn ACL both send you to the same type of professional, but they don't have the same recovery arc. Neither does a situational bout of anxiety after a job loss and a decade of complex trauma.
 
-What the research actually shows is useful. A frequently cited meta-analysis published in the Journal of Consulting and Clinical Psychology found that roughly 50% of clients showed clinically significant improvement after about 15 to 20 sessions. Another analysis found that closer to 75% improved by session 50. Those are averages across thousands of people with wildly different presentations. Your trajectory might look nothing like those numbers, and that's not a failure.
+What the research actually shows is useful. A frequently cited finding is that roughly 50% of clients showed clinically significant improvement after about 15 to 20 sessions, and closer to 75% had improved by session 50. Those are averages across many people with very different presentations. Your trajectory might look nothing like those numbers, and that's not a failure.
 
 What the data does suggest: the first 8 to 12 sessions are often the most telling. If you're not noticing *anything* shifting, whether that's a slight reduction in anxiety, better sleep, or just feeling slightly less alone with your thoughts, that's worth a direct conversation with your therapist. Not a reason to quit. A reason to talk.
 

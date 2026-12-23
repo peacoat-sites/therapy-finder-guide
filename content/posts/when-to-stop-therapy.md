@@ -1,5 +1,5 @@
 ---
-title: "20 Signs It's Time to Stop Therapy and Move Forward"
+title: "Signs It's Time to Stop Therapy and Move Forward"
 date: 2026-11-18T21:35:00.780068+00:00
 draft: false
 description: "Learn the key indicators that therapy has achieved its goals and when it's healthy to end your therapeutic relationship with confidence."

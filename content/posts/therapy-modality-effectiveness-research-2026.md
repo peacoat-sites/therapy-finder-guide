@@ -32,7 +32,7 @@ People often choose therapy modalities based on what they've heard rather than w
 
 ## How to Read This Data
 
-When evaluating therapy outcome research, three things matter most: specificity (what does this actually treat best?), evidence strength (how many rigorous studies support it?), and practical fit (can a client commit to this, and can they afford it?). The table above reflects current meta-analytic consensus from SAMHSA guidance and hundreds of published trials as of 2026.
+When evaluating therapy outcome research, three things matter most: specificity (what does this actually treat best?), evidence strength (how many rigorous studies support it?), and practical fit (can a client commit to this, and can they afford it?). The table above is a broad summary of the research, so treat it as a general guide.
 
 Notice that "evidence level" doesn't mean one therapy is universally better than another. CBT has the most RCT support overall, but that's partly because it's been studied more intensively and because depression and anxiety are common presenting problems. EMDR has fewer total studies but extraordinary specificity for PTSD. Psychodynamic therapy's evidence looks modest on paper, but follow-up data suggests benefits continue accumulating for years after treatment ends, something we measure poorly in short-term trial designs.
 

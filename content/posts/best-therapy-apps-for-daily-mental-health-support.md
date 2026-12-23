@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people download a therapy app at 11pm on a Tuesday, when calling anyone feels impossible and the waiting room of a therapist's office feels like a different planet. If that's where you are right now, this article is for you.
+Many people think about downloading a therapy app late at night, when calling anyone feels impossible and the waiting room of a therapist's office feels like a different planet. If that's where you are right now, this article is for you.
 
 Therapy apps are not therapy. That's not a knock on them. It's just an important distinction that a lot of app marketing quietly blurs. What the best ones *are* is useful, often surprisingly moving, and for many people the difference between doing something and doing nothing. That matters a great deal.
 
@@ -64,7 +64,7 @@ Some apps connect you with human therapists (BetterHelp, Talkspace). Others deli
 
 For *daily* use, the second one tends to be most practical. You're not scheduling anything. You're opening the app when you wake up anxious, before a hard conversation, or after a day that left you feeling like you swallowed something heavy.
 
-**Woebot** is a leading pick here. It's a free AI chatbot that delivers CBT techniques through conversation. The research is more solid than most competitors: a 2017 randomized controlled trial in *JMIR Mental Health* found that Woebot reduced depression and anxiety symptoms significantly among college students over two weeks. Small sample, short timeframe, but for a free app that's more than most can claim. It doesn't pretend to be a therapist. It asks you how you're doing, walks you through a thought record, points out cognitive distortions gently. Like having a very patient, very consistent friend who's done a lot of reading.
+**Woebot** is a leading pick here. It's a free AI chatbot that delivers CBT techniques through conversation. The research is more solid than most competitors: a 2017 randomized controlled trial in *JMIR Mental Health* found that Woebot significantly reduced depression symptoms among college students over two weeks. Small sample, short timeframe, but for a free app that's more than most can claim. It doesn't pretend to be a therapist. It asks you how you're doing, walks you through a thought record, points out cognitive distortions gently. Like having a very patient, very consistent friend who's done a lot of reading.
 
 **Sanvello** (formerly Pacifica) is another solid option for daily use. About $8.99 per month after a free tier, it combines mood tracking, guided journeys based on CBT and mindfulness, and a community forum. The community piece is valuable for people who feel isolated, though peer forums are a poor place to turn for anything crisis-related. If you are in crisis, call or text 988 instead of posting to a forum.
 

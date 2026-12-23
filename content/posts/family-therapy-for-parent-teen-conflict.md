@@ -69,7 +69,7 @@ Willingness to show up. Not enthusiasm. Not agreement that change is needed. Jus
 
 Teens especially don't need to believe therapy will work, or even want to be there. What they need is to tolerate being there consistently enough for the therapist to do their job. Parents who say "I'll go if my teenager goes first" are, unfortunately, transferring leverage to the person with the least of it. If you're the adult and you can get to that first session, go. A skilled family therapist can often bring a reluctant teen in once the parents are engaged.
 
-The research on dropout is clear: families who attend fewer than four sessions are unlikely to see lasting change. The first three sessions are often when the discomfort peaks and the temptation to quit is highest, before any real improvement is visible. Knowing that in advance helps.
+Families who drop out after only a few sessions often miss the chance for lasting change. The first few sessions are often when the discomfort peaks and the temptation to quit is highest, before any real improvement is visible. Knowing that in advance helps.
 
 ## Finding the Right Therapist
 

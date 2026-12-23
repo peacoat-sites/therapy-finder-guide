@@ -38,7 +38,7 @@ Here's where most popular coverage gets the psychology wrong. People pleasing ge
 
 Fawn response, a term popularized by trauma therapist Pete Walker, describes an automatic nervous system reaction to perceived threat: instead of fighting or fleeing, you appease. You smile. You agree. You shrink. This isn't a conscious choice. It's a conditioned reflex, sometimes running so deep that the person doing it doesn't even notice it's happening until much later, if at all.
 
-Research published in *Clinical Psychology Review* found that chronic people pleasing is closely linked to anxious attachment styles and, in more pronounced cases, to features of complex PTSD. That matters for treatment, because a different origin story requires a different clinical approach. Generic assertiveness training won't touch the nervous system dysregulation underneath. It might even backfire, adding a new layer of shame when someone "knows" they should set a boundary and still can't make themselves do it.
+Chronic people pleasing is often linked to anxious attachment styles and, in more pronounced cases, to features of complex PTSD. That matters for treatment, because a different origin story requires a different clinical approach. Generic assertiveness training won't touch the nervous system dysregulation underneath. It might even backfire, adding a new layer of shame when someone "knows" they should set a boundary and still can't make themselves do it.
 
 Many people can articulate boundary problems perfectly after extensive reading, yet still collapse into agreement the moment they feel even mild disapproval from someone they care about. Knowledge alone doesn't create change. The nervous system determines whether someone can actually hold a boundary.
 
@@ -53,23 +53,13 @@ Many people can articulate boundary problems perfectly after extensive reading, 
 
 Not all approaches are equally useful here, and a clear ranking is more helpful than pretending they are all equivalent.
 
-**Cognitive Behavioral Therapy (CBT)** is typically the starting point, and it earns that position. It's good at identifying the specific thoughts driving people-pleasing behavior: "If I disappoint them, they'll leave." "My needs are less important than theirs." "Conflict always ends badly." CBT helps you test those beliefs against reality and build new behavioral patterns. A 2017 meta-analysis in *Behaviour Research and Therapy* found CBT produced significant reductions in submissive behavior across social anxiety populations, which overlaps heavily with people pleasing. Timeframe is usually 12 to 20 sessions for measurable change.
+**Cognitive Behavioral Therapy (CBT)** is typically the starting point, and it earns that position. It's good at identifying the specific thoughts driving people-pleasing behavior: "If I disappoint them, they'll leave." "My needs are less important than theirs." "Conflict always ends badly." CBT helps you test those beliefs against reality and build new behavioral patterns. Timeframe is usually 12 to 20 sessions for measurable change.
 
 **Schema Therapy** goes deeper. Developed by Jeffrey Young, it targets the core belief systems (schemas) that CBT sometimes only skims. For people pleasers, the relevant schemas usually involve subjugation ("my needs don't matter"), approval seeking, or self-sacrifice. [Schema therapy](/schema-therapy-explained/) is slower and more intensive, often running six months to over a year, but it's better suited to cases where people pleasing is entrenched across all relationships and has roots in early childhood dynamics.
 
 **EMDR (Eye Movement Desensitization and Reprocessing)** is the right tool when there's identifiable trauma underneath the pattern. If the fawn response is wired to specific memories, EMDR can process those memories in a way that reduces their grip on present behavior. Caution is warranted about relying on EMDR as a standalone treatment here, but paired with a therapist who also does relational work, it can move things that years of talk therapy didn't.
 
 **Acceptance and Commitment Therapy (ACT)** deserves more attention in this context than it gets. ACT focuses on values clarification and psychological flexibility rather than directly challenging thoughts. For someone who's spent years organizing their entire life around other people's emotional states, asking "what do *you* actually value?" is quietly radical. ACT-based workbooks like Russ Harris's *The Confidence Gap* (available [on Amazon](https://www.amazon.com/Confidence-Gap-Guide-Overcoming-Self-Doubt/dp/1590309235), and yes, this site may earn a small commission on that link) can supplement therapy well between sessions.
-
-## What to Expect in Real Treatment
-
-Three worked examples, because abstract promises don't tell you much:
-
-**Client in her late 30s, primary care physician, chronic over-commitment at work:** Entered CBT after a burnout-driven medical leave. Identified core belief: "Saying no makes me a bad doctor." Over 16 sessions, worked through behavioral experiments (declining one non-urgent request per week, tracking outcomes). By session 12, she reported that 90% of her feared consequences ("colleagues will resent me") hadn't materialized. Six months post-treatment, her weekly overtime hours dropped from roughly 20 to 5.
-
-**28-year-old in a long-term relationship where he'd never once voiced a preference about weekend plans, meals, or vacations:** Started schema therapy after his partner told him she didn't actually know who he was. Eighteen months of work on subjugation schema, paired with couples check-ins. He described his first experience of saying "I don't want to do that" without immediately apologizing as "genuinely terrifying, then weirdly fine." His partner's reported relationship satisfaction, on a 1-10 scale she tracked herself, went from a 5 to an 8 over that period.
-
-**Teenager, 16, whose people pleasing had become so pervasive she was doing other students' homework to maintain friendships:** Eight sessions of ACT with a school-affiliated therapist. Primary intervention: values mapping exercise to distinguish what she actually cared about from what she thought would make others like her. At three-month follow-up, she'd left one friend group and reported significantly less daily anxiety, which she measured herself using a simple 1-10 mood log.
 
 ## The Part Nobody Warns You About
 

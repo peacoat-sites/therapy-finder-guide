@@ -36,7 +36,7 @@ Anxiety isn't a single thing, and treatment isn't one-size-fits-all, even though
 
 ## The Short Answer (Before We Get Into It)
 
-For most people with generalized anxiety, [social anxiety](/therapy-for-social-anxiety/), panic disorder, or specific phobias, the usual starting point is Cognitive Behavioral Therapy. CBT has more randomized controlled trial support than any other modality for anxiety disorders. A 2021 meta-analysis in *Psychological Medicine* covering over 11,000 participants found CBT produced clinically significant improvement in roughly 60% of cases across anxiety disorders. That's not magic, but it's the highest consistent hit rate in the literature.
+For most people with generalized anxiety, [social anxiety](/therapy-for-social-anxiety/), panic disorder, or specific phobias, the usual starting point is Cognitive Behavioral Therapy. CBT has more randomized controlled trial support than any other modality for anxiety disorders. Many people improve with it. That's not magic, and it doesn't work for everyone, but it's a well-supported place to start.
 
 That said, "most people" isn't you. And there's a real argument for starting somewhere different depending on what's driving your anxiety, what your history looks like, and, frankly, what you'll actually stick with.
 

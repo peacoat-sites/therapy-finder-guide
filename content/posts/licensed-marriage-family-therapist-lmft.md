@@ -95,12 +95,6 @@ Start with Psychology Today's therapist finder (psychologytoday.com/us/therapist
 
 Doing a consultation call before committing is also strongly encouraged. Most LMFTs offer 15-20 minute free consultations. Use them. Come with a sentence or two about what you're dealing with and a direct question: "Have you worked with couples dealing with a trust rupture?" or "What's your approach with blended families?" Their answer tells you a lot about their style.
 
-Here's a realistic example of how this plays out:
-
-A couple in conflict for over a year, communication completely broken down, one partner ready to leave. They called an LMFT who specialized in Gottman Method couples therapy. After 8 sessions over 4 months (roughly $1,400 total out-of-pocket after one partner's insurance covered 4 sessions), they reported significantly improved communication and decided to stay together. Not every story ends that way, but getting the right specialty match made actual treatment possible.
-
-Another scenario: a 34-year-old man coming in alone, dealing with what he described as "problems at work" that turned out to be deeply connected to dynamics with his father. His LMFT used an intergenerational family therapy lens. Six sessions in, he'd identified patterns he'd been carrying for twenty years. The presenting problem transformed into something more meaningful and more treatable.
-
 ## When an LMFT Might Not Be the Best Fit
 
 Not every therapist type is right for every situation.

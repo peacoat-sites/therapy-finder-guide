@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who start antidepressants expect the medication to do the heavy lifting. That's understandable, and also where things tend to go sideways.
 
-The clinical picture here is actually pretty clear: combining antidepressants with therapy, particularly cognitive behavioral therapy (CBT), consistently outperforms either approach on its own for moderate-to-severe depression and several anxiety disorders. A 2018 meta-analysis published in *World Psychiatry* looked at 522 studies and found that the combination produced substantially better outcomes than medication alone, with lower relapse rates over 12 to 24 months. That's not a minor footnote. For many people it's the whole story.
+The clinical picture here is actually pretty clear: combining antidepressants with therapy, particularly cognitive behavioral therapy (CBT), consistently outperforms either approach on its own for moderate-to-severe depression and several anxiety disorders. The combination is often linked to better outcomes than medication alone, including a lower risk of relapse. That's not a minor footnote. For many people it's the whole story.
 
 So why does half the country end up on SSRIs without a therapist in sight? Mostly access, cost, and the way primary care works. A GP with a 15-minute appointment slot is far more likely to write a prescription than to coordinate a therapy referral. That's not a criticism; it's just how the system is built.
 

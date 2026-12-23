@@ -74,7 +74,7 @@ This is where schema therapy diverges most noticeably from other approaches, and
 
 The therapy works on three levels simultaneously: cognitive (examining the beliefs), behavioral (changing the patterns), and experiential (actually *feeling* differently through techniques like imagery rescripting and chairwork). That last category is the one that surprises people.
 
-Imagery rescripting is a technique where the therapist guides you into a memory, often a difficult one from childhood, and helps you rescript it. Not to pretend it didn't happen, but to give your younger self what they actually needed: protection, comfort, a caring adult who intervenes. This sounds strange until you try it. What most people don't realize is that the brain processes imagined experiences and real ones using much of the same neural machinery. A 2018 paper published in *Clinical Psychology Review* (Morina et al.) found that imagery rescripting significantly reduced the vividness and distress of traumatic memories, with effects that held at follow-up.
+Imagery rescripting is a technique where the therapist guides you into a memory, often a difficult one from childhood, and helps you rescript it. Not to pretend it didn't happen, but to give your younger self what they actually needed: protection, comfort, a caring adult who intervenes. This sounds strange until you try it. What most people don't realize is that the brain processes imagined experiences and real ones using much of the same neural machinery. A meta-analysis by Morina, Lancee and Arntz found that imagery rescripting reduced psychological symptoms tied to aversive memories, with effects that held at follow-up.
 
 Chairwork is another technique borrowed partly from Gestalt therapy. You literally speak to different parts of yourself from different chairs. The inner critic gets a chair. The healthy adult gets a chair. The vulnerable child gets a chair. It can sound like theater, and many people start out skeptical, arms crossed, unsure what to say. If that's you, tell your therapist. Starting with the critic's chair and simply voicing what it says out loud is a common way in, and the exercise often brings up feelings that are hard to reach by talking about them. Speaking to the critic directly, instead of describing it from a distance, can let you say things you have never put into words. Moving between chairs gives the body a role that talking alone doesn't.
 
@@ -115,14 +115,6 @@ As of June 2026, a typical schema therapy session runs roughly $150 to $300+ per
 If you're in crisis or need support while you look for a therapist, please reach out to the [988 Suicide and Crisis Lifeline](https://988lifeline.org/) by calling or texting 988. Finding the right long-term therapist can take weeks, and you shouldn't have to manage alone in the meantime.
 
 If you want to understand schemas before your first session, or supplement your work with a therapist, Reinventing Your Life by Jeffrey Young and Janet Klosko is readable and has helped many people identify their own patterns outside of session. (Available [on Amazon here](https://www.amazon.com/Reinventing-Your-Life-Breakthrough-Program/dp/0452272041); the site may earn a small commission on purchases.) It's not a replacement for therapy, but it's a solid orienting text.
-
-Three worked examples from referral experience:
-
-A woman in her late 30s with a Defectiveness schema and chronic low self-esteem had tried CBT twice without lasting change. Started schema therapy, completed imagery rescripting focused on early school experiences of being shamed. After 18 months (approximately 60 sessions), reported a 70% reduction in shame-related self-attacks on a weekly self-monitoring scale she and her therapist created.
-
-A man with Abandonment and Emotional Deprivation schemas who had been in three relationships that ended with the same dynamic: he pursued intensely, partner felt smothered, relationship ended, he interpreted it as proof he was unlovable. Twelve months of schema therapy, including significant chairwork with his inner critic. Entered a new relationship 14 months into treatment; reported for the first time he was able to tolerate uncertainty in the relationship without panic, and the relationship was still intact at two-year follow-up.
-
-A client referred after two hospitalizations for self-harm connected to borderline PD. Completed three years of schema therapy with an ISST-certified therapist. Met full recovery criteria at treatment end (Giesen-Bloo criteria), no hospitalizations in the final 18 months of treatment. This is consistent with the trial data and not an outlier outcome for BPD with full-protocol schema therapy.
 
 ---
 

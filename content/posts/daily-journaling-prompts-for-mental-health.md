@@ -1,5 +1,5 @@
 ---
-title: "Daily Journaling Prompts for Mental Health: 30 Questions That Work"
+title: "Daily Journaling Prompts for Mental Health, Sorted by Goal"
 date: 2026-07-15T15:09:39.864013+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
@@ -28,9 +28,9 @@ faqs:
 
 Most articles about journaling for mental health read like a homework assignment. "Write about your feelings." "Reflect on your day." Cool, thanks. That'll help.
 
-What actually moves the needle is specificity: prompts that give your brain a narrow enough entry point that you stop staring at the blank page and start writing something real. And the research on this is more interesting than most people realize. A 2005 study by James Pennebaker and Joshua Smyth (published in *Psychological Science*) found that expressive writing for just 15-20 minutes on three to four consecutive days produced measurable reductions in psychological distress. Not journaling for years. Not a lifelong practice. Fifteen minutes.
+What actually moves the needle is specificity: prompts that give your brain a narrow enough entry point that you stop staring at the blank page and start writing something real. And the research on this is more interesting than most people realize. Research on expressive writing by James Pennebaker and others has found that writing for just 15-20 minutes on three to four consecutive days can reduce psychological distress. Not journaling for years. Not a lifelong practice. Fifteen minutes.
 
-But here's what that study also showed, and what almost nobody mentions: vague emotional venting didn't produce the same results. The beneficial writing had structure. It asked people to write about specific events, feelings, and meaning. That's the whole game.
+But here's what almost nobody mentions: vague emotional venting doesn't tend to produce the same results. The beneficial writing has structure. It asks people to write about specific events, feelings, and meaning. That's the whole game.
 
 ## Why Most Journaling Prompts Fail
 
@@ -90,9 +90,9 @@ If you want something more guided, *The Anxiety and Worry Workbook* by Clark and
 
 ## What Consistency Actually Looks Like
 
-Here are three concrete outcomes journaling can produce:
+Here are three ways journaling can help:
 
-Someone using the "what's the worst realistic vs. most likely outcome" prompt every morning can track changes in pre-work anxiety. After six weeks of this practice, anxiety ratings may drop noticeably, say, from an average of 7/10 to about 4/10 on a personal scale. Journaling this way can prepare someone to articulate what is actually happening, making it easier to discuss with a therapist if they choose to start one.
+Using the "what's the worst realistic vs. most likely outcome" prompt regularly can help you notice patterns in pre-work anxiety. Journaling this way can also help you put into words what is actually happening, making it easier to discuss with a therapist if you choose to start seeing one.
 
 Structured prompts can make concepts from therapy clearer. Daily prompts that focus on thoughts and patterns may help readers understand what therapists mean by terms like "cognitive distortions" and connect the practice to their therapy work.
 

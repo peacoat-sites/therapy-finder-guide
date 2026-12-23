@@ -40,11 +40,11 @@ What most people don't realize is that this isn't unique to one type of therapy.
 
 ## What the research actually shows
 
-A 2004 study out of the University of Toronto, led by Zindel Segal and colleagues, compared brain scans of patients with depression treated with CBT versus antidepressants. Both groups got better clinically. But the brain changes looked different. Medication worked more from the bottom up, calming overactivity in subcortical regions. CBT worked more from the top down, strengthening activity in the prefrontal cortex, the part of the brain responsible for rational thinking, impulse control, and perspective-taking.
+Brain imaging research suggests that CBT and antidepressants can both help people with depression while changing brain activity in somewhat different ways. A common, simplified explanation is that therapy works more from the top down, engaging the thinking and self-regulating parts of the brain, while medication works more from the bottom up.
 
-That top-down change matters. When the prefrontal cortex gets stronger, it's better able to regulate the amygdala, your brain's alarm system. People with anxiety and PTSD often have an amygdala that fires too fast and too loud, flooding the body with fear before the thinking brain can get a word in. Therapy, over time, helps the prefrontal cortex essentially learn to intervene earlier in that chain.
+The idea of top-down change matters. The prefrontal cortex, which is involved in rational thinking, impulse control, and perspective-taking, helps regulate the amygdala, your brain's alarm system. People with anxiety and PTSD often have an amygdala that fires too fast and too loud, flooding the body with fear before the thinking brain can get a word in. Therapy, over time, may help the prefrontal cortex essentially learn to intervene earlier in that chain.
 
-There's also evidence, from work by researchers like Louis Cozolino at Pepperdine, that therapy promotes neurogenesis in the hippocampus, the brain region central to memory and emotional regulation. Chronic stress shrinks the hippocampus. Effective therapy, particularly therapy that addresses trauma, appears to help reverse some of that damage.
+There is also interest in how therapy may affect the hippocampus, a brain region central to memory and emotional regulation. Chronic stress is linked to a smaller hippocampus. Some research suggests that effective therapy, particularly therapy that addresses trauma, may help reverse some of that change.
 
 This research is promising but still developing. Brain imaging studies tend to have small sample sizes, and it isn't yet possible to say with precision "12 sessions of CBT grows your hippocampus by X percent." What can be said is that the direction of evidence is consistent, and consistent enough that major research institutions are no longer asking whether therapy changes the brain. They're asking how, and how much.
 

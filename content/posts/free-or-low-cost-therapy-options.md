@@ -46,9 +46,9 @@ To find the center nearest you, SAMHSA's treatment locator at [findtreatment.gov
 
 This one surprises people, and the hesitation is understandable. A therapist-in-training? That sounds like a downgrade.
 
-Actually, the evidence on this is worth knowing. A 2008 meta-analysis published in the *Journal of Counseling Psychology* found that therapy outcomes for clients at training clinics were not significantly different from outcomes in standard outpatient settings. The students are closely supervised by licensed clinicians, often reviewing session recordings together weekly. In some ways you get more scrutiny of your care, not less. And the price is usually $0 to $30 per session on a sliding scale.
+Actually, a training clinic is worth a serious look. The students are closely supervised by licensed clinicians, often reviewing session recordings together. In some ways you get more scrutiny of your care, not less. And the price is usually $0 to $30 per session on a sliding scale.
 
-University-affiliated clinics often offer low-cost services with supervised graduate students. For example, a graduate student without insurance might pay $15 a session for cognitive-behavioral work with a supervised intern, seeing meaningful progress over several months.
+University-affiliated clinics often offer low-cost services with supervised graduate students.
 
 Search "[your city or state] + graduate psychology training clinic" and you'll usually find 3 or 5 options within a reasonable drive.
 
@@ -85,7 +85,7 @@ One detail you'll only know if you've actually done this: when you arrive for yo
 
 If you have insurance, there's a decent chance you have mental health benefits you've never actually used. And there's also a decent chance the in-network directory on your insurance company's website is significantly out of date.
 
-This is frustrating and worth naming: a 2022 study published in *JAMA Internal Medicine* found that nearly 39% of mental health providers listed as in-network were not actually accepting new patients or were unreachable.
+This is frustrating and worth naming: many mental health providers listed as in-network are not actually accepting new patients or can't be reached.
 
 Better approach: call your insurer directly (the number on the back of your card) and ask for a "mental health benefits coordinator." Tell them you're looking for an in-network therapist currently accepting new patients. Ask them to do the lookup in real time. This cuts the dead-end calls significantly. Then cross-reference the name they give you on [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists), which often has current availability notes.
 

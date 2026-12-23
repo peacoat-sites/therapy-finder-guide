@@ -38,7 +38,7 @@ That said, you came here for actual information.
 | Therapy (CBT) | Varies; depends on engagement | $150-$300/week (major cities); $30-$80 with platforms like Open Path Collective | Skills-building, thought/behavior restructuring | Effects tend to persist after treatment ends |
 | Antidepressants (SSRIs) | 4-6 weeks to assess effectiveness | Varies by insurance; typically lower with coverage | Chemical/neurological | Effects typically taper when discontinued |
 
-A 2016 study in *World Psychiatry* summarized decades of data on this, and the finding was pretty consistent: for mild to moderate depression, psychotherapy (particularly cognitive behavioral therapy, or CBT) and antidepressants produce roughly comparable outcomes. Neither crushes the other. For severe depression, the evidence tilts toward medication, often in combination with therapy, because severe depression can impair the concentration and emotional processing that therapy requires.
+For mild to moderate depression, psychotherapy (particularly cognitive behavioral therapy, or CBT) and antidepressants often produce roughly comparable outcomes. Neither crushes the other. For severe depression, medication is often recommended, frequently in combination with therapy, because severe depression can impair the concentration and emotional processing that therapy requires.
 
 Response rates for antidepressants alone are modest. The STAR*D trial, a massive NIMH-funded study from the early 2000s, found that only about a third of patients achieved remission on their first antidepressant. A third. Two-thirds of people had to try something different, either a different medication, a higher dose, or adding something else entirely.
 

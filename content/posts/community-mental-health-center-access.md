@@ -68,7 +68,7 @@ Before your first appointment, structured tools can help. CBT-based workbooks li
 
 ## Wait Times: What's Real and What You Can Do About Them
 
-The research here is honest: wait times vary wildly. Could be a few days, could be months, depending on the service, location, and demand. Therapy waitlists tend to be longer than crisis services. Psychiatry is usually the bottleneck.
+Wait times vary widely. It could be a few days or it could be months, depending on the service, location, and demand. Therapy waitlists tend to be longer than crisis services. Psychiatry is usually the bottleneck.
 
 What actually works: be persistent without being obnoxious. Call weekly if you're on a waitlist. Ask about cancellations. Ask if a different provider has earlier openings. Some CMHCs also use telehealth partners to fill capacity gaps, so ask about virtual appointments.
 

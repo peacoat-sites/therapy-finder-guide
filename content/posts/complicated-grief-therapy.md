@@ -28,11 +28,11 @@ faqs:
 
 About 10 to 15 percent of bereaved people will develop what clinicians call complicated grief, and most of them won't get the right treatment for it, not because it doesn't exist, but because neither they nor their doctors know to look for it.
 
-That number comes from a 2021 meta-analysis published in *World Psychiatry*. Some people who've lost someone six, eight, or fourteen months earlier remain completely unable to function despite trying standard depression treatment or general talk therapy, and may be told, gently but wrongly, that they just need more time. What they actually needed was a specific, evidence-based approach called Complicated Grief Treatment, or CGT, and in most communities it remains hard to find.
+Some people who've lost someone six, eight, or fourteen months earlier remain completely unable to function despite trying standard depression treatment or general talk therapy, and may be told, gently but wrongly, that they just need more time. What they actually needed was a specific, evidence-based approach called Complicated Grief Treatment, or CGT, and in most communities it remains hard to find.
 
 If you're here because you're worried about yourself, or someone you love, what you're experiencing has a name, it has structure, and there are trained people who can help.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Complicated grief affects roughly 10-15% of bereaved people and won't resolve on its own without targeted treatment.</li><li style="margin:5px 0">Complicated Grief Treatment (CGT), developed at Columbia University, shows ~70% response rates in clinical trials.</li><li style="margin:5px 0">Standard depression therapy (like general CBT) is significantly less effective for complicated grief than CGT specifically.</li><li style="margin:5px 0">Treatment typically runs 16 weekly sessions; most people notice meaningful shifts by week 8.</li><li style="margin:5px 0">SAMHSA's treatment locator and the 988 Lifeline are real starting points if you need help today.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Complicated grief affects some bereaved people and often won't resolve on its own without targeted treatment.</li><li style="margin:5px 0">Complicated Grief Treatment (CGT), developed at Columbia University, shows ~70% response rates in clinical trials.</li><li style="margin:5px 0">Depression-focused therapy is not the same as CGT, which is designed specifically for complicated grief.</li><li style="margin:5px 0">Treatment typically runs 16 weekly sessions; many people notice meaningful shifts partway through.</li><li style="margin:5px 0">SAMHSA's treatment locator and the 988 Lifeline are real starting points if you need help today.</li></ul></div>
 
 ## What "complicated grief" actually means
 
@@ -69,13 +69,7 @@ Here's what the experience actually looks like, in practical terms:
 | Telehealth availability | Common; research supports remote delivery |
 | Provider training source | Columbia CGT certification (primary) |
 
-Telehealth delivery deserves a specific mention: a 2020 study in *Depression and Anxiety* found that CGT delivered via videoconference showed comparable outcomes to in-person delivery. This matters because it opens access to people in rural areas or places where no local CGT-trained clinicians exist.
-
-To illustrate what treatment can look like, consider these hypothetical scenarios:
-
-For example, a man in his early 40s who lost his adult son to overdose might come into treatment with significant guilt and anger layered on the grief. In CGT, the loss-focused strand addressed the guilt directly through imaginal conversation techniques. By 16-session completion, clinician-rated scores on the Inventory of Complicated Grief (ICG) could improve from 42 (severe) to 19 (below clinical threshold).
-
-In another hypothetical case, a college student who lost her mother during finals week, then pushed through and "didn't let herself grieve," might present two years later with what looks like treatment-resistant depression. The missed piece was complicated grief, identified when a clinician asked specifically about loss history. Eight sessions into CGT, PHQ-9 scores can drop substantially, even when multiple prior antidepressant trials have barely moved the needle.
+Telehealth delivery deserves a specific mention: CGT can be delivered by videoconference. This matters because it opens access to people in rural areas or places where no local CGT-trained clinicians exist.
 
 ## What you can do right now
 

@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Sit in a circle with seven strangers, and nobody talks at first. Then someone admits something they've been too ashamed to say out loud, and your shoulders drop about two inches. That's group therapy. It's unglamorous, sometimes awkward, and wildly underrated in mental health care.
 
-Most people write it off before they've tried it. They picture a church basement, folding chairs, and terrible coffee in a Styrofoam cup. Some groups do meet exactly like that, and they still change lives. The dismissal usually comes from not understanding what group therapy actually does or how it differs from one-on-one counseling. The research says otherwise: a landmark meta-analysis in the *Journal of Consulting and Clinical Psychology* found group therapy as effective as individual [therapy for depression](/therapy-for-depression/), anxiety, and a bunch of other conditions. That's not a consolation prize. That's real clinical evidence.
+Most people write it off before they've tried it. They picture a church basement, folding chairs, and terrible coffee in a Styrofoam cup. Some groups do meet exactly like that, and they still change lives. The dismissal usually comes from not understanding what group therapy actually does or how it differs from one-on-one counseling. The research says otherwise: group therapy can often work about as well as individual [therapy for depression](/therapy-for-depression/), anxiety, and other conditions. That's not a consolation prize. That's real clinical evidence.
 
 ## What Actually Happens in a Therapy Group
 

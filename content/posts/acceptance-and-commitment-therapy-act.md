@@ -93,7 +93,7 @@ This is where it becomes real. Once you're clear on your values, ACT asks you to
 
 ## What ACT Is Used to Treat
 
-The research on ACT is solid. A 2021 meta-analysis in *Psychiatric Research* found it was significantly effective for depression, anxiety, chronic pain, substance use, and OCD, along with several other conditions.
+ACT has a substantial research base. It has been studied for depression, anxiety, chronic pain, substance use, OCD, and other conditions.
 
 ACT tends to resonate with people who've tried therapy before without lasting results. Many find it appeals because it doesn't push forced positivity or dismiss their difficult emotions.
 

@@ -82,13 +82,13 @@ Sliding scale therapy is a fee arrangement where the therapist sets your session
 
 If you are in crisis, call or text 988 instead of waiting on a provider.
 
-## Three Real Scenarios
+## How Sliding Scale Costs Can Work Out
 
-For example, someone earning $32,000 a year might be placed at $15 per session based on income documentation at a community mental health center. Over eight months of weekly sessions (32 sessions), that totals approximately $480 out-of-pocket, compared to $5,600 at standard private practice rates.
+For example, suppose someone earning $32,000 a year is placed at $15 per session based on income documentation at a community mental health center. Over eight months of weekly sessions (32 sessions), that would total $480 out-of-pocket, compared to $5,600 at a private practice rate of $175 per session.
 
-A different path: A recent college graduate in Chicago, employed part-time and uninsured, joins Open Path Collective for the $65 membership fee and finds a therapist offering sessions at $50. He's in his first appointment within nine days. The $65 upfront can feel like a barrier, and some people hesitate over it. It helps to do the math: at $50 a session, the fee is just over one session's cost, and it unlocks every later session at a reduced rate.
+Another route is Open Path Collective, which charges a $65 membership fee for access to reduced-rate sessions. The upfront cost can feel like a barrier, so it helps to do the math: at $50 a session, for instance, the fee is just over one session's cost.
 
-A third: A graduate student at a large state university doesn't know her school's psychology department runs a low-fee clinic open to community members. She finds it through a Google search for "[her city] + low cost therapy + training clinic." Her first intake appointment costs $10. Her ongoing sessions are $20. She sees the same therapist-in-training for two full semesters with consistent, supervised care.
+University psychology departments may also run low-fee training clinics that are open to community members, where therapists-in-training provide supervised care. Searching for your city plus "low cost therapy" and "training clinic" can help you find one.
 
 ## How to Ask for Sliding Scale Without Feeling Awkward About It
 

@@ -58,7 +58,7 @@ Grief counseling isn't one-size-fits-all. Different therapeutic approaches work 
 
 **Cognitive Behavioral Therapy (CBT):** This is one of the most well-researched approaches for grief. CBT helps you identify thought patterns that are keeping you stuck, things like believing you could have prevented the loss, or that happiness is no longer possible. If you want to understand how this works in detail, our explanation of Cognitive Behavioral Therapy covers it thoroughly.
 
-**Complicated Grief Treatment (CGT):** Developed specifically for PGD, this is a structured, evidence-based protocol running about 16 sessions. It borrows from both CBT and interpersonal therapy. Research from Columbia University found it outperformed standard CBT for complicated grief specifically.
+**Complicated Grief Treatment (CGT):** Developed specifically for PGD, this is a structured, evidence-based protocol running about 16 sessions. It borrows from both CBT and interpersonal therapy.
 
 **EMDR (Eye Movement Desensitization and Reprocessing):** Often linked to trauma work, EMDR is increasingly used for grief, especially when the loss was sudden, violent, or involved witnessing something traumatic. You can read more about [how EMDR therapy works](/emdr-phases-explained/) if that's relevant to what you've experienced.
 

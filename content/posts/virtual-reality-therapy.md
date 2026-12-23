@@ -30,7 +30,7 @@ lastmod: 2026-12-14T16:00:00Z
 
 The rest of the article explains what VR therapy is and isn't, who it helps most, how formats and costs compare, how to find a provider, and how to manage cybersickness.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">VR therapy shows strongest evidence for PTSD, phobias, and anxiety disorders.</li><li style="margin:5px 0">It requires a licensed therapist guiding sessions; it's not a standalone treatment.</li><li style="margin:5px 0">Commercially available VR headsets are NOT the same as clinical VR therapy systems.</li><li style="margin:5px 0">Session costs typically range from $100–$300+ when bundled with a therapist's time.</li><li style="margin:5px 0">Motion sickness (cybersickness) affects roughly 10–40% of users and can be managed.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">VR therapy shows strongest evidence for PTSD, phobias, and anxiety disorders.</li><li style="margin:5px 0">It requires a licensed therapist guiding sessions; it's not a standalone treatment.</li><li style="margin:5px 0">Commercially available VR headsets are NOT the same as clinical VR therapy systems.</li><li style="margin:5px 0">Session costs typically range from $100–$300+ when bundled with a therapist's time.</li><li style="margin:5px 0">Motion sickness (cybersickness) affects some users and can be managed.</li></ul></div>
 
 ## What VR Therapy Actually Is (and Isn't)
 
@@ -75,7 +75,7 @@ If you're in acute distress while sorting any of this out, the [988 Suicide and 
 
 ## Managing Cybersickness
 
-Motion sickness from VR, often called cybersickness, is real and common. Estimates range widely, but somewhere between 10% and 40% of users experience it at least once. It's caused by a mismatch between visual motion cues and vestibular (inner ear) signals. It's not a character flaw and it doesn't mean VR therapy isn't for you.
+Motion sickness from VR, often called cybersickness, is real and common, though estimates of how often it happens vary widely. It's caused by a mismatch between visual motion cues and vestibular (inner ear) signals. It's not a character flaw and it doesn't mean VR therapy isn't for you.
 
 Practical steps that reduce it: shorter initial sessions (10-15 minutes rather than a full hour), standing or sitting still rather than moving through virtual space, and choosing VR systems with higher refresh rates. Good clinicians build this into the protocol. If nausea is severe or persists beyond the first few sessions, that's worth flagging.
 

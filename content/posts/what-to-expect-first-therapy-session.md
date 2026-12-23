@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people spend more time researching a new restaurant than preparing for their first therapy session. Then the appointment arrives, they sit down across from a stranger, and the first question, "So, what brings you in today?", lands like a spotlight. If you've ever frozen in that moment, or skipped booking the appointment entirely because you weren't sure what you were walking into, you're not alone. That uncertainty is one of the most common reasons people delay getting help they actually need.
+Many people walk into their first therapy session without much preparation. Then the appointment arrives, they sit down across from a stranger, and the first question, "So, what brings you in today?", lands like a spotlight. If you've ever frozen in that moment, or skipped booking the appointment entirely because you weren't sure what you were walking into, you're not alone. That uncertainty can lead people to delay getting help they actually need.
 
 This piece is written for you: the person who made the appointment, or is thinking about it, and wants to know what really happens.
 

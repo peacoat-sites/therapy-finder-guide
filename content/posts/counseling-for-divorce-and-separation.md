@@ -48,7 +48,7 @@ A framework matters here, because a lot of people pick a therapist without one a
 
 For divorce and separation specifically, a few modalities have real evidence behind them:
 
-**Cognitive Behavioral Therapy (CBT)** is probably the most researched and the most commonly available. It's useful when divorce is generating thought patterns like "I'm unlovable" or "I ruined my children's lives." A 2019 meta-analysis in the *Journal of Consulting and Clinical Psychology* found CBT significantly reduced depression and anxiety in adults experiencing major life transitions, including relationship dissolution. The catch: it's skills-focused and present-oriented, so if you need to process deep history, it can feel a little surface-level. Worth knowing before you start.
+**Cognitive Behavioral Therapy (CBT)** is probably the most researched and the most commonly available. It's useful when divorce is generating thought patterns like "I'm unlovable" or "I ruined my children's lives." CBT is often used to help with depression and anxiety, including during major life changes such as the end of a relationship. The catch: it's skills-focused and present-oriented, so if you need to process deep history, it can feel a little surface-level. Worth knowing before you start.
 
 **Acceptance and Commitment Therapy (ACT)** works well for people who are stuck in a loop of fighting the reality of what's happened. It teaches you to hold painful feelings without being defined by them. ACT can be especially helpful for people who intellectually accept the divorce but emotionally keep bracing for it to reverse.
 

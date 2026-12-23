@@ -55,7 +55,7 @@ These two approaches tend to produce different reports. CBT clients often descri
 
 The research is mixed, and anyone claiming one approach is clearly better is selling something.
 
-Both work. That's the starting point. For specific anxiety disorders and depression, CBT shows strong evidence. A 2022 meta-analysis in *JAMA Psychiatry* found CBT effective for panic disorder, generalized anxiety disorder, and social anxiety, clear wins. Psychodynamic therapy shows up in research too, but often in studies on longer-term outcomes and quality of life, not just symptom reduction.
+Both work. That's the starting point. For specific anxiety disorders and depression, CBT shows strong evidence, including for panic disorder, generalized anxiety disorder, and social anxiety. Psychodynamic therapy shows up in research too, but often in studies on longer-term outcomes and quality of life, not just symptom reduction.
 
 The catch: CBT's strength in research partly reflects that CBT is easier to study. You can measure anxiety before and after. You can manualize the treatment so it's consistent. Psychodynamic therapy's slower, more individualized process doesn't fit neatly into that framework.
 

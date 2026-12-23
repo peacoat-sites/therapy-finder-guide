@@ -45,11 +45,11 @@ A common misconception is that you need a therapist who shares your background. 
 
 ## Why It Matters More Than the Field Often Admits
 
-Research shows that clients from racial and ethnic minority groups terminate therapy earlier and report lower satisfaction than white clients, even when controlling for socioeconomic factors. The therapeutic alliance, that relationship between client and therapist, is the single strongest predictor of outcome across therapy types. If a client spends energy every session code-switching, educating their therapist, or managing microaggressions, that alliance erodes in real time.
+Some research suggests that clients from racial and ethnic minority groups often leave therapy earlier than white clients. The therapeutic alliance, that relationship between client and therapist, is one of the most consistent predictors of outcome across therapy types. If a client spends energy every session code-switching, educating their therapist, or managing microaggressions, that alliance erodes in real time.
 
 There are also structural problems. Collectivist cultures, including many South Asian, Middle Eastern, African, and Indigenous communities, frame mental health as a family or community matter rather than an individual one. Standard CBT's emphasis on individual autonomy and self-differentiation can feel not just foreign but actively wrong to someone raised in a culture where your choices belong to the collective. A culturally competent therapist doesn't abandon evidence-based treatment. They adapt how they apply it.
 
-Religious and spiritual identity compounds this further. Roughly 85% of the world's population identifies with a religion. If a therapist treats a client's faith as a coping mechanism to gently challenge rather than a genuine framework worth working within, that client will feel it. They may not say so. They'll just stop showing up.
+Religious and spiritual identity compounds this further. Most of the world's population identifies with a religion. If a therapist treats a client's faith as a coping mechanism to gently challenge rather than a genuine framework worth working within, that client will feel it. They may not say so. They'll just stop showing up.
 
 ---
 

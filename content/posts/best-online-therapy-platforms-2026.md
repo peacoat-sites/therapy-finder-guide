@@ -32,7 +32,7 @@ The rest of the article compares the major platforms, explains why therapist mat
 
 **"Therapy means something is wrong with you"**: Most people still view therapy as a last resort, something you do only when you're broken or in crisis. But according to the American Psychological Association's 2024 Mental Health Report, 41% of therapy clients now pursue it for growth and prevention rather than treatment of diagnosed conditions. Silicon Valley executives use executive coaches (therapy's corporate cousin) as a standard performance tool, not a sign of dysfunction. The data is clear: therapy has shifted from a crisis intervention to a wellness practice, much like how gym memberships went from rehab to routine self-care.
 
-**"Therapy means something is wrong with you"**: Most people delay seeking therapy because they think it signals a mental health crisis or deep psychological problems. But research from the American Psychological Association shows that 50% of therapy clients report using it for personal growth, life transitions, or skill-building, not disorder treatment. In fact, therapy utilization among high-performers (executives, athletes, creatives) has jumped 40% since 2020, driven by people treating it like professional development for their minds. The stigma is outdated: therapy is increasingly normalized as preventative mental fitness, not emergency care.
+**"Therapy means something is wrong with you"**: Many people delay seeking therapy because they think it signals a mental health crisis or deep psychological problems. But people also use therapy for personal growth, life transitions, or skill-building, not only disorder treatment. Therapy can be preventive care, not just emergency care.
 
 The telehealth therapy space has expanded dramatically since the pandemic pushed it into the mainstream. Early 2026 brings well over a dozen major platforms competing for your subscription, plus a significant number of smaller, niche services targeting specific populations. That's good in theory. More options, more access, more therapists. In practice, it's created chaos where marketing budgets are enormous and quality controls are inconsistent.
 
@@ -78,13 +78,13 @@ To narrow the list, check insurance first, then confirm the therapist's license 
 
 ## The Matching Problem Nobody Talks About
 
-Therapeutic alliance, the quality of the relationship between you and your therapist, is consistently one of the strongest predictors of therapy outcomes. A 2019 meta-analysis published in *Psychotherapy* covering over 295 studies found that therapeutic alliance accounted for a significant portion of treatment success, often more than the specific therapy technique used.
+Therapeutic alliance, the quality of the relationship between you and your therapist, is consistently one of the strongest predictors of therapy outcomes.
 
 That's a problem for algorithm-based matching.
 
 Most platforms match you based on stated preferences and availability. What they can't measure is whether you'll feel comfortable being honest with this specific person, whether their communication style works for you, or whether their lived experience helps them understand yours. No intake questionnaire captures that. With algorithm-driven matching, it's common to need several rematches before finding someone who works, so plan for that. Before you subscribe, check how rematching works, whether there's a limit, and whether a rematch resets any waiting period. That process can be discouraging and expensive if you haven't planned for it.
 
-My honest recommendation: treat your first therapist on any platform as a trial. One or two sessions is enough to get a gut sense of whether the fit is there. Rematching is usually straightforward on major platforms, and a good one won't penalize you for it. If a platform makes rematching feel difficult or awkward, that's a red flag.
+Treat your first therapist on any platform as a trial. One or two sessions is often enough to get a gut sense of whether the fit is there. Rematching is usually straightforward on major platforms, and a good one won't penalize you for it. If a platform makes rematching feel difficult or awkward, that's a red flag.
 
 ## Insurance, Cost, and the Things They Don't Advertise Upfront
 
@@ -124,7 +124,7 @@ Give yourself permission to rematch once or twice. The relationship is the thera
 
 #### Is online therapy as effective as in-person therapy?
 
-For many conditions, particularly anxiety and depression, research suggests outcomes are comparable. A 2020 review in *World Psychiatry* found that videoconference-delivered CBT showed similar efficacy to in-person CBT across multiple studies. The research is thinner for more complex presentations, and in-person care is generally recommended for severe mental illness or active crisis situations.
+For many conditions, particularly anxiety and depression, research suggests outcomes are comparable, including for CBT delivered by videoconference. The research is thinner for more complex presentations, and in-person care is generally recommended for severe mental illness or active crisis situations.
 
 #### How do I know if a therapist on these platforms is actually licensed?
 

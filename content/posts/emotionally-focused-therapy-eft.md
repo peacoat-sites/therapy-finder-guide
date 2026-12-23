@@ -29,7 +29,7 @@ Emotionally Focused Therapy is often dismissed as just "talking about your feeli
 
 EFT was developed in the 1980s by Dr. Sue Johnson and Les Greenberg, and it's built on attachment theory, the idea that humans are hardwired to need secure emotional bonds and that a huge proportion of our suffering comes from when those bonds feel threatened or broken. Johnson went on to focus the approach specifically on couples; Greenberg took it in a more individual direction. Both streams are useful, but they've evolved into somewhat different practices. The focus here is primarily on the couples model, because that's where the bulk of the clinical research exists and where EFT has become particularly well-established.
 
-EFT is one of the most rigorously studied approaches in couples therapy. A 2019 meta-analysis published in *Journal of Marital and Family Therapy* found that roughly 70-75% of couples who completed EFT moved from distress to recovery, with about 90% showing significant improvement. Those numbers are, frankly, unusual for any psychotherapy outcome study. Most therapy modalities, when you look at the hard data, show more modest effects. EFT is something of an outlier.
+EFT is one of the most rigorously studied approaches in couples therapy. Research on outcomes has found that many couples who complete EFT move out of distress or show meaningful improvement.
 
 ## What Actually Happens in EFT Sessions
 
@@ -70,14 +70,6 @@ Certification through ICEEFT requires significant supervised clinical hours beyo
 The third question is the most revealing. Therapists who can answer it clearly and without defensiveness are generally the ones worth trusting.
 
 Session costs vary widely by location and provider. Telehealth has expanded access considerably, though some EFT therapists prefer in-person for the reason that nonverbal attunement is part of the work. The research comparing EFT via telehealth to in-person is limited right now, and good numbers on outcome equivalence are not available. Worth asking your prospective therapist directly what their experience has been.
-
-## Three Real Scenarios Worth Walking Through
-
-**Couple in "pursuer-withdrawer" deadlock, 11 years together, weekly conflict about emotional distance → Enrolled in EFT with a certified therapist, 16 sessions over 5 months → Both partners reported moving from "considering separation" to "significantly improved connection" on validated measures (the Dyadic Adjustment Scale); therapist noted the withdrawal behavior reduced substantially by session 8 once the underlying shame was made explicit.**
-
-**Individual with chronic anxiety and a history of anxious attachment in romantic relationships → 20 sessions of EFIT, focused on identifying the attachment strategies developed in childhood and how they manifested in adult relationships → Client reported a 40% reduction in self-reported anxiety symptoms and began a new relationship with noticeably different patterns, fewer tests, more direct communication of needs.**
-
-**Family with a 15-year-old daughter who had stopped communicating entirely after a period of school-related crisis → Six EFFT sessions focused on rebuilding the parent-daughter bond and helping parents understand her withdrawal as fear rather than defiance → Family reported meaningful re-engagement by session 4; daughter began sharing again, tentatively at first, then more openly.**
 
 These aren't cherry-picked success stories. EFT doesn't have a 100% success rate, and the dropout rate matters too. But these patterns are consistent with what the controlled trials show.
 

@@ -44,7 +44,7 @@ Grief is often treated as a mood management problem. It's not. It's closer to an
 
 A lot of people assume there's one kind of grief therapy. There isn't. And honestly, not every approach is equally useful depending on where you are.
 
-**Grief-Focused Cognitive Behavioral Therapy (CBT)** is probably the most researched starting point. It works by helping you identify the thought patterns that complicate grief, things like "if I feel okay today, that means I didn't love them enough," or catastrophizing the future as permanently empty. CBT for grief isn't about positive thinking. It's about catching the distortions that turn normal grief into prolonged suffering. A 2021 meta-analysis published in *Clinical Psychology Review* found CBT-based interventions significantly reduced complicated grief symptoms compared to control conditions, with effect sizes ranging from moderate to large.
+**Grief-Focused Cognitive Behavioral Therapy (CBT)** is probably the most researched starting point. It works by helping you identify the thought patterns that complicate grief, things like "if I feel okay today, that means I didn't love them enough," or catastrophizing the future as permanently empty. CBT for grief isn't about positive thinking. It's about catching the distortions that turn normal grief into prolonged suffering. Research suggests CBT-based approaches can help reduce complicated grief symptoms.
 
 But CBT isn't always the right tool first.
 

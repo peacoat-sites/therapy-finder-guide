@@ -38,7 +38,7 @@ Art therapy is a distinct mental health profession, not a creative hobby dressed
 
 Here's what separates art therapy from, say, an art class or a coloring book you buy for stress relief (though those things aren't worthless, just different): the art-making itself is therapeutic, but the therapeutic relationship and the clinical processing around the image are what produce lasting change. You're not making something pretty. You're making something *informative*, both to you and to the clinician.
 
-The theoretical underpinnings draw from psychodynamic theory, attachment theory, and cognitive-behavioral frameworks depending on the therapist's orientation. A 2016 study published in the *Journal of Affective Disorders* found significant reductions in depression and anxiety symptoms among adults who received art therapy compared to control groups. The effect sizes weren't enormous, but they were clinically meaningful, and the research has only grown since then. As of 2026, the American Art Therapy Association cites over 100 peer-reviewed studies supporting its efficacy across populations ranging from cancer patients to veterans with PTSD.
+The theoretical underpinnings draw from psychodynamic theory, attachment theory, and cognitive-behavioral frameworks depending on the therapist's orientation. Some research suggests art therapy can help reduce symptoms of depression and anxiety in adults. As of 2026, the American Art Therapy Association cites over 100 peer-reviewed studies supporting its efficacy across populations ranging from cancer patients to veterans with PTSD.
 
 ## Who It's Actually For
 
@@ -61,14 +61,6 @@ People always want to know this, and the honest answer is: it varies considerabl
 
 A session is usually 50-60 minutes. The therapist might offer a prompt ("Can you make an image of what anxiety feels like in your body right now?") or might leave it completely open. You work with whatever materials are available, which can range from colored pencils and watercolors to clay, collage, or even digital tools. You don't finish a masterpiece. That's not the goal. Then you talk about the image: what you notice, what surprised you, what you'd want to change. The therapist reflects, asks questions, and begins to connect the visual content to the therapeutic work you're doing together.
 
-For example, a 34-year-old woman had been unable to talk directly about a difficult relationship with her mother for months of traditional talk therapy. Her art therapist asked her to create a collage representing "home." She brought in images of cold colors, empty rooms, a locked door. What she couldn't say in a sentence, she assembled in 20 minutes.
-
-The therapist used that collage as a starting point for several subsequent sessions, exploring each image element.
-
-Within eight weeks, the client had begun directly naming experiences from her childhood she hadn't been able to access verbally. Her GAD symptom scores (measured by the GAD-7 scale) dropped from a 14 (moderate) to a 7 (mild) over that period.
-
-That's not magic. That's a clinical tool working as intended.
-
 ## Finding a Qualified Art Therapist
 
 This is where practical guidance helps, because the referral landscape is confusing.
@@ -76,12 +68,6 @@ This is where practical guidance helps, because the referral landscape is confus
 Start with the ATCB's directory at the Art Therapy Credentials Board website (atcb.org), which lists credentialed practitioners by location. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) also lets you filter by "art therapy" as a specialty, though credentials should still be verified directly, since the listing process doesn't verify specialization claims independently.
 
 Cost, as of July 2026, varies widely. Private-pay art therapy sessions typically run anywhere from $100 to $200 per session depending on location and experience level. Some art therapists accept insurance; many don't. Community mental health centers sometimes offer art therapy groups, which are significantly more affordable. If cost is a barrier, ask directly. Many clinicians offer sliding scale fees, and they'd rather work with you than not at all.
-
-For example, a community mental health clinic in Chicago ran a six-week open-enrollment art therapy group for adults with depression. 22 participants, one licensed ATR, 90-minute group sessions.
-
-Participants completed PHQ-9 depression screens at intake and discharge.
-
-The average PHQ-9 score dropped from 16.4 to 11.1 across the group, a clinically significant reduction, at a participant cost of $0 because the group was grant-funded.
 
 Group art therapy is underutilized and underappreciated. Worth asking about.
 

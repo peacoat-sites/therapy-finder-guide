@@ -35,7 +35,7 @@ That gap can be the difference between real progress and quietly quitting therap
 
 Being affirming isn't a certification. There's no single governing body that awards a "queer-affirming" credential and then monitors whether the therapist is actually living up to it. A therapist can check the "LGBTQ+" box on their Psychology Today profile and still operate from frameworks that center heterosexuality or cisgender experience as the default.
 
-What affirming practice *should* look like, according to guidelines from the American Psychological Association (updated most recently in 2021 for transgender and gender diverse people), includes actively working to understand a client's identity rather than treating it as incidental. An affirming therapist doesn't just avoid saying harmful things. They understand concepts like minority stress, the psychological weight of living in a world that routinely questions your legitimacy. They've done their own reading on the specific stressors facing bisexual people (who experience higher rates of anxiety and depression than both straight and gay people, per a 2013 study in the *Journal of Bisexuality*), trans and nonbinary individuals, queer people of color, and others whose identities intersect in ways that demand a more careful clinical approach.
+What affirming practice *should* look like, according to guidelines from the American Psychological Association, includes actively working to understand a client's identity rather than treating it as incidental. An affirming therapist doesn't just avoid saying harmful things. They understand concepts like minority stress, the psychological weight of living in a world that routinely questions your legitimacy. They've done their own reading on the specific stressors facing bisexual people (who often report higher rates of anxiety and depression than both straight and gay people), trans and nonbinary individuals, queer people of color, and others whose identities intersect in ways that demand a more careful clinical approach.
 
 Tolerant means they won't say anything offensive. Affirming means they've actually done the homework.
 
@@ -43,7 +43,7 @@ Tolerant means they won't say anything offensive. Affirming means they've actual
 
 This is the part that doesn't get said enough.
 
-A therapist who is uncomfortable with LGBTQ identity, or who holds religious or cultural beliefs that conflict with that identity, can do real harm, even without intending to. Research published in the *Journal of Counseling Psychology* in 2018 found that clients who experienced therapist-expressed disapproval of their LGBTQ identity reported significantly worse mental health outcomes than clients who had no therapy at all. Let that sit for a second. No therapy was better than the wrong therapy.
+A therapist who is uncomfortable with LGBTQ identity, or who holds religious or cultural beliefs that conflict with that identity, can do real harm, even without intending to. A client who senses disapproval of who they are from their own therapist may leave feeling worse, so the wrong therapist is not automatically better than none.
 
 That's not meant to scare you away from getting help. It means that the *who* matters enormously, and spending a few extra days finding the right person is worth the wait.
 
