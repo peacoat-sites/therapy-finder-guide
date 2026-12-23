@@ -1,8 +1,8 @@
 ---
-title: "30 Days to Better Parent-Teen Relationships With Family Therapy"
+title: "Family Therapy for Parent-Teen Conflict: What to Expect"
 date: 2026-11-16T16:03:08.230494+00:00
 draft: false
-description: "Learn how family therapy resolves parent-teen conflict in 30 days. Expert techniques to improve communication and rebuild trust with your teenager."
+description: "See how family therapy approaches parent-teen conflict, what happens in the first sessions, and when it fits better than individual therapy."
 image: "/img/heroes/23495751.jpg"
 categories: ["Relationship"]
 tags: ["family therapy", "teens", "parenting"]

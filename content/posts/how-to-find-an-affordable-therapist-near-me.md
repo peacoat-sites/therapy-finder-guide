@@ -103,9 +103,9 @@ Therapy once a week is 45 minutes out of 10,080. What you do in the other 10,035
 
 A few worth having:
 
-CBT-based workbooks like *The Feeling Good Handbook* by David D. Burns are grounded in the same cognitive behavioral therapy model that clinicians use for depression and anxiety. Using one between sessions isn't a replacement for therapy, it's an extension of it. (Available on [Amazon](https://amzn.to/3Tz5Pqk); note that this site may earn a commission on purchases.)
+CBT-based workbooks like *The Feeling Good Handbook* by David D. Burns are grounded in the same cognitive behavioral therapy model that clinicians use for depression and anxiety. Using one between sessions isn't a replacement for therapy, it's an extension of it.
 
-Mindfulness tools like a guided meditation app or a dedicated mindfulness journal can help with anxiety regulation, sleep, and emotional reactivity. The research on mindfulness for stress reduction is solid. If your therapist is incorporating acceptance-based approaches like ACT (Acceptance and Commitment Therapy), a companion workbook like *The Happiness Trap* by Russ Harris can reinforce that work significantly. ([Amazon link](https://amzn.to/3Vp9iFd); commission may apply.)
+Mindfulness tools like a guided meditation app or a dedicated mindfulness journal can help with anxiety regulation, sleep, and emotional reactivity. The research on mindfulness for stress reduction is solid. If your therapist is incorporating acceptance-based approaches like ACT (Acceptance and Commitment Therapy), a companion workbook like *The Happiness Trap* by Russ Harris can reinforce that work significantly.
 
 These tools work best as adjuncts, not replacements. A workbook won't do what a skilled clinician does. But used intentionally, they can help you get more out of every session.
 

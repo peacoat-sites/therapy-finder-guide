@@ -200,3 +200,6 @@
 # auto 2026-12-20: old URLs still requested (GA4 404 report)
 /therapy-for-divorce/ /counseling-for-divorce-and-separation/ 301
 /therapy-for-divorce /counseling-for-divorce-and-separation/ 301
+# 2026-12-23: old article addresses still requested
+/adventure-therapy-teens/ /teen-therapy-options/ 301
+/adventure-therapy-teens /teen-therapy-options/ 301
