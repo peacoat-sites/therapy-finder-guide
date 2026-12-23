@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Start TRICARE therapy",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "3": "A provider who says they \"take TRICARE\" but isn't authorized, a lapsed DEERS record, or an assumption that Prime and Select rules are the same. Any one of these can turn into a denied claim."
+  }
+ }
+}
