@@ -72,4 +72,8 @@ Thoughts of suicide or self-harm don't wait for a score. Call or text 988 immedi
 
 If your results point toward professional support, you have more paths than you probably think. Many therapists charge on a sliding scale. Telehealth lets you work from home. Our guide to [finding a therapist](/how-to-find-a-therapist/) walks you through the options, what a first appointment looks like, and which type of therapy might fit your situation. Treatment for depression works. Making the call is the hardest part.
 
+## Further reading
+
+- [Caring for Your Mental Health (National Institute of Mental Health)](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health)
+
 *This content is provided for informational and educational purposes only. It does not constitute medical advice and is not a substitute for professional mental health care. Always discuss screening results with a qualified healthcare provider.*

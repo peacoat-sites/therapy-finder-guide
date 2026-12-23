@@ -63,3 +63,9 @@ First is using modality as identity rather than tool. "I'm a CBT therapist" mean
 Second is underestimating the cost of dropout. If someone can't afford $150 per session, they won't show up consistently, and brief modalities like CBT and EMDR require consistency. Sometimes longer, cheaper psychodynamic work is more accessible, or you need to find sliding-scale options.
 
 Third is assuming evidence equals fit. The strongest evidence doesn't mean the best choice for your client. A person with OCD and perfectionism might benefit from CBT's exposure protocols, but they might need the relational depth of psychodynamic work to address the underlying self-worth issues that fuel the OCD. Evidence informs; it doesn't dictate.
+
+## Further reading
+
+- [Network meta-analysis of 331 randomized trials of psychotherapies for depression (PubMed)](https://pubmed.ncbi.nlm.nih.gov/34002502/)
+- [Hofmann et al. (2012), Cognitive Therapy and Research: The Efficacy of Cognitive Behavioral Therapy: A Review of Meta-analyses](https://doi.org/10.1007/s10608-012-9476-1)
+- [Leichsenring & Rabung (2011), Psychodynamic Psychotherapy Research: Effectiveness of Long-Term Psychodynamic Psychotherapy: First Meta-Analytic Evidence and Its Discussion](https://doi.org/10.1007/978-1-60761-792-1_3)

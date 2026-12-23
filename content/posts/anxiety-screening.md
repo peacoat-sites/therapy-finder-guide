@@ -67,4 +67,9 @@ Our guide to [finding a therapist](/how-to-find-a-therapist/) walks you through 
 
 Anxiety is treatable. Millions of people have gotten real relief through therapy. You can too.
 
+## Further reading
+
+- [How Psychologists Help with Anxiety Disorders (American Psychological Association)](https://www.apa.org/topics/anxiety/disorders)
+- [Mental Health (American Psychological Association)](https://www.apa.org/topics/mental-health)
+
 *This page is for informational purposes only and does not constitute medical advice or a mental health diagnosis. Results should always be discussed with a qualified healthcare provider.*

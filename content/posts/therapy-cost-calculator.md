@@ -66,3 +66,9 @@ Therapist offices often have someone who can verify your benefits before you wal
 Therapy is one of the best investments you can make in your future. Once you actually know what it costs, the first appointment stops feeling impossible. Our guide to [finding a therapist](/how-to-find-a-therapist/) walks you through the next steps.
 
 *Cost estimates provided by this calculator are for general planning purposes only. Actual costs depend on your specific insurance plan, provider, and location. Always verify your benefits directly with your insurance company before beginning treatment.*
+
+## Further reading
+
+- [Mental Health and Substance Abuse Coverage (HealthCare.gov)](https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/)
+- [Mental Health Parity Fact Sheet (CMS)](https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/mhpaea_factsheet)
+- [NAMI HelpLine (National Alliance on Mental Illness)](https://www.nami.org/Support-Education/NAMI-HelpLine)
