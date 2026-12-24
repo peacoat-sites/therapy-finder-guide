@@ -2,7 +2,7 @@
 title: "Why Group Therapy Works Better Than Solo Sessions"
 date: 2026-05-24T12:27:25.440937+00:00
 draft: false
-description: "Group therapy offers emotional support, reduces isolation, and provides affordable mental health treatment through shared experiences with others facing similar"
+description: "Group therapy offers emotional support, reduces isolation, and provides affordable mental health treatment through shared experiences with others."
 image: "/img/heroes/5711158.jpg"
 categories: ["Therapy Types"]
 tags: ["group therapy", "cost"]

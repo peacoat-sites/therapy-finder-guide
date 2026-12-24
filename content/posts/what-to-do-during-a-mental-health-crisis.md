@@ -2,7 +2,7 @@
 title: "Your Mental Health Crisis Action Plan: 5 Steps"
 date: 2026-06-06T15:02:00.629024+00:00
 draft: false
-description: "Learn what steps to take during a mental health crisis, including how to stay safe, who to call for help, and when to seek emergency support for yourself or oth"
+description: "Learn what steps to take during a mental health crisis, including how to stay safe and who to call for help."
 image: "/img/heroes/5699746.jpg"
 categories: ["Crisis"]
 tags: ["crisis support", "stress"]

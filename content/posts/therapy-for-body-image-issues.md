@@ -2,7 +2,7 @@
 title: "Therapy for Body Image Issues: Evidence-Based Approaches"
 date: 2026-06-14T15:27:25.414491+00:00
 draft: false
-description: "Struggling with body image issues? Discover how therapy can help you build a healthier relationship with your body, boost confidence, and improve your overall w"
+description: "Struggling with body image issues? Discover how therapy can help you build a healthier relationship with your body and boost confidence."
 image: "/img/heroes/37894683.jpg"
 categories: ["Conditions"]
 tags: ["therapy types", "anxiety"]

@@ -2,7 +2,7 @@
 title: "How to Find the Right Eating Disorder Therapist"
 date: 2026-06-12T16:32:54.171790+00:00
 draft: false
-description: "Discover effective therapy options for eating disorders, including CBT, DBT and family-based treatment, to support lasting recovery and improve your mental heal"
+description: "Discover effective therapy options for eating disorders, including CBT, DBT and family-based treatment, to support lasting recovery."
 image: "/img/heroes/5842232.jpg"
 categories: ["Conditions"]
 tags: ["finding a therapist", "therapy types"]

@@ -2,7 +2,7 @@
 title: "Find Free Mental Health Support Through SAMHSA"
 date: 2026-05-27T13:57:09.892844+00:00
 draft: false
-description: "Learn about SAMHSA mental health resources, including crisis hotlines, treatment locators, and support programs to help individuals and families find care and r"
+description: "Learn about SAMHSA mental health resources, including crisis hotlines, treatment locators, and support programs for individuals and families."
 image: "/img/heroes/5699437.jpg"
 categories: ["Resources"]
 tags: ["crisis support", "finding a therapist", "cost"]

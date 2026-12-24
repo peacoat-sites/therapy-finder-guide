@@ -2,7 +2,7 @@
 title: "How Co-Parenting Therapy Rebuilds Trust Between Exes"
 date: 2026-06-13T15:21:04.942686+00:00
 draft: false
-description: "Discover how co-parenting therapy helps separated parents communicate better, reduce conflict, and prioritize their children's well-being with professional guid"
+description: "Discover how co-parenting therapy helps separated parents communicate better, reduce conflict, and put their children's well-being first."
 image: "/img/heroes/5699421.jpg"
 categories: ["Relationship"]
 tags: ["family therapy", "parenting", "couples therapy"]

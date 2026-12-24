@@ -2,7 +2,7 @@
 title: "Gottman Method Couples Therapy: Does It Work?"
 date: 2026-07-03T15:37:09.061675+00:00
 draft: false
-description: "Learn about the Gottman method in couples therapy. Discover evidence-based techniques to improve communication, resolve conflict, and strengthen your relationsh"
+description: "Learn about the Gottman method in couples therapy and the evidence-based techniques it uses to improve communication and resolve conflict."
 image: "/img/heroes/8575567.jpg"
 categories: ["Relationship"]
 tags: ["couples therapy", "therapy types"]

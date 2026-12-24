@@ -2,7 +2,7 @@
 title: "How Play Therapy Helps Children Process Emotions"
 date: 2026-06-12T16:34:40.374182+00:00
 draft: false
-description: "Discover how play therapy helps children express emotions, overcome trauma, and improve behaviour through guided, therapeutic play techniques with trained profe"
+description: "Discover how play therapy helps children express emotions, overcome trauma, and improve behaviour through guided, therapeutic play techniques."
 image: "/img/heroes/7296459.jpg"
 categories: ["Specialized"]
 tags: ["children", "trauma", "therapy types"]

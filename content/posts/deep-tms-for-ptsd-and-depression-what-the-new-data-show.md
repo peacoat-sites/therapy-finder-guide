@@ -2,7 +2,7 @@
 title: "Deep TMS for PTSD and Depression: What the New Data Show"
 date: 2026-07-07T16:04:38.793224+00:00
 draft: false
-description: "Deep TMS is showing promising results for PTSD and depression. Explore the latest clinical data, how the treatment works, and what it means for patients seeking"
+description: "Deep TMS is showing promising results for PTSD and depression. Explore the latest clinical data and how the treatment works for patients."
 image: "/img/heroes/5042606.jpg"
 categories: ["trending"]
 tags: ["ptsd", "depression", "therapy types"]

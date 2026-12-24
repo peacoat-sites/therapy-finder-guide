@@ -2,7 +2,7 @@
 title: "Psilocybin Therapy Is at the FDA's Door. Will Insurance Pay?"
 date: 2026-11-22T21:52:15.085770+00:00
 draft: false
-description: "Psilocybin therapy approaches FDA approval. Explore whether insurance will cover this breakthrough treatment and what it means for patients seeking mental healt"
+description: "Psilocybin therapy could reach an FDA decision soon. See whether insurance is likely to pay and what that means for patients."
 image: "/img/heroes/7176296.jpg"
 categories: ["trending"]
 tags: ["psychedelics", "insurance"]

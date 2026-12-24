@@ -2,7 +2,7 @@
 title: "Bill Would Widen Medicaid Coverage for Foster Youth Therapy"
 date: 2026-12-13T05:24:30.902735+00:00
 draft: false
-description: "Bill Would Widen Medicaid Coverage for Foster Youth Therapy. Learn how proposed legislation expands mental health services and support for vulnerable youth in c"
+description: "A proposed bill would expand Medicaid coverage for therapy services for foster youth, improving mental health support for vulnerable young people."
 image: "/img/heroes/4100638.jpg"
 categories: ["trending"]
 tags: ["medicaid", "children", "insurance"]

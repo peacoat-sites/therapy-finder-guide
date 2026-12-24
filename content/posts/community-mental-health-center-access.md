@@ -2,7 +2,7 @@
 title: "How to Find Mental Health Care in Your Community"
 date: 2026-05-18T04:07:32.239547+00:00
 draft: false
-description: "Discover how community mental health centers provide accessible, affordable care for all. Learn about services, eligibility, locations, and how to get the suppo"
+description: "Discover how community mental health centers provide accessible, affordable care for all."
 image: "/img/heroes/7176300.jpg"
 categories: ["Cost & Access"]
 tags: ["finding a therapist", "cost", "insurance"]

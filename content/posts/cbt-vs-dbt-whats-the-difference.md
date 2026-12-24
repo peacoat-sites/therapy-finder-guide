@@ -3,7 +3,7 @@ title: "CBT vs DBT: What the Difference Means for You"
 date: 2026-08-07T14:34:36.704852+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Compare cognitive behavioral therapy and dialectical behavior therapy. Learn the key differences, effectiveness rates, and which treatment suits different menta"
+description: "Compare cognitive behavioral therapy and dialectical behavior therapy."
 image: "/img/heroes/5699435.jpg"
 categories: ["Therapy Types"]
 tags: ["cbt", "dbt", "therapy types"]

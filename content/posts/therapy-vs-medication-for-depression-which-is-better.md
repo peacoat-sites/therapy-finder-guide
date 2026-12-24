@@ -2,7 +2,7 @@
 title: "Why Therapy Often Works Better Than Depression Medication"
 date: 2026-06-07T15:15:33.212592+00:00
 draft: false
-description: "Discover whether therapy or medication works best for depression. Compare effectiveness, benefits, and side effects to help you make the right treatment choice "
+description: "Discover whether therapy or medication works best for depression, comparing effectiveness, benefits, and side effects to guide your choice."
 image: "/img/heroes/16051954.jpg"
 categories: ["Therapy Types"]
 tags: ["depression", "medication", "therapy types"]
