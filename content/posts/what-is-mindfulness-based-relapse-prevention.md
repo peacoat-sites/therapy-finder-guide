@@ -14,7 +14,7 @@ slug: "what-is-mindfulness-based-relapse-prevention"
 affiliate_disclosure: true
 faqs:
   - q: "Is MBRP the same as regular mindfulness meditation?"
-    a: "No. It uses meditation, but every practice is tied to recovery: cravings, triggers, high-risk situations"
+    a: "No. It uses meditation, but every practice is tied to recovery: cravings, triggers, and high-risk situations."
 ---
 
 Mindfulness-Based Relapse Prevention (MBRP) is a structured, group-based aftercare program that teaches people in recovery from substance use to notice cravings, difficult emotions, and automatic habits without immediately acting on them. It combines relapse prevention skills from cognitive-behavioral therapy with mindfulness practices like meditation and body awareness. It typically runs eight weekly group sessions, and it's designed for people who've already stopped or significantly cut back, not as a first-line detox or crisis service.
