@@ -1,5 +1,5 @@
 ---
-title: "Best Therapy for Anxiety: Which Types Have the Strongest Evidence"
+title: "Best Therapy for Anxiety: Which Types Have the Strongest Evidence?"
 date: 2026-07-09T16:14:15.232251+00:00
 description: "Cognitive behavioral therapy has the strongest support for anxiety. See results by type, how long gains last, and what to ask a therapist."
 image: "/img/heroes/6255877.jpg"
