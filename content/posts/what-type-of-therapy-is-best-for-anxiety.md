@@ -1,9 +1,7 @@
 ---
-title: "Best Therapy Types for Anxiety: 5 Proven Options"
+title: "Best Therapy for Anxiety: Which Types Have the Strongest Evidence"
 date: 2026-07-09T16:14:15.232251+00:00
-lastmod: 2026-12-21T16:00:00Z
-draft: false
-description: "Therapy for depression and anxiety: ACT and MBCT are the options listed for both, with CBT the usual start for anxiety. See how they compare."
+description: "Cognitive behavioral therapy has the strongest support for anxiety. See results by type, how long gains last, and what to ask a therapist."
 image: "/img/heroes/6255877.jpg"
 categories: ["Therapy Types"]
 tags: ["anxiety", "cbt", "therapy types"]
@@ -12,107 +10,121 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "what-type-of-therapy-is-best-for-anxiety"
-affiliate_disclosure: true
 faqs:
-  - q: "How long does therapy for anxiety usually take to work?"
-    a: "Most people doing CBT for anxiety see meaningful improvement within 8-12 sessions if the therapy is a good fit. That's roughly 2-3 months of weekly appointments. Some conditions, like OCD or trauma-based anxiety, typically require longer treatment, often 16-24 sessions minimum. If you're 10 sessions in and feel no movement at all, that's worth raising directly with your therapist."
-  - q: "Can medication and therapy be used together for anxiety?"
-    a: "Yes, and for moderate-to-severe anxiety, combination treatment often outperforms either alone. SSRIs (like sertraline or escitalopram) are most commonly prescribed alongside CBT. The main practical consideration: medication can reduce anxiety enough that you can actually engage with exposure work, which some people struggle to do when anxiety is at its peak. Talk to a prescribing psychiatrist or your primary care doctor about whether that applies to your situation."
-  - q: "Is online therapy as effective as in-person for anxiety?"
-    a: "For CBT specifically, the evidence says yes. A 2020 Cochrane review found no clinically significant difference in outcomes. The bigger issue is fit: some people find the video format less comfortable for emotional disclosure, which can slow the work. If you try it and it feels awkward after 3-4 sessions, that's worth naming with your therapist, not a reason to quit therapy altogether."
-  - q: "What if I can't afford therapy right now?"
-    a: "Don't write yourself off. University training clinics offer sliding-scale fees, often as low as $20-40 a session, with supervised graduate students who are frequently excellent. Community mental health centers operate on sliding scales too. NAMI's helpline can point you toward low-cost local resources. If those still aren't accessible, a structured self-help workbook based on CBT has actual evidence behind it as a stand-alone intervention for mild-to-moderate anxiety."
-  - q: "Should I try to diagnose my type of anxiety before finding a therapist?"
-    a: "It helps to come in with observations rather than a diagnosis. Notice patterns: does your anxiety spike in social situations specifically, or is it constant and diffuse? Does it follow triggers you can name, or does it seem to come from nowhere? That information helps a clinician figure out what they're working with quickly. You don't need to have it figured out in advance; that's their job. But the more specific you can be about when and how your anxiety shows up, the faster you'll get a useful answer."
-  - q: "What type of therapy is best for anxiety?"
-    a: "CBT is the usual starting point for generalized anxiety, social anxiety, panic disorder, and specific phobias. ERP is the specific variant needed for OCD, EMDR is often used for trauma-related anxiety, and ACT is a common next option if CBT does not suit you."
+  - q: "Is therapy worth it for anxiety?"
+    a: "For many people with an anxiety disorder, it is. A review of 41 placebo-controlled trials found that CBT worked moderately better than placebo, though not everyone responds."
+  - q: "Is ACT as good as CBT for anxiety?"
+    a: "It may be. A 2015 review found no clear difference between them, but it pooled people with many kinds of mental and physical health problems, so it can't settle the question for each type of anxiety."
+  - q: "Can anxiety come back after CBT?"
+    a: "Yes, it can. A 2020 review found relapse rates of 0% to 14% after 3 to 12 months, but only six trials reported them, mostly for panic disorder."
+  - q: "Is group CBT as effective as one-on-one CBT?"
+    a: "A 2018 review found individual CBT had stronger effects than group CBT for social anxiety disorder and PTSD. The National Institute of Mental Health notes that group CBT can still offer unique benefits for social anxiety."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+Cognitive behavioral therapy (CBT), especially with exposure practice, is the best-supported place to start for most anxiety disorders. Therapy is often worth trying if worry or fear is getting in the way of your life, though it helps some people much more than others.
 
-Most articles about anxiety therapy do one of two things: they list every therapy type in existence and call them all "effective," or they push CBT as the obvious winner without explaining why, when it's actually not the right fit for a meaningful slice of anxious people. Neither approach helps you make a real decision.
+CBT helps you notice and question unhelpful thoughts and change the behaviors that keep anxiety going. Exposure is a part of CBT in which you [practice facing feared things](https://www.nimh.nih.gov/health/topics/psychotherapies) in a supportive setting, until the fear goes down over time.
 
-So let's do this properly.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Cognitive behavioral therapy (CBT), often built around exposure, is the usual first choice for anxiety disorders and has strong trial support.</li><li style="margin:5px 0">CBT's average advantage over placebo is moderate, so it helps many people but doesn't work for everyone.</li><li style="margin:5px 0">Gains generally hold for up to a year, while longer-term results are less certain and differ by type of anxiety.</li><li style="margin:5px 0">If therapy isn't helping after a reasonable time, talk with your therapist about changing the approach or seeing someone else.</li></ul></div>
 
-Anxiety isn't a single thing, and treatment isn't one-size-fits-all, even though the research landscape narrows it down considerably. There are better and worse starting points. Many people spend months in the wrong type of therapy because they weren't told upfront what approach fits their specific anxiety.
+## How well CBT works for anxiety
 
-## The Short Answer (Before We Get Into It)
+A [2018 review of 41 randomized trials](https://pubmed.ncbi.nlm.nih.gov/29451967/) with 2,843 people compared CBT with a placebo, meaning a stand-in pill or a stand-in talking treatment. This is a demanding test.
 
-For most people with generalized anxiety, [social anxiety](/therapy-for-social-anxiety/), panic disorder, or specific phobias, the usual starting point is Cognitive Behavioral Therapy. CBT has more randomized controlled trial support than any other modality for anxiety disorders. Many people improve with it. That's not magic, and it doesn't work for everyone, but it's a well-supported place to start.
+CBT came out moderately ahead on the main anxiety problem being treated. The odds of responding to treatment were about three times as high with CBT as with placebo. That doesn't mean three out of four people got better, or that any one person will.
 
-That said, "most people" isn't you. And there's a real argument for starting somewhere different depending on what's driving your anxiety, what your history looks like, and, frankly, what you'll actually stick with.
+Benefits for other anxiety symptoms, depression and quality of life were smaller.
 
-## CBT: What It Actually Does (Not What People Think)
+Results varied by condition:
 
-The popular summary of CBT is "change your thoughts, feel better." That's reductive to the point of being misleading. What CBT really does is teach you to identify the relationship between thoughts, physical sensations, and behaviors, then systematically test whether your catastrophic predictions actually come true.
+- **Strongest:** obsessive-compulsive disorder (OCD), generalized anxiety and acute stress disorder showed large effects.
+- **Weaker:** post-traumatic stress disorder (PTSD), social anxiety and panic disorder showed small to moderate effects.
 
-In practice, that means structured homework. Thought records. Exposure hierarchies. It's not comfortable, and it's not meant to be. Early in a CBT course for panic disorder, your therapist might ask you to deliberately induce the sensations you fear, like spinning in a chair to trigger dizziness, as a way of proving to your nervous system that the sensation itself isn't dangerous. This is called interoceptive exposure, and it can sound cruel when you first hear about it. It isn't. The therapist introduces it gradually, explains the reasoning first, and you stay in control of the pace. The evidence behind it is strong. If a therapist proposes it, ask how the exercises will be sequenced and what you can do if one feels like too much.
+People who finished treatment did better than the full group who started it. In PTSD studies, 29% dropped out of CBT compared with about 17% on placebo. Dropout didn't differ for the other conditions.
 
-CBT for anxiety typically runs 12-20 sessions. Weekly, 50 minutes. You'll know within 6-8 sessions whether it's moving the needle. If it's not, that's useful information.
+Treatments built mainly on exposure had bigger effects than those focused on thoughts, but the gap was small enough that it could be due to chance.
 
-## When CBT Isn't the Right Starting Point
+OCD has its own approach to exposure, covered in [how exposure therapy treats OCD](/therapy-for-ocd/).
 
-Here's where a lot of standard advice quietly drops the ball.
+## Usual first choice by type of anxiety
 
-If your anxiety is rooted in trauma, specifically if you've noticed that your anxiety spikes in response to triggers linked to a past experience, starting with traditional CBT can sometimes feel like building on sand. You're trying to restructure thoughts while an unprocessed trauma response keeps flooding the system.
+| Type | Usual first choice | CBT results up to a year | Medicines that may come up |
+|---|---|---|---|
+| Generalized anxiety | CBT; ACT is another option | Better than comparison groups, though by a small margin in some analyses | SSRIs, SNRIs, buspirone, benzodiazepines |
+| Panic disorder | CBT with exposure to feared body sensations | Better, by a small margin | SSRIs, SNRIs, benzodiazepines, sometimes beta-blockers |
+| Social anxiety | CBT with exposure; ACT is another option | Better, by a small to medium margin | SSRIs, SNRIs, beta-blockers, benzodiazepines |
+| Specific phobias | CBT built around exposure | Better, by a medium or larger margin | Ask a health care provider |
 
-For trauma-driven anxiety, EMDR (Eye Movement Desensitization and Reprocessing) has strong evidence and often produces progress that talk-based approaches miss. When generalized anxiety turns out to stem from complex PTSD, switching to EMDR can produce measurable change relatively quickly. The question is worth asking upfront: could there be underlying trauma here?
+The National Institute of Mental Health (NIMH) describes CBT as a common, well-studied choice for [generalized anxiety](https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad), [panic disorder](https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms) and [social anxiety](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness). The page on [social anxiety treatment](/therapy-for-social-anxiety/) goes into more detail.
 
-Similarly, if you have OCD, please don't let anyone give you generic CBT. You need a specific variant: ERP, or Exposure and Response Prevention. Standard CBT's cognitive restructuring component can actually backfire in OCD by feeding the very reassurance-seeking that keeps the disorder alive. ERP is different. It's harder, more deliberate, and when delivered by someone trained in it, it works. The International OCD Foundation maintains a therapist directory specifically for this.
+If you aren't sure which type fits, a primary care doctor, psychiatrist, psychologist or clinical social worker can assess you and check for physical causes.
 
-And if your anxiety is primarily showing up in your body, as chronic tension, IBS, pain flare-ups, sleep disruption, somatic therapies or mindfulness-based approaches may be a better fit, possibly in combination with CBT.
+## How long the gains last
 
-## The Contenders: A Realistic Comparison
+A [2020 review of 69 trials](https://pubmed.ncbi.nlm.nih.gov/31758858/) followed results in 4,118 adult outpatients. CBT stayed ahead of comparison groups, such as waiting lists or usual care, for up to 12 months after treatment ended. Most of the trials were of low quality, so treat the exact sizes with caution.
 
-Here's how the main therapy types stack up for anxiety, as of July 2026, based on current evidence and clinical practice:
+At a year or more, the picture changed:
 
-| Therapy Type | Best For | Typical Duration | Evidence Strength | Key Limitation |
-|---|---|---|---|---|
-| CBT | GAD, Social Anxiety, Panic Disorder, Specific Phobias | 12-20 sessions | Very strong | Requires homework commitment |
-| ERP (CBT variant) | OCD, contamination fears | 16-20 sessions | Very strong | Must find OCD-specialist therapist |
-| EMDR | Trauma-related anxiety, PTSD | 8-12 sessions (often) | Strong | Less evidence for non-trauma anxiety |
-| ACT (Acceptance & Commitment Therapy) | GAD, anxiety + depression, values conflicts | 8-16 sessions | Strong | More abstract; doesn't suit everyone |
-| DBT Skills | Anxiety with emotional dysregulation | 6 months+ | Moderate for anxiety specifically | Typically intensive; group component |
-| Mindfulness-Based CBT (MBCT) | Recurrent anxiety, anxiety + depression | 8 weeks (group) | Moderate-strong | Better for relapse prevention than acute anxiety |
-| Psychodynamic Therapy | Anxiety with unclear origins, relationship patterns | Variable, often longer | Moderate | Slower results; less structured |
+- Generalized anxiety still showed a small benefit.
+- Social anxiety showed a small to medium benefit, based on only three studies.
+- PTSD showed a large benefit, based on five studies.
+- Panic disorder showed no clear advantage.
+- Phobias and OCD had too little data to judge.
 
-ACT deserves a specific mention because it's underused. Where CBT asks you to challenge and change anxious thoughts, ACT asks you to change your relationship with them. You're not trying to eliminate anxiety; you're learning to do what matters to you even while anxiety is present. For people who've tried CBT and found the thought-restructuring piece frustrating or unconvincing, ACT is often the next best bet. Some people respond to its frame much faster.
+Ask your therapist how you'll keep practicing after sessions end and what to do if symptoms return.
 
-## What therapy works for depression and anxiety together?
+## ACT and other options
 
-Two approaches in this comparison are specifically listed for anxiety that comes with depression: Acceptance and Commitment Therapy (ACT) and Mindfulness-Based CBT (MBCT). CBT is still the usual starting point for anxiety disorders themselves, so it is worth asking a therapist how they would handle both problems at once.
+Acceptance and commitment therapy (ACT) focuses less on disputing anxious thoughts. It teaches you to accept them without judgment while you do things that matter to you.
 
-- **ACT:** Suited to generalized anxiety, anxiety plus depression, and values conflicts. It typically runs 8-16 sessions. Rather than challenging anxious thoughts, it teaches you to change your relationship with them and act on what matters to you while anxiety is present. It can be a good next step if thought-restructuring in CBT felt frustrating or unconvincing.
-- **MBCT:** Suited to recurrent anxiety and anxiety plus depression. It usually runs 8 weeks in a group. It tends to work better for relapse prevention than for acute anxiety.
-- **DBT skills:** An option when anxiety comes with emotional dysregulation, though it is typically intensive (6 months or more) and has a group component.
+A [2015 review of 39 trials](https://pubmed.ncbi.nlm.nih.gov/25547522/) with 1,821 people found ACT did better than waiting lists, placebo and usual treatment. It showed no clear difference from established treatments such as CBT. The trials covered many mental and physical health problems, so this is less specific evidence than CBT has for anxiety. You can read more about [how ACT works for anxiety](/acceptance-and-commitment-therapy-act/).
 
-When searching for a therapist, look for specific disorder mentions and training in the approach, not just a profile that lists "anxiety" among many modalities. This article focuses on anxiety, so anyone dealing with significant low mood should raise it openly with a therapist or doctor so the treatment plan covers both.
+Support groups, exercise, mindfulness and better sleep may help some people. They're best seen as additions, since healthy habits alone can't replace treatment. If a therapist suggests a different method, ask what research supports it for your type of anxiety.
 
-## How to Actually Find the Right Therapist
+## Where medicine fits
 
-Knowing which therapy type you want is step one. Finding someone actually trained in it is step two, and it's the step that trips people up.
+Treatment may involve therapy, medicine or both. SSRIs and SNRIs are antidepressants that also treat anxiety, and they can take several weeks to work. They can cause side effects such as headaches, nausea or trouble sleeping.
 
-A therapist saying "I use CBT" on their profile doesn't tell you much. Lots of therapists list CBT as one of fifteen modalities. What you want is someone for whom anxiety treatment is a specialty, not a footnote. Look for:
+Benzodiazepines work quickly, but some people build up tolerance or become dependent, so providers may prescribe them only briefly. A prescriber can explain which options suit your health history. Talk with them before starting, stopping or changing any medicine.
 
-- Specific disorder mentions (panic disorder, social anxiety, OCD) rather than just "anxiety"
-- Named training programs or certifications (ABCT membership, IOCDF-certified for OCD work)
-- Language about structured treatment, exposure work, or skills practice (vague language often signals vague treatment)
+## How to check that a therapist does exposure
 
-Psychology Today's therapist directory lets you filter by specialty, therapy type, and insurance, which makes it a reliable starting point for this kind of specific search. For people who aren't sure where to begin, the National Alliance on Mental Illness also runs a helpline (1-800-950-NAMI) where you can talk to someone who can help you figure out what type of help fits your situation.
+A therapist can list CBT on a profile without using much exposure. Ask these questions before you commit:
 
-If in-person therapy isn't accessible, telehealth has expanded enormously. The evidence on video-delivered CBT is solid: a 2020 Cochrane review found no clinically meaningful difference in outcomes between video and in-person CBT for anxiety. Cost currently ranges from roughly $100-$250 per session out of pocket depending on location and therapist experience, with insurance coverage varying widely. If cost is the real barrier, look at community mental health centers, university training clinics (which often offer sliding-scale fees starting around $20-40/session), and platforms like Open Path Collective.
+1. How often do you use exposure for my kind of anxiety?
+2. What training have you had in it?
+3. Can you describe how we'd build from easier steps to harder ones?
+4. Will we practice during sessions and between them?
+5. How will we measure progress?
 
-## What If You Want to Do Something Between Sessions?
+Listen for a concrete plan tied to what you avoid. For panic, that may include safely bringing on sensations you fear. For social anxiety, it may mean gradually taking on social situations. You can ask why each step is there and discuss the pace.
 
-This is where a practical word for self-directed tools fits, not as a replacement for therapy, but as a legitimate complement.
+Exposure involves some discomfort. If that worries you, read about [whether exposure therapy can make anxiety worse](/can-exposure-therapy-make-anxiety-worse/).
 
-A good CBT workbook can meaningfully accelerate your progress if you're already in therapy. *The Anxiety and Worry Workbook* by Clark and Beck is a strong choice for anyone starting CBT. For ACT, *The Happiness Trap* by Russ Harris is accessible and practical. Both are available on Amazon (disclosure: this site may earn a commission on purchases made through affiliate links). Mindfulness tools like the Insight Timer app or a simple guided meditation practice have decent evidence behind them for reducing baseline anxiety, even if they're not a substitute for structured treatment.
+NIMH points to directories from the Academy of Cognitive and Behavioral Therapies and the Association for Behavioral and Cognitive Therapies. A listing isn't an endorsement, so still ask your questions. Ask about fees and insurance too, and check [therapy costs without insurance](/how-much-does-therapy-cost-without-insurance/) if you're paying yourself.
 
-One thing worth skipping: most anxiety apps that aren't built on CBT or ACT principles. They're often dressed-up mood trackers with no therapeutic engine underneath.
+## What to do if therapy isn't helping
+
+Finding the right treatment can take trial and error. If you've given it what feels like a reasonable time and aren't improving:
+
+1. Tell your therapist plainly, and compare where you are with your starting goals. These [signs that therapy is working](/how-to-know-if-therapy-is-working/) can help.
+2. Ask whether you're doing exposure, how the between-session practice is going and whether something makes it hard to do.
+3. Ask whether depression, trauma, alcohol or drug use, or a physical condition needs attention too.
+4. Discuss another approach, such as ACT, or a medication evaluation.
+5. Consider [changing therapists](/when-to-switch-therapists/) if the plan stays vague or you don't feel comfortable.
+
+If you're having thoughts of suicide or are in emotional crisis, call or text 988. Call 911 if there's immediate danger.
 
 ## Sources
 
-- [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Helpline resources, condition information, treatment-finder tools
-- [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): Filter-based directory for finding specialty-trained therapists by location and insurance
-- [International OCD Foundation](https://iocdf.org/): Organization offering OCD information and resources, including finding treatment providers.
+- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Carpenter et al., 2018, Depression and anxiety: Cognitive behavioral therapy for anxiety and related disorders: A meta-analysis of randomized placebo-controlled trials](https://pubmed.ncbi.nlm.nih.gov/29451967/)
+- [National Institute of Mental Health, generalized anxiety disorder](https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad)
+- [National Institute of Mental Health, panic disorder](https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms)
+- [National Institute of Mental Health, social anxiety disorder](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness)
+- [van Dis et al., 2020, JAMA psychiatry: Long-term Outcomes of Cognitive Behavioral Therapy for Anxiety-Related Disorders: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/31758858/)
+- [A-Tjak et al., 2015, Psychotherapy and psychosomatics: A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems](https://pubmed.ncbi.nlm.nih.gov/25547522/)
 
 ---
 

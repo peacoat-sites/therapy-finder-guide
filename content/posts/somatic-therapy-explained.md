@@ -72,10 +72,10 @@ This pendulating between difficulty and safety is central to somatic work. It's 
 
 Somatic therapy has shown particular promise for people dealing with:
 
-- **Post-traumatic stress.** Both single-incident trauma (like a car accident) and complex, relational trauma (like childhood neglect or abuse) respond well to body-based approaches. For a broader look at trauma treatment options, the [guide to PTSD therapy options](/what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/) covers the full spectrum.
+- **Post-traumatic stress.** Both single-incident trauma (like a car accident) and complex, relational trauma (like childhood neglect or abuse) respond well to body-based approaches. For a broader look at trauma treatment options, the [guide to PTSD therapy options](/the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now/) covers the full spectrum.
 - **Chronic anxiety and panic.** When anxiety is wired into the nervous system, cognitive strategies alone sometimes can't reach it. Somatic work can help regulate the physiological response itself.
 - **Somatic complaints without clear medical cause.** Chronic pain, tension headaches, irritable bowel syndrome, and fatigue sometimes have strong nervous system components.
-- **Grief.** Loss is a full-body experience, and somatic work can help people move through grief rather than around it. The [grief counseling guide](/grief-counseling-guide/) on this site pairs well with this perspective.
+- **Grief.** Loss is a full-body experience, and somatic work can help people move through grief rather than around it. The [grief counseling guide](/therapy-for-grief-and-loss/) on this site pairs well with this perspective.
 - **People who feel stuck in talk therapy.** Not because talk therapy failed, but because some material simply lives below the level of language.
 
 That said, somatic therapy isn't universally appropriate. A good somatic therapist will tell you that directly. People with active psychosis, certain dissociative disorders, or who are in early recovery from substance use may need stabilization work before body-focused approaches are safe and effective. Always consult a licensed mental health professional to determine what's right for your specific situation.

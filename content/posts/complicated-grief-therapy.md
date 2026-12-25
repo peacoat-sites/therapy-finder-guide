@@ -1,9 +1,7 @@
 ---
 title: "Complicated Grief Therapy: How It Works and Who It Helps"
 date: 2026-08-15T13:54:21.748249+00:00
-lastmod: 2026-11-16T16:00:00Z
-draft: false
-description: "Learn how specialized complicated grief therapy helps people process intense loss. Discover evidence-based treatment approaches and recovery timelines."
+description: "Learn how prolonged grief differs from typical grief, what specialized grief therapy involves, what studies found, and how to find help."
 image: "/img/heroes/36729378.jpg"
 categories: ["Conditions"]
 tags: ["grief", "therapy types"]
@@ -12,84 +10,117 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "complicated-grief-therapy"
-affiliate_disclosure: true
 faqs:
-  - q: "How is complicated grief different from depression?"
-    a: "They can look similar but they're distinct conditions. Complicated grief centers on the loss specifically: longing for the deceased, difficulty accepting the death, and grief-specific thoughts. Depression is broader and often includes low self-worth, pervasive hopelessness, and anhedonia. They can co-occur, but treating only the depression often leaves the grief untouched."
-  - q: "Can complicated grief go away without therapy?"
-    a: "For some people, symptoms do gradually lessen over years without formal treatment, but the 2021 World Psychiatry meta-analysis found that without intervention, prolonged grief disorder tends to be chronic. Waiting it out is a real option but not a low-risk one, particularly given elevated rates of cardiovascular problems and suicide in people with untreated complicated grief."
-  - q: "Is medication helpful for complicated grief?"
-    a: "The research here is mixed and should not be oversold. A 2016 JAMA Psychiatry trial found that adding citalopram (an SSRI) to CGT did not improve outcomes over CGT alone. Some clinicians use medication to treat co-occurring depression or anxiety, which can make grief therapy more accessible, but medication alone doesn't resolve complicated grief."
-  - q: "What if I can't find a CGT-trained therapist in my area?"
-    a: "Telehealth has expanded access here. Search the Columbia CGT directory first, then check findtreatment.gov with 'grief' as a specialty filter. Some therapists trained in EMDR or traumatic loss protocols can deliver overlapping work even if they haven't completed formal CGT training. It's worth asking."
-  - q: "How do I know if what I'm feeling qualifies as complicated grief?"
-    a: "A score of 30 or higher on the Inventory of Complicated Grief (ICG), a free, validated 19-item scale available online, is generally considered clinically significant. But self-assessment is a starting point, not a diagnosis. If your grief is significantly impairing your life more than six to twelve months after the loss, that alone is enough reason to seek a professional evaluation."
+  - q: "Is complicated grief the same as prolonged grief disorder?"
+    a: "Complicated grief is a widely used name for grief that stays intense and disabling. Prolonged grief disorder is the formal diagnosis that was added to the American Psychiatric Association's diagnostic manual in 2022."
+  - q: "Can medication treat prolonged grief disorder?"
+    a: "According to the American Psychiatric Association, there are currently no medications that treat the specific symptoms of grief, though research is underway. Ask a prescriber about any other symptoms you have, and talk with them before changing a medicine you already take."
+  - q: "Can children and teens have prolonged grief disorder?"
+    a: "Yes. For children and adolescents, the diagnosis can be considered at least six months after the death, and research suggests cognitive behavioral therapy can help."
+  - q: "Will talking about the death in therapy make things worse?"
+    a: "It can feel hard, and researchers note that many people find grief-focused cognitive behavioral therapy difficult. A 2024 trial of 100 adults that included recalling memories reported no adverse events, but it left out people at severe risk of suicide."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+Complicated grief therapy is talk therapy built for grief that stays intense and keeps disrupting daily life long after a death. The formal name for this condition is prolonged grief disorder, and the best-studied treatments are forms of cognitive behavioral therapy (CBT) that focus directly on the loss.
 
-About 10 to 15 percent of bereaved people will develop what clinicians call complicated grief, and most of them won't get the right treatment for it, not because it doesn't exist, but because neither they nor their doctors know to look for it.
+You don't need to be sure you have the disorder to ask for help. A mental health professional can assess what's going on and talk through options.
 
-Some people who've lost someone six, eight, or fourteen months earlier remain completely unable to function despite trying standard depression treatment or general talk therapy, and may be told, gently but wrongly, that they just need more time. What they actually needed was a specific, evidence-based approach called Complicated Grief Treatment, or CGT, and in most communities it remains hard to find.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Prolonged grief disorder is intense, lasting grief that disrupts daily life, and it can be diagnosed at least a year after a death in adults or six months in children and teens.</li><li style="margin:5px 0">Grief-focused forms of cognitive behavioral therapy reduce symptoms on average, though the evidence has limits and results differ from person to person.</li><li style="margin:5px 0">In one trial of 100 adults, grief-focused cognitive behavioral therapy helped more than mindfulness-based cognitive therapy six months after treatment.</li><li style="margin:5px 0">When looking for a therapist, ask about specific training and experience in treating prolonged grief, not only general grief counseling.</li></ul></div>
 
-If you're here because you're worried about yourself, or someone you love, what you're experiencing has a name, it has structure, and there are trained people who can help.
+## How prolonged grief differs from ordinary grief
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Complicated grief affects some bereaved people and often won't resolve on its own without targeted treatment.</li><li style="margin:5px 0">Complicated Grief Treatment (CGT), developed at Columbia University, shows ~70% response rates in clinical trials.</li><li style="margin:5px 0">Depression-focused therapy is not the same as CGT, which is designed specifically for complicated grief.</li><li style="margin:5px 0">Treatment typically runs 16 weekly sessions; many people notice meaningful shifts partway through.</li><li style="margin:5px 0">SAMHSA's treatment locator and the 988 Lifeline are real starting points if you need help today.</li></ul></div>
+Grief can affect your [mind, body and social life](https://medlineplus.gov/bereavement.html), with sadness, guilt, anger, anxiety or trouble sleeping. How long it lasts depends partly on how close you were to the person and whether the death was expected.
 
-## What "complicated grief" actually means
+For most people, grief symptoms ease over time, even if they flare up now and then. In prolonged grief disorder, they [stay intense and interfere with life](https://www.psychiatry.org/patients-families/prolonged-grief-disorder) at home, at work or with family. The American Psychiatric Association (APA) added it to its diagnostic manual in 2022 and estimates that 4% to 15% of bereaved adults will have these persistent symptoms.
 
-Grief is supposed to hurt. A lot. That part is normal. What distinguishes complicated grief, sometimes called prolonged grief disorder (PGD) in current diagnostic language, is that the acute pain doesn't gradually soften over time. Instead, it stays sharp, or even intensifies, past the point where most bereaved people are beginning, slowly, to re-engage with life.
+| Question | Typical grief | Prolonged grief disorder |
+|---|---|---|
+| What happens over time? | Usually eases | Stays intense |
+| Daily life | You can usually keep functioning over time | Ongoing problems with everyday tasks or relationships |
+| Is treatment needed? | Usually not, though some people find counseling helpful | Treatment designed for it can help |
 
-The DSM-5-TR, updated in 2022, finally gave prolonged grief disorder its own diagnostic code (F43.8), which matters more than it sounds. Before that codification, clinicians often treated it as depression and got poor results. The key symptoms are distinct: intense longing for the deceased that doesn't ease, difficulty accepting the loss as permanent, bitterness or anger about the death, feeling that life is meaningless without that person, and an inability to trust others since the loss. You might be wondering whether you're just "grieving hard" versus something that warrants clinical attention. A general guideline: if it has been more than twelve months and the pain hasn't softened at all, and the ability to work, connect with others, or care for yourself is significantly impaired, that warrants a professional assessment. Not because something is wrong with you. Because something specific is happening that has a specific treatment.
+### The time criteria
 
-## The therapy that actually works
+For a diagnosis, the death must have happened at least 12 months ago for adults, or at least 6 months ago for children and teens. At least three listed symptoms must also have been present nearly every day for at least the past month.
 
-Standard [cognitive behavioral therapy](/psychodynamic-therapy-vs-cognitive-behavioral-therapy/) (CBT) for depression is not the same as Complicated Grief Treatment. A 2016 randomized controlled trial published in *JAMA Psychiatry*, led by Dr. M. Katherine Shear at Columbia University, compared CGT directly against interpersonal therapy (IPT) and found that CGT produced response rates of approximately 70% versus 32% for IPT. That difference is substantial and meaningful.
+The grief also has to last longer than would be expected in the person's culture, religion or community. A date on the calendar alone doesn't decide it.
 
-CGT is a 16-session, manualized protocol. It borrows from exposure therapy, motivational interviewing, and positive psychology, but the structure is specific. Sessions alternate between what Shear's team calls the "loss-focused" strand and the "restoration-focused" strand. The loss-focused work includes revisiting the story of the death, processing the specific moment of loss, and working through complicated emotions like guilt or anger. The restoration strand looks at what kind of life the grieving person wants to build, reconnecting with things that gave meaning before the loss and finding ways to honor the relationship with the deceased in an ongoing way. The revisiting exercises often feel counterintuitive at first. You'll be asked to tell the story of the loss out loud, sometimes recorded, and then listen back. This piece typically produces significant shifts, usually around sessions six through nine.
+You also don't have to wait a year to get support. If you're struggling now, it's reasonable to talk with someone.
 
-A related approach worth knowing: Prolonged Grief Disorder therapy (PGD-therapy), developed by Paul Boelen in the Netherlands, has strong evidence across European samples. CGT and PGD-therapy overlap substantially but aren't identical.
+## Signs to watch for
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Response rates by grief therapy type (%)</div><div class="sc-row"><span class="sc-label">Complicated Grief Treatment (CGT)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">70%</span></div><div class="sc-row"><span class="sc-label">Interpersonal Therapy (IPT)</span><span class="sc-track"><span class="sc-bar" style="width:46%"></span></span><span class="sc-val">32%</span></div><div class="sc-row"><span class="sc-label">Standard CBT (depression-focused)</span><span class="sc-track"><span class="sc-bar" style="width:50%"></span></span><span class="sc-val">35%</span></div><div class="sc-src">Source: Shear et al., JAMA Psychiatry 2016</div></div>
+Signs of prolonged grief disorder include:
 
-## Who delivers it, and what to expect
+- Intense longing for the person who died
+- Being preoccupied with thoughts of the death (children may focus on how it happened)
+- Feeling as though part of yourself has died
+- A strong sense of disbelief about the death
+- Avoiding reminders that the person is gone
+- Intense loneliness or feeling detached from others
+- Feeling unsure where you fit, or losing a sense of meaning or purpose
 
-This is where things get harder. CGT is a specialized protocol, and not every therapist offers it. As of August 2026, Columbia University's Center for Complicated Grief maintains a training program and a partial directory of trained clinicians. The International Association for Grief Therapists also maintains referral resources. For finding providers more broadly, SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) allows searches by specialty and is updated regularly.
+This isn't a complete list or a self-test. A professional looks at the whole picture, including how much the symptoms affect your life.
 
-When searching for a CGT provider, one specific question is worth asking on the first call: "Have you completed formal training in Complicated Grief Treatment or a manualized prolonged grief protocol?" If the answer is "I've worked with a lot of grief clients," that's not the same thing and they should keep looking.
+Risk can be higher after a sudden, violent or unnatural death, or the death of a child or partner. A history of depression and little social support also raise risk. Having a risk factor doesn't mean you'll develop the disorder.
 
-Here's what the experience actually looks like, in practical terms:
+## When to get urgent help
 
-| Factor | Typical Range |
-|---|---|
-| Session count | 16 sessions (standard protocol) |
-| Session frequency | Weekly |
-| Session length | 50-60 minutes |
-| Time to noticeable improvement | Weeks 6-10 for most clients |
-| Cost per session (private pay, US) | $120-$250 depending on location |
-| Insurance coverage | Varies; billed under F43.8 or F43.21 |
-| Telehealth availability | Common; research supports remote delivery |
-| Provider training source | Columbia CGT certification (primary) |
+More severe prolonged grief has been linked with thoughts of suicide. If you're thinking about ending your life or don't feel safe, call or text 988. Call 911 if there's immediate danger. You can read [how the 988 Lifeline works](/988-suicide-and-crisis-lifeline-how-it-works/) ahead of time.
 
-Telehealth delivery deserves a specific mention: CGT can be delivered by videoconference. This matters because it opens access to people in rural areas or places where no local CGT-trained clinicians exist.
+## What complicated grief therapy involves
 
-## What you can do right now
+There are several approaches, so ask any therapist which one they use. One, called Prolonged Grief Therapy, helps people [adapt to the loss](https://www.psychiatry.org/patients-families/prolonged-grief-disorder) in two connected ways: accepting the reality of the death, and working toward goals and satisfaction in life without the person.
 
-If you're not in treatment yet, or not sure whether you need to be, a few practical things are worth knowing.
+Grief-focused CBT can include:
 
-First, if you're in crisis, the [988 Suicide and Crisis Lifeline](https://988lifeline.org/) is available 24 hours a day by call or text. Complicated grief carries elevated suicide risk, and that's not something to minimize or manage alone.
+- Recalling memories of the person who died
+- Examining and reworking painful or unhelpful thoughts related to the loss
+- Planning social and enjoyable activities for the future
 
-Second, self-help resources can complement therapy (though not replace it for complicated grief). Dr. Shear's book "Grief is the Price of Love" is accessible and research-grounded. For people doing supplementary work between sessions, structured grief journals, like the *Good Grief Journal* by Marisa Renee Lee, provide useful scaffolding. (Disclosure: links to resources like these on Amazon may earn this site a small commission.) A mindfulness-based option that pairs reasonably well with CGT's restoration strand is Jon Kabat-Zinn's *Full Catastrophe Living*, particularly the chapters on chronic pain and loss, which share conceptual overlap with grief work.
+In one [clinical trial in Australia](https://pubmed.ncbi.nlm.nih.gov/38656428/), this took 11 weekly one-on-one sessions of 90 minutes, five of which involved recalling memories. That was a research schedule, so your therapist's plan may differ in length and format.
 
-Third, don't assume your primary care doctor will recognize this. Many won't. If you're going to bring this up at a doctor's appointment, name the specific condition. Say "I've been reading about prolonged grief disorder and I think I might meet criteria." Ask for a referral to someone who specializes in trauma or grief specifically.
+Some programs also ask people to tell the story of the loss, work on avoidance, or draw on support from others who've been through something similar. Some online programs have people write virtual notes to the person who died, and these have helped reduce symptoms.
+
+If sleep is a major problem, ask about [CBT for insomnia](/therapy-for-insomnia-cbt-i/), which is designed for that.
+
+## What reviews of the research found
+
+A [2024 review of 22 randomized trials](https://pubmed.ncbi.nlm.nih.gov/38573714/) with 2,602 bereaved adults found that CBT reduced prolonged grief symptoms by a moderate amount on average right after treatment. It also eased symptoms of depression, anxiety and post-traumatic stress.
+
+The benefit for grief looked larger at later follow-up, but only seven studies measured that. The authors urged caution in applying the results broadly, partly because findings varied considerably between studies.
+
+A broader [2024 review of 55 studies](https://pubmed.ncbi.nlm.nih.gov/38970900/) with 10,330 participants compared 11 kinds of psychological treatment. Several reduced grief symptoms more than being on a waiting list, including forms of behavioral, cognitive, family and psychodynamic therapy. CBT was the only one that beat the waiting list on acceptability, a measure of how well people take to a treatment. The authors said higher-quality trials are still needed.
+
+## How CBT compared with mindfulness therapy
+
+The Australian trial, published in 2024, randomly assigned 100 adults with prolonged grief disorder to grief-focused CBT or mindfulness-based cognitive therapy. The mindfulness program used exercises adapted to help people tolerate grief-related distress.
+
+Six months after treatment, the CBT group had [greater reductions](https://pubmed.ncbi.nlm.nih.gov/38656428/) in grief severity, depression and grief-related thinking. Other measured outcomes didn't differ significantly, and no adverse events were reported.
+
+The researchers concluded that both may be considered, though CBT might be the more effective choice. This was one trial at one clinic, 87% of participants were women, and people with severe suicide risk, psychosis or substance dependence weren't included.
+
+## How to find someone trained
+
+A therapist who offers grief counseling may or may not have training in treating prolonged grief disorder. These steps can help:
+
+1. Ask your doctor, insurer or a local hospice for names of therapists who treat prolonged grief. The guide to [finding a therapist](/how-to-find-a-therapist/) covers other places to look.
+2. Ask, "What training do you have in prolonged grief disorder?"
+3. Ask, "Which approach do you use, and what happens in a typical session?"
+4. Ask how you'll both check whether your grief symptoms are changing.
+5. Before booking, check your cost and whether [insurance covers the therapy](/does-insurance-cover-therapy/).
+
+If you can't find a specialist nearby, ask whether a trained therapist can see you by video in your state.
+
+Bereavement support groups can help you feel less alone and can sit alongside treatment. See how [support groups and therapy differ](/support-groups-vs-therapy/). If your loss is recent or your symptoms don't sound like the ones above, the page on [therapy for grief and loss](/therapy-for-grief-and-loss/) covers the wider range of options.
 
 ## Sources
 
-- [Shear et al. (2016), JAMA Psychiatry: Optimizing Treatment of Complicated Grief](https://doi.org/10.1001/jamapsychiatry.2016.0892): Randomized clinical trial of complicated grief treatment
-- [American Psychiatric Association (2022), DSM-5-TR: Prolonged Grief Disorder](https://psychiatryonline.org/doi/10.1176/appi.pn.2023.12.12.28): Psychiatric News coverage of the Prolonged Grief Disorder diagnosis and criteria
-- [Columbia University Center for Complicated Grief](https://complicatedgrief.columbia.edu/): Training programs and clinician registry, active as of August 2026.
-
----
-
-*Photo: [Vitaly Gariev](https://www.pexels.com/@silverkblack) via Pexels*
+- [MedlinePlus, bereavement](https://medlineplus.gov/bereavement.html)
+- [American Psychiatric Association, prolonged grief disorder](https://www.psychiatry.org/patients-families/prolonged-grief-disorder)
+- [Bryant et al., 2024, JAMA psychiatry: Cognitive Behavior Therapy vs Mindfulness in Treatment of Prolonged Grief Disorder: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/38656428/)
+- [Komischke-Konnerup et al., 2024, Journal of consulting and clinical psychology: Grief-focused cognitive behavioral therapies for prolonged grief symptoms: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/38573714/)
+- [Hao et al., 2024, Asian journal of psychiatry: Psychotherapies for prolonged grief disorder in adults: A systematic review and network meta-analysis](https://pubmed.ncbi.nlm.nih.gov/38970900/)
 
 ---
 

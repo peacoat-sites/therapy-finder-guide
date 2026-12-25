@@ -1,8 +1,7 @@
 ---
-title: "Psilocybin Therapy Is at the FDA's Door. Will Insurance Pay?"
+title: "Psilocybin Therapy and the FDA: Where Approval and Insurance Stand"
 date: 2026-11-22T21:52:15.085770+00:00
-draft: false
-description: "Psilocybin therapy could reach an FDA decision soon. See whether insurance is likely to pay and what that means for patients."
+description: "Psilocybin therapy isn't FDA approved yet. See the trial results, the steps still ahead, safety limits and why insurance coverage is uncertain."
 image: "/img/heroes/7176296.jpg"
 categories: ["trending"]
 tags: ["psychedelics", "insurance"]
@@ -11,66 +10,102 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "psilocybin-therapy-is-at-the-fdas-door-will-insurance-pay"
-affiliate_disclosure: true
+faqs:
+  - q: "Can a doctor prescribe psilocybin for depression now?"
+    a: "Not as an FDA-approved medicine. Psilocybin remains a Schedule 1 controlled substance under federal law, although some states have their own rules on possession or supervised use."
+  - q: "What is COMP360?"
+    a: "It's Compass Pathways' lab-made form of psilocybin, studied with psychological support for depression that hasn't responded to treatment. It isn't the same thing as taking psilocybin mushrooms."
+  - q: "Would approval cover major depression in general?"
+    a: "The application is for treatment-resistant depression, not all major depression. Ask a prescriber whether your treatment history would fit that description."
+  - q: "Will veterans be able to get it through the VA?"
+    a: "Compass has said it plans to donate the drug to the VA for veterans with treatment-resistant depression if the FDA approves it. Veterans can ask their VA care team about eligibility and timing."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+As of late December 2026, a psilocybin drug for hard-to-treat depression has been submitted to the FDA, but no approval has been announced. Nobody can count on insurance paying for it yet.
 
-On November 9, 2026, Compass Pathways finished submitting its New Drug Application for COMP360, a synthesized psilocybin therapy designed for treatment-resistant depression. That alone would be news. But the company also holds an FDA Commissioner's National Priority Voucher, which could compress the standard review timeline, potentially allowing a faster review than the standard ten to twelve months. That means a federally approved psilocybin therapy could be a clinical reality by early 2027. For the millions of Americans whose depression hasn't responded to conventional treatment, this is not an abstract regulatory story. It's a question they may need to answer soon: if this gets approved, can I actually afford it?
+The drug is called COMP360, a lab-made form of psilocybin from Compass Pathways. The company [finished its application on November 9, 2026](https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression). The FDA has since accepted it for review and [set an action date of July 4, 2027](https://www.hcplive.com/view/comp360-psilocybin-nda-fda-treatment-resistant-depression), though according to the company, the agency plans to act early.
 
-The short answer, right now, is probably not through insurance. And even after approval, the path to coverage will be complicated. Compass CFO Englebert has said publicly that insurers will likely block coverage initially while they assess the product, a pattern familiar to anyone who watched the rollout of SPRAVATO (esketamine), the nasal-spray depression drug that required years of insurer negotiation before coverage became reasonably accessible. Psilocybin is likely to follow a similar arc, and understanding that arc now gives patients, families, and clinicians a head start.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The FDA has accepted an application for a psilocybin drug for treatment-resistant depression, but it hasn't announced an approval.</li><li style="margin:5px 0">In the two late-stage trials, 25% and 39% of people on the 25 mg dose reached the improvement mark, so most did not.</li><li style="margin:5px 0">Federal and state drug scheduling changes would still have to follow an approval before the drug could be sold.</li><li style="margin:5px 0">You can't count on insurance paying for psilocybin therapy yet, so ask your prescriber about options you can get now.</li></ul></div>
 
-According to Psychedelic Alpha's November 20, 2026 coverage, the question of who pays for psychedelic therapy is becoming urgent precisely because approval could arrive before any coverage framework is in place. Compass has said it's preparing patient support and affordability programs, but the specifics haven't been announced. What we know is what people are paying out-of-pocket right now in state-legal markets: between $500 and $3,400 per session, with zero insurance reimbursement available.
+## What still has to happen
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Compass Pathways filed its psilocybin NDA on November 9, 2026; FDA review could proceed on an expedited timeline due to the National Priority Voucher.</li><li style="margin:5px 0">COMP360 hit primary endpoints in both Phase 3 trials (COMP005 and COMP006), the strongest clinical record for any classic psychedelic therapy.</li><li style="margin:5px 0">Current out-of-pocket psilocybin session costs run $500 to $3,400 with no insurance coverage available.</li><li style="margin:5px 0">Insurers are expected to initially block coverage, mirroring SPRAVATO's slow reimbursement rollout.</li><li style="margin:5px 0">Usona Institute and Transcend Therapeutics also received National Priority Vouchers in April 2026, expanding the pipeline.</li></ul></div>
+| Step | Where it stands |
+|---|---|
+| Application filed and accepted | Done |
+| FDA decision | Pending |
+| Federal drug rescheduling | Would follow approval |
+| State rescheduling | Needed before sales |
+| Insurance coverage | Not something to count on yet |
 
-## Why COMP360 Is Different From What You've Heard Before
+The FDA gave the application a National Priority Voucher, which carries a review target of one to two months. A faster review doesn't guarantee a yes.
 
-There's been a lot of psilocybin hype over the past decade. Clinical trials stalled, state ballot measures created a patchwork of semi-legal access, and the FDA's 2024 rejection of MDMA-assisted therapy for PTSD put a chill on the entire space. COMP360 is different in a specific, clinical sense: it has completed two Phase 3 randomized controlled trials, COMP005 (results reported June 2025) and COMP006 (February 2026), and hit its primary endpoints in both. That's the clinical bar the FDA needs cleared. As Psychedelic Beacon's approval tracker notes, this makes COMP360 the most clinically advanced classic psychedelic therapy in the U.S. pipeline, full stop.
+If the drug is approved, the Drug Enforcement Administration (DEA) and individual states [would have to reschedule it](https://www.hcplive.com/view/comp360-psilocybin-nda-fda-treatment-resistant-depression) before it could be sold. The DEA step has [usually taken about 90 days](https://psychedelicalpha.com/news/from-approvals-to-appointments-who-pays-for-psychedelic-therapy-and-how). An April 2026 executive order aimed to speed things up, but a Compass executive said in October that the company didn't know how long it would take.
 
-The expected DEA scheduling outcome, Schedule III, matters for coverage too. Schedule III substances, which include things like ketamine and anabolic steroids for medical use, can be prescribed and dispensed in clinical settings. SPRAVATO, as an esketamine product, operates under a similar framework with an FDA Risk Evaluation and Mitigation Strategy (REMS) program requiring in-clinic administration and monitoring. Jefferies analyst Andrew Tsai confirmed the November 9 NDA completion date and noted that Schedule III is Compass's anticipated outcome, which would at least remove the federal legal barrier that currently makes insurance coverage impossible to structure.
+Compass has projected a launch in the first half of 2027. Treat that as a company estimate that depends on early FDA action and on rescheduling.
 
-## What Insurance Coverage Could Actually Look Like
+## What the trials found
 
-Here's where the SPRAVATO comparison gets instructive and a little sobering. Esketamine received FDA approval in March 2019. Insurance coverage didn't become broadly available until years later, and even now it typically requires prior authorization, documented failure on multiple antidepressants, and in-office administration with post-dose monitoring. Many patients still pay hundreds of dollars per session even with coverage.
+The application rests on two late-stage (phase 3) trials and one earlier trial, with more than 1,000 participants in total. Depression was scored on a scale called the MADRS, which [runs from 0 to 60](https://pubmed.ncbi.nlm.nih.gov/37651119/), with higher scores meaning worse symptoms.
 
-Psilocybin therapy adds layers SPRAVATO doesn't have. Sessions are longer, often six to eight hours. They typically involve a trained therapist present throughout. That therapist time is a separate billing question from the drug itself, one that existing insurance billing codes weren't designed to handle. The Psychedelic Alpha analysis from November 20, 2026 flags this explicitly: the cost of the therapy component and the cost of the medicine may need to be billed separately, and payers have no current framework for the former.
-
-A rough look at the cost landscape helps clarify what patients might face at different access points:
-
-| Access Type | Estimated Cost Per Session | Insurance Coverage |
+| Phase 3 trial | What was compared | People on 25 mg whose score fell by at least a quarter at week 6 |
 |---|---|---|
-| Current state-legal psilocybin (e.g., Oregon) | $500 to $3,400 | None |
-| SPRAVATO (esketamine) with insurance | $10 to $100+ copay (varies) | Yes, with prior auth |
-| SPRAVATO without insurance | $700 to $900 per session | None |
-| COMP360 post-approval (projected) | Unknown; likely $1,000+ until coverage | None initially |
+| First (258 people) | One 25 mg dose vs. placebo | 25% |
+| Second (nearly 600 people) | Two 25 mg doses vs. two very low 1 mg doses | 39% |
 
-Compass has signaled it will offer patient assistance programs, the kind of affordability bridge that drug manufacturers often deploy in the gap between approval and widespread coverage. Those programs typically help people below certain income thresholds, but they're not a permanent solution for the middle-income patient who earns too much to qualify and too little to comfortably pay out-of-pocket.
+Put plainly, a minority responded. Three in four people on 25 mg in the first trial, and about six in 10 in the second, didn't reach that mark.
 
-## The Broader Pipeline Changes the Negotiating Dynamic
+On average, the 25 mg dose lowered scores [3.6 points more than placebo in the first trial and 3.8 points more than the 1 mg dose in the second](https://www.hcplive.com/view/comp360-psilocybin-nda-fda-treatment-resistant-depression). That's a real difference between groups, but a few points on a 60-point scale.
 
-COMP360 isn't the only psychedelic therapy knocking on the FDA's door. In April 2026, the FDA issued Commissioner's National Priority Vouchers to both Usona Institute, which is studying psilocybin for major depressive disorder, and Transcend Therapeutics, which is researching a psychedelic-assisted therapy for PTSD. That's three separate psychedelic-adjacent therapies potentially approaching approval within overlapping timeframes.
+The second trial's participants had serious, long-running depression. Their current episode had lasted more than three years on average. Compass reports that [the response held through at least week 26](https://www.psychiatrictimes.com/view/new-6-month-data-from-second-phase-3-trial-confirms-rapid-effect-of-comp360-for-trd). These results come largely from company announcements, and the FDA's review is still underway.
 
-This matters for coverage negotiations in a way that a single drug approval wouldn't. When insurers are facing a single new drug, they can delay and assess indefinitely. When a category of treatments is incoming, with multiple manufacturers and clinical indications, the pressure to develop a reimbursement framework becomes harder to defer. Advocacy organizations, employers offering mental health benefits, and state Medicaid programs are all going to need a policy position, and that policy conversation is effectively starting now, in November 2026, not after approval.
+## Safety and who may be left out
 
-The Psychedelics Today piece from November 4, 2026 put it well: the access and coverage problems that follow approval are problems the field will be lucky to have, because they're only possible if the clinical and regulatory work succeeds. That framing is useful. These aren't reasons to dismiss psilocybin therapy's potential. They're the real-world logistics that determine whether that potential reaches actual patients.
+In the phase 3 program, the most common side effects were nausea, headache, anxiety and seeing things that weren't there. Most were short-lived and happened on the dosing day, according to Compass.
 
-## What Patients With Treatment-Resistant Depression Should Do Right Now
+Over 26 weeks of the second trial, serious adverse events occurred in 5.7% of the 25 mg group and 6.3% of the 1 mg group. Suicidal thoughts were reported in less than 1% of participants across the phase 3 studies. In the earlier trial, suicidal thoughts and intentional self-injury occurred in all dose groups.
 
-If you have treatment-resistant depression and you're watching this story, the most grounded thing you can do is get current with a psychiatrist or prescribing clinician who knows your history. That relationship is what creates the documented treatment record, failed antidepressants, failed augmentation strategies, prior authorizations, that insurance companies will almost certainly require before they cover any new therapy.
+The National Center for Complementary and Integrative Health (NCCIH) says psilocybin [is not safe for people with psychotic conditions](https://www.nccih.nih.gov/health/psilocybin-for-mental-health-and-addiction-what-you-need-to-know) such as schizophrenia or schizoaffective disorder, or with severe forms of bipolar disorder or borderline personality disorder. It also lists possible effects including higher blood pressure and heart rate, panic, paranoia and lasting psychosis.
 
-If you're newer to exploring options and not sure where to start, understanding which therapy approaches fit your situation is worth doing before any specific treatment is on the table. This quick quiz on [which therapy type fits you](/which-therapy-type/) can help orient you before you walk into a first appointment.
+Trials also screen people out. One 104-person study of major depression, separate from the Compass application, excluded people with a history of psychosis or mania, an active substance use disorder, or active suicidal thoughts with intent. Trial results may not apply to people in those groups.
 
-For people in state-legal markets like Oregon or Colorado where facilitated psilocybin services already exist, some access is available now, but costs are entirely out-of-pocket and the regulatory and clinical structures differ from what an FDA-approved drug pathway would look like. That distinction matters. State-legal facilitated services and an FDA-approved prescription medication are not the same product, even if they use the same molecule.
+If you're thinking about suicide or are in crisis, [call or text 988](/988-suicide-and-crisis-lifeline-how-it-works/), or call 911 if you're in immediate danger.
 
-This is an unusual moment in mental health treatment. A therapy that was classified as having no accepted medical use for over fifty years is days or weeks away from federal approval review. The science got here faster than the coverage infrastructure. That gap is real, and it's worth taking seriously before the headlines move on.
+## Why paying for it is complicated
+
+This treatment involves more than filling a prescription. There's the drug itself, plus psychological support and supervised care around each dose. One trial investigator has said the strong responses he saw [depended on psychotherapy and trained therapist supervision](https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression).
+
+That means a plan could treat the medicine and the staff time differently. Approval alone wouldn't tell you what your plan pays or what you'd owe. Before making plans, ask your insurer:
+
+- Do you have a written policy on psilocybin therapy?
+- Would the drug, the supervision and the therapy visits be covered separately?
+- Would prior authorization be required, and what treatment history would count?
+- Which providers or sites would be in network?
+
+The guide to [insurance coverage for therapy](/does-insurance-cover-therapy/) explains benefits calls and appeals.
+
+## What you can do now
+
+You don't need to wait for this decision to get your depression reassessed.
+
+1. Make a list of the treatments you've tried, how long you took or attended each one, and what happened.
+2. Take it to a psychiatrist or your current prescriber. If you're unsure whom to see, compare [therapists, psychologists and psychiatrists](/therapist-vs-psychologist-vs-psychiatrist/).
+3. Ask what's available now for treatment-resistant depression. One option to ask about is [transcranial magnetic stimulation (TMS)](/deep-tms-for-ptsd-and-depression-what-the-new-data-show/), which uses magnetic pulses on the brain.
+4. Ask whether a different [type of therapy for depression](/therapy-for-depression/) makes sense alongside your medical care.
+5. Ask about clinical trials you might qualify for, or search ClinicalTrials.gov.
+
+Don't stop or change a medicine on your own to get ready for a possible psilocybin treatment.
+
+Be careful with offers you see now. Psilocybin is still [illegal to possess under federal law](https://www.nccih.nih.gov/health/psilocybin-for-mental-health-and-addiction-what-you-need-to-know), even though some places have relaxed or created their own rules. Check your state health department for what's allowed where you live. Street products may be contaminated with substances such as fentanyl, and some poisonous mushrooms look like psilocybin mushrooms.
 
 ## Sources
-- [Compass Pathways Sees Potential Fast FDA Review for Psilocybin Depression Treatment](https://www.marketbeat.com/instant-alerts/event-compass-pathways-sees-potential-fast-fda-review-for-psilocybin-depression-treatment-2026-11-22/) (November 22, 2026)
-- [Psilocybin FDA Approval Status Tracker & Timeline](https://psychedelicbeacon.com/blog/psilocybin-fda-approval-tracker) (Updated July 2026)
-- [After FDA Approval: The Problems Psychedelic Therapy Will Be Lucky to Have](https://psychedelicstoday.com/2026/11/04/problems-we-will-be-lucky-to-have/) (November 4, 2026)
-- [From Approvals to Appointments: Who Pays for Psychedelic Therapy, and How?](https://psychedelicalpha.com/news/from-approvals-to-appointments-who-pays-for-psychedelic-therapy-and-how) (November 20, 2026)
-- [Compass Pathways, FDA Granted NDA Rolling Review and National Priority Voucher](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Granted-NDA-Rolling-Review-Request-and-Awarded-Commissioners-National-Priority-Voucher/default.aspx) (April 24, 2026)
 
-*Photo: [SHVETS production](https://www.pexels.com/@shvets-production) via Pexels*
+- [Psychiatric Times, COMP360 application completed](https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression)
+- [HCPLive, COMP360 application to the FDA](https://www.hcplive.com/view/comp360-psilocybin-nda-fda-treatment-resistant-depression)
+- [Psychedelic Alpha, who pays for psychedelic therapy](https://psychedelicalpha.com/news/from-approvals-to-appointments-who-pays-for-psychedelic-therapy-and-how)
+- [Raison et al., 2023, JAMA: Single-Dose Psilocybin Treatment for Major Depressive Disorder: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/37651119/)
+- [Psychiatric Times, six-month COMP360 trial data](https://www.psychiatrictimes.com/view/new-6-month-data-from-second-phase-3-trial-confirms-rapid-effect-of-comp360-for-trd)
+- [NCCIH, psilocybin](https://www.nccih.nih.gov/health/psilocybin-for-mental-health-and-addiction-what-you-need-to-know)
 
 ---
 

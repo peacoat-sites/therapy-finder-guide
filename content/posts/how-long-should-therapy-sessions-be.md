@@ -1,8 +1,7 @@
 ---
 title: "How Long Should Therapy Sessions Be? What Works Best"
 date: 2026-11-24T23:15:42.905962+00:00
-draft: false
-description: "Discover ideal therapy session lengths and how duration affects treatment outcomes, progress, and cost for different mental health needs."
+description: "No one session length is best for everyone. See what research shows about length and frequency, and what to ask your therapist."
 image: "/img/heroes/5336957.jpg"
 categories: ["Getting Started"]
 tags: ["therapy types", "cost"]
@@ -11,97 +10,120 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-long-should-therapy-sessions-be"
-affiliate_disclosure: true
 faqs:
-  - q: "Is a 50-minute therapy session actually 50 minutes?"
-    a: "It depends on the therapist. The '50-minute hour' means the clinician reserves 10 minutes for notes and transitions, so you typically get 45-50 minutes of face time. Some therapists do run a true 60-minute hour, especially if they're not seeing back-to-back clients."
+  - q: "Are 90-minute therapy sessions better than 60-minute sessions?"
+    a: "Not necessarily. In a 2015 trial of 39 veterans with PTSD, 60-minute prolonged exposure sessions were not meaningfully worse than 90-minute ones, but that result may not apply to other therapies or conditions."
+  - q: "Is it better to go to therapy twice a week?"
+    a: "It may help some people with depression improve sooner. In a trial of 200 adults, twice-weekly sessions led to fewer dropouts and faster gains than weekly ones, but the difference in symptoms had faded by 24 months."
   - q: "Can I ask my therapist for a longer session?"
-    a: "Yes, and you should if you feel like sessions are ending before you've had time to process anything meaningful. Some therapists offer extended sessions as a standard option; others can accommodate it occasionally. You'll want to confirm whether your insurance covers the longer billing code, because the out-of-pocket difference can be significant."
-  - q: "Are longer therapy sessions more effective?"
-    a: "Not categorically. Session length needs to match the therapy type and your personal capacity. For CBT and many other structured approaches, 50 minutes is well-matched to the model. For trauma-focused therapies like EMDR, longer sessions are often clinically recommended. More time isn't always better time."
-  - q: "How long are therapy sessions for children?"
-    a: "Children typically have shorter attention spans and lower capacity for sustained emotional processing, so sessions for younger kids often run 30-45 minutes. Adolescents can usually handle the standard 50-minute session. The right length also depends on the type of therapy, since play therapy, for instance, may have different pacing than talk-based work."
-  - q: "Why is my psychiatrist's appointment so short compared to therapy?"
-    a: "Psychiatric appointments for medication management are structured differently from therapy. A 15-to-30-minute med check is focused on symptom monitoring, side effects, and dosage decisions, not on processing emotions or working through patterns. If you want both medication support and ongoing therapy, you'll typically need separate providers or a practice that offers both."
+    a: "Yes. Ask whether a longer session fits your treatment, what it will cost, and whether your insurance plan will cover it before you book."
+  - q: "What should I do if my sessions always feel cut off?"
+    a: "Tell your therapist. You can ask to set an agenda, start the hardest topic earlier, save time to wrap up, or try a different length or schedule."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+No single session length is best for everyone. A good length depends on the type of therapy, your goals and how you handle the time, so ask a therapist how many minutes they plan and why.
 
-Most therapy sessions are 50 minutes long. That's not an arbitrary number, and it's not going to change because you feel like you need more time. It became the default for practical reasons, and for most people working through most things, it works. But "most" isn't "all," and understanding why the standard exists, and when to break from it, will help you make a smarter decision before you ever book your first appointment.
+Length is only one part of your schedule. How often you meet may matter too, especially early in treatment.
 
-The 50-minute "therapy hour" dates back to Freudian psychoanalysis. Analysts scheduled patients back-to-back, using the remaining 10 minutes to write notes and reset. That structure stuck. Insurance companies then standardized reimbursement around it, clinicians trained around it, and the field calcified. Today it's both a billing convenience and a reasonable amount of time for most talk therapy approaches.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">No single session length is best for everyone, so ask how many minutes your therapist plans and why.</li><li style="margin:5px 0">In one small trial of veterans with PTSD, 60-minute prolonged exposure sessions worked about as well as 90-minute ones.</li><li style="margin:5px 0">In one depression trial, twice-weekly sessions helped faster than weekly ones, but the advantage was gone by two years.</li><li style="margin:5px 0">Before comparing prices or copays, ask how many minutes each quoted session covers.</li></ul></div>
 
-What nobody tells you upfront: the right session length depends less on how much pain you're carrying and more on what kind of therapy you're doing, how your nervous system handles sustained emotional work, and whether your insurance cares.
+## Common formats and what they're for
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Standard therapy sessions run 50 minutes; 45- and 60-minute formats are also common.</li><li style="margin:5px 0">Specialized formats like EMDR or exposure therapy often require 90-minute sessions.</li><li style="margin:5px 0">Psychiatric medication appointments are typically 15-30 minutes, not full therapy sessions.</li><li style="margin:5px 0">Longer sessions cost more out-of-pocket; check your plan's exact covered duration before booking.</li><li style="margin:5px 0">If you consistently feel unfinished at 50 minutes, ask your therapist about extended sessions before switching providers.</li></ul></div>
+Medicare's [2026 mental health coverage booklet](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf) lists several kinds of psychotherapy and more intensive programs. It's a useful map of the formats you may run into, though other insurers set their own rules.
 
-## The Standard Formats and What They're Actually For
+| Format | What it's for | What to ask about time |
+|---|---|---|
+| Diagnostic evaluation | Assessing what's going on | Is the first visit longer than later ones? |
+| Individual therapy | One-on-one treatment | How many minutes is a standard visit? |
+| Family therapy | Treatment that involves family members | Does everyone attend the whole time? |
+| Group therapy | Treatment with more than one client | How long does each group meet, and for how many weeks? |
+| Crisis psychotherapy | Urgent help during a crisis | Who do you contact, and how fast? |
+| [Intensive outpatient program](/intensive-outpatient-program-explained/) | More support than occasional visits; under Medicare, a need for at least 9 hours a week | Which days and hours are required? |
+| [Partial hospitalization](/partial-hospitalization-program-explained/) | Highly structured care; under Medicare, at least 20 hours a week of services | Can you manage the daily schedule? |
 
-Here's how session lengths typically break down across different therapy types and contexts:
+Medicare uses several billing codes for psychotherapy, so two visits that both get called "a session" may be billed differently. Ask your therapist's office which code they expect to use and how many minutes it stands for.
 
-| Session Type | Typical Duration | Common Use Case | Notes |
-|---|---|---|---|
-| Standard therapy ("50-minute hour") | 45-55 min | Individual CBT, talk therapy, supportive therapy | Most insurance plans reimburse this length |
-| Extended individual session | 75-90 min | EMDR, somatic therapy, intensive work | May require prior auth; higher copay |
-| Psychiatric med check | 15-30 min | Medication management only | Not therapy; billed differently |
-| Couples/family therapy | 60-90 min | Relational work, family systems | Often runs longer by design |
-| Group therapy | 60-90 min | Peer support, skills groups (DBT, etc.) | Lower cost per person |
-| Intensive outpatient (IOP) | 3+ hours/day | Crisis stabilization, addiction recovery | Multiple sessions bundled daily |
+If you're in crisis, don't wait for your next appointment. Call or text [988](https://www.nimh.nih.gov/health/topics/psychotherapies), or call 911 if anyone is in immediate danger.
 
-One thing worth knowing: when a therapist bills with CPT code "90837", they're telling your insurance the session was 53 minutes or more. A "90834" is 38-52 minutes. This matters because your insurance's explanation of benefits will show which code was used, and that determines your reimbursement. If your therapist is billing 90837 but only seeing you for 40 minutes, that's a discrepancy worth raising.
+## What a PTSD trial found about 60 and 90 minutes
 
-## Why 50 Minutes Is Usually Enough (But Not Always)
+Prolonged exposure is a therapy for post-traumatic stress disorder (PTSD). Part of it involves revisiting a traumatic memory in your imagination, with a therapist guiding you. The standard version uses 90-minute sessions.
 
-Fifty minutes is enough time to surface a problem, work through a piece of it, and land somewhere that isn't just raw and open-ended. That's not nothing. For approaches like Cognitive Behavioral Therapy, the structure of a 50-minute session actually fits the model: check-in, agenda-setting, skill work, homework assignment. Tidy.
+A [2015 randomized trial](https://pubmed.ncbi.nlm.nih.gov/25892169/) tested a shorter version with 39 veterans who had chronic PTSD:
 
-But some therapy types don't fit that mold.
+- One group got 90-minute sessions with 40 minutes of revisiting the memory.
+- The other got 60-minute sessions with 20 minutes of it.
 
-EMDR (Eye Movement Desensitization and Reprocessing) is the clearest example. Stopping an EMDR session mid-reprocessing isn't just inefficient, it can leave a client in a destabilized state. Trained EMDR therapists almost universally recommend 90-minute blocks, especially during the active reprocessing phases. The EMDR International Association addresses this in its practice standards, and most experienced practitioners won't attempt full reprocessing in under 75 minutes.
+PTSD symptoms dropped significantly in both groups. The shorter sessions met the researchers' preset standard for being not meaningfully worse, both right after treatment and six months later.
 
-Somatic therapies, prolonged exposure for trauma, and certain psychodynamic approaches have similar reasons to run long. Emotional activation takes time to build, and cutting a session short right when something important surfaces doesn't serve the work.
+There was one difference. People in the shorter sessions showed less habituation, meaning their distress didn't ease as much during a session or from one session to the next.
 
-Couples therapy is its own situation. Two people, twice the history, twice the reactivity. Sixty minutes is the floor; 90 is better if you can swing it logistically. Some couples therapists who practice the Gottman Method specifically structure their sessions at 90 minutes because the model's interventions require more time to implement than 50 minutes allows.
+This was a single small study of one therapy in one population. It suggests 60 minutes can be a reasonable option for prolonged exposure. It can't tell you how long sessions should be for other trauma therapies, couples work or anxiety treatment.
 
-## Who Should Consider Non-Standard Lengths
+## How often you meet may matter too
 
-Shorter sessions (30-45 minutes) can make sense in a few specific situations: children under 10, people with significant attention difficulties, individuals in a maintenance phase of therapy who are largely stable and just checking in periodically, or someone in a medical setting where brief behavioral interventions are the goal. This isn't a lesser version of therapy. It's calibrated to what actually helps.
+Researchers in the Netherlands studied [once-weekly and twice-weekly therapy](https://pubmed.ncbi.nlm.nih.gov/32029012/) in 200 adults with depression. People received cognitive behavioral therapy (CBT) or interpersonal therapy, which focuses on relationships, over 16 to 24 weeks. Both schedules allowed up to 20 sessions.
 
-Longer sessions aren't just for trauma work. People who have long commutes and can only realistically get to a therapist once a month sometimes negotiate 90-minute sessions to make the visit more substantive. That's a practical workaround, not a clinical requirement. Whether it works depends entirely on the therapist's approach and the client's capacity for sustained focus.
+By month six, the twice-weekly group had fewer depression symptoms on average. More of them responded to treatment over that period, and fewer dropped out: 16 people compared with 32 in the weekly group.
 
-**Example:** Assume someone is doing weekly CBT for generalized anxiety. Standard 50-minute sessions cost them a $30 copay each. They feel like progress is slow and wonder whether 90-minute biweekly sessions would be more effective. Under their plan, a 90-minute session is billed as an extended session with a $60 copay. At 26 sessions per year (weekly), they'd pay $780 annually at the standard rate. At 13 sessions per year (biweekly, 90 minutes), they'd pay $780 as well. Same cost, half the contact. For CBT specifically, weekly contact is often more effective because skills consolidation happens between sessions. The biweekly 90-minute option isn't obviously better here, and the reduced frequency may actually slow progress. Session length and session frequency are both variables, and they can't be swapped freely.
+The [longer follow-up of the same trial](https://pubmed.ncbi.nlm.nih.gov/37665012/), published in 2024, adds an important limit. The twice-weekly group's advantage in symptoms lasted through month nine but was no longer apparent at month 24. The long-term analysis also found no difference in relapse between the two schedules.
 
-## The Cost Dimension
+So meeting more often may help you feel better sooner and stick with treatment, but this trial doesn't show it leaves you better off two years later. It also didn't compare longer and shorter sessions. You can read more about [therapy options for depression](/therapy-for-depression/).
 
-Insurance coverage for therapy session length is not uniform. Most commercial plans cover the standard 50-ish minute session (CPT 90837) without issue. Extended sessions may require documentation of medical necessity. If you're paying out of pocket, therapists typically charge per session regardless of whether it's 50 or 90 minutes, though extended sessions cost more. Rates vary widely by region, specialty, and provider experience, so you'll want to confirm directly.
+## When a different length or schedule may be worth discussing
 
-If cost is a barrier, community mental health centers and federally qualified health centers often offer therapy on a sliding-scale fee. SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) lets you search for these providers by ZIP code and filter by payment type, which is a faster path than calling around blindly.
+These are reasons to start a conversation with your therapist. They don't mean a change is needed.
 
-One common misconception: longer sessions aren't more efficient just because there's more time. Some people hit a point of diminishing return around 60-70 minutes where they're emotionally exhausted and no longer processing productively. Knowing your own limits here is real self-knowledge, not weakness.
+A **longer session** may be worth asking about if:
 
-## Talking to Your Therapist About Session Length
+- You often run out of time in the middle of hard material.
+- Several people need a chance to speak, as in couples or family work.
+- The method your therapist uses is designed around longer visits.
+- Travel or work makes frequent visits difficult.
 
-Most people never ask about this. They show up for whatever the therapist's default is and assume that's the right amount. That passivity makes sense, it's new territory, and therapists are the experts. But therapists also set defaults for scheduling convenience, not necessarily because they've assessed your specific needs.
+A **shorter session** may be worth asking about if:
 
-If you want to have a productive conversation with a therapist about session length, the [First Therapy Session checklist](/first-therapy-session-checklist/) on this site gives you a structure for the whole intake conversation, including what to ask about format and fit. Worth reviewing before your appointment.
+- You feel worn out or lose focus well before the end.
+- A child is the client and has trouble with the full time.
+- You've made progress and want lighter check-ins.
 
-A few direct questions you can actually ask:
+Sometimes the length can stay the same. Setting an agenda, raising the hardest topic first or saving a few minutes to wrap up may solve the problem.
 
-- What length are you booking me for, and why?
-- Does the type of therapy we'll be doing work better with more time per session?
-- If I find 50 minutes consistently feels incomplete, what are my options?
-- How does my insurance handle extended sessions under your billing?
+## How to ask for a change
 
-Therapists respect these questions. They signal that you're engaged rather than passive. The therapeutic relationship works better when you're a participant in the structure, not just a recipient.
+1. Name what you've noticed, such as "I'm usually just getting to the main issue when we stop."
+2. Ask what length and frequency they recommend for your goals, and why.
+3. Ask what the change would cost and whether your plan covers it.
+4. Agree on a trial period and a date to review it.
+5. Decide together how you'll measure progress.
+
+The National Institute of Mental Health suggests asking a therapist about [goals, expected time frame and how progress will be checked](https://www.nimh.nih.gov/health/topics/psychotherapies). It also advises talking with your therapist if you've been in therapy for a reasonable time and aren't getting better. These signs can help you judge [whether therapy is working](/how-to-know-if-therapy-is-working/).
+
+The length of each visit is also separate from [how long therapy takes overall](/how-long-does-therapy-take/).
+
+## How session length affects what you pay
+
+A price means little until you know how much time it buys. When you compare therapists, ask:
+
+- How many minutes does this fee cover?
+- Is the first evaluation priced differently?
+- What do longer or shorter visits cost?
+- Which billing code will be used?
+
+If you're paying yourself, check the length listed alongside any quote or estimate. The guide to [therapy costs without insurance](/how-much-does-therapy-cost-without-insurance/) explains what to request.
+
+If you're using insurance, ask your plan whether the specific code needs approval in advance and what you'd owe for it. Read more on [how insurance covers therapy](/does-insurance-cover-therapy/).
+
+Count frequency in your budget as well. As an example, 20 sessions take 20 weeks at one a week and 10 weeks at two a week. If the fee per visit is the same, the total matches, but you'd pay it twice as fast. Check whether your plan limits how many visits it covers in a week or a year.
 
 ## Sources
 
-- [American Psychological Association (APA)](https://www.apa.org/): Practice guidelines and ethical standards for psychotherapy, including session structure
-- [EMDR International Association (EMDRIA)](https://www.emdria.org/): Training standards and practice recommendations for EMDR session duration
-- [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Plain-language explanations of therapy types, what to expect, and how to find care
-- [SAMHSA (Substance Abuse and Mental Health Services Administration)](https://findtreatment.gov/): Treatment locator with filtering by location, payment type, and service type
-- [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): CPT code definitions and reimbursement standards for mental health services
-
----
-
-*Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*
+- [CMS, Medicare mental health coverage booklet](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf)
+- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Nacasch et al., 2015, Behavior therapy: Are 60-minute prolonged exposure sessions with 20-minute imaginal exposure to traumatic memories sufficient to successfully treat PTSD? A randomized noninferiority clinical trial](https://pubmed.ncbi.nlm.nih.gov/25892169/)
+- [Bruijniks et al., 2020, The British journal of psychiatry: The effects of once- versus twice-weekly sessions on psychotherapy outcomes in depressed patients](https://pubmed.ncbi.nlm.nih.gov/32029012/)
+- [Bruijniks et al., 2024, Psychological medicine: Long-term outcomes of once weekly v. twice weekly sessions of cognitive behavioral therapy and interpersonal psychotherapy for depression](https://pubmed.ncbi.nlm.nih.gov/37665012/)
 
 ---
 

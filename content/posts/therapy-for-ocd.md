@@ -87,7 +87,7 @@ This is where a lot of people get stuck.
 
 Therapy is the core, but what you do between sessions matters too. Several workbooks can reinforce ERP and ACT concepts outside the therapy room.
 
-*Stop Obsessing!* by Edna Foa and Reid Wilson is considered a foundational self-help resource by many OCD clinicians. Foa is one of the researchers who helped develop ERP. Similarly, *The OCD Workbook* by Bruce Hyman and Cherlene Pedrick offers structured exercises that parallel what you'd do in formal treatment. [Check availability on Amazon](https://www.amazon.com/s?k=OCD+workbook+ERP) (note: this site may earn a commission on purchases made through that link).
+*Stop Obsessing!* by Edna Foa and Reid Wilson is considered a foundational self-help resource by many OCD clinicians. Foa is one of the researchers who helped develop ERP. Similarly, *The OCD Workbook* by Bruce Hyman and Cherlene Pedrick offers structured exercises that parallel what you'd do in formal treatment.
 
 Mindfulness practices can help create distance from intrusive thoughts, though they work best as a supplement to ERP rather than a replacement. Apps like Insight Timer or a basic breath-awareness practice can be useful starting points, particularly for managing the physical component of anxiety.
 

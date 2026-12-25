@@ -1,64 +1,70 @@
 ---
-title: "Therapy Cost by State: Session Prices and Where Online Therapy Can Cross State Lines"
+title: "Therapy Cost by State and Where Online Therapy Can Cross State Lines"
 slug: "therapy-cost-by-state"
 date: 2026-07-18
+lastmod: 2026-12-25
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
-description: "Typical self-pay therapy session costs in all 50 states plus DC, and every state's PSYPACT status, so you know whether an online psychologist in another state can legally see you."
+description: "What Medicare allows for a therapy session in every state in 2026, plus each state's PSYPACT status, so you know if an out-of-state psychologist can see you."
 categories: ["Cost & Access"]
 featured_depth: true
 faqs:
   - q: "What is PSYPACT and does it cover my therapist?"
-    a: "PSYPACT is an interstate compact that lets licensed psychologists (PhD or PsyD level) practice telepsychology across member states once they hold an Authority to Practice Interjurisdictional Telepsychology. It covers psychologists only. Licensed professional counselors, marriage and family therapists, and clinical social workers are not covered by PSYPACT; their professions have separate compacts that are still rolling out."
+    a: "PSYPACT is an agreement between states that lets licensed psychologists see clients by video in other member states once they hold its authorization. It covers psychologists only. Counselors and social workers have separate agreements."
   - q: "Can I do online therapy with a psychologist who lives in another state?"
-    a: "It depends on the state where you are sitting during the session, not where the psychologist is. If your state is a PSYPACT member and the psychologist holds PSYPACT authority, yes. If your state is not a member (California, New York, Massachusetts, Oregon, Hawaii, Louisiana, Montana, and New Mexico as of mid-2026), the psychologist generally needs a license issued by your state."
-  - q: "Why is therapy so much more expensive in some states?"
-    a: "Three drivers: local cost of living (office rent and wages), how many therapists accept insurance in that market (in high-demand cities many go self-pay only, which pushes listed rates up), and simple supply. New York and California have plenty of therapists but even more demand, so self-pay rates in their big metros routinely top $200 a session."
-  - q: "I live in California or New York. Does the compact matter for me at all?"
-    a: "In-state teletherapy is unaffected: a California-licensed therapist can see you by video anywhere in California, and the same goes for New York. What you lose is portability. If you move out of state or your therapist does, the therapeutic relationship usually has to end or the clinician has to get licensed in the new state."
-  - q: "Do these prices apply if I use insurance?"
-    a: "No. The table shows typical self-pay rates. With in-network insurance you typically pay a copay of $20 to $60 per session. If your therapist is out of network, ask for a superbill; many PPO plans reimburse 50% to 80% of the session cost after the deductible."
-  - q: "What about counselors and social workers crossing state lines?"
-    a: "The Counseling Compact (for licensed professional counselors) has been enacted in more than 35 states and began issuing cross-state privileges in its first cohort of states; the Social Work Licensure Compact has been enacted in roughly 30 states and is still standing up its infrastructure. Until your clinician actually holds a compact privilege, assume they need a license in your state."
+    a: "It depends on the state you are in during the session. If your state is a member and the psychologist holds PSYPACT authorization, yes. If your state is not a member, the psychologist generally needs a license from your state."
+  - q: "Do these rates show what I will pay?"
+    a: "Not usually. They show what Medicare allows for a 45-minute session, which makes a steady yardstick across states. Cash prices are set by each therapist, and your cost with insurance depends on your plan's copay, coinsurance and deductible."
+  - q: "Can a counselor see me across state lines?"
+    a: "Only through the Counseling Compact or with a license in your state. As of October 2026 the compact was live for counselors in 11 states: Arizona, Arkansas, Georgia, Indiana, Louisiana, Minnesota, Missouri, Ohio, Oklahoma, Tennessee and Wyoming."
 ---
 
-Two questions decide most therapist searches before personality even enters into it: what does a session cost where you live, and is the person you found actually allowed to see you there? The second one surprises people. Teletherapy feels borderless, but a video session legally happens in the state where the client is sitting, and every state licenses clinicians separately.
+Two things vary by state when you look for a therapist: the going rate for a session, and whether someone licensed elsewhere is allowed to see you. A video session legally takes place where the client is, and each state licenses its own clinicians.
 
-There is one big exception to that patchwork: PSYPACT, the interstate compact that lets psychologists practice by video across member states. As of July 2026 it covers 40 states plus DC, with Alaska and Iowa signed on and joining. The table below shows every state's status alongside what a therapy session typically costs there if you pay out of pocket.
+The table shows both. The rate column is the amount Medicare allows for a 45-minute therapy session in 2026. It's the one price that is set the same way in every state, so it works as a yardstick. It is not a quote.
 
 {{< datatable "therapy_state_access" >}}
 
-## How to read the compact column
+## What the rate column tells you
 
-PSYPACT covers doctoral-level psychologists who hold a special authority (the E.Passport plus APIT credential). If your state is a member, a PSYPACT psychologist sitting in any other member state can legally treat you by video. Two situations where this changes everything:
+Nationally, Medicare allows about $114 for a 45-minute session in 2026 and about $167 for a 60-minute one. Those figures come from the [CMS Physician Fee Schedule](https://www.cms.gov/medicare/payment/fee-schedules/physician), adjusted for each payment area.
 
-- **You move.** From Georgia to Michigan, both members: you keep your psychologist. From Georgia to California: the relationship ends unless your psychologist happens to hold a California license, which most out-of-state clinicians do not.
-- **You live somewhere with a thin local market.** In a rural member state, PSYPACT opens the door to thousands of psychologists in the other 40 member jurisdictions, often with shorter waitlists and lower rates than your nearest city.
+- **The spread between states is smaller than people expect.** Most states fall between $110 and $125. Alaska is the outlier at $158, and the San Francisco and San Jose areas reach about $135.
+- **Cash prices are a separate matter.** A [2024 study of a national therapist directory](https://pubmed.ncbi.nlm.nih.gov/39301411/) found an average cash rate of $143.26 a session, and about one-third of private practice therapists did not take insurance at all. The study covers one directory, so treat the average as a rough guide.
+- **Medicare pays some clinicians less.** Clinical social workers, marriage and family therapists and mental health counselors are paid [75% of the psychologist rate](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf).
 
-The eight holdout states are not small ones: California, New York, Massachusetts, Oregon, Hawaii, Louisiana, Montana, and New Mexico. If you live in one of them, restrict your search to clinicians licensed in your state. Every legitimate directory lets you filter by state licensure, and you can verify any license number free on your state board's website.
+You can use the rate when you talk to a therapist about price. If a quote is far above the figure for your state, it's fair to ask about a [sliding scale fee](/sliding-scale-therapy-how-does-it-work/). To turn a quote into a monthly total, use the [therapy cost calculator](/therapy-cost-calculator/).
 
-One caution in the other direction: PSYPACT is for psychologists only. Most working therapists in the US are master's-level clinicians (LPCs, LMFTs, LCSWs), and their compacts are younger. The Counseling Compact has been enacted in over 35 states and is beginning to issue privileges; the Social Work Licensure Compact is enacted in about 30 states but not yet issuing. If a counselor tells you they can see you across state lines today, ask which authority that rests on before you book.
+## How to read the PSYPACT column
 
-## What the cost column really tells you
+PSYPACT is an agreement that lets psychologists practice by video across member states. As of July 2026 it covered 40 states plus DC, with Alaska and Iowa signed on and joining. Eight states had not joined: California, Hawaii, Louisiana, Massachusetts, Montana, New Mexico, New York and Oregon.
 
-The ranges are typical self-pay rates for a standard 45 to 60 minute individual session. They are wide on purpose: within one state, a rural counselor and a downtown psychologist can be $100 apart. A few patterns worth knowing:
+If you live in a member state, a PSYPACT psychologist in any other member state can treat you by video. That matters most in two situations:
 
-- **The coasts carry a premium that compounds.** New York and California sessions commonly run $150 to $300. At weekly frequency that is $7,800 to $15,600 a year, which is why the [FSA and HSA route](/fsa-hsa-for-therapy-costs/) matters more in those states than anywhere else.
-- **Low-cost states are often low-supply states.** Mississippi and West Virginia have some of the country's lowest session rates and also some of its worst therapist-to-population ratios. PSYPACT membership helps both: all three of the cheapest states in the table are members, so residents can also shop the wider compact market.
-- **Listed price is the ceiling, not the floor.** Roughly half of private-practice therapists offer sliding-scale spots. Our guide to [free and low-cost therapy options](/free-or-low-cost-therapy-options/) covers how to ask, and training clinics routinely run $30 to $60 in even the priciest metros.
+- **You're moving.** Between two member states, you can usually keep the same psychologist. If you move to a state that hasn't joined, they would need a license there.
+- **Few therapists near you have openings.** You can search every member state instead of only your own. The [therapist shortage map](/therapist-shortage-by-state/) shows how your state compares.
 
-If you want to translate a range into your actual annual number for weekly, biweekly, or monthly sessions, the [therapy cost calculator](/therapy-cost-calculator/) does that math, and the full breakdown of what drives pricing is in [how much therapy costs](/how-much-does-therapy-cost-without-insurance/).
+If your state isn't a member, look for someone licensed there. Your state board's website lets you look up a license.
 
-## Deciding between local and cross-state care
+## Counselors and social workers have different rules
 
-If your state is in the compact and you live outside a major metro, searching the whole compact usually makes sense. You are no longer limited to whoever has openings within driving distance, so you can often find a better fit faster, and sometimes cheaper. The tradeoffs are real, though. Crisis support is harder when your clinician is three states away, some issues genuinely benefit from in-person work, and video versus in-person is not a tie for everyone. Before you commit, ask any out-of-state clinician what their plan is if you are in crisis, and whether they can coordinate with a local emergency resource near you.
+Most therapists aren't psychologists, so PSYPACT doesn't cover them.
 
-Rules move quickly in this space. Two states joined the compact in the two months before this page was written, and the counselor and social worker compacts will change the picture for master's-level therapists over the next couple of years. I update this table when a state's status changes.
+- **Counselors.** The [Counseling Compact](https://counselingcompact.gov/) was live in 11 states as of October 19, 2026: Arizona, Arkansas, Georgia, Indiana, Louisiana, Minnesota, Missouri, Ohio, Oklahoma, Tennessee and Wyoming. A counselor who lives and is licensed in one of them can apply to practice in the others. Many more states have passed the law but aren't live yet.
+- **Social workers.** The [Social Work Licensure Compact](https://swcompact.org/) has been activated, but it says multistate licenses are not being issued yet.
+
+If a counselor or social worker says they can see you from another state, ask which license or compact privilege covers your state, then check it with your state board.
+
+## Choosing between local and out-of-state care
+
+Searching across the compact makes sense if waits near you are long or you need a specialist. Before you commit to someone in another state, ask three things: what they would do if you were in crisis, whether they know of urgent care options near you, and whether you'd ever need an in-person visit. The guide to [online versus in-person therapy](/online-therapy-vs-in-person/) covers when each one fits.
 
 ## Sources
 
-- [PSYPACT: official participating-state map and legislation tracker](https://psypact.gov/page/psypactmap) (July 2026)
-- [Psychology.org: PSYPACT states guide](https://www.psychology.org/resources/psypact-states/) (2026)
-- [Counseling Compact: member states and implementation status](https://counselingcompact.org/) (2026)
-- [Social Work Licensure Compact: enactment tracker](https://swcompact.org/) (2026)
+- [CMS: Physician Fee Schedule, 2026 rates and payment areas](https://www.cms.gov/medicare/payment/fee-schedules/physician)
+- [Zhu and colleagues, Health Affairs Scholar, 2024: insurance acceptance and cash rates for psychotherapy](https://pubmed.ncbi.nlm.nih.gov/39301411/)
+- [CMS: Medicare and Mental Health Coverage](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf)
+- [PSYPACT: participating states](https://psypact.gov/page/psypactmap) (July 2026)
+- [Counseling Compact](https://counselingcompact.gov/) (October 2026)
+- [Social Work Licensure Compact](https://swcompact.org/) (December 2026)

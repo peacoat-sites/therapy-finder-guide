@@ -1,92 +1,127 @@
 ---
-title: "Perfectionism Therapy Options and How to Find a Therapist"
+title: "Therapy for Perfectionism: What Works and How to Find Someone"
 date: 2026-06-11T17:10:03.742340+00:00
-draft: false
-description: "Perfectionism therapy usually starts with CBT. ACT suits overthinkers, ERP suits compulsive patterns. See which fits and how to find a therapist."
+description: "Perfectionism therapy often means CBT. See what trials found, what sessions work on, how to find a therapist and how to tell it's helping."
 image: "/img/heroes/8961409.jpg"
 categories: ["Conditions"]
 tags: ["anxiety", "therapy types"]
 slug: "therapy-for-perfectionism"
-affiliate_disclosure: true
 faqs:
- - q: "Is perfectionism a form of anxiety?"
-   a: "Often, yes. Perfectionism and anxiety are deeply intertwined, and many people with clinical perfectionism meet criteria for an anxiety disorder. That said, perfectionism also shows up alongside depression and OCD, so it's worth getting a full picture from a professional rather than assuming one diagnosis explains everything."
- - q: "Can therapy really change something that feels like part of my personality?"
-   a: "It can change how much perfectionism runs your behavior and your emotional life, even if certain tendencies stick around. Most people don't lose all their drive or attention to detail; they lose the paralysis, the shame spiral, the inability to finish things. That's a meaningful change even if you'd never describe yourself as easygoing."
- - q: "How long does therapy for perfectionism typically take?"
-   a: "This varies a lot depending on severity and approach. Short-term CBT protocols might run 10 to 16 sessions. If perfectionism is tied to deeper patterns, therapy could extend considerably longer. A good therapist will give you a rough timeline after the assessment phase, and you should feel comfortable asking."
- - q: "Should I look for a therapist who specializes in perfectionism specifically?"
-   a: "You don't need that label, but you do want someone experienced with anxiety, OCD, or the modalities listed above. Ask about their specific approach and whether they've worked with people whose perfectionism is affecting their work, relationships, or daily functioning. That conversation will tell you a lot."
- - q: "My perfectionism helps me succeed. Why fix it?"
-   a: "This is worth sitting with honestly. Adaptive perfectionism (high standards, conscientiousness, pride in your work) is real and valuable. The clinical kind is the version that's costing you more than it's giving you. If you're sleeping fine, finishing things, and not in constant dread of evaluation, maybe there's nothing to fix. If the opposite is true, the success is probably happening despite the perfectionism, not because of it."
- - q: "Can self-help work for perfectionism, or do I need a therapist?"
-   a: "A 2017 trial found that a guided CBT self-help program produced significant reductions in perfectionism and related anxiety and depression. A workbook with exercises and behavioral experiments can help between sessions, and bringing what you write to a therapist lets the two efforts reinforce each other."
+  - q: "Is wanting to do things well a sign I need therapy?"
+    a: "Not by itself. It's worth talking with a professional if your standards or fear of mistakes are causing distress or getting in the way of sleep, work, eating or relationships."
+  - q: "Can I work on perfectionism with self-help CBT?"
+    a: "Possibly. A 2022 review of CBT for perfectionism included both self-help and face-to-face formats and found benefits overall, but that doesn't show every self-help program works, so ask what testing a program has had and whether guidance is included."
+  - q: "Has CBT for perfectionism been shown to beat other therapies?"
+    a: "No. The 2022 review noted a lack of comparisons with other active treatments, so it can't tell you whether CBT works better than another therapy."
+  - q: "What if I want my therapist to think I'm doing great?"
+    a: "Consider saying so out loud, since that urge may be part of what you're there to work on. Reporting skipped or unfinished practice honestly gives your therapist something useful to work with."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
-**Therapy for perfectionism usually centers on CBT, ACT, or ERP, and the best fit depends on the type of perfectionism and any related condition, such as anxiety, OCD, depression, or an eating disorder.** Perfectionism is not a DSM-5 diagnosis, so treatment targets the fear it protects against and the conditions it tends to travel with. CBT tests perfectionistic thoughts against reality, ACT teaches people to hold those thoughts more lightly, and ERP suits compulsive "just right" patterns.
+Therapy for perfectionism most often means cognitive behavioral therapy (CBT), which works on the thoughts and habits that keep impossible standards going. A [2022 review of 15 randomized trials](https://pubmed.ncbi.nlm.nih.gov/34346282/) found it reduced perfectionism and also eased symptoms of depression, anxiety and eating disorders.
 
-The rest of this article covers the three types of perfectionism, how each therapy approach works, [how to find a therapist](/how-to-find-a-therapist/) when "perfectionism" is rarely listed as a specialty, and what sessions involve, from early assessment to the uncomfortable middle phase.
+You don't have to give up caring about quality. The aim is to loosen the parts that are costing you.
 
-## What You're Actually Treating
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Cognitive behavioral therapy (CBT) for perfectionism reduced perfectionism and symptoms of depression, anxiety and eating disorders in a review of 15 trials.</li><li style="margin:5px 0">The trials were few, involved mostly young adults on average, and didn't compare CBT for perfectionism with other active treatments.</li><li style="margin:5px 0">If directories don't list perfectionism, search by CBT and related concerns, then ask therapists how they've worked with it.</li><li style="margin:5px 0">Progress can be tracked through what changes in daily life, without needing to do therapy flawlessly.</li></ul></div>
 
-Perfectionism isn't a diagnosis in the DSM-5, which trips people up. You won't get a "perfectionism disorder" code on your insurance paperwork. What you will get are diagnoses like generalized anxiety disorder, OCD, major depression, or an [eating disorder](/therapy-for-eating-disorders/), because perfectionism is almost always interwoven with at least one of those.
+## When high standards become a problem
 
-This matters because it shapes treatment. The perfectionism isn't usually the root; it's a strategy. A way of managing fear. Fear of judgment, of failure, of being seen as inadequate. A good therapist will spend time understanding what the perfectionism is protecting you from before they try to dismantle any of it.
+Researchers often look at perfectionism in two parts. A [2017 analysis of 284 studies](https://pubmed.ncbi.nlm.nih.gov/28026869/) calls them perfectionistic strivings (roughly, pushing toward very high standards) and perfectionistic concerns (roughly, worry about mistakes and falling short).
 
-Here's what most people miss: not all perfectionism looks the same. There's self-oriented perfectionism (brutal standards for yourself), other-oriented perfectionism (brutal standards for everyone around you), and socially prescribed perfectionism, where you're convinced the world is holding you to impossible standards. A 2017 study in *Psychological Bulletin* found that socially prescribed perfectionism has risen significantly since the 1980s. This type is also closely linked to depression, anxiety, and suicidal ideation. Each of these requires a somewhat different therapy approach.
+There's no quiz result here that can sort you into healthy or unhealthy. These questions can help you decide what to bring to a professional:
 
-## The Therapy Types Worth Knowing
+- Do you put off or avoid things because you might not do them well?
+- Does checking or redoing take time you need for sleep, work or people?
+- Does one mistake color your whole day or your view of yourself?
+- When you meet a goal, do you quickly decide it was too easy?
+- Are your standards straining your relationships or your eating?
 
-**Cognitive Behavioral Therapy (CBT)** is the most researched and probably the most common starting point for perfectionism. It works by identifying the specific thoughts driving perfectionistic behavior ("If I make a mistake, people will think I'm incompetent") and systematically testing them against reality. Guided CBT self-help programs have also shown promise for reducing perfectionism and related anxiety and depression.
+A yes doesn't mean you have a disorder. It does suggest the pattern is worth talking about.
 
-If you want to work on this between sessions, a structured workbook helps. *The CBT Workbook for Perfectionism* by Sharon Martin is a practical option. It asks you to do things, not just read, and that is the feature to look for in any self-help book: exercises, worksheets, and behavioral experiments rather than explanation alone. Bring what you write to your therapist so the two efforts reinforce each other.
+## How it connects to anxiety, depression, OCD and eating disorders
 
-**ACT (Acceptance and Commitment Therapy)** takes a different angle. Instead of challenging whether your thoughts are rational, it teaches you to hold them more lightly. You notice "there's that thought again that I'll be humiliated if this isn't perfect" without fusing to it, without treating it as fact, and you act according to your values anyway. For people who've done CBT and found themselves outsmarting their own thought records, ACT is often the next move. It lands especially well with high-achievers who have a lot of insight into their patterns but can't seem to stop them.
+The 2017 analysis found that both parts of perfectionism were linked with various mental health problems. It looked at depression, anxiety disorders, obsessive-compulsive disorder (OCD), eating disorders, general distress, self-harm and suicidal thoughts. So high striving isn't automatically harmless. A link also doesn't show that perfectionism caused the problem.
 
-**OCD-focused therapies:** Specifically ERP (Exposure and Response Prevention), matter more than people expect. A meaningful subset of clinical perfectionism overlaps with OCD, particularly around things like symmetry, "just right" feelings, and compulsive checking or redoing. If your perfectionism has a compulsive quality to it, seek out a therapist trained specifically in ERP. Not every CBT therapist has that training.
+This matters when you seek care. Tell a provider about mood, worry, rituals and eating, even if perfectionism feels like the main issue. A related condition may need its own treatment plan. If checking or "just right" rituals are part of the picture, read about [exposure therapy for OCD](/therapy-for-ocd/). If food, weight or exercise rules are involved, look into [eating disorder care](/therapy-for-eating-disorders/).
 
-**Schema Therapy and psychodynamic approaches** go deeper into where perfectionism came from. If yours is rooted in early messages about conditional love or being valued only for achievement, a longer-term relational approach may do more than symptom-focused work alone. That said, it's slower and often pricier, so starting with CBT or ACT is typically suggested unless short-term approaches have already let you down.
+If you're thinking about suicide or harming yourself, call or text 988. Call 911 if you're in immediate danger.
 
-## Which therapy is best for perfectionism?
+## What CBT for perfectionism is and what trials found
 
-CBT is the usual starting point for perfectionism therapy, since it is the most researched approach. The best fit still depends on how the perfectionism shows up and what it travels with, such as anxiety, OCD, depression, or an eating disorder.
+CBT helps you [notice inaccurate or harmful automatic thoughts, question them and change self-defeating behavior](https://www.nimh.nih.gov/health/topics/psychotherapies). CBT for perfectionism points those skills at things like all-or-nothing rules, fear of mistakes and tying your worth to results.
 
-| Approach | Often a good fit when | Worth knowing |
-|---|---|---|
-| CBT | Perfectionistic thoughts drive behavior ("If I make a mistake, people will think I'm incompetent") | Tests those thoughts against reality through behavioral experiments |
-| ACT | CBT left you outsmarting your own thought records, or you have plenty of insight but can't stop the patterns | Teaches you to hold thoughts more lightly and act on your values anyway |
-| ERP | Perfectionism feels compulsive: symmetry, "just right" feelings, checking, or redoing | Look for a therapist trained specifically in ERP, as not every CBT therapist is |
-| Schema or psychodynamic | Perfectionism is rooted in early messages about conditional love or being valued only for achievement | Slower and often pricier, so usually tried after CBT or ACT unless short-term approaches have already failed |
+The 2022 review pooled 912 people with an average age of 23. It included both self-help and face-to-face CBT. Here's how large the average improvements were:
 
-Because perfectionism is not a DSM-5 diagnosis, a good therapist will also look at what the perfectionism is protecting against, such as fear of judgment or failure, before trying to change it.
+| What was measured | Average improvement |
+|---|---|
+| Concern over mistakes | Large |
+| Clinical perfectionism (the kind that causes real problems) | Large |
+| Personal standards | Medium |
+| Eating disorder symptoms | Medium |
+| Depression symptoms | Medium |
+| Anxiety symptoms | Small to medium |
 
-## Finding Someone Who Actually Gets This
+These are group averages, so some people likely gained more and others less. The authors also noted that there weren't many trials and that CBT wasn't compared with other active treatments. Because participants were fairly young on average, it's less clear how well the results apply to older adults.
 
-Here's the frustrating part: "perfectionism" isn't a specialty most therapists list, so searching for it directly is mostly useless. What you want is someone who explicitly lists anxiety disorders, OCD, or self-esteem as their focus, and who uses CBT, ACT, or ERP as their primary modalities.
+Self-help is part of the evidence, which may matter if weekly therapy is hard to get. The overall results don't tell you whether guided self-help works as well as seeing a therapist. Before using a program, ask whether it was tested for perfectionism, whether a trained person checks in and what to do if you get worse.
 
-[Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by issue and approach, which helps narrow things down. If cost or access is a barrier, [SAMHSA's treatment locator](https://findtreatment.gov/) connects you to community mental health centers and sliding-scale options.
+If you also have a diagnosed anxiety disorder or OCD, ask about treatment aimed at that condition. The page on [therapy types for anxiety](/what-type-of-therapy-is-best-for-anxiety/) compares the options.
 
-Ask a therapist directly in a consultation call: "Do you have experience treating perfectionism and anxiety, and what's your approach?" A good therapist won't be thrown by that. A vague or defensive answer tells you something.
+## What sessions work on
 
-## What Therapy For Perfectionism Actually Looks Like
+Early on, a therapist will likely want to know where perfectionism shows up, what you're afraid would happen if you eased up and what it costs you. You might track situations, feelings and actions between visits.
 
-Expect the early sessions to involve a lot of assessment. Where does the perfectionism show up? Work, relationships, your body, creative projects? When did it start? What does it cost you? This isn't stalling; it's a therapist building a map.
+From there, the work often turns to testing your rules in real life. **Here is an example, not a real case:**
 
-The discomfort comes in the middle phase. Behavioral experiments in CBT will ask you to intentionally do things imperfectly and sit with the fallout (which is usually far less catastrophic than predicted). In ERP, you might be asked to submit something without proofreading it, or to leave a task deliberately incomplete and not fix it. This is uncomfortable. It's supposed to be. That discomfort is where the rewiring happens.
+- **Situation:** You need to send a routine work email.
+- **Rule:** "If there's any awkward wording, people will think I'm careless."
+- **Usual habit:** Rereading it many times and delaying sending it.
+- **Experiment:** Proofread it once, send it and write down what you predict will happen.
+- **Review:** Compare the prediction with what did happen, including how the discomfort changed.
 
-Progress is rarely linear. Most people describe a period around session six to ten where they feel worse before they feel better, because therapy is making the automatic stuff conscious, and that's temporarily harder to carry. It levels out. They usually come out the other side with a qualitatively different relationship to their own work and to the possibility of failure.
+The point is to learn something, whatever the result. Someone might reply with a correction, and then the work is looking at how bad that was and how you handled it.
 
-## Sources & References
+Sessions may also cover self-criticism, avoidance, rest and ways to judge your worth that don't depend on performance. You should have a say in which experiments you try. It's fine to ask for a smaller step.
 
-- [APA, Understanding and treating perfectionism](https://www.apa.org/topics/personality/perfectionism), Supports link between perfectionism and clinical conditions
-- [NIMH, Anxiety Disorders](https://www.nimh.nih.gov/health/topics/anxiety-disorders), Supports GAD as common perfectionism-related diagnosis
-- [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/national-helpline), Authoritative mental health treatment resource
+## How to find a therapist who treats perfectionism
 
-*Photo: [TRAVEL BLOG](https://www.pexels.com/@travel-blog-26954066) via Pexels*
+A directory may not have a perfectionism filter. Try these searches and filters instead:
+
+- "CBT for perfectionism" plus your state
+- CBT combined with anxiety, OCD, depression or eating disorders, depending on what else you're dealing with
+- "Clinical perfectionism" on practice websites or university clinic pages
+
+The [National Institute of Mental Health lists advocacy groups](https://www.nimh.nih.gov/health/topics/psychotherapies), including the Anxiety & Depression Association of America and the International OCD Foundation, and notes that some such groups offer therapist locators. The guide to [finding a therapist](/how-to-find-a-therapist/) covers more places to look.
+
+On a first call, you could ask:
+
+1. How have you worked with perfectionism?
+2. Do you use CBT for it, and what would we do in sessions?
+3. How do you handle related concerns, such as OCD or eating problems?
+4. How will we measure progress, and when will we review it?
+
+Listen for specifics, such as practicing new behaviors and agreeing on goals. If you plan to use insurance, ask what the visits would be billed as and [check your coverage](/does-insurance-cover-therapy/).
+
+## How to tell it's helping without making therapy a performance
+
+Perfectionism can follow you into the room. You might polish your homework, hide a bad week or worry that you're improving too slowly.
+
+Pick two or three everyday signs with your therapist. You might notice that you start tasks sooner, check less, recover from mistakes faster or keep plans when work isn't finished. A short questionnaire repeated now and then can add another view. Progress may be uneven, so look at the pattern over several weeks instead of grading each day.
+
+Your relationship with the therapist counts too. A [2018 analysis of 295 studies with more than 30,000 patients](https://pubmed.ncbi.nlm.nih.gov/29792475/) found that people with a stronger working alliance, meaning the collaborative bond with a therapist, tended to have better results. That link doesn't prove the bond alone causes improvement, but it's a good reason to speak up if something feels off.
+
+You could say, "I'm trying to get an A in therapy," or "I didn't do the practice because I couldn't do it well." Both give you something real to work on. If little is changing, the page on [telling whether therapy is working](/how-to-know-if-therapy-is-working/) can help you prepare for that talk.
+
+## Sources
+
+- [Galloway et al., 2022, Cognitive behaviour therapy: The efficacy of randomised controlled trials of cognitive behaviour therapy for perfectionism: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/34346282/)
+- [Limburg et al., 2017, Journal of clinical psychology: The Relationship Between Perfectionism and Psychopathology: A Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/28026869/)
+- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Flückiger et al., 2018, Psychotherapy: The alliance in adult psychotherapy: A meta-analytic synthesis](https://pubmed.ncbi.nlm.nih.gov/29792475/)
 
 ---
 

@@ -1,87 +1,134 @@
 ---
-title: "Therapy for Body Image Issues: Evidence-Based Approaches"
+title: "Therapy for Body Image Issues: What Helps and When to Get Care"
 date: 2026-06-14T15:27:25.414491+00:00
-draft: false
-description: "Struggling with body image issues? Discover how therapy can help you build a healthier relationship with your body and boost confidence."
+description: "How to tell everyday body dissatisfaction from BDD or an eating disorder, what therapy involves, and how to find experienced care."
 image: "/img/heroes/37894683.jpg"
 categories: ["Conditions"]
 tags: ["therapy types", "anxiety"]
 slug: "therapy-for-body-image-issues"
-affiliate_disclosure: true
 faqs:
- - q: "Is therapy for body image issues the same as therapy for eating disorders?"
-   a: "Not exactly. Eating disorder treatment is a more specialized clinical field with specific protocols around medical monitoring, nutritional rehabilitation, and behavior change. Body image therapy often overlaps with it but can also stand entirely apart. Someone with severe body dysmorphic disorder, for example, may have no eating disorder at all."
- - q: "How long does therapy for body image issues usually take?"
-   a: "The research here is mixed and highly individual. CBT for BDD is often structured as 12-22 sessions. Body image distress connected to longer-term trauma or identity issues may take considerably longer. Setting a goal with your therapist in the first session or two is a good way to establish realistic expectations without locking yourself into an arbitrary timeline."
- - q: "Can therapy make body image worse before it gets better?"
-   a: "Yes, and your therapist should tell you this upfront. Exposure-based work, in particular, intentionally creates short-term discomfort to reduce long-term avoidance. This is normal and doesn't mean the therapy is wrong for you. If you're feeling destabilized in a way that feels unsafe, that's worth telling your therapist directly."
- - q: "What if I can't afford regular therapy?"
-   a: "Look into community mental health centers, sliding-scale therapists (Psychology Today's filter includes this), university training clinics where supervised graduate students offer lower-cost sessions, and Open Path Collective, which connects clients to therapists at reduced rates. Your insurance may also cover more than you think."
- - q: "Is it worth trying online therapy apps for body image issues?"
-   a: "Apps like BetterHelp or Talkspace can provide access to licensed therapists and have lower barriers to entry. The evidence on their effectiveness compared to traditional therapy is still developing. They can be considered a reasonable starting point, especially if they get you talking to someone when you otherwise wouldn't, but for more severe body image distress or BDD, an in-person therapist with specific training is preferable if you can access one."
+  - q: "Is body dysmorphia the same as body dysmorphic disorder?"
+    a: "Not always. The NHS uses body dysmorphia as another name for the disorder, but the International OCD Foundation notes that people also use the term loosely, so ask a clinician what they mean by it."
+  - q: "Will cosmetic surgery or skin treatments help with BDD?"
+    a: "Repeated cosmetic procedures are listed as a common sign of BDD, and the recognized treatments are therapy and certain antidepressants. If you're considering a procedure and think you may have BDD, talk with a mental health professional first."
+  - q: "Can men have body dysmorphic disorder?"
+    a: "Yes. BDD affects both men and women, and concerns can center on any body part or on body build, such as not feeling muscular enough."
+  - q: "How long do antidepressants take to work for BDD?"
+    a: "According to the UK's National Health Service, SSRIs may take up to 12 weeks to affect BDD symptoms. Talk with your prescriber before changing or stopping any medicine."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
-Most people who start therapy for body image issues don't think they're "sick enough" to be there. That's the first thing worth saying out loud, because it keeps a lot of people out of the room who really need to be in it.
+Therapy can help with body image concerns, and the right kind depends on what's going on. Everyday dissatisfaction, body dysmorphic disorder (BDD) and eating disorders can look alike, but they call for different care.
 
-Body image distress exists on a spectrum. At one end: someone who winces at photos but moves on with their day. At the other: clinical eating disorders, body dysmorphic disorder (BDD), conditions that make leaving the house feel impossible. Therapy works across almost the entire range. Not just at the severe end. People who seek therapy early, before patterns become rigid rituals or medical crises, often progress faster and need fewer sessions.
+You don't have to work out which one you have before asking for help. It does help to know what to mention.
 
-So if you've been quietly wondering whether your relationship with your body is bad enough to warrant professional help, the answer is: yes, probably.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The right care for body image concerns depends on whether you're dealing with everyday dissatisfaction, body dysmorphic disorder or an eating disorder.</li><li style="margin:5px 0">Body dysmorphic disorder is treatable, usually with a form of cognitive behavioral therapy, a type of antidepressant called an SSRI, or both.</li><li style="margin:5px 0">Signs of an eating disorder call for prompt care that includes a medical checkup, not only talk therapy.</li><li style="margin:5px 0">When you contact a therapist, ask about their training and experience with your specific concern.</li></ul></div>
 
-## What's Actually Happening in Body Image Therapy
+## How to tell dissatisfaction, BDD and eating disorders apart
 
-Here's where a common misconception deserves pushback: therapy for body image issues is not primarily about convincing you that you look fine.
+Body image is [how you think and feel about your body](https://www.womenshealth.gov/mental-health/body-image-and-mental-health/body-image), and how you act as a result. A negative body image can raise the risk of depression and eating disorders.
 
-That framing is misleading, because it sets up therapy as something that fails if you leave still disliking your appearance. The real work is more interesting than that. It's about the relationship between the thoughts you have about your body and what those thoughts are doing to your life. Are they stopping you from dating? Making you cancel plans? Keeping you stuck in a two-hour morning routine you resent? Causing you to restrict food in ways that are affecting your energy and concentration?
+Most people dislike something about their looks. [BDD is different](https://bdd.iocdf.org/about-bdd/): a person is preoccupied with flaws that others can't see or barely notice. According to the International OCD Foundation, the pattern generally includes:
 
-The goal is functional, not cosmetic. Therapists in this space are trying to reduce the suffering and the behavioral fallout, not hand you a mirror and tell you to appreciate what you see.
+- Thinking about the flaws for at least an hour a day in total
+- Significant distress, or trouble with work, school or social life
+- Repeated behaviors at some point, such as mirror checking, skin picking, comparing or asking for reassurance
 
-Some approaches do use "mirror exposure" or body checking exercises, but these are tools with specific clinical purposes, not motivational techniques. Context matters a lot.
+The foundation estimates BDD affects about 1 in 50 people worldwide. Many hide it out of shame.
 
-## The Therapy Types That Actually Have Evidence Behind Them
+[Eating disorders](https://www.nimh.nih.gov/health/topics/eating-disorders) involve severe disturbances in eating. Becoming fixated on weight, body shape or controlling food may be a sign. If worries center only on body size or fat, a clinician should check whether an eating disorder fits better than BDD. Some people have both.
 
-Not all therapy modalities have equivalent research support for body image work, and a lot of therapists use terms loosely in their bios. Here's what to look for.
+| What you may notice | What it may point to | A first step |
+|---|---|---|
+| Unhappiness with your looks, while daily life mostly carries on | Everyday body image distress | Self-care steps, or counseling if it's weighing on you |
+| Hours of worry about perceived flaws, checking or hiding | Possible BDD | An evaluation by someone who treats BDD |
+| Fixation on weight or food, or changes in eating such as skipping meals | Possible eating disorder | A medical checkup and an eating disorder specialist |
 
-**Cognitive Behavioral Therapy (CBT)** has the strongest, most consistent evidence base for both body dysmorphic disorder and body image disturbance tied to [eating disorders](/therapy-for-eating-disorders/). A 2017 Cochrane review of psychological treatments for BDD found CBT significantly more effective than waitlist controls, and it remains the first-line recommendation from most clinical bodies. CBT for body image targets the cognitive distortions (the mental shortcuts telling you everyone is staring at your skin) and the avoidance behaviors that reinforce them.
+This table can't diagnose you. A qualified professional can.
 
-**Acceptance and Commitment Therapy (ACT)** takes a different angle. Rather than directly challenging whether your negative thoughts about your body are accurate, ACT works on reducing how much those thoughts control your behavior. ACT can work especially well for people who've already done CBT and feel like they've "done the work" cognitively but still feel hijacked. ACT's focus on values, rather than symptom reduction, can feel more sustainable for some people.
+## What therapy for BDD involves
 
-**Dialectical Behavior Therapy (DBT)** comes up most often with eating disorders involving emotional dysregulation, but its skills around distress tolerance and emotion regulation are useful for body image distress more broadly. If your harshest self-critical moments happen during emotional spirals, not calm mornings, DBT skills are worth knowing about.
+The main talk therapy is cognitive behavioral therapy, or CBT. It works on the thoughts and habits that keep the worry going.
 
-**HAES-aligned therapy** (Health at Every Size) deserves its own mention because it's a values framework, not a technique. Therapists identifying as HAES-informed are explicitly working from a non-diet, weight-neutral stance. This matters enormously for some clients and actively alienates others. It's worth knowing it exists so you can seek it out or not, based on what you need.
+CBT for BDD usually includes [exposure and response prevention](https://www.nhs.uk/mental-health/conditions/body-dysmorphia/) (ERP). With your therapist, you gradually face situations that set off appearance worries and practice other ways to respond. You agree on goals together. For children and teens, family members or caregivers are usually involved.
 
-The therapeutic relationship also matters for outcomes, along with the specific modality. Finding a therapist you trust is important, so don't focus only on finding the "right" type of therapy. To check this early, ask yourself after the first two or three sessions whether you feel heard, whether you and the therapist agree on what you're working toward, and whether the approach makes sense to you. If the answer is no to most of these, it is reasonable to raise it with the therapist or try someone else.
+A [2016 review of seven randomized trials](https://pubmed.ncbi.nlm.nih.gov/27393916/) with 299 people found that CBT reduced BDD symptoms more than a waitlist or a comparison "placebo" therapy. Depression symptoms also improved. In three of the studies, BDD gains held up two to four months later.
 
-## Finding a Therapist Who Actually Specializes in This
+The authors also found substantial room for improvement, so CBT doesn't work fully for everyone. Longer-term results needed more study.
 
-"Body image" isn't a licensed specialty the way "eating disorders" can be a formal certification. Anyone can put it in their profile. This is frustrating.
+### Where medicine fits
 
-A few filters: look for therapists who specifically mention CBT for BDD, eating disorder recovery, or disordered eating (not just "eating disorders") in their profiles, since body image distress often lives in that adjacent space. Psychology Today's therapist finder lets you filter by specialty and issue. NAMI (nami.org) maintains resources for finding community-based mental health support if cost is a barrier.
+A type of antidepressant called a selective serotonin reuptake inhibitor (SSRI) is also used for BDD. Guidance from the UK's National Health Service, last reviewed in 2023, matches care to severity:
 
-Ask prospective therapists directly: "Have you worked with clients specifically on body image and not just eating disorders?" A good therapist won't be offended. Their answer will tell you what you need to know.
+- Milder symptoms: CBT
+- Moderate symptoms: CBT or an SSRI
+- Severe symptoms, or other treatments haven't worked: CBT with an SSRI
 
-Telehealth has changed access here. Platforms like Alma and Headway work with insurance and have decent filtering by specialty. Out-of-pocket costs vary widely depending on location and insurance. It's worth calling your insurance to ask about "outpatient mental health" benefits before assuming you can't afford it.
+Children, adults under 30 and anyone with a history of suicidal behavior need close monitoring on an SSRI, especially early on. A prescriber can explain the risks and benefits for you.
 
-## Working on This Between Sessions
+BDD carries a high risk of suicide, which is a strong reason to get care. NHS guidance also says symptoms probably won't go away without treatment. If you're thinking about suicide, call or text 988, or call 911 if you're in immediate danger. See [how the 988 lifeline works](/988-suicide-and-crisis-lifeline-how-it-works/).
 
-Therapy is an hour a week, at best. What happens in the other 167 hours matters.
+## When an eating disorder needs medical care
 
-A lot of therapists working on body image assign homework, and it's worth taking seriously even when it feels awkward. Thought records, behavioral experiments, values clarification exercises. If you want to support this work on your own, a structured CBT workbook can be helpful, not as a replacement for therapy but as scaffolding around it.
+Eating disorders [can be life-threatening](https://www.nimh.nih.gov/health/topics/eating-disorders) and raise the risk of medical complications. They can be treated successfully, and early care matters for full recovery.
 
-*The Body Image Workbook* by Thomas Cash has gone through multiple editions and is grounded in CBT principles. It's not a magic fix, but it gives you something concrete to do. Mindfulness-based tools, even basic guided meditation apps, can help interrupt the rumination loops fueling body image distress. The research on mindfulness for this specific application is mixed, so it works best as a supporting element rather than the centerpiece of a plan, but as a daily practice it has real low-risk upside.
+If you notice warning signs, book a medical visit soon, even if you aren't sure it's "serious enough." Ask the doctor what needs checking and which changes would mean going to urgent or emergency care. If a life seems to be in danger, call 911.
 
-If you're in acute distress, the 988 Suicide and Crisis Lifeline (988lifeline.org) is available 24/7 by call or text, not only for suicidality but for any mental health crisis.
+The National Eating Disorders Association (NEDA) offers a [free, confidential screening tool](https://www.nationaleatingdisorders.org/get-help/), a treatment search and low-cost support options. A screening shows possible risk, not a diagnosis. You can also read about [choosing an eating disorder therapist](/therapy-for-eating-disorders/).
 
-## Sources & References
+## What helps with everyday body image distress
 
-- [SAMHSA, Mental Health Information](https://www.samhsa.gov/mental-health), supports mental health treatment approaches and early intervention benefits
-- [APA, Body Dysmorphic Disorder](https://www.apa.org/topics/body-dysmorphic-disorder), supports information on BDD as clinical condition requiring treatment
-- [NIMH, Eating Disorders](https://www.nimh.nih.gov/health/topics/eating-disorders), supports eating disorders as part of body image distress spectrum
+Appearance concerns that aren't BDD [don't necessarily need treatment](https://bdd.iocdf.org/about-bdd/). You can still talk with a counselor if they're affecting your mood, plans or relationships.
 
-*Photo: [Makingoffphotos SouZynan DDV](https://www.pexels.com/@makingoffphotos-souzynan-ddv-1166572) via Pexels*
+The federal Office on Women's Health [suggests](https://www.womenshealth.gov/mental-health/body-image-and-mental-health/body-image):
+
+- Practicing more positive and fewer negative thoughts about your body
+- Focusing on the things you do like
+- Working toward accepting how you look instead of constantly trying to change it
+- Remembering that media images of bodies are often digitally edited
+
+You don't need to love every part of your appearance. Very few people do.
+
+## How to find someone with the right experience
+
+A profile that lists "body image" doesn't tell you much by itself. For BDD, try the [International OCD Foundation's resources](https://bdd.iocdf.org/about-bdd/), which point to a directory of professionals and support groups. For eating concerns, start with NEDA's search. The guide to [finding a therapist](/how-to-find-a-therapist/) covers other places to look, and it's worth checking [what your insurance covers](/does-insurance-cover-therapy/) before booking.
+
+Questions you can ask:
+
+1. How do you tell body dissatisfaction, BDD and eating disorders apart?
+2. What training and experience do you have with my concern?
+3. Do you use CBT with exposure and response prevention for BDD?
+4. Do you work with a doctor or prescriber when needed?
+5. How will we measure progress?
+
+That last answer gives you something to come back to when you're judging [whether therapy is working](/how-to-know-if-therapy-is-working/).
+
+## How to support a friend or child
+
+With a friend, mention what you've noticed about their distress or daily life rather than their looks. Reassurance may not settle things, since people with BDD usually don't realize their perceived flaws are minimal or invisible to others. Offer to help find an appointment.
+
+For children, the Office on Women's Health [advises](https://www.womenshealth.gov/mental-health/body-image-and-mental-health/body-image):
+
+- Don't make negative comments about food, weight or body shape, including your own.
+- Praise effort, talents and values more than looks.
+- Explain that body changes are normal, especially during puberty.
+- Talk about the images they see in media.
+- Listen often, and take teasing or bullying seriously.
+
+If a child or teen seems preoccupied, is avoiding school or friends, or has changed how they eat, contact their pediatrician. You can also look into [therapy options for teens](/teen-therapy-options/).
+
+## Sources
+
+- [Office on Women's Health, body image](https://www.womenshealth.gov/mental-health/body-image-and-mental-health/body-image)
+- [International OCD Foundation, about BDD](https://bdd.iocdf.org/about-bdd/)
+- [National Institute of Mental Health, eating disorders](https://www.nimh.nih.gov/health/topics/eating-disorders)
+- [NHS, body dysmorphic disorder](https://www.nhs.uk/mental-health/conditions/body-dysmorphia/)
+- [Harrison et al., 2016, Clinical psychology review: Cognitive-behavioral therapy for body dysmorphic disorder: A systematic review and meta-analysis of randomized controlled trials](https://pubmed.ncbi.nlm.nih.gov/27393916/)
+- [National Eating Disorders Association, get help](https://www.nationaleatingdisorders.org/get-help/)
 
 ---
 

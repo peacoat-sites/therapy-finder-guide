@@ -58,7 +58,7 @@ Strongest evidence for:
 - **Substance use and addiction**, where DBT's mindfulness pieces are critical
 - **Borderline personality disorder** (DBT was originally designed for this)
 
-Grief often responds well to mindfulness-based work. It helps you sit with pain instead of constantly running from it. Our [grief counseling guide](/grief-counseling-guide/) covers how different therapy types, including mindfulness ones, support loss.
+Grief often responds well to mindfulness-based work. It helps you sit with pain instead of constantly running from it. Our [grief counseling guide](/therapy-for-grief-and-loss/) covers how different therapy types, including mindfulness ones, support loss.
 
 Where it's less effective alone: acute crises, active psychosis, or serious trauma without a trauma-informed therapist. Trauma needs special care. Unguided mindfulness can sometimes intensify flashbacks or dissociation. This is why a licensed professional matters, not just a meditation app.
 

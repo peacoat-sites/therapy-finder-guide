@@ -1,8 +1,7 @@
 ---
-title: "Single-Dose LSD Drug for Depression: What the DT120 Trial Found"
+title: "LSD-Based Drug DT120 for Depression: What the Trials Found"
 date: 2026-07-04T14:51:22.890295+00:00
-draft: false
-description: "In a 149-person Phase 3 trial, one dose of the LSD-based drug DT120 eased depression more than placebo for 12 weeks. It is not FDA approved yet."
+description: "DT120, an LSD-based drug, isn't FDA approved. See what the 2026 depression and anxiety trials found, their limits, and what to ask now."
 image: "/img/heroes/12785272.jpg"
 categories: ["trending"]
 tags: ["psychedelics", "depression", "medication"]
@@ -11,68 +10,99 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "a-single-dose-lsd-drug-just-beat-every-approved-depression-treatment"
-affiliate_disclosure: true
-lastmod: 2026-12-21T20:00:00Z
+faqs:
+  - q: "Is DT120 the same as LSD?"
+    a: "DT120's active drug is lysergide, which is LSD, made as a tablet that dissolves in the mouth. The trial results apply to that product at a set dose with monitoring, not to LSD obtained anywhere else."
+  - q: "How long does a DT120 dosing session last?"
+    a: "In the depression trial, people took an average of 5.8 hours to meet the checklist for ending the session, and all met it by hour 8. In one anxiety trial, participants were monitored for at least 8 hours."
+  - q: "Does one dose of DT120 cure depression?"
+    a: "No cure has been shown. At week 6 of the depression trial, 24% of people given DT120 were in remission, so most were not, and the placebo-controlled results reported so far run only through week 12."
+  - q: "Can DT120 replace my antidepressant?"
+    a: "DT120 isn't approved, and the depression trial didn't compare it with any antidepressant. Don't stop or change a medicine without talking with the person who prescribes it."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+DT120, an LSD-based drug for depression and anxiety, is not FDA approved and can't be prescribed. In one company-run depression trial, people who got a single dose improved more than people who got a placebo (a look-alike tablet with no drug), but important questions remain.
 
-If you've been cycling through antidepressants for months or years, adjusting doses, managing side effects, and quietly wondering whether anything is ever going to actually work, the news out of late June 2026 is worth sitting with. On June 22, Definium Therapeutics [announced](https://ir.definiumtx.com/news-events/press-releases/detail/232) that a single oral dose of its LSD-based drug DT120 reduced depression symptoms significantly more than placebo in a Phase 3 trial of 149 adults. The trial did not compare DT120 with any approved antidepressant, and the drug is not approved by the FDA. One analyst called the result "profound."
+DT120 is a tablet form of lysergide, another name for LSD, that dissolves in the mouth. Its maker is Definium Therapeutics.
 
-These are early company-reported results, so here is what they show and what they leave open.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">DT120 is not FDA approved and can't be prescribed.</li><li style="margin:5px 0">In one company-reported trial of 149 adults with major depression, 24% of those given DT120 were in remission at week 6, compared with 3% given placebo.</li><li style="margin:5px 0">People can often tell whether they got a psychedelic, which can affect how much better they report feeling.</li><li style="margin:5px 0">The depression trial didn't compare DT120 with any approved antidepressant.</li></ul></div>
 
-## What the Trial Actually Found
+## What the depression trial found
 
-| Aspect | DT120 (Emerge Trial) | Standard Antidepressants | Esketamine (Spravato) |
-| --- | --- | --- | --- |
-| Administration | Single oral dose (100 µg) | Daily pill | Repeated nasal spray sessions |
-| Setting | Monitored for hours after the dose in the trial | Home | Certified clinic with monitoring |
-| FDA approved for depression | No | Yes | Yes |
+The trial, called Emerge, [enrolled 149 adults](https://ir.definiumtx.com/news-events/press-releases/detail/232) ages 18 to 74 with major depressive disorder. They were randomly assigned to one 100 microgram dose of DT120 or a placebo, and the study was designed so neither was supposed to be identifiable.
 
-The Emerge study enrolled 149 adults between 18 and 74 years old with DSM-5-confirmed major depressive disorder across 20 clinical sites. Participants received a single 100 microgram dose of DT120, an orally disintegrating tablet formulation of lysergide (that's LSD, precisely dosed and stabilized). At week six, the DT120 group showed an 8.1-point placebo-adjusted improvement on the Montgomery-Åsberg Depression Rating Scale, or MADRS, a standard clinical measure that psychiatrists and researchers use to quantify how severe someone's depression is. The result hit statistical significance at p less than 0.0001, and the trial met every key secondary endpoint as well.
+These are "topline" results, announced by the company in June 2026. That means they're early headline numbers that haven't yet been peer reviewed, the process where outside experts check a study before a journal publishes it.
 
-At week 6, 24% of people who took DT120 were in remission, compared with 3% on placebo, and 35% had responded, compared with 7%. In other words, about three in four people who took the drug were not in remission. Definium reported [no serious adverse events](https://ir.definiumtx.com/news-events/press-releases/detail/232). As Psychiatric Times reported on June 22, the trial results represent "positive topline results" across the board, with no new safety signals identified.
+The main measure was a depression rating scale called the MADRS, where higher scores mean worse symptoms. Both groups started with average scores of about 34 to 35.
 
-Here's the part that makes this more than just an impressive efficacy number. At week 12, six weeks after that single dose, participants still showed a 7.3-point placebo-adjusted improvement. The gap over placebo narrowed from 14.2 points in week 1 but was still there at 12 weeks.
+| Result | DT120 | Placebo |
+| --- | --- | --- |
+| Average score drop at week 1 | 17.6 points | 3.4 points |
+| Average score drop at week 6 (main result) | 13.3 points | 5.2 points |
+| Average score drop at week 12 | 11.0 points | 3.6 points |
+| Symptoms cut at least in half at week 6 | 35% | 7% |
+| In remission (few or no symptoms) at week 6 | 24% | 3% |
 
-Jefferies analysts reviewed the data and stated plainly that DT120 "beat the effect size of all approved therapies" for MDD. That is an investment firm comparing results across separate trials, not a head-to-head test. Different trials enroll different patients, so it does not show that DT120 works better than existing treatments.
+The DT120 group did better at each of these points. The gap was largest at week 1 and smaller, though still present, at week 12.
 
-## Why "One Dose" Changes the Conversation About Access
+The averages don't tell you how one person would do. At week 6, about two out of three people given DT120 had not seen their scores drop by half.
 
-You might be wondering: what's so different about taking something once versus taking a pill every day? The answer isn't just convenience. It's about who can realistically access a treatment.
+## What the anxiety trials found
 
-One of the more discussed psychedelic-adjacent treatments currently available, esketamine (marketed as Spravato), requires patients to receive the medication in a certified clinical setting, stay for monitoring afterward, and return multiple times. It's expensive, logistically demanding, and not available in most communities. Millions of people with depression can't get to those clinics, can't take time off work, or don't have transportation.
+Definium has also tested DT120 for generalized anxiety disorder. It announced [positive results from a trial called Voyage](https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-3-panorama-study-of-dt120-odt-in-generalized-anxiety-disorder) in August 2026, followed by Panorama in September.
 
-DT120, if it receives FDA approval, would be an orally disintegrating tablet, meaning it dissolves in the mouth. It would still take time in a clinic: trial participants were monitored after the dose, and on average [took 5.8 hours](https://ir.definiumtx.com/news-events/press-releases/detail/232) to meet the criteria for ending the session. As BioSpace noted in their June 23 coverage, this delivery mechanism "could dramatically widen access" compared to existing psychedelic-adjacent options. That's not a guarantee; the FDA will have its own requirements and prescribing restrictions to determine. A single visit could still be easier to manage than repeated ones.
+Panorama included 245 adults. At week 12, anxiety scores had dropped an average of 9.8 points with the 100 microgram dose and 4.7 points with placebo. These are also company topline results that haven't yet been peer reviewed.
 
-Definium, which trades on Nasdaq as DFTX and was formerly known as MindMed, has two more Phase 3 trials underway. Ascend is a second pivotal MDD study that would be needed for an FDA submission, and the Voyage and Panorama trials are investigating DT120 for generalized anxiety disorder, with topline data expected in Q3 2026. One successful trial, however striking, is not an approved drug. But the pipeline is moving faster than most people outside this space realize.
+An earlier, mid-stage anxiety study was [published in the journal JAMA in 2025](https://pubmed.ncbi.nlm.nih.gov/40906494/). It included 198 adults and tested several doses. At week 4, the 100 and 200 microgram doses reduced anxiety more than placebo, while the 25 and 50 microgram doses didn't show a clear difference. That publication doesn't cover the newer depression results.
 
-## What This Means If You're Currently in Treatment
+## Why it matters that people can tell they got the drug
 
-Don't stop your current medication. This is important to be clear about. Nothing in the Emerge data changes what you should be doing today, and stopping an antidepressant abruptly, or even gradually without medical supervision, carries real risks. Any decision about your current treatment belongs between you and your prescribing physician.
+LSD has effects that are hard to miss. In the JAMA study, about 93% of people given 100 micrograms had changes in visual perception, compared with about 10% on placebo.
 
-What this news does change is the shape of the conversation you can have with that physician. If you've tried multiple antidepressants and haven't found adequate relief, that's called [treatment-resistant depression](/deep-tms-for-ptsd-and-depression-what-the-new-data-show/), and it affects roughly 30% of people with MDD. For that population especially, a possible new option is worth following. You don't have to wait passively. You can ask your psychiatrist or primary care provider what they know about the DT120 pipeline, whether you might be a candidate for clinical trials while FDA review is pending, and what your options look like given your specific history.
+When people can guess which group they're in, researchers call it "functional unblinding." Someone who realizes they got the drug may expect to feel better, and that hope can raise their ratings. Someone who realizes they got the placebo may feel let down and report less improvement. The National Center for PTSD describes this as [a common problem in psychedelic research](https://www.ptsd.va.gov/professional/treat/txessentials/psychedelics_assisted_therapy.asp).
 
-Psychiatry Advisor's coverage of the trial emphasized the "rapid" onset alongside the durability, which matters clinically. Depression doesn't take a break while you wait six weeks for a medication to start working. Speed of response is its own quality-of-life issue.
+This doesn't mean the benefit isn't real. It means the size of the gap between groups is harder to trust.
 
-## Keeping Realistic Expectations While Staying Genuinely Hopeful
+Some studies add a lower dose to make guessing harder. Panorama did this, and so does the design of Ascend, a second late-stage depression trial. Emerge compared only the full dose with placebo. The company says it believes its earlier anxiety study showed that unblinding doesn't explain the drug's effects.
 
-There's a version of this story that gets overcorrected into either pure hype or cynical skepticism. Neither is useful to you.
+## What the trials say about safety
 
-The hype version says this is a cure and it's coming next year. It's not. FDA review takes time, and a second pivotal trial (Ascend) needs to read out before a submission can even be filed. The regulatory process exists for good reasons, and anyone who tells you this drug will be available at your pharmacy in 2026 is guessing, not reporting.
+In Emerge, the company reported no serious side effects and no increase in suicidal thoughts or behavior. It said 99% of side effects were mild or moderate, and most happened on the dosing day.
 
-The cynical version says we've heard this before with psychedelics. That's fair, historically. MDMA-assisted therapy for PTSD had a setback in 2024 when the FDA rejected MAPS's application, citing concerns about trial design and blinding methodology. DT120's Emerge trial met its goals, but it faces a similar question: people can usually tell whether they took LSD or a placebo, which can affect how they rate their own symptoms. The second trial will help show how reliable the result is.
+Side effects were still common. In the Panorama anxiety trial, the most frequent ones on dosing day with 100 micrograms were illusions (68%), nausea (37%) and headache (24%).
 
-The best approach is this: stay engaged with your treatment, keep the door open with your provider about what's in the pipeline, and let yourself feel whatever this news stirs up, whether that's cautious hope or frustration that it isn't here yet. Both responses are completely reasonable. The mental health treatment landscape looked very different five years ago than it does right now, and it may look very different again by the time you're reading this a year from now.
+Trial results also can't tell you whether a drug would be safe with your health history or medicines. Please don't try to treat yourself with LSD. An unregulated product may have an unknown dose or contents, and you wouldn't have the screening and monitoring that come with a trial.
 
-If you're struggling with depression and not currently connected to care, please reach out to a mental health professional. The Substance Abuse and Mental Health Services Administration (SAMHSA) helpline is available at 1-800-662-4357, and the 988 Suicide and Crisis Lifeline is available by calling or texting 988.
+## How it compares with antidepressants
+
+Emerge didn't compare DT120 with any approved antidepressant, so it can't show that DT120 works better, faster or longer than one. Comparing numbers from separate trials can mislead, since the people and study designs differ.
+
+## What happens next with the FDA
+
+In September 2026, the company said it was working toward a new drug application, the formal request for approval, and expected to meet with the FDA beforehand. DT120 has the FDA's Breakthrough Therapy designation for both depression and generalized anxiety. That label is not an approval.
+
+There's no guarantee of approval or a set date when you could get it. For newer developments, check Definium's announcements and the FDA.
+
+## What you can ask about today
+
+You don't need to wait on DT120 to revisit your care. Consider bringing these questions to a doctor, psychiatrist or therapist:
+
+- Has my current treatment had a fair chance to work, and how will we measure that? A [PHQ-9 depression screening](/phq9-depression-screening/) can help you describe your symptoms, though it can't diagnose you.
+- Would talk therapy help? You can read about [therapy types used for depression](/therapy-for-depression/) and how [therapy and medication compare](/therapy-vs-medication-for-depression-which-is-better/).
+- If I've tried treatments without enough relief, what else is approved? One topic to raise is [transcranial magnetic stimulation](/deep-tms-for-ptsd-and-depression-what-the-new-data-show/), which uses magnetic pulses on the brain.
+- Is there a clinical trial I could qualify for? You can also search ClinicalTrials.gov and ask each study team about eligibility, risks, costs and whether you might get a placebo.
+
+If anxiety is your main concern, see which [therapies for anxiety have the strongest evidence](/what-type-of-therapy-is-best-for-anxiety/).
+
+If you're thinking about suicide or are in crisis, call or text 988, or call 911 if there's immediate danger. See [how the 988 Lifeline works](/988-suicide-and-crisis-lifeline-how-it-works/).
 
 ## Sources
 
-- [Definium Therapeutics: topline results from the Phase 3 Emerge study](https://ir.definiumtx.com/news-events/press-releases/detail/232) (June 22, 2026)
-- [Novel LSD Formulation Shows Rapid, Durable Efficacy in Depression Trial](https://www.psychiatryadvisor.com/news/dt120-odt-major-depressive-disorder-phase-3/) (Psychiatry Advisor, June 2026)
-- [Definium's LSD-based therapy elicits 'profound' efficacy in Phase 3 depression trial](https://www.biospace.com/drug-development/definiums-lsd-based-therapy-elicits-profound-efficacy-in-phase-3-depression-trial) (BioSpace, June 23, 2026)
-- [Positive Topline Results From Phase 3 Emerge Study of DT120 ODT in Major Depressive Disorder](https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-3-emerge-study-of-dt120-odt-in-major-depressive-disorder) (Psychiatric Times, June 22, 2026)
-- [Analysts point to Definium psychedelic's MDD efficacy on Phase III success](https://www.clinicaltrialsarena.com/news/definium-psychedelic-mdd-phase-iii-success/) (Clinical Trials Arena, June 2026)
-- [Positive Topline Results for Novel LSD Formulation in Major Depression](https://www.medscape.com/viewarticle/positive-topline-results-novel-lsd-formulation-major-2026a1000lt5) (Medscape, June 26, 2026)
+- [Definium Therapeutics, Emerge trial results](https://ir.definiumtx.com/news-events/press-releases/detail/232)
+- [Psychiatric Times, Panorama trial of DT120 for anxiety](https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-3-panorama-study-of-dt120-odt-in-generalized-anxiety-disorder)
+- [Robison et al., 2025, JAMA: Single Treatment With MM120 (Lysergide) in Generalized Anxiety Disorder: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/40906494/)
+- [National Center for PTSD, psychedelic-assisted therapy](https://www.ptsd.va.gov/professional/treat/txessentials/psychedelics_assisted_therapy.asp)
 
 ---
 

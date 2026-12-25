@@ -49,10 +49,10 @@
       <div class="tcc-grid">
         <label class="tcc-label">
           Average session cost ($)
-          <input type="number" class="tcc-input" id="tcc-no-ins-cost" value="150" min="0" oninput="tccUpdate()">
+          <input type="number" class="tcc-input" id="tcc-no-ins-cost" value="143" min="0" oninput="tccUpdate()">
         </label>
       </div>
-      <p style="font-size:12px;color:var(--stone);margin:0 0 8px">Therapist rates typically range $100–$250/session without insurance. Open Path Collective offers $30–$80/session for income-qualified clients.</p>
+      <p style="font-size:12px;color:var(--stone);margin:0 0 8px">The average cash rate for private practice therapists was about $143 a session in a <a href="https://pubmed.ncbi.nlm.nih.gov/39301411/" rel="noopener" target="_blank">2024 study of a national directory</a>. Enter the rate you were quoted if you have one.</p>
     </div>
 
     <!-- Deductible -->
@@ -144,14 +144,14 @@
 
     <div class="tcc-affordable">
       <h4>Affordable Therapy Options</h4>
-      <div class="tcc-option"><span class="tcc-option-icon">&#128197;</span><div><strong>Open Path Collective:</strong> $30–$80/session for income-qualified individuals and families. Searchable directory of therapists accepting reduced rates.</div></div>
-      <div class="tcc-option"><span class="tcc-option-icon">&#127968;</span><div><strong>Community Mental Health Centers:</strong> Sliding scale fees based on income. Often serve uninsured and underinsured clients.</div></div>
-      <div class="tcc-option"><span class="tcc-option-icon">&#127979;</span><div><strong>University Training Clinics:</strong> Therapy provided by supervised graduate students for $0–$20/session. High-quality care at minimal cost.</div></div>
-      <div class="tcc-option"><span class="tcc-option-icon">&#128241;</span><div><strong>Online Platforms (BetterHelp / Talkspace):</strong> Subscription-based therapy at $60–$100/week. Convenient and often more affordable than in-office sessions.</div></div>
-      <div class="tcc-option"><span class="tcc-option-icon">&#128188;</span><div><strong>Employee Assistance Program (EAP):</strong> Many employers offer 6 or more free therapy sessions annually. Check with your HR department. It's a benefit you may already have.</div></div>
+      <div class="tcc-option"><span class="tcc-option-icon">&#128197;</span><div><strong>Open Path Collective:</strong> $40 to $70 a session with a one-time $65 membership fee (<a href="https://openpathcollective.org/" rel="noopener" target="_blank">openpathcollective.org</a>).</div></div>
+      <div class="tcc-option"><span class="tcc-option-icon">&#127968;</span><div><strong>Community Mental Health Centers:</strong> Fees usually depend on income. Ask for the sliding fee application when you call.</div></div>
+      <div class="tcc-option"><span class="tcc-option-icon">&#127979;</span><div><strong>University Training Clinics:</strong> Supervised graduate students see clients at reduced fees. Ask the clinic for its current rate and waitlist.</div></div>
+      <div class="tcc-option"><span class="tcc-option-icon">&#128241;</span><div><strong>Online platforms:</strong> BetterHelp lists $70 to $100 a week (<a href="https://www.betterhelp.com/advice/general/how-much-does-betterhelp-cost/" rel="noopener" target="_blank">betterhelp.com, October 2026</a>). Check whether your insurance covers a platform before paying cash.</div></div>
+      <div class="tcc-option"><span class="tcc-option-icon">&#128188;</span><div><strong>Employee Assistance Program (EAP):</strong> Free, confidential short-term counseling through some employers (<a href="https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/" rel="noopener" target="_blank">opm.gov</a>). Ask HR whether you have one and how many sessions it covers.</div></div>
     </div>
 
-    <p class="tcc-note">Mental health parity laws (Mental Health Parity and Addiction Equity Act) require most insurers to cover mental health benefits at the same level as medical benefits. This calculator provides estimates only. Actual costs vary by provider, plan, and location. Always verify coverage directly with your insurance provider.</p>
+    <p class="tcc-note">Federal parity law generally stops plans that offer mental health benefits from putting tighter limits on them than on medical benefits. This calculator provides estimates only. Actual costs vary by provider, plan, and location. Always verify coverage directly with your insurance provider.</p>
   </div>
 </div>
 
@@ -173,10 +173,10 @@ function tccUpdate(){
   document.getElementById('tcc-months-val').textContent=months;
   var perSession=0, monthly=0, total=0, callout='';
   if(ins==='none'){
-    perSession=num('tcc-no-ins-cost',150);
+    perSession=num('tcc-no-ins-cost',143);
     monthly=perSession*sessions;
     total=monthly*months;
-    if(total>2000) callout='<b>Tip:</b> Without insurance, costs add up quickly. Open Path Collective ($30–$80/session) or university clinics ($0–$20) could save you hundreds of dollars.';
+    if(total>2000) callout='<b>Tip:</b> Without insurance, costs add up quickly. Open Path Collective ($40 to $70 a session plus a one-time fee) or a clinic with income-based fees could cut this a lot.';
   } else if(ins==='deductible'||ins==='medicare'){
     var med=ins==='medicare';
     var ded=num(med?'tcc-med-ded':'tcc-deductible',0);

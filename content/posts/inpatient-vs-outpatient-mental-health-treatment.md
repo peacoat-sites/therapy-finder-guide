@@ -19,7 +19,7 @@ faqs:
  - q: "What happens after inpatient discharge? Is there a plan?"
    a: "There should be. A responsible discharge plan includes a follow-up appointment scheduled before you leave, a medication plan, and a recommendation for the next level of care (often PHP or IOP). If a hospital is discharging someone without these elements in place, that's worth pushing back on. Ask the social worker directly: 'What is the step-down plan?'"
  - q: "What if I can't afford any of these options?"
-   a: "Community mental health centers, FQHCs, and state-funded programs exist specifically for this. NAMI's helpline (1-800-950-6264) can help you identify local resources by state. Open Path Collective offers reduced-rate therapy sessions ($30 to $80) for people who don't qualify for Medicaid but can't afford standard rates."
+   a: "Community mental health centers, FQHCs, and state-funded programs exist specifically for this. NAMI's helpline (1-800-950-6264) can help you identify local resources by state. Open Path Collective offers reduced-rate therapy ($40 to $70 per individual session after a one-time $65 membership fee) for people who don't qualify for Medicaid but can't afford standard rates."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

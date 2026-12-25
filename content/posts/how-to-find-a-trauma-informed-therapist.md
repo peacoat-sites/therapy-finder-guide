@@ -56,7 +56,7 @@ You don't need to choose one of these before you find a therapist. But knowing t
 
 ## How to Actually Search
 
-The Psychology Today therapist directory (psychologytoday.com/us/therapists) lets you filter by "trauma" as a specialty and by issues like PTSD, abuse, grief, and others. Therapist.com and the Open Path Collective (which specializes in lower-cost therapy, usually $30-$80 per session) have similar filters. SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) is a federal resource that can help you find providers, especially if cost or insurance access is a barrier.
+The Psychology Today therapist directory (psychologytoday.com/us/therapists) lets you filter by "trauma" as a specialty and by issues like PTSD, abuse, grief, and others. Therapist.com and the Open Path Collective (which specializes in lower-cost therapy, $40 to $70 per individual session after a one-time $65 membership fee) have similar filters. SAMHSA's treatment locator at [findtreatment.gov](https://findtreatment.gov/) is a federal resource that can help you find providers, especially if cost or insurance access is a barrier.
 
 I'd suggest searching for therapists within a reasonable distance or telehealth availability, then making a short list of three to five names before reaching out to any of them. Why? Therapist availability is genuinely unpredictable right now. Some people have six-month waitlists. Going into the search with options already identified means you're not starting over from scratch if your first choice isn't accepting new clients.
 

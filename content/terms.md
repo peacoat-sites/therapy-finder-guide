@@ -8,7 +8,7 @@ description: "Terms of Service for Therapy Finder Guide"
 
 ## Terms of Service
 
-*Last updated: May 27, 2026*
+*Last updated: December 25, 2026*
 
 By using therapyfinderguide.com (the "Site"), you agree to these Terms.
 
@@ -34,7 +34,7 @@ Our original content is copyright protected. You may share links and brief quote
 
 ## 4. Affiliate Links
 
-We participate in affiliate programs including Amazon Associates. We earn commissions on qualifying purchases. This does not affect price or editorial independence.
+This Site does not currently use affiliate links. If that changes, affiliate links will be labeled where they appear.
 
 ---
 

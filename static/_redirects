@@ -38,12 +38,12 @@
 /what-the-medicaid-cuts-mean-for-your-therapy-coverage/ /medicaid-cuts-are-coming-for-mental-health-care-now-what/ 301
 /psilocybin-is-at-the-fdas-door-what-it-means-for-therapy/ /psilocybin-therapy-is-at-the-fdas-door-will-insurance-pay/ 301
 /the-new-adhd-drug-simtriyo-and-what-it-means-for-therapy/ /the-new-adhd-drug-approved-last-month-what-it-means-for-therapy/ 301
-/when-patients-use-ai-to-self-diagnose-before-therapy/ /what-happens-when-you-use-ai-to-self-diagnose-a-mental-health-conditio/ 301
+/when-patients-use-ai-to-self-diagnose-before-therapy/ /your-therapist-knows-youre-using-ai-between-sessions/ 301
 /your-patients-are-already-using-ai-chatbots-in-therapy/ /your-therapist-knows-youre-using-ai-between-sessions/ 301
 /your-patients-are-using-ai-between-sessions-now-what/ /your-therapist-knows-youre-using-ai-between-sessions/ 301
 /your-therapist-knows-youre-using-ai-for-mental-health-support/ /your-therapist-knows-youre-using-ai-between-sessions/ 301
-/how-to-find-an-affordable-therapist/ /how-to-find-an-affordable-therapist-near-me/ 301
-/how-to-find-affordable-therapy-near-me/ /how-to-find-an-affordable-therapist-near-me/ 301
+/how-to-find-an-affordable-therapist/ /free-or-low-cost-therapy-options/ 301
+/how-to-find-affordable-therapy-near-me/ /free-or-low-cost-therapy-options/ 301
 /how-to-find-a-therapist-that-takes-my-insurance/ /insurance-network-therapy-providers/ 301
 /emdr-therapy-explained/ /emdr-phases-explained/ 301
 /what-is-acceptance-and-commitment-therapy/ /acceptance-and-commitment-therapy-act/ 301
@@ -61,10 +61,10 @@
 /questions-to-ask-a-therapist-before-first-session /first-therapy-session-checklist/ 301
 /therapy-for-depression-and-anxiety-together /what-type-of-therapy-is-best-for-anxiety/ 301
 /therapy-for-depression-and-anxiety-together/ /what-type-of-therapy-is-best-for-anxiety/ 301
-/what-the-new-hhs-va-psychedelic-therapy-deal-means-for-veterans/ /what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/ 301
-/what-the-new-hhs-va-psychedelic-therapy-deal-means-for-veterans /what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/ 301
-/what-the-new-va-hhs-psychedelic-therapy-mou-means-for-therapists /what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/ 301
-/what-the-new-va-hhs-psychedelic-therapy-mou-means-for-therapists/ /what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/ 301
+/what-the-new-hhs-va-psychedelic-therapy-deal-means-for-veterans/ /the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now/ 301
+/what-the-new-hhs-va-psychedelic-therapy-deal-means-for-veterans /the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now/ 301
+/what-the-new-va-hhs-psychedelic-therapy-mou-means-for-therapists /the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now/ 301
+/what-the-new-va-hhs-psychedelic-therapy-mou-means-for-therapists/ /the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now/ 301
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /best-online-therapy-platforms-2026 /best-online-therapy-platforms/ 301
 /author /about/ 301
@@ -96,12 +96,12 @@
 /what-the-medicaid-cuts-mean-for-your-therapy-coverage /medicaid-cuts-are-coming-for-mental-health-care-now-what/ 301
 /psilocybin-is-at-the-fdas-door-what-it-means-for-therapy /psilocybin-therapy-is-at-the-fdas-door-will-insurance-pay/ 301
 /the-new-adhd-drug-simtriyo-and-what-it-means-for-therapy /the-new-adhd-drug-approved-last-month-what-it-means-for-therapy/ 301
-/when-patients-use-ai-to-self-diagnose-before-therapy /what-happens-when-you-use-ai-to-self-diagnose-a-mental-health-conditio/ 301
+/when-patients-use-ai-to-self-diagnose-before-therapy /your-therapist-knows-youre-using-ai-between-sessions/ 301
 /your-patients-are-already-using-ai-chatbots-in-therapy /your-therapist-knows-youre-using-ai-between-sessions/ 301
 /your-patients-are-using-ai-between-sessions-now-what /your-therapist-knows-youre-using-ai-between-sessions/ 301
 /your-therapist-knows-youre-using-ai-for-mental-health-support /your-therapist-knows-youre-using-ai-between-sessions/ 301
-/how-to-find-an-affordable-therapist /how-to-find-an-affordable-therapist-near-me/ 301
-/how-to-find-affordable-therapy-near-me /how-to-find-an-affordable-therapist-near-me/ 301
+/how-to-find-an-affordable-therapist /free-or-low-cost-therapy-options/ 301
+/how-to-find-affordable-therapy-near-me /free-or-low-cost-therapy-options/ 301
 /how-to-find-a-therapist-that-takes-my-insurance /insurance-network-therapy-providers/ 301
 /emdr-therapy-explained /emdr-phases-explained/ 301
 /what-is-acceptance-and-commitment-therapy /acceptance-and-commitment-therapy-act/ 301
@@ -139,8 +139,8 @@
 /military-mental-health-resources /free-mental-health-resources-and-hotlines/ 301
 /psychologist-phd-vs-psyd/ /therapist-credentials-explained/ 301
 /psychologist-phd-vs-psyd /therapist-credentials-explained/ 301
-/ptsd-therapy-options/ /what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/ 301
-/ptsd-therapy-options /what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/ 301
+/ptsd-therapy-options/ /what-is-emdr-therapy-used-for/ 301
+/ptsd-therapy-options /what-is-emdr-therapy-used-for/ 301
 /signs-of-burnout-vs-depression/ /therapy-for-work-stress-and-burnout/ 301
 /signs-of-burnout-vs-depression /therapy-for-work-stress-and-burnout/ 301
 /somatic-therapy-explained/ /glossary/ 301
@@ -203,3 +203,28 @@
 # 2026-12-23: old article addresses still requested
 /adventure-therapy-teens/ /teen-therapy-options/ 301
 /adventure-therapy-teens /teen-therapy-options/ 301
+# 2026-12-25: overlapping pages merged
+/what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment/ /the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now/ 301
+/what-the-vas-new-mdma-therapy-trial-means-for-ptsd-treatment /the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now/ 301
+/when-clients-bring-ai-to-their-therapy-sessions/ /your-therapist-knows-youre-using-ai-between-sessions/ 301
+/when-clients-bring-ai-to-their-therapy-sessions /your-therapist-knows-youre-using-ai-between-sessions/ 301
+/what-happens-when-you-use-ai-to-self-diagnose-a-mental-health-conditio/ /your-therapist-knows-youre-using-ai-between-sessions/ 301
+/what-happens-when-you-use-ai-to-self-diagnose-a-mental-health-conditio /your-therapist-knows-youre-using-ai-between-sessions/ 301
+/grief-counseling-guide/ /therapy-for-grief-and-loss/ 301
+/grief-counseling-guide /therapy-for-grief-and-loss/ 301
+/what-therapy-modality-is-best-for-grief/ /therapy-for-grief-and-loss/ 301
+/what-therapy-modality-is-best-for-grief /therapy-for-grief-and-loss/ 301
+/antidepressants-and-therapy-combined/ /therapy-vs-medication-for-depression-which-is-better/ 301
+/antidepressants-and-therapy-combined /therapy-vs-medication-for-depression-which-is-better/ 301
+/is-therapy-worth-it-for-depression/ /therapy-for-depression/ 301
+/is-therapy-worth-it-for-depression /therapy-for-depression/ 301
+/is-therapy-worth-it-for-anxiety/ /what-type-of-therapy-is-best-for-anxiety/ 301
+/is-therapy-worth-it-for-anxiety /what-type-of-therapy-is-best-for-anxiety/ 301
+/is-therapy-worth-it-for-men/ /men-and-therapy-stigma/ 301
+/is-therapy-worth-it-for-men /men-and-therapy-stigma/ 301
+/how-to-find-an-affordable-therapist-near-me/ /free-or-low-cost-therapy-options/ 301
+/how-to-find-an-affordable-therapist-near-me /free-or-low-cost-therapy-options/ 301
+/therapy-app-comparison/ /best-therapy-apps-for-daily-mental-health-support/ 301
+/therapy-app-comparison /best-therapy-apps-for-daily-mental-health-support/ 301
+/samhsa-mental-health-resources/ /free-mental-health-resources-and-hotlines/ 301
+/samhsa-mental-health-resources /free-mental-health-resources-and-hotlines/ 301

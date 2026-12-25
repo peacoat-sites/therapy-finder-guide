@@ -91,7 +91,7 @@ Therapy is one hour a week. The other 167 hours are where the work either takes 
 
 Most good family therapists assign structured exercises: specific conversation frameworks, agreed-on rules about how arguments get paused and resumed, or simple daily check-ins. These aren't homework in the punitive sense. They're the actual mechanism of change.
 
-If you want to build on what's happening in sessions on your own, some families find structured workbooks helpful. Something like a CBT-based communication workbook designed for families can reinforce the concepts your therapist introduces. (Affiliate disclosure: links to relevant titles on Amazon may earn this site a small commission.)
+If you want to build on what's happening in sessions on your own, some families find structured workbooks helpful. Something like a CBT-based communication workbook designed for families can reinforce the concepts your therapist introduces.
 
 What doesn't help: relitigating sessions in the car on the way home, using what the therapist said as evidence in the next argument, or asking the teen what they said during their individual time. All of these happen constantly and all of them erode the work.
 

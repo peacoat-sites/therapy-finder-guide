@@ -83,7 +83,7 @@ It's also worth knowing that psychoanalytic training programs still exist and pr
 
 If you're in acute distress or crisis, psychoanalytic therapy is not the first step. Contact the [988 Suicide and Crisis Lifeline](https://988lifeline.org/) if you need immediate support. For longer-term work, the choice between psychodynamic and other approaches is worth discussing with a therapist who knows both.
 
-For readers curious about understanding their own relational patterns before or alongside therapy, books like *The Body Keeps the Score* by Bessel van der Kolk (which draws on and departs from psychodynamic theory) or a reflective journal focused on attachment patterns can be useful starting points. (Disclosure: links to such resources on Amazon may earn this site a small commission.)
+For readers curious about understanding their own relational patterns before or alongside therapy, books like *The Body Keeps the Score* by Bessel van der Kolk (which draws on and departs from psychodynamic theory) or a reflective journal focused on attachment patterns can be useful starting points.
 
 ## Sources
 

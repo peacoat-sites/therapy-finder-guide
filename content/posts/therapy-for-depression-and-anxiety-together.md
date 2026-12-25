@@ -93,7 +93,7 @@ The distinction matters less than you might think when it comes to treatment. So
 
 #### What if I can't afford regular therapy right now?
 
-Sliding-scale clinics, community mental health centers, and training clinics at universities (where supervised graduate students provide therapy at reduced cost) are real options. Open Path Collective offers sessions from $30 to $80. Online tools like CBT-based apps can supplement care, though they shouldn't replace it for significant symptoms.
+Sliding-scale clinics, community mental health centers, and training clinics at universities (where supervised graduate students provide therapy at reduced cost) are real options. Open Path Collective lists individual sessions at $40 to $70 after a one-time $65 membership fee. Online tools like CBT-based apps can supplement care, though they shouldn't replace it for significant symptoms.
 
 #### How long before I start feeling better in therapy?
 

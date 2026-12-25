@@ -25,7 +25,7 @@ This site is not therapy and cannot assess your situation. If you are thinking a
 
 ## Affiliate disclosure
 
-Some links on this site are affiliate links, including Amazon links. If you buy through them we may earn a commission at no extra cost to you.
+The site earns money from advertising. It does not currently use affiliate links, and it has no paid relationship with any therapist, directory or therapy platform it mentions.
 
 ## Contact
 

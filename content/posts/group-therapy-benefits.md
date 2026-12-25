@@ -1,109 +1,117 @@
 ---
-title: "Why Group Therapy Works Better Than Solo Sessions"
+title: "Group Therapy: Benefits, Limits and How It Compares With Individual"
 date: 2026-05-24T12:27:25.440937+00:00
-draft: false
-description: "Group therapy offers emotional support, reduces isolation, and provides affordable mental health treatment through shared experiences with others."
+description: "Group therapy works about as well as one-on-one when treatments match. See its limits, what to ask, how to find a group and Medicare coverage."
 image: "/img/heroes/5711158.jpg"
 categories: ["Therapy Types"]
 tags: ["group therapy", "cost"]
 slug: "group-therapy-benefits"
-affiliate_disclosure: true
 faqs:
- - q: "Is group therapy confidential?"
-   a: "Yes, confidentiality applies, but with an important nuance. The therapist is bound by the same legal and ethical confidentiality standards as in individual therapy. Group members are also asked to commit to confidentiality as part of the group agreement. However, unlike a licensed therapist, other group members are not legally bound by HIPAA. The expectation is ethical, not legal, for peers. A good group facilitator explains this clearly at the outset and creates a culture where trust is built and maintained."
- - q: "Can I be in group therapy and individual therapy at the same time?"
-   a: "Absolutely, and this combination is often recommended. Individual therapy gives you space to process what comes up in group without taking all of the group's time. Some people find that group work accelerates their individual therapy because they start noticing patterns they couldn't see in a one-on-one context. Talk to both providers so they can coordinate if appropriate."
- - q: "What if I freeze up and can't speak?"
-   a: "You're not required to talk in every session. Most group therapists work with the norm that participation is encouraged but not forced. Even listening is participation. Observing others, recognizing your own reactions, noticing what triggers defensiveness or relief in you, all of that is therapeutic work. Most people who start as quiet observers gradually speak more as they feel safer."
- - q: "Is group therapy effective for trauma?"
-   a: "It can be, but with important nuances. Trauma-focused groups exist and can be effective, particularly for specific populations like survivors of sexual assault, combat veterans, or people in addiction recovery. However, certain trauma presentations require careful individual stabilization before group work. Modalities like EMDR are typically done individually; our EMDR therapy guide explains why that particular approach requires individual attention. If trauma is your primary concern, discuss with a clinician before choosing the format."
- - q: "What if I'm in crisis right now?"
-   a: "Group therapy is not an emergency resource. If you're in acute distress or having thoughts of harming yourself, please contact the 988 Suicide and Crisis Lifeline by calling or texting 988. That line is staffed 24 hours a day, seven days a week, and can help you access immediate support. Group therapy is a powerful tool for ongoing mental health, but crisis support needs to come first."
+  - q: "Is group therapy better than individual therapy?"
+    a: "Not in general. A 2016 review of studies that compared both formats found they worked about equally well, so the better choice depends on your condition, goals and comfort."
+  - q: "Are people more likely to quit group therapy?"
+    a: "The 2016 review found no difference in dropout between group and individual formats. Results can differ for a specific treatment, as one borderline personality disorder trial found better retention when individual sessions were combined with group sessions."
+  - q: "Can I do group therapy and individual therapy at the same time?"
+    a: "Some treatment plans use both. Ask your therapist whether combining them makes sense for your goals, and ask your insurer whether both will be covered."
+  - q: "Can I join a therapy group by video?"
+    a: "Some groups may meet by video, so ask the provider. Medicare covers behavioral health telehealth on a permanent basis, but confirm that the specific group qualifies under your plan."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
-Sit in a circle with seven strangers, and nobody talks at first. Then someone admits something they've been too ashamed to say out loud, and your shoulders drop about two inches. That's group therapy. It's unglamorous, sometimes awkward, and wildly underrated in mental health care.
+Group therapy generally works about as well as individual therapy, not better, when the two offer comparable treatment. Its benefits are real, so the choice can turn on your condition, your comfort with sharing and what you want to practice.
 
-Most people write it off before they've tried it. They picture a church basement, folding chairs, and terrible coffee in a Styrofoam cup. Some groups do meet exactly like that, and they still change lives. The dismissal usually comes from not understanding what group therapy actually does or how it differs from one-on-one counseling. The research says otherwise: group therapy can often work about as well as individual [therapy for depression](/therapy-for-depression/), anxiety, and other conditions. That's not a consolation prize. That's real clinical evidence.
+In group therapy, a mental health professional treats several people together. It's one of the [two usual settings for psychotherapy](https://www.nimh.nih.gov/health/topics/psychotherapies), along with one-on-one sessions.
 
-## What Actually Happens in a Therapy Group
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">A large 2016 research review found that group and individual therapy work about equally well when both are compared in the same study.</li><li style="margin:5px 0">The review found no difference between the two formats in how many people accepted treatment, dropped out, improved or reached remission.</li><li style="margin:5px 0">For borderline personality disorder, one large trial of schema therapy found that combining individual and group sessions worked better than mostly group sessions.</li><li style="margin:5px 0">Medicare covers group psychotherapy, but you should confirm the provider, the program and your share of the cost before you start.</li></ul></div>
 
-Group therapy isn't a support group, though both matter. Support groups are peer-led, open-ended, and centered on shared experience. Group therapy is run by a licensed mental health professional, structured toward specific therapeutic goals, and usually time-limited. Sessions run 60 to 90 minutes with groups ranging from five to fifteen people.
+## What the research says about group vs. individual therapy
 
-Several formats exist. Process groups focus on interpersonal dynamics, using what happens between members as the therapeutic material. Psychoeducational groups teach specific skills, like anxiety management or conflict communication techniques. Skills-based groups, often rooted in Dialectical Behavior Therapy (DBT), follow a curriculum and stay closed, meaning the same members show up the whole time.
+The broadest evidence here is a [2016 review covering 25 years of research](https://pubmed.ncbi.nlm.nih.gov/27918191/). It located 67 studies that compared group and individual formats within the same study, which is a fairer test than comparing results from unrelated studies.
 
-The therapist's role shifts by format. In a process group, they often step back, letting group interaction generate the therapeutic work. In a psychoeducational or skills group, they're more active, more like a teacher or coach. Both work. What's right depends on what you're addressing.
+| What was compared | What the review found |
+|---|---|
+| Same treatment, similar patients and same amount of therapy (46 studies) | The two formats worked about equally well |
+| Treatments that weren't identical (21 studies) | About equal overall, with more variation between studies |
+| Willingness to accept treatment | No difference |
+| Dropping out | No difference |
+| Improvement and remission | No difference |
 
-## The Unique Benefits You Can't Replicate Alone
+Remission means symptoms have eased enough that a person no longer counts as having the condition, or comes close to that, depending on how a study defines it.
 
-Individual therapy can't give you this: the experience of being truly seen by multiple people at once, none of them paid to care about you.
+The formats also came out similarly across diagnoses. In both, how much people improved depended on the condition. Gains were largest for depression, anxiety and substance use disorders, and smallest for medical conditions and childhood disorders.
 
-Psychologist Irvin Yalom identified what he called the "therapeutic factors" that make group therapy work, and several are completely unique to groups. One is universality, the realization that you're not uniquely broken. Sitting near someone who has the same intrusive thoughts, the same relationship patterns, or the same crushing self-doubt is therapeutic in a way that a therapist saying "this is very common" can't fully match. You feel it rather than just hearing it.
+There's one caution. In the studies using different treatments, researchers' preference for one format was linked to differences in results. And an average across many studies can't tell you how you'll respond.
 
-Another is altruism. When you help someone else in the group, you benefit too. A lot of people arrive at therapy with a demolished sense of self-worth. Being useful to another person, offering perspective, reflecting something back they couldn't see, rebuilds something essential. Hard to quantify. Easy to recognize once you've watched it.
+## Where a group may offer something extra
 
-Then there's what Yalom called "corrective recapitulation of the primary family group." Dense phrase. Simple idea: our deepest wounds come from our original family, and a therapy group recreates a similar interpersonal structure. Working through conflict, expressing a need, tolerating someone's disapproval without crumbling, these things get practiced and processed in real time within the group.
+A group puts other people in the room. That can give you a chance to say things out loud, hear how others handle similar problems and build connections. If isolation is part of what you're dealing with, this may matter to you.
 
-Group work can accelerate progress on interpersonal issues compared to individual therapy alone. Some problems are fundamentally relational, and addressing them often requires other people present.
+Grief is one example. A [2026 review of 12 studies](https://pubmed.ncbi.nlm.nih.gov/40961269/) looked at group therapy for adults with prolonged grief symptoms, meaning persistent grief that can disrupt daily life. Structured groups reduced grief symptoms as well as distress such as depression and anxiety. The authors also reported that groups supported emotional expression and social bonds.
 
-## Who Benefits Most from Group Therapy
+The review had limits. Dropout rates varied, few studies followed people for long, and more research is needed comparing groups with other therapies. You can read more about [therapy designed for complicated grief](/complicated-grief-therapy/).
 
-Group therapy works across depression, generalized anxiety, [social anxiety](/therapy-for-social-anxiety/), grief, trauma, eating disorders, substance use, anger, relationship difficulties. The National Alliance on Mental Illness (NAMI) recognizes it as an effective evidence-based option for many of these, and their resources at [nami.org](https://www.nami.org/) are a solid starting point if you're trying to figure out whether group treatment fits your situation.
+## When individual sessions may matter
 
-Social anxiety is particularly interesting. For someone with social anxiety, being in a room with strangers sounds like torture. But that's exactly why it works. Exposure to the feared situation, combined with skilled therapeutic support and the lived proof that other people accept you, beats talking about it in a private office. It's active, not just reflective.
+One-on-one therapy gives you the whole session. You may prefer that if you have private concerns you aren't ready to share, need close attention to a complex problem or can't make a group's fixed meeting time.
 
-Group therapy is also well-suited for grief. Our [grief counseling guide](/grief-counseling-guide/) covers individual counseling options, but grief groups provide something one-on-one therapy can't: the presence of others who have lost, who understand the strange, non-linear timeline of mourning without explanation needed.
+For some conditions, the mix of formats can make a difference. A [2022 randomized trial](https://pubmed.ncbi.nlm.nih.gov/35234828/) included 495 adult outpatients with borderline personality disorder at 15 sites in five countries. It tested two versions of [schema therapy](/schema-therapy-explained/), a treatment that lasted two years in this study, against high-quality usual care.
 
-Worth noting who might not be ready initially. Someone in acute psychiatric crisis, someone actively psychotic, or someone whose trauma is so raw that hearing others' stories would cause retraumatization, these people may need individual stabilization first. A good [therapist or psychiatrist](/therapist-vs-psychologist-vs-psychiatrist/) can help you figure out the right order.
+Combined individual and group sessions reduced symptom severity more than mostly group sessions or usual care. Mostly group therapy wasn't clearly better than usual care. At two years, 74% of people in the combined program were still in treatment, compared with 62% in the mostly group program.
 
-## How Group Therapy Compares to Individual Therapy
+This is one trial of one therapy for one condition. It didn't test individual therapy alone, but it's a good reason to ask whether a group is meant to stand on its own.
 
-This isn't a competition. Lots of people do both simultaneously, seeing an individual therapist and attending a group. If you're weighing options, here's what actually matters.
+If you're in crisis or thinking about harming yourself, don't wait for a group to start. Call or text 988, or call 911 if there's immediate danger. See [what happens when you contact 988](/988-suicide-and-crisis-lifeline-how-it-works/).
 
-| Factor | Individual Therapy | Group Therapy |
-|---|---|---|
-| Cost per session | Typically higher | Typically lower per person |
-| Focus | Tailored entirely to you | Shared with others |
-| Interpersonal practice | Limited | High: real-time with peers |
-| Scheduling flexibility | Often more flexible | Fixed time, fixed group |
-| Waitlist availability | Varies widely | Often shorter waits |
-| Insurance coverage | Widely covered | Usually covered (verify first) |
-| Best for | Deep individual work, trauma processing | Interpersonal issues, isolation, skill-building |
+## What a therapy group is like
 
-Cost is real. Group therapy is generally cheaper than individual therapy because the therapist's time spreads across several people. If cost or access has been a barrier, our article on [how much therapy costs](/how-much-does-therapy-cost-without-insurance/) and our guide to [finding a therapist that takes insurance](/insurance-network-therapy-providers/) can help you map your options.
+Groups differ in size, length, structure and purpose. Some may teach a set of skills week by week, while others leave more room for open discussion. Some accept new members at any time, and others start and finish together. Ask about the specific group instead of assuming.
 
-## How to Find and Start a Therapy Group
+Ground rules are worth hearing before your first meeting. Many of the important ones concern privacy. Find out whether members promise to keep what they hear to themselves, and what happens if someone doesn't. A promise between members may not carry the same weight as a therapist's professional duty, so ask the leader to explain the difference. It also helps to know the [limits of confidentiality in therapy](/how-confidential-is-therapy/).
 
-The process is simpler than you'd think.
+A support group isn't necessarily the same thing as group therapy. It may be led by peers and focus on shared experience instead of treatment, so check who runs it and compare [support groups and therapy](/support-groups-vs-therapy/).
 
-**Step 1: Identify what you're looking for.** Are you dealing with grief, anxiety, or relationship patterns? Or are you looking for general process group work? Knowing this narrows the search fast.
+## Questions to ask before joining
 
-**Step 2: Talk to your current provider.** If you already have an individual therapist or psychiatrist, ask them directly. Many run groups themselves or have referral relationships with facilitators. Fastest route.
+| Ask | What you'll learn |
+|---|---|
+| Who leads the group, and what license do they hold? | Whether it's led by a qualified professional |
+| What condition or goal is it for? | Whether it fits your needs |
+| What therapy approach do you use, and what's the evidence for it? | What treatment you'd be getting |
+| How many members are there, and can new people join? | How much the group changes |
+| Do I have to share at every meeting? | What's expected of you |
+| Do I also need individual therapy? | Whether the group is one part of a larger plan |
+| How will progress be checked? | What happens if you aren't improving |
+| What does each session cost, and is there a fee for missing one? | What you may owe |
 
-**Step 3: Search targeted directories.** Psychology Today's therapist finder filters by group therapy specifically. The American Group Psychotherapy Association (AGPA) has a group locator at agpa.org. NAMI local chapters often know community-based groups in your area.
+It's reasonable to ask for a short conversation with the leader first. You can use it to raise worries about speaking in front of others or hearing painful stories.
 
-**Step 4: Call and ask the right questions.** When you contact a facilitator, ask: Is this closed or open? How many members currently? What theoretical approach? What's the commitment, and what if I need to leave? Good facilitators welcome these questions.
+## How to find a therapy group
 
-**Step 5: Expect an intake or screening.** Most structured therapy groups screen new members individually before they join. Protects the existing group, ensures you're a good fit. It's not rejection. It's clinical.
+1. Ask a current therapist, doctor or psychiatric provider for a referral.
+2. Ask your health plan for in-network providers who run groups for your concern.
+3. Check with nearby university psychology or psychiatry departments, including training clinics, and your state or county health department.
+4. Call [SAMHSA's National Helpline](https://www.nimh.nih.gov/health/topics/psychotherapies) at 1-800-662-4357 for free, confidential referrals, available 24/7.
+5. Contact the group to confirm it has an opening and meets at a time you can attend.
 
-**Step 6: Commit to at least four to six sessions before deciding.** The first session is almost always uncomfortable. You don't know the norms, the people, or the rhythm. Discomfort early doesn't mean it's not working. Give it real time.
+For more places to search, see the guide to [finding a therapist](/how-to-find-a-therapist/).
 
-If you're looking for tools between sessions, structured journals can be useful. Titles like *The CBT Workbook for Mental Health* by Simon Rego and Sarah Fader are available on Amazon and can help you process group work between meetings. (Disclosure: this site may earn a commission on qualifying purchases.)
+## Medicare coverage for group therapy
 
----
+[Medicare covers group psychotherapy](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf), according to the Centers for Medicare & Medicaid Services' March 2026 guidance. Group therapy can also be part of broader care, such as intensive outpatient programs and opioid treatment programs.
 
-Starting group therapy takes courage, the willingness to be real in front of people you don't yet trust. That vulnerability tends to pay back in ways you can't predict from the outside. If you've been sitting with the idea, circling it for months without committing, consider this your practical nudge. Talk to a therapist, find a group, and give it a genuine chance. What you're carrying doesn't have to be carried alone.
+Coverage rules depend on who provides the service and where. Before you start, ask whether the leader can bill Medicare, what you'll pay and whether any conditions apply. If you have a Medicare Advantage plan, call the plan about its network and approval rules. With other insurance, check [how therapy coverage works](/does-insurance-cover-therapy/) and confirm that group sessions are included.
 
-## Sources & References
+## Sources
 
-- [APA, Understanding group therapy](https://www.apa.org/topics/psychotherapy/group-therapy), Explains group therapy format, benefits, and professional standards
-- [SAMHSA, Mental health treatment services](https://www.samhsa.gov/find-help/national-helpline), Supports availability and effectiveness of group-based treatment
-- [NIMH, Psychotherapies overview](https://www.nimh.nih.gov/health/topics/psychotherapies), Covers evidence-based therapy approaches including group formats
-
-*Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*
+- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Burlingame et al., 2016, Psychotherapy: Outcome differences between individual and group formats when identical and nonidentical treatments, patients, and doses are compared: A 25-year meta-analytic perspective](https://pubmed.ncbi.nlm.nih.gov/27918191/)
+- [Moray et al., 2026, Death studies: Effectiveness of group therapy for prolonged grief symptoms: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40961269/)
+- [Arntz et al., 2022, JAMA psychiatry: Effectiveness of Predominantly Group Schema Therapy and Combined Individual and Group Schema Therapy for Borderline Personality Disorder: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/35234828/)
+- [CMS, Medicare mental health coverage booklet](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf)
 
 ---
 

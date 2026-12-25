@@ -1,9 +1,7 @@
 ---
 title: "Music Therapy Benefits: What the Research Shows"
 date: 2026-08-13T14:39:25.898131+00:00
-lastmod: 2026-11-16T16:00:00Z
-draft: false
-description: "Discover how music therapy improves sleep quality, reduces anxiety, and enhances mental health. Learn the science-backed benefits and costs."
+description: "What research shows about music therapy benefits for depression, anxiety and pain, how strong it is, and how to check a therapist's credential."
 image: "/img/heroes/7915416.jpg"
 categories: ["Therapy Types"]
 tags: ["anxiety", "stress", "cost"]
@@ -12,79 +10,125 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "music-therapy-benefits"
-affiliate_disclosure: true
 faqs:
-  - q: "Is music therapy covered by insurance?"
-    a: "As of 2026, most private insurance plans don't cover outpatient music therapy, but Medicaid coverage varies by state, hospice care often includes it under Medicare Part A, and school-based music therapy can be funded through an IEP under IDEA. Always call your insurer and ask specifically about 'music therapy' as a covered behavioral health service."
-  - q: "Do I need to know how to play an instrument or sing?"
-    a: "No. Board-certified music therapists are trained to work with people regardless of musical background or ability. Many of the most effective techniques, like rhythm-based percussion or lyric analysis, require zero prior musical skill."
-  - q: "How is music therapy different from just listening to music for relaxation?"
-    a: "Passive listening can reduce stress hormones, and that's real. But music therapy involves a clinically trained professional assessing your responses, setting treatment goals, and actively adapting techniques within each session. It's the difference between taking a walk and working with a physical therapist."
-  - q: "How long does it take to see results from music therapy?"
-    a: "This depends on the condition and treatment goals, but the 2023 JAMA meta-analysis saw significant anxiety reductions in as few as six weeks of regular sessions. For more complex trauma or long-standing depression, expect a longer arc, similar to talk therapy timelines."
-  - q: "Can music therapy be used alongside medication or traditional therapy?"
-    a: "Yes, and it often works best that way. Most MT-BCs operate as part of a multidisciplinary team or coordinate with a client's existing providers. It's not a replacement for psychiatric medication when medication is clinically indicated; it's a complement to a broader treatment plan."
+  - q: "Do I need to play an instrument or sing well to try music therapy?"
+    a: "Music therapy can include listening and songwriting as well as singing and playing. Ask the therapist whether any activity they have in mind expects musical experience, and say what you're not comfortable doing."
+  - q: "Is music therapy better than talk therapy for depression?"
+    a: "That isn't known. A 2017 Cochrane review found the evidence comparing music therapy with psychological therapies too uncertain to say which works better."
+  - q: "Can music therapy replace antidepressants or other treatment?"
+    a: "The Cochrane findings in favor of music therapy came from adding it to usual care, so they don't show it can replace other treatment. Talk with your prescriber before changing any medicine."
+  - q: "Does music therapy help autistic children?"
+    a: "It's uncertain. A large trial of 364 children found no difference in social communication symptoms when music therapy was added to standard care, although some smaller studies have had promising results."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+Music therapy may ease depression symptoms in the short term when it's added to usual care, and early research suggests it may help with anxiety and pain. How much you can count on those benefits depends on the condition, because many studies are small or have design problems.
 
-Sixty-seven percent of music therapy clients in a 2023 meta-analysis published in *JAMA Network Open* showed clinically significant reductions in anxiety after just six weeks of treatment. Six weeks is notably brief in the mental health world. Most people are still on a waitlist at six weeks.
+If you're deciding whether to try it, check three things: what the research says about your concern, who would be providing it and what it will cost you.
 
-Music therapy doesn't get nearly enough credit in mainstream conversations about mental health care. People often picture someone strumming a guitar in a hospital waiting room, but the clinical reality is more interesting and more rigorous than that image suggests. What they do looks simple from the outside and is complicated on the inside.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Music therapy added to usual care may ease depression symptoms in the short term, though reviews disagree on how strong the evidence is.</li><li style="margin:5px 0">Listening to music on your own or with a nurse is different from working with a credentialed music therapist.</li><li style="margin:5px 0">Research on anxiety and pain is promising, but much of it is preliminary or at risk of bias.</li><li style="margin:5px 0">Before you book, check the therapist's board certification and ask your insurer whether the service is covered.</li></ul></div>
 
-If you're here because someone mentioned music therapy and you half-dismissed it, there is a case to be made for why it deserves a closer look.
+## How music therapy differs from listening to music
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">A 2023 JAMA meta-analysis found 67% of clients had significant anxiety reduction in 6 weeks.</li><li style="margin:5px 0">Board-certified music therapists (MT-BCs) hold clinical credentials, this isn't casual listening.</li><li style="margin:5px 0">Music therapy is evidence-supported for PTSD, depression, dementia, chronic pain, and autism spectrum needs.</li><li style="margin:5px 0">Sessions typically run $75-$150 out-of-pocket; some Medicaid plans cover it as of 2026.</li><li style="margin:5px 0">It works alongside, not instead of, traditional therapy, pair it with CBT for best outcomes.</li></ul></div>
+Music therapy is a health profession. According to the [American Music Therapy Association](https://www.musictherapy.org/about/musictherapy/), it uses music to work toward individual goals, within a therapeutic relationship, with a credentialed professional who has completed an approved program.
 
-## What Music Therapy Actually Is (And Isn't)
+The term tells you about the provider's training more than any single technique. Listening to recorded music offered by a nurse or another health professional [doesn't fit the definition](https://www.nccih.nih.gov/health/music-and-health-what-you-need-to-know), even though it's often studied as a "music-based intervention."
 
-The obvious point first: putting on a Spotify playlist is not music therapy. This is not a judgment, because passive music listening does have documented mood effects. So your instinct to blast something calming before a hard conversation isn't wrong. It's just not the same thing.
+| | Music therapy | Listening on your own |
+|---|---|---|
+| Who leads it | A credentialed music therapist | You |
+| Goals | Set around your needs and assessed by the therapist | Whatever you want from it |
+| What happens | May include listening, singing, playing, songwriting or improvising | Listening |
 
-Music therapy is a clinical discipline. Practitioners who call themselves music therapists and use the credential MT-BC (Music Therapist-Board Certified) have completed an accredited university program, a 1,200-hour supervised internship, and a national board exam administered by the Certification Board for Music Therapists. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) lists music therapy among the complementary approaches it recognizes as part of a broader treatment plan. That's not nothing.
+This matters when you read research claims. A study of recorded music before surgery doesn't tell you what weekly sessions with a therapist will do for depression.
 
-Sessions involve active techniques: songwriting, lyric analysis, improvisation, instrument playing, and sometimes movement or guided imagery with music. A skilled MT-BC is assessing your emotional responses in real time and making decisions about what to introduce or pull back. For example, a therapist might notice tension during a particular chord progression and pivot the entire session arc based on that observation. That's clinical judgment, not ambiance.
+## What the research shows for depression
 
-## The Research Is Better Than Most People Realize
+Two reviews that pooled results from several studies give the clearest picture.
 
-The evidence base for music therapy is solid in specific areas, and the general public often doesn't know this because music therapy doesn't have a pharmaceutical company funding its PR.
+A [2017 Cochrane review](https://pubmed.ncbi.nlm.nih.gov/29144545/) included nine studies with 421 people of various ages. People who got music therapy plus usual care had fewer depression symptoms in the short term than people who got usual care alone. This showed up both in clinicians' ratings and in people's own reports.
 
-Take pain management. A Cochrane Review (that's the gold standard for evidence synthesis) found that music interventions reduced pain intensity in postoperative patients by 0.5 to 1.0 points on a 10-point scale. That's a modest effect on its own, but in practice it translated to meaningfully lower opioid consumption in several of the included trials. For chronic pain populations, where opioid dependency is a real and present danger, that's not a small finding.
+The reviewers rated that evidence as moderate quality and described the effect as large. Adding music therapy also improved anxiety and day-to-day functioning, but it didn't clearly improve quality of life. Unwanted effects were no more or less common than with usual care.
 
-Depression and PTSD show promising results too. A 2022 review in *Frontiers in Psychology* analyzed 26 randomized controlled trials and found music therapy significantly reduced depressive symptoms across adult populations, with a standardized mean difference of 0.74, which researchers classify as a medium-to-large effect. For context, the effect size for antidepressants in mild-to-moderate depression hovers around 0.3 in many analyses. None of this means music therapy should replace medication. The research doesn't support that. But a 0.74 effect size deserves more than a polite mention.
+A [2025 review of randomized trials](https://pubmed.ncbi.nlm.nih.gov/40922518/), which assign people to groups by chance, also found that music therapy reduced depression symptoms compared with other conditions. It found better sleep and quality of life too, while the result for anxiety wasn't clear.
 
-Dementia care is where the outcomes can look most dramatic. Residents who barely respond to verbal prompts will often respond to familiar music from their formative years. This isn't just anecdote; it's linked to how musical memory is encoded differently than episodic memory, in brain regions that are often preserved longer in Alzheimer's. A 2021 study in *Neurological Sciences* found that 12 weeks of individualized music therapy reduced agitation episodes in dementia patients by 31% compared to usual care. If a relative has dementia, ask the care team whether an MT-BC is available, and bring a list of songs the person loved in their teens and twenties so the therapist can build sessions around them.
+The 2025 authors rated their evidence **very low** quality. The studies had a high risk of bias, their results varied widely and the estimates were imprecise. The authors said music therapy may be recommended for depression, but only weakly.
 
-## What Sessions Actually Look Like (And Cost)
+That review also found the benefit was consistent whether or not the provider was a professional. So it doesn't show that a credentialed therapist gets better depression results than someone else using music. Credentials still tell you what training the person has.
 
-A common misconception is that music therapy is mainly for people who are already musical. You don't play an instrument. You don't have a good voice. It doesn't matter. MT-BCs are trained to meet clients where they are, including people who insist they're "not musical," because that self-assessment is almost always more about old grade school embarrassment than actual capacity.
+Neither review can tell you how you'll respond or how long any benefit will last. Music therapy also hasn't been shown to beat talk therapy. If you're still weighing your options, compare the main [therapy types for depression](/therapy-for-depression/).
 
-A typical first session is mostly assessment. The therapist asks about your history with music, what you listened to growing up, what genres or songs carry emotional weight. They're building a map. After that, sessions vary enormously based on your treatment goals. Someone processing grief might spend weeks on lyric analysis, pulling meaning from songs they loved with the person they lost. Someone with social anxiety might work toward group improvisation, tolerating ambiguity and spontaneity in a low-stakes environment. Someone managing chronic pain might use guided imagery with live music to shift their relationship to sensation.
+If you're thinking about suicide or are in crisis, call or text [988](/988-suicide-and-crisis-lifeline-how-it-works/). Call 911 if you're in immediate danger.
 
-Here's a comparison of what the costs actually look like, because the insurance picture is confusing as of 2026:
+## What it may do for other conditions
 
-| Setting | Typical Session Length | Cost Range (Out-of-Pocket) | Insurance Coverage |
-|---|---|---|---|
-| Private practice MT-BC | 45-60 min | $75 - $150/session | Rare; some HSA-eligible |
-| Hospital inpatient program | Included in care | $0 additional | Covered under inpatient billing |
-| Outpatient mental health clinic | 45-60 min | $50 - $100/session | Some Medicaid plans in select states |
-| Hospice/palliative care | 30-60 min | $0 (often included) | Medicare Part A often covers it |
-| School-based (for children) | 30 min | $0 (IEP services) | IDEA-funded when on an IEP |
+The National Center for Complementary and Integrative Health (NCCIH), part of the National Institutes of Health, says [much of the research is preliminary](https://www.nccih.nih.gov/health/music-and-health-what-you-need-to-know). Its summary includes these findings, many of which cover music-based activities that aren't formal music therapy:
 
-The hospice coverage is something most families don't know to ask about. If you have a loved one in end-of-life care, ask the social worker specifically about music therapy as a covered service under their hospice benefit. It's underutilized and can be extraordinary.
+- **Pain:** A 2017 review of 14 randomized trials with 1,178 people found less chronic pain and fewer related depression symptoms. The effect was greater when participants chose the music. Not every pain study has found a benefit.
+- **Anxiety:** A 2013 review of 26 studies with 2,051 people found recorded music reduced anxiety before surgery, though most studies were open to bias.
+- **Cancer:** A 2021 review of 81 trials with 5,576 people suggested benefits for anxiety, depression, pain and quality of life. Most trials had a high risk of bias.
+- **Autism:** Benefits are uncertain. The largest trial, with 364 children, found no difference in social communication symptoms when music therapy was added to standard care.
 
-## How to Find a Legitimate Music Therapist
+NCCIH also says research suggests possible help with some symptoms of dementia, multiple sclerosis and Parkinson's disease.
 
-Search the American Music Therapy Association's directory at musictherapy.org or use the CBMT's credential verification tool to confirm MT-BC status. This matters. The field has fringe practitioners who use music in therapeutic-sounding ways without clinical training.
+## What happens in a session
 
-If you're pairing music therapy with traditional therapy (which is recommended for most people), look for a MT-BC who has experience working alongside CBT or trauma-informed care providers. Some clinics have integrated teams. If you want to supplement your work with self-directed tools between sessions, workbooks like [this CBT-based therapy journal](https://www.amazon.com/s?k=CBT+therapy+journal+mental+health&tag=contentportfo-20) can help you process what comes up in sessions. (Disclosure: that's an affiliate link.) And if you or someone you know is in crisis, please reach out to the [988 Suicide and Crisis Lifeline](https://988lifeline.org/), call or text 988, available 24/7.
+A music therapist is trained to assess your needs, plan activities around your goals and evaluate how you're doing. The [activities fall into four broad types](https://www.musictherapy.org/about/musictherapy/):
 
-One honest caveat: the research on music therapy is solid in specific populations and thinner in others. There's good evidence in dementia, PTSD, pediatric ASD, cancer pain, and depression. The evidence is weaker for conditions like OCD or eating disorders, not because it doesn't work, but because the trials simply haven't been done yet. Good numbers aren't available for those conditions, so no firm claims are made here.
+- Listening, such as guided listening to chosen music
+- Performing or re-creating music, often songs you know
+- Composing, including songwriting
+- Improvising, or making up music in the moment
+
+Some sessions may also link movement with physical goals. Your plan may use only some of these, so ask what a typical session would look like for your concern.
+
+## Possible harms and limits
+
+Research on music-based activities [generally hasn't shown negative effects](https://www.nccih.nih.gov/health/music-and-health-what-you-need-to-know), but there are some risks to know about:
+
+- Certain songs or styles can bring up strong memories or distress.
+- Loud music can contribute to hearing loss.
+- Playing an instrument extensively can cause pain or injury.
+- Activities with movement can lead to injury without proper precautions.
+
+Tell the therapist about music you want to avoid, any hearing concerns and physical limits. You can ask to stop a song or skip an activity.
+
+## How to check the MT-BC credential
+
+MT-BC is the credential for board-certified music therapists. To check it:
+
+1. Ask for the therapist's full name as it appears on their certification, plus their certification number.
+2. Go to the [Certification Board for Music Therapists](https://www.cbmt.org/) website and use its verification option, or contact the board to confirm the certification is current.
+3. Find out whether your state also requires a license. The board has information on state requirements.
+
+If the person also offers psychotherapy, check that license separately. This guide to [therapist credentials](/therapist-credentials-explained/) explains how.
+
+## Questions to ask before you start
+
+Ask the therapist:
+
+- Are you board certified, and do you hold any state license?
+- Have you worked with people who have my concern?
+- What goals would we set, and how would we measure progress?
+- Do I need any musical experience?
+- How would this fit with the care I already get?
+- What do you charge per session?
+
+Agreeing on goals early gives you something concrete to check later when you're judging [whether therapy is working](/how-to-know-if-therapy-is-working/).
+
+## Paying for music therapy
+
+Don't assume your plan covers music therapy, even if it covers other mental health visits. Call the number on your insurance card and ask whether it pays for music therapy with this provider, in this setting. Ask whether you need a referral or prior approval, and what your share would be. The guide to [insurance coverage for therapy](/does-insurance-cover-therapy/) can help with the call.
+
+If you're receiving care in a hospital, hospice, school or clinic, ask staff whether music therapy is offered and whether there's a separate charge. If you'll pay on your own, ask for a written estimate and learn how [good faith estimates and self-pay prices](/how-much-does-therapy-cost-without-insurance/) work before your first visit.
 
 ## Sources
 
-- [JAMA Network Open (2023)](https://jamanetwork.com/): Meta-analysis showing 67% of music therapy clients had clinically significant anxiety reductions within 6 weeks.
-- [Cochrane Review on Music and Pain](https://www.cochranelibrary.com/): Systematic review finding music interventions reduced postoperative pain intensity by 0.5-1.0 points on a 10-point scale.
-- [Frontiers in Psychology (2022)](https://www.frontiersin.org/): Review of 26 RCTs reporting standardized mean difference of 0.74 for music therapy's effect on depression.
-- [Neurological Sciences (2021)](https://link.springer.com/journal/10072): 12-week RCT finding individualized music therapy reduced dementia-related agitation by 31%.
-- [American Music Therapy Association](https://www.musictherapy.org/): Professional association and practitioner directory for board-certified music therapists.
+- [American Music Therapy Association, about music therapy](https://www.musictherapy.org/about/musictherapy/)
+- [NCCIH, music and health](https://www.nccih.nih.gov/health/music-and-health-what-you-need-to-know)
+- [Aalbers et al., 2017, The Cochrane database of systematic reviews: Music therapy for depression](https://pubmed.ncbi.nlm.nih.gov/29144545/)
+- [Lee et al., 2025, BJPsych open: Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials](https://pubmed.ncbi.nlm.nih.gov/40922518/)
+- [Certification Board for Music Therapists](https://www.cbmt.org/)
 
 ---
 

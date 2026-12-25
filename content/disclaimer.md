@@ -7,7 +7,7 @@ description: "Disclaimer for Therapy Finder Guide"
 
 ## Disclaimer
 
-*Last updated: June 15, 2026*
+*Last updated: December 25, 2026*
 
 Therapy Finder Guide is an independent educational resource. We are not a healthcare provider and do not provide therapy, counseling, diagnosis, or treatment.
 
@@ -25,4 +25,4 @@ We work to keep the information on therapyfinderguide.com accurate and current, 
 
 ## Affiliate Disclosure
 
-Some links on this site are affiliate links. We may earn a commission, at no extra cost to you, if you make a purchase through them. This never influences our editorial content or recommendations.
+This site does not currently use affiliate links. It may earn money from display advertising, which never influences editorial content.

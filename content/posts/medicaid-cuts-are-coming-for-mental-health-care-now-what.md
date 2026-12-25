@@ -1,8 +1,7 @@
 ---
-title: "Medicaid Cuts Are Coming for Mental Health Care. Now What?"
+title: "Medicaid Work Rules in 2027: How to Keep Your Mental Health Care"
 date: 2026-06-19T16:20:27.275415+00:00
-draft: false
-description: "Medicaid cuts threaten mental health care access for millions. Learn what these changes mean for patients, providers, and how to navigate your coverage options."
+description: "Medicaid work rules start in 2027. See who's exempt for mental health or substance use reasons and what to do now to help protect your coverage."
 image: "/img/heroes/7789610.jpg"
 categories: ["trending"]
 tags: ["medicaid", "insurance"]
@@ -11,68 +10,111 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "medicaid-cuts-are-coming-for-mental-health-care-now-what"
-affiliate_disclosure: true
-lastmod: 2026-11-16T16:00:00Z
+faqs:
+  - q: "Does a diagnosis of depression or anxiety make me exempt?"
+    a: "Not necessarily. The exemption names disabling mental disorders, and states keep lists of conditions that may qualify, so ask your state Medicaid agency how your diagnosis is treated."
+  - q: "I'm in drug or alcohol treatment. Do I still have to log 80 hours?"
+    a: "People participating in a drug or alcohol treatment or rehabilitation program are exempt. Ask your state what proof it needs from your program."
+  - q: "Can I meet the rule with income if I work fewer than 80 hours?"
+    a: "Yes, monthly income of at least 80 times the federal minimum wage counts, which is $580 in 2026. Seasonal workers have a different calculation."
+  - q: "If I lose Medicaid over the work rules, can I get help paying for a Marketplace plan?"
+    a: "Under the 2025 law, people denied or dropped from Medicaid because of the work rules can't get Marketplace premium tax credits. Ask your state agency about reapplying for Medicaid."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
-If you get mental health care through Medicaid, or you know someone who does, the next few years are going to be harder than most people realize. The situation is more concrete, fast-moving, and unevenly distributed across states than many people expect.
+If you're exempt from Medicaid's new work rules or can show you meet them, you can keep the coverage that pays for your therapy or psychiatric medicine, as long as you still qualify otherwise. Many people with a disabling mental disorder or a substance use disorder can be exempt, so find out now how your state will confirm that.
 
-The One Big Beautiful Bill Act, which passed the House in May 2026, cuts federal Medicaid funding by roughly 15 percent, amounting to approximately $1 trillion over ten years. The Congressional Budget Office estimates that 11.8 million people will lose Medicaid coverage as a direct result. That's not a projection buried in a think-tank footnote. That's the official federal scorekeeper saying more than eleven million people lose their coverage. For mental health care specifically, this matters in a way that goes beyond the headline number, because Medicaid isn't just one payer among many. It's the single largest payer of behavioral health services in the United States, funding more than a quarter of all behavioral health care nationally and covering roughly 29 percent of the estimated 52 million nonelderly adults living with mental illness. We're talking about approximately 15 million people whose mental health coverage runs through this one program.
+The rules are still changing. Your state Medicaid agency has the current answer for your case.
 
-## The "Optional" Problem Nobody Talks About
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Medicaid work rules are due to start January 1, 2027, but states can choose to hold off on denying or ending coverage for unmet work rules until June 30, 2027.</li><li style="margin:5px 0">People with a disabling mental disorder or a substance use disorder can qualify as medically frail and be exempt from the work rules.</li><li style="margin:5px 0">An October 2026 court ruling means people in a medically frail category don't have to separately prove their condition keeps them from working.</li><li style="margin:5px 0">If your state sends a noncompliance notice, you have 30 calendar days to show that you meet the rules or are exempt.</li></ul></div>
 
-Here's the part of the policy structure that gets the least attention. Under federal Medicaid law, behavioral health services are classified as "optional" benefits. That single word does enormous damage. It means that when states face budget pressure and need to trim Medicaid expenditures to absorb reduced federal matching funds, mental health and substance use services are among the first things on the cutting room floor. States aren't required to protect them the way they're required to protect, say, inpatient hospital care or physician services. If you rely on these services, ask your state Medicaid agency which behavioral health benefits it covers and whether any are under review.
+## Who has to meet the work rules
 
-This isn't a hypothetical mechanism. The Milbank Memorial Fund laid out the cascade clearly: federal cuts create state-level shortfalls, states exercise their discretion, and behavioral health gets cut first because it's legally cuttable. The people most exposed aren't just those who lose coverage entirely. They're also people who keep their Medicaid card but find the mental health benefit has quietly shrunk.
+The rules come from a law signed in July 2025. According to the [Centers for Medicare & Medicaid Services (CMS)](https://cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms), they apply to adults ages 19 to 64 who aren't pregnant, don't have Medicare, and are covered through (or applying for) Medicaid's adult expansion group or certain similar state programs. That affects 43 states and the District of Columbia.
 
-## Idaho Showed Us What Happens When You Actually Cut
+If you're covered by the rules and not exempt, you need one of these for a month to count:
 
-If you want to know what this looks like on the ground before the federal bill even fully kicks in, look at Idaho. In December 2025, a Medicaid contractor eliminated mobile mental health crisis services. This wasn't a massive programmatic overhaul. It was one service, in one state. The results were swift and measurable: crisis center visits jumped 34 percent in December and 43 percent in January compared to the same months the prior year. Two patients died. The Idaho Capital Sun documented this in February 2026, and it's the clearest before-and-after we have right now of what service elimination actually produces. Not reduced access in the abstract. A statistically visible surge in crisis presentations and two deaths.
+- 80 hours of work, community service or a work program
+- School enrollment at least half-time
+- A mix of those activities adding up to 80 hours
+- Monthly income of at least $580 (in 2026)
 
-The Idaho situation is being watched by policy researchers precisely because it's a contained, time-stamped natural experiment. Mobile crisis teams exist to intercept people before they reach the point of psychiatric emergency. Remove the interception layer, and people who might have been stabilized at home instead end up in crisis centers, or they don't make it to care at all. This is the logic that makes behavioral health cuts categorically different from, say, cutting optional dental benefits.
+You're also exempt if you're in one of these groups:
 
-## The Inpatient Bed Crisis Is Already Here
+| Exempt group | Details |
+| --- | --- |
+| Medically frail | Includes disabling mental disorders and substance use disorders |
+| In drug or alcohol treatment | Participants in a treatment or rehab program |
+| Parents and caregivers | Caring for a child 13 or younger, or a person with a disability |
+| Pregnant or postpartum | Includes postpartum Medicaid coverage |
+| SNAP or TANF households | Must meet certain food or cash assistance work rule conditions |
+| Other groups | American Indians and Alaska Natives, former foster youth, veterans with a total disability rating, people in jail or prison |
 
-Even before the current federal bill, the inpatient psychiatric landscape was deteriorating. American Hospital Association data shows that between 2023 and 2024, 126 hospitals across the country shut down their inpatient psychiatric units. That's not a small number. Stateline's reporting from March 2026 described how these closures are concentrated in rural and lower-income areas, and how Medicaid cuts are poised to accelerate the trend because psychiatric units already operate on thin margins, with Medicaid reimbursement rates frequently below the actual cost of care.
+States may also offer short-term hardship exceptions, such as for a month when you're receiving inpatient care. Not every state has to.
 
-Here's the structural problem: when you reduce Medicaid reimbursement or enrollment, hospitals that were already losing money on inpatient psychiatric beds have even less reason to keep them open. The closure logic becomes financially straightforward, even if the human cost is anything but. And when those units close, there's no private-pay equivalent waiting to fill the gap in rural Montana or southern Mississippi. The beds simply disappear.
+## When the rules start
 
-## Federal Instability as Its Own Kind of Harm
+The start date is January 1, 2027, though states could choose to begin earlier.
 
-| Impact Area | Metric | Figure |
-| --- | --- | --- |
-| Federal Funding Cut | Reduction over 10 years | ~$1 trillion |
-| Coverage Loss | Estimated people losing Medicaid | 11.8 million |
-| Mental Health Coverage | Percentage of all behavioral health funded by Medicaid | >25% |
-| Affected Population | Nonelderly adults with mental illness on Medicaid | ~15 million |
-| Hospital Closures | Inpatient psychiatric units shut down (2023-2024) | 126 hospitals |
-| Idaho Crisis Services | Mobile mental health crisis service elimination impact (December) | +34% crisis center visits |
-| Idaho Crisis Services | Mobile mental health crisis service elimination impact (January) | +43% crisis center visits |
-| Federal Grants Terminated | SAMHSA mental health and substance use grants (January 13, 2026) | ~$2 billion |
+States can also opt into a "hold harmless" period through June 30, 2027, [according to the law firm Morgan Lewis](https://www.morganlewis.com/pubs/2026/11/medicaid-work-requirements-remain-on-track-despite-partial-vacatur). A state that does this still starts checking on January 1, but it doesn't have to deny or end coverage solely because someone hasn't met the work rule.
 
-Much of the damage has already come from federal unpredictability alone, separate from the structural funding cuts. On January 13, 2026, SAMHSA abruptly terminated approximately $2 billion in mental health and substance use grants. Twenty-four hours later, after bipartisan backlash, the grants were restored. NPR covered the chaos in real time. The grants came back, but the damage from that single day extended further than the headlines suggested: providers who received termination notices had already begun calling staff, contacting clients, and making contingency plans. Trust in funding stability is its own kind of infrastructure, and it's eroding. If your clinic receives grant money, it is reasonable to ask how it would handle a sudden funding loss and what that would mean for your appointments.
+Ask your state whether it chose this option. Even if it did, respond to every notice.
 
-The APA Services has been tracking these policy shifts and noted that the pattern of abrupt changes followed by partial reversals creates a planning environment where community mental health centers, crisis teams, and substance use programs can't make rational staffing or service decisions. You can't tell a clinician their job is secure when you don't know if it is.
+## How the mental health exemption works
 
-## What People Can Actually Do Right Now
+The law counts several groups as "medically frail," including people with a disabling mental disorder, a substance use disorder, a serious or complex medical condition, or certain disabilities.
 
-It's worth being direct here without overpromising, because there's no clean individual-level fix for a structural funding crisis. But there are real steps worth taking. If you or someone you care for relies on Medicaid-covered mental health services, check your state's Medicaid plan now, not after an enrollment period closes. Several states are already conducting internal reviews of which optional benefits to protect or cut. Contacting your state legislators, not just federal ones, matters here precisely because the optional-benefit decisions happen at the state level.
+A June 2026 federal rule also required people to show that their condition significantly limited their ability to meet the work rules. On October 29, 2026, a federal court [struck down that extra test](https://www.morganlewis.com/pubs/2026/11/medicaid-work-requirements-remain-on-track-despite-partial-vacatur). If you fall into one of the medically frail categories, you don't have to separately prove that it keeps you from working.
 
-If you're currently in therapy or psychiatric care through Medicaid, ask your provider directly about their funding situation. Providers won't always volunteer this information, but most will be honest if asked. If a transition becomes necessary, community mental health centers often have sliding-scale options, and federally qualified health centers (FQHCs) receive separate federal funding that makes them somewhat more insulated from Medicaid cuts, though not entirely immune.
+Some things to keep in mind:
 
-For people not on Medicaid but worried about the system-wide effects, those concerns are legitimate. When 15 million people potentially lose behavioral health coverage, the pressure on safety-net providers, crisis lines, and emergency departments increases for everyone. This is one of those situations where the policy and the personal are entangled.
+- **Your condition still has to fit a category.** A mental health diagnosis alone may not count as "disabling." States [keep their own lists of qualifying conditions](https://www.kff.org/medicaid/the-medical-frailty-exemption-from-medicaid-work-requirements-key-takeaways-from-the-cms-interim-final-rule/).
+- **Your word may not be enough.** The court didn't strike down the rule's limits on self-reporting.
+- **Recent records matter.** States must check claims and visit data from the past 12 months before asking you for information. If you're new to Medicaid or haven't had a recent visit, your condition may not show up.
+- **Long-term recovery may be treated differently.** The June rule covers substance use disorders whether or not you're in treatment, but leaves out people in active recovery for five or more years.
 
-The research here is still evolving, the bill still has to clear the Senate, and the state-by-state implementation will vary significantly. Professional consultation, whether with a therapist, a social worker, or a patient advocate, remains the best way to navigate your specific situation. But understanding what's actually happening, and why, is where that starts.
+State notices and forms may need updates after the ruling. If one says you must prove you can't work because of your condition, ask the agency whether it reflects the court decision. Another lawsuit was filed in November, so details could change again.
 
----
+## What to do this week
+
+Some offices may be closed for the holidays, so start with what you can do online and make a list of calls.
+
+1. **Update your contact information.** Give your state Medicaid agency and your health plan your current address, phone number and email.
+2. **Open all state mail.** Check your online account and spam folder too. Write down any deadline.
+3. **Ask how to claim an exemption.** Try asking: "Am I subject to the work rules? Am I already marked as medically frail? If not, what form or proof do you need, and when?"
+4. **Ask your therapist or prescriber for records.** Request your diagnosis, recent visit dates and, if the state accepts one, a letter describing your condition. If you're in substance use treatment, ask for proof of participation.
+5. **Keep proof of everything.** Save pay stubs, volunteer logs, school enrollment, forms you send and confirmation numbers. Note who you spoke with and when.
+6. **Ask about your medicine.** Talk with your prescriber or pharmacist about refill timing and what to do if your coverage is interrupted. Don't stop or change a medicine without talking to your prescriber.
+
+## What to do if you get a notice
+
+If your state can't confirm that you meet the rules or are exempt, it must send a notice and give you [30 calendar days to respond](https://cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms). Don't wait until the last week, especially if you need records from a provider.
+
+Send proof that you meet the rule or qualify for an exemption, and keep a copy. If you disagree with a decision, check the notice for how to appeal or request a hearing, the deadline, and whether your coverage can continue in the meantime. A local legal aid office may be able to help.
+
+## If you lose coverage
+
+You can [reapply at any time](https://cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms), and the state will check the work rules again. New applicants may need to show they met them for at least one month before applying, unless they're exempt.
+
+Don't count on a discounted Marketplace plan as a backup. The law [bars premium tax credits](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/) for people denied or dropped from Medicaid because of the work rules.
+
+Tell your therapist and prescriber right away, and ask how to avoid a gap in care. These options may help:
+
+- [Federally qualified health centers](/federally-qualified-health-center-therapy/) for lower-cost care
+- [Community mental health centers](/community-mental-health-center-access/) for therapy and related services
+- [SAMHSA's National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline) at 1-800-662-4357, a free, confidential, 24/7 referral service in English and Spanish
+
+The helpline doesn't provide counseling, but it can connect you with state-funded programs and local providers. You can also look into other [free or low-cost therapy options](/free-or-low-cost-therapy-options/) or ask your current therapist about a [sliding scale fee](/sliding-scale-therapy-how-does-it-work/).
+
+If you're in crisis, call or text [988](/988-suicide-and-crisis-lifeline-how-it-works/), or call 911 if you're in immediate danger. You don't need to sort out your coverage first.
 
 ## Sources
 
-- [APA Services: New Policies Affecting Access to Mental Health Care](https://updates.apaservices.org/new-policies-affecting-access-to-mental-health-care) (2026)
-- [Stateline: Medicaid Cuts Could Add Pressure to Already-Stressed Psychiatric Units](https://stateline.org/2026/03/23/medicaid-cuts-could-add-pressure-to-already-stressed-psychiatric-units/) (March 25, 2026)
-- [Idaho Capital Sun: After Idaho Cut a Critical Medicaid Mental Health Service, Two Patients Died](https://idahocapitalsun.com/2026/02/10/budget-cut-fallout-after-idaho-cut-a-critical-medicaid-mental-health-service-two-patients-died/) (February 10, 2026)
-- [Eleos Health: OBBBA and Medicaid Funding Status](https://eleos.health/blog-posts/obbba-medicaid-funding-facts/) (2025-2026)
-- [NPR: 24 Hours of Chaos as Mental Health Grants Are Slashed Then Restored](https://www.npr.org/2026/01/15/nx-s1-5677711/mental-health-addiction-grants-cut-then-restored) (January 15, 2026)
-- [Milbank Memorial Fund: Medicaid Cuts Will Heighten the US Mental Health and Substance Use Crisis](https://www.milbank.org/quarterly/opinions/medicaid-cuts-will-heighten-the-us-mental-health-and-substance-use-crisis/) (2025)
+- [CMS, Medicaid community engagement rule fact sheet](https://cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms)
+- [Morgan Lewis, Medicaid work requirements after the October 2026 ruling](https://www.morganlewis.com/pubs/2026/11/medicaid-work-requirements-remain-on-track-despite-partial-vacatur)
+- [KFF, the medical frailty exemption](https://www.kff.org/medicaid/the-medical-frailty-exemption-from-medicaid-work-requirements-key-takeaways-from-the-cms-interim-final-rule/)
+- [KFF, Medicaid work requirement provisions](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/)
+- [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline)
 
 ---
 

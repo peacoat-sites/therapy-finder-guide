@@ -1,6 +1,6 @@
 {
- "title": "Teletherapy Rules and Typical Session Costs by State (2026)",
- "note": "PSYPACT status reflects psypact.gov as of July 2026 and covers licensed psychologists only; counselors and social workers have separate compacts still rolling out. Cost ranges are typical self-pay rates for a 45-60 minute individual session compiled from published therapist fee surveys and directory listings; insurance copays are usually far lower. Verify any clinician's license with your state board.",
+ "title": "Teletherapy Rules and Medicare Session Rates by State (2026)",
+ "note": "PSYPACT status reflects psypact.gov as of July 2026 and covers licensed psychologists only. The rate is what Medicare allows for a 45-minute psychotherapy session (code 90834) in an office in 2026, worked out from the CMS Physician Fee Schedule. States with a range have more than one Medicare payment area. Private therapists set their own cash prices, which are often higher.",
  "search_placeholder": "Search your state…",
  "filters": [
   {
@@ -25,7 +25,7 @@
   },
   {
    "key": "cost",
-   "label": "Typical self-pay session"
+   "label": "Medicare rate, 45-minute session"
   }
  ],
  "rows": [
@@ -33,307 +33,307 @@
    "state": "Alabama",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$110"
   },
   {
    "state": "Alaska",
    "psypact": "Joining (2026 law)",
    "detail": "PSYPACT law enacted in June 2026; cross-state telepsychology opens once participation takes effect. Until then, a psychologist generally needs a license here to treat you.",
-   "cost": "$110-$190"
+   "cost": "$158"
   },
   {
    "state": "Arizona",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$113"
   },
   {
    "state": "Arkansas",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$80-$150"
+   "cost": "$110"
   },
   {
    "state": "California",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$150-$275"
+   "cost": "$118 to $135"
   },
   {
    "state": "Colorado",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$130-$220"
+   "cost": "$117"
   },
   {
    "state": "Connecticut",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$130-$220"
+   "cost": "$118"
   },
   {
    "state": "Delaware",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$114"
   },
   {
    "state": "District of Columbia",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$150-$250"
+   "cost": "$124"
   },
   {
    "state": "Florida",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$113 to $116"
   },
   {
    "state": "Georgia",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$111 to $115"
   },
   {
    "state": "Hawaii",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$130-$220"
+   "cost": "$117"
   },
   {
    "state": "Idaho",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Illinois",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$112 to $116"
   },
   {
    "state": "Indiana",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$112"
   },
   {
    "state": "Iowa",
    "psypact": "Joining (2026 law)",
    "detail": "PSYPACT law enacted in July 2026; cross-state telepsychology opens once participation takes effect. Until then, a psychologist generally needs a license here to treat you.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Kansas",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Kentucky",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Louisiana",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$90-$170"
+   "cost": "$111 to $112"
   },
   {
    "state": "Maine",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$111 to $113"
   },
   {
    "state": "Maryland",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$130-$220"
+   "cost": "$115 to $117"
   },
   {
    "state": "Massachusetts",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$150-$250"
+   "cost": "$117 to $123"
   },
   {
    "state": "Michigan",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$112 to $113"
   },
   {
    "state": "Minnesota",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$114"
   },
   {
    "state": "Mississippi",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$80-$150"
+   "cost": "$110"
   },
   {
    "state": "Missouri",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$110 to $113"
   },
   {
    "state": "Montana",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$90-$170"
+   "cost": "$114"
   },
   {
    "state": "Nebraska",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Nevada",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$114"
   },
   {
    "state": "New Hampshire",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$115"
   },
   {
    "state": "New Jersey",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$130-$220"
+   "cost": "$120 to $124"
   },
   {
    "state": "New Mexico",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$90-$170"
+   "cost": "$112"
   },
   {
    "state": "New York",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$150-$300"
+   "cost": "$112 to $125"
   },
   {
    "state": "North Carolina",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$112"
   },
   {
    "state": "North Dakota",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$114"
   },
   {
    "state": "Ohio",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Oklahoma",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Oregon",
    "psypact": "Not a member",
    "detail": "A psychologist must generally hold a license in this state to treat you here, even by video. If you move here, a PSYPACT-only psychologist usually cannot keep seeing you.",
-   "cost": "$130-$220"
+   "cost": "$114 to $118"
   },
   {
    "state": "Pennsylvania",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$112 to $117"
   },
   {
    "state": "Rhode Island",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$116"
   },
   {
    "state": "South Carolina",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$112"
   },
   {
    "state": "South Dakota",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$113"
   },
   {
    "state": "Tennessee",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$111"
   },
   {
    "state": "Texas",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$111 to $116"
   },
   {
    "state": "Utah",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$112"
   },
   {
    "state": "Vermont",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$113"
   },
   {
    "state": "Virginia",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$110-$190"
+   "cost": "$113"
   },
   {
    "state": "Washington",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$130-$220"
+   "cost": "$116 to $124"
   },
   {
    "state": "West Virginia",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$80-$150"
+   "cost": "$111"
   },
   {
    "state": "Wisconsin",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$112"
   },
   {
    "state": "Wyoming",
    "psypact": "Member",
    "detail": "A PSYPACT psychologist based in any member state can legally see you by video, and if you move to another member state you can keep the same psychologist.",
-   "cost": "$90-$170"
+   "cost": "$114"
   }
  ]
 }

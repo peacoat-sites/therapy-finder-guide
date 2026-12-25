@@ -70,7 +70,7 @@ NIMH also says other approaches, such as psychodynamic therapy used for a limite
 
 Depression treatment usually involves therapy, medication or both. According to NIMH, therapy is often tried first for milder depression, with medication added if the response isn't good enough. People with moderate or severe depression are usually prescribed medication as part of the first treatment plan.
 
-A health care provider can help you weigh your symptoms, preferences and medical situation. You can read more about [combining therapy and antidepressants](/antidepressants-and-therapy-combined/).
+A health care provider can help you weigh your symptoms, preferences and medical situation. You can read more about [combining therapy and antidepressants](/therapy-vs-medication-for-depression-which-is-better/).
 
 Antidepressants usually take 4 to 8 weeks to work. Sleep, appetite and concentration often improve before mood does.
 

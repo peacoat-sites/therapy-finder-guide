@@ -1,8 +1,7 @@
 ---
-title: "Simtriyo, the New ADHD Drug: What It Means for Therapy"
+title: "Simtriyo (Centanafadine) for ADHD: What It Means for Therapy"
 date: 2026-08-12T14:38:39.206748+00:00
-draft: false
-description: "The FDA approved Simtriyo (centanafadine) for ADHD in July 2026. See how it works, its possible side effects, and how it fits alongside therapy."
+description: "Simtriyo is a new once-daily ADHD medicine for ages 6 and up. See what trials found, key warnings and where therapy still fits."
 image: "/img/heroes/7653088.jpg"
 categories: ["trending"]
 tags: ["adhd", "medication"]
@@ -11,65 +10,134 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "the-new-adhd-drug-approved-last-month-what-it-means-for-therapy"
-affiliate_disclosure: true
+faqs:
+  - q: "Is Simtriyo a stimulant?"
+    a: "Yes. The FDA label describes it as a central nervous system stimulant that also acts on norepinephrine, dopamine and serotonin, and it became available as a Schedule III controlled substance."
+  - q: "Can a child under 6 take Simtriyo?"
+    a: "It isn't recommended for children younger than 6, who had more weight loss than older children. It also isn't recommended for children who weigh less than 44 pounds."
+  - q: "Does Simtriyo work better than Ritalin or Vyvanse?"
+    a: "No study has compared them directly. An indirect comparison across separate trials suggested it works about as well as Ritalin and less well than Vyvanse, with fewer safety issues than either."
+  - q: "Can Simtriyo be taken with antidepressants?"
+    a: "Some combinations are a concern. It must not be taken with a monoamine oxidase inhibitor (MAOI) or within 14 days of stopping one, and other drugs that affect serotonin can raise the risk of serotonin syndrome, so give your prescriber a full medicine list."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+Simtriyo (centanafadine) is a new once-daily ADHD medicine that [reached US pharmacies by prescription in December 2026](https://www.understood.org/en/articles/fda-approves-simtriyo-adhd) as a Schedule III controlled substance, after FDA approval in July. It gives people another option to discuss with a prescriber, but its arrival doesn't settle whether it's right for a particular person or take therapy off the table.
 
-If you have ADHD, or you're the parent of a child who does, you've probably already seen the headlines. The FDA approved a new ADHD medication called Simtriyo (centanafadine) on July 24, 2026, and for once, the excitement feels warranted. This isn't another stimulant with a slightly different delivery system. It's a truly new class of drug, the first-ever norepinephrine, dopamine, and serotonin reuptake inhibitor approved for ADHD, and it works on brain chemistry in a way nothing before it has. If you've been through the stimulant carousel, or watched your kid struggle with anxiety on top of ADHD and felt like the medication options were a bad menu, this news might hit differently.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Simtriyo (centanafadine) is a once-daily, Schedule III stimulant for ADHD in adults and in children 6 and older who weigh at least 44 pounds.</li><li style="margin:5px 0">In two 6-week adult trials, it reduced ADHD symptoms more than a placebo did, but the average advantage was modest.</li><li style="margin:5px 0">Its boxed warning covers suicidal thoughts and behaviors in children and teens, as well as abuse, misuse and addiction.</li><li style="margin:5px 0">Cognitive behavioral therapy may help adults with ADHD in the short term, though the evidence is mostly limited.</li></ul></div>
 
-But you might be wondering: what does this actually mean for you, right now, this August? And here's the honest answer: it means something real, but probably not as quickly as you'd hope. Simtriyo hasn't reached pharmacy shelves yet. It's waiting on DEA scheduling, a process that typically takes up to three months, and where it lands on that schedule could significantly shape how easy it is to get. In the meantime, people are asking smart questions. Does a new mechanism mean medication works better? Does a better medication mean therapy matters less? The short answer to both is complicated, and worth slowing down for.
+## What Simtriyo is and who can take it
 
-According to Otsuka's official approval announcement, ADHD affects approximately 22.5 million children, adolescents, and adults in the U.S. That's a lot of people who've been managing with tools that work imperfectly, at best. What centanafadine brings to the table, at least on paper, is a legitimately different angle of attack.
+Simtriyo raises the activity of three brain chemicals: norepinephrine, dopamine and serotonin. Most ADHD medicines act on the first two, and Simtriyo is the first ADHD drug to add the third.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Simtriyo (centanafadine) was FDA-approved July 24, 2026, the first NDSRI approved for ADHD.</li><li style="margin:5px 0">It's approved for adults and children ages 6+ weighing at least 44 lbs, based on four Phase 3 trials.</li><li style="margin:5px 0">Simtriyo is NOT yet available at pharmacies; DEA scheduling could take up to three months.</li><li style="margin:5px 0">Phase 3b data from June 25, 2026 showed positive results in adults with ADHD and comorbid anxiety.</li><li style="margin:5px 0">Medication alone is still insufficient, behavioral therapy remains a necessary part of long-term treatment.</li></ul></div>
+The [FDA prescribing label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218145s000lbl.pdf) calls it a central nervous system stimulant. It comes as an extended-release capsule and is approved for ADHD in:
 
-## What Makes Simtriyo Actually Different
+- Adults
+- Children and teens 6 and older who weigh at least 20 kilograms (about 44 pounds)
 
-Most ADHD medications work on one or two neurotransmitters. Stimulants like Adderall and Ritalin primarily boost dopamine and norepinephrine. Strattera, a non-stimulant, targets norepinephrine alone. Simtriyo hits all three: dopamine, norepinephrine, and serotonin. That serotonin piece is what makes this novel. It's why the drug's mechanism gets its own acronym, NDSRI, and why psychiatrists are paying close attention.
+It isn't recommended for children under 6 or under that weight. In children under 6, weight loss was more common than in older children.
 
-Here's what that difference means in practice: for people whose ADHD comes bundled with anxiety, which is a lot of people, stimulants have always been a calculated risk. They can sharpen focus while also cranking up the anxiety you're already fighting. Phase 3b trial data released June 25, 2026 showed that centanafadine produced positive results specifically in adults with ADHD and comorbid anxiety, according to reporting in Psychiatric Times. That's not a minor footnote. That's a significant portion of the ADHD population who have often been left choosing between managing their attention and managing their nervous system.
+## What trials found in adults
 
-The four Phase 3 trials supporting Simtriyo's approval also showed symptom improvement as early as week one. Fast onset matters. People don't drop out of treatment if they see results quickly, and early engagement is often what allows behavioral work to take hold.
+Two [late-stage trials published in 2022](https://pubmed.ncbi.nlm.nih.gov/35652746/) included 876 adults ages 18 to 55 with moderate to severe ADHD. People were randomly assigned to centanafadine or a placebo (an inactive pill), without knowing which they got.
 
-## The Scheduling Question Nobody's Talking About Enough
+After six weeks, those taking the drug had improved more on a clinician-rated symptom scale. The extra benefit averaged about 3 to 4.5 points, on a scale where participants started at around 39. That's a real but modest average edge, and individual results can differ.
 
-You might be wondering why a drug approved by the FDA in late July still isn't available. The DEA has to schedule it separately, and that process can take up to three months. But here's the part that really matters: whether Simtriyo lands in Schedule II, alongside Adderall and Ritalin, or gets a lower classification could change everything about prescribing and access.
+These trials tested sustained-release tablets at 200 or 400 milligrams a day, which differ from the capsules and doses now sold.
 
-Schedule II drugs come with hard restrictions. No refills, no call-in prescriptions in most states, 30-day limits. If you've managed ADHD treatment for yourself or a child for any length of time, you know how much friction those rules create. A non-stimulant NDSRI that earns a lower schedule could become far more accessible in practical terms, especially in areas with stimulant shortages, for patients in certain jobs or situations where a Schedule II prescription creates complications, or for families who simply can't coordinate the logistics of monthly in-person prescription pickups.
+A [one-year safety study published in 2025](https://pubmed.ncbi.nlm.nih.gov/40600581/) gave 653 adults the tablet form. About 61% reported at least one side effect or health problem, mostly mild or moderate, and about 12% quit because of one. Only 345 people finished the study.
 
-Nobody knows yet where it'll land. That uncertainty is real, and worth factoring into any conversations with your prescriber right now.
+Everyone knew they were taking the drug and there was no placebo group, so it can't show how much of any symptom improvement came from the medicine.
 
-## How This Changes (and Doesn't Change) the Therapy Question
+## Main warnings on the label
 
-If you're wondering whether a promising new medication means you can skip the behavioral piece, the answer is no. A useful way to think about it: medication gets you to the starting line, but you still have to run the race. That framing, which shows up consistently in expert commentary around Simtriyo's approval, isn't a platitude. It reflects something well-documented in the research. Medication can reduce impulsivity and sharpen attention. It cannot teach organization systems, repair relationships that ADHD behavior has strained, build the metacognitive habits that make executive function actually work in a real life, or help someone understand why they've struggled for years and thought it was a character flaw.
+Simtriyo carries a boxed warning, the FDA's most prominent kind, for two risks.
 
-Behavioral therapies for ADHD, particularly Cognitive Behavioral Therapy adapted for ADHD and skills-based coaching, do that work. They're slow. They require repetition. And they work considerably better when a person's neurological symptoms are also being treated effectively. A medication that works better for more people, including those with anxiety, doesn't make therapy redundant. It potentially makes therapy more accessible. If someone could never sit still enough in session to retain what was being worked on, a more effective medication might be exactly what allows the therapeutic work to actually land.
+**Suicidal thoughts and behaviors.** In a 6-week study, these happened at higher rates in children ages 6 to 12 taking Simtriyo than in those taking a placebo. The label says all patients 6 through the teen years should be watched closely for them, and for unusual behavior changes, especially in the first months.
 
-## What This Means If You're Currently in Treatment
+If you or your child has thoughts of suicide, [call or text 988](/988-suicide-and-crisis-lifeline-how-it-works/), or call 911 if there's immediate danger.
 
-If you're already working with a psychiatrist and a therapist, this probably doesn't change your immediate plan. Simtriyo isn't available yet. But it's worth having a conversation with your prescriber now if stimulants haven't been a good fit, if anxiety and ADHD are both in the picture, or if you've felt like the current options weren't quite right. Your prescriber will be watching the DEA scheduling decision and can give you a realistic timeline.
+**Abuse, misuse and addiction.** Misusing stimulants, including this one, can lead to addiction, overdose and death.
 
-The comparison below might help clarify where Simtriyo sits relative to the major existing categories:
+The label also says Simtriyo shouldn't be taken by people who:
 
-| Medication Type | Example Drugs | Neurotransmitters Targeted | Schedule | Comorbid Anxiety Fit |
-| --- | --- | --- | --- | --- |
-| Stimulant (amphetamine) | Adderall, Vyvanse | Dopamine, Norepinephrine | Schedule II | Often complicated |
-| Stimulant (methylphenidate) | Ritalin, Concerta | Dopamine, Norepinephrine | Schedule II | Often complicated |
-| Non-stimulant SNRI | Strattera | Norepinephrine | Schedule IV | Generally better |
-| NDSRI (new class) | Simtriyo (centanafadine) | Dopamine, Norepinephrine, Serotonin | Pending DEA | Early data promising |
+- Are allergic to the drug or its ingredients
+- Take an MAOI, or stopped one in the past 14 days
+- Have or had pheochromocytoma, a rare adrenal gland tumor
 
-If you're not currently in treatment at all, and you've been self-managing or wondering if what you're experiencing is even ADHD, this is actually a good moment to start the process. Not because Simtriyo is available, but because the evaluation and therapy work takes time regardless of what medication ultimately makes sense. Starting now means you're ready.
+Other warnings include:
 
-Simtriyo isn't a cure, and it won't be right for everyone. But for a population that's been working with the same basic pharmacological toolkit for decades, a new mechanism, one that may finally help people whose anxiety made stimulants difficult, is meaningful news. The therapy still matters. The relationship with your care team still matters. And now, for some people who felt like they were out of options, there may be one more worth considering.
+- Serious heart disease (the label says to avoid use)
+- Higher blood pressure and heart rate
+- New psychotic or manic symptoms
+- Serious allergic reactions
+- Slowed growth in children
+- Circulation problems in fingers and toes, including Raynaud's phenomenon
+- Serotonin syndrome, a potentially serious reaction, with other serotonin-affecting drugs
+- New or worse tics or Tourette's syndrome
+
+## Common side effects
+
+| Age group | Most common side effects on the label |
+|---|---|
+| 6 to 12 | Rash, decreased appetite |
+| 13 to 17 | Decreased appetite, nausea, rash, headache, stomach pain |
+| Adults | Headache, decreased appetite, insomnia, nausea, dry mouth, diarrhea |
+
+In adults, [each of these was reported by 2% to 8%](https://www.understood.org/en/articles/fda-approves-simtriyo-adhd), with most more frequent at the higher dose. Headache, for example, affected 5% on the lower dose and 8% on the higher one.
+
+You can report a suspected side effect to the FDA at 1-800-FDA-1088.
+
+## What isn't known yet
+
+**How it compares head to head.** No study has tested Simtriyo directly against other ADHD drugs. An indirect comparison of separate trials suggested it works about as well as Ritalin and less well than Vyvanse, with fewer safety issues than both. This kind of comparison is less reliable than a direct one.
+
+**Long-term effects in children.** Long-term studies are under way that may show whether it affects appetite or growth over months or years.
+
+**Anxiety and mood.** Acting on serotonin doesn't by itself show that a drug will ease anxiety or depression. If either is part of the picture, ask what evidence applies to you.
+
+## Whether therapy still matters
+
+It can. The National Institute of Mental Health lists both [medicine and psychosocial treatments as standard ADHD care](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), including cognitive behavioral therapy (CBT), parent training and school supports.
+
+For adults, a [2018 Cochrane review of 14 randomized trials with 700 people](https://pubmed.ncbi.nlm.nih.gov/29566425/) looked at CBT, which teaches practical ways to manage symptoms and change unhelpful thoughts and habits.
+
+- **CBT compared with a waiting list:** People getting CBT reported fewer ADHD symptoms. This was among the stronger findings, rated moderate quality.
+- **CBT plus medicine compared with medicine alone:** The combination did better on core symptoms, depression and anxiety. These results came from very small studies, about 65 people, and the evidence on core symptoms was low or very low quality.
+
+Overall, the reviewers found low-quality evidence that CBT may help in the short term. Long-term results are largely unknown. The trials predate Simtriyo, so they don't show how CBT works alongside it.
+
+If you're looking for care for a child, the [guide to child therapy](/child-therapy-guide-for-parents/) explains the options. Adults can start with [how to find a therapist](/how-to-find-a-therapist/) and ask specifically about ADHD experience.
+
+## Questions for your prescriber
+
+It helps to bring a list of medicines and supplements, plus any personal or family history of heart disease, mania, tics or addiction. If you're unsure [who can prescribe](/therapist-vs-psychologist-vs-psychiatrist/), check that before booking.
+
+- Why might this fit better or worse than what's being used now?
+- Do any health conditions or medicines make it unsafe?
+- What changes in mood or behavior should prompt a same-day call?
+- How often will blood pressure, heart rate, height or weight be checked?
+- How will we decide whether it's working, and when?
+- How should it be stored and disposed of?
+
+## Questions for your therapist
+
+- What experience do you have with ADHD in this age group?
+- Which skills would we work on first, such as planning, time management or handling frustration?
+- How will parents or school be involved, if this is for a child?
+- How will we [tell whether therapy is helping](/how-to-know-if-therapy-is-working/)?
+- With permission, will you share observations with the prescriber?
+
+If a new medicine is started, short dated notes on sleep, appetite, mood and daily tasks can give both providers something concrete to review.
 
 ## Sources
 
-- [Otsuka US – Official FDA Approval Press Release](https://www.otsuka-us.com/otsuka-shares-fda-review-update-for-centanafadine) (July 24, 2026)
-- [Psychiatric Times: A New Mechanism for ADHD: Raman Baweja, MD, on Centanafadine's FDA Approval](https://www.psychiatrictimes.com/view/a-new-mechanism-for-adhd-raman-baweja-md-on-centanafadine-s-fda-approval): article on the approval
-- [Healthline – FDA Approves New CNS Drug Simtriyo for Adults and Children](https://www.healthline.com/health-news/fda-approves-ndsri-simtriyo-adhd-adults-children) (July 29, 2026)
-- [Fierce Pharma – FDA Approves Otsuka's ADHD Drug Simtriyo](https://www.fiercepharma.com/pharma/fda-approves-otsuka-adhd-drug-simtriyo-teeing-its-next-major-cns-launch) (Late July 2026)
-- [Psychology Today – A New ADHD Medication Is Here. Read the Fine Print.](https://www.psychologytoday.com/us/blog/talking-scientifically-about-mental-health/202608/a-new-adhd-medication-is-here-read-the-fine) (August 2026)
-
-*Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*
+- [Understood, FDA approval of Simtriyo](https://www.understood.org/en/articles/fda-approves-simtriyo-adhd)
+- [FDA, prescribing information for Simtriyo](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218145s000lbl.pdf)
+- [Adler et al., 2022, Journal of clinical psychopharmacology: Efficacy, Safety, and Tolerability of Centanafadine Sustained-Release Tablets in Adults With Attention-Deficit/Hyperactivity Disorder: Results of 2 Phase 3, Randomized, Double-blind, Multicenter, Placebo-Controlled Trials](https://pubmed.ncbi.nlm.nih.gov/35652746/)
+- [Mattingly et al., 2025, Journal of clinical psychopharmacology: 52-Week Open-Label Safety and Tolerability Study of Centanafadine Sustained Release in Adults With Attention-Deficit/Hyperactivity Disorder](https://pubmed.ncbi.nlm.nih.gov/40600581/)
+- [National Institute of Mental Health, ADHD](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd)
+- [Lopez et al., 2018, The Cochrane database of systematic reviews: Cognitive-behavioural interventions for attention deficit hyperactivity disorder (ADHD) in adults](https://pubmed.ncbi.nlm.nih.gov/29566425/)
 
 ---
 

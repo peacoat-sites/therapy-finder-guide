@@ -43,4 +43,4 @@ If you find an error, please report it through the [contact page](/contact/). Re
 
 ## How the site makes money
 
-Therapy Finder Guide may earn money from display advertising and from affiliate links, including Amazon links (as an Amazon Associate, the site earns from qualifying purchases). Advertisers and affiliate partners do not see or approve articles before they are published.
+Therapy Finder Guide may earn money from display advertising. It does not currently use affiliate links. Advertisers do not see or approve articles before they are published.

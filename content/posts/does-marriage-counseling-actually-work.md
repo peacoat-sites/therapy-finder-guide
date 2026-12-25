@@ -117,7 +117,7 @@ Credentials worth knowing: Licensed Marriage and Family Therapists (LMFTs) are s
 
 Therapy once a week is roughly 50 minutes out of 10,080. What happens in the other 10,030 minutes matters.
 
-A few things that help: The Gottman Institute's *Eight Dates* book (around $15 on Amazon) structures eight specific conversations couples often avoid, like sex, money, and family of origin. It's not therapy, but it's a useful supplement and a concrete way to keep engagement going between sessions. For the more individually-minded partner who wants to understand their own role in relational patterns, *Hold Me Tight* by Sue Johnson is the lay reader's version of EFT and it's clarifying. *(This site may earn a small commission on purchases made through these links.)*
+A few things that help: The Gottman Institute's *Eight Dates* book structures eight specific conversations couples often avoid, like sex, money, and family of origin. It's not therapy, but it's a useful supplement and a concrete way to keep engagement going between sessions. For the more individually-minded partner who wants to understand their own role in relational patterns, *Hold Me Tight* by Sue Johnson is the lay reader's version of EFT and it's clarifying.
 
 Journaling between sessions helps too, especially if you tend to go blank during conflict or come out of sessions realizing you forgot to say something important. A simple CBT-oriented journal can help you track what triggered a reaction during the week so you bring something concrete to session rather than trying to reconstruct a Tuesday fight on Friday.
 

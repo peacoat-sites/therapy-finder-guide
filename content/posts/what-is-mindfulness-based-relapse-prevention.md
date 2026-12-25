@@ -98,7 +98,7 @@ A few practical notes:
 
 **Example:** Suppose you commit to 15 minutes of guided practice six days a week for the eight-week course. That's 90 minutes a week, or 720 minutes (12 hours) across the eight weeks. If you instead average only 3 days at 10 minutes, you'd log 30 minutes a week, or about 4 hours total. Neither number is magic, but the gap shows how much of the skill-building happens outside the room.
 
-If you want guided audio or a workbook to supplement a program, mindfulness meditation guides and recovery workbooks are sold on Amazon, and this site may earn a commission if you buy through our links. Treat them as extras. They don't substitute for a facilitated course if you can get into one.
+If you want guided audio or a workbook to supplement a program, treat mindfulness recordings and recovery workbooks as extras. They don't substitute for a facilitated course if you can get into one.
 
 ## How to find a program
 

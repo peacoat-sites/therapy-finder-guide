@@ -1,8 +1,7 @@
 ---
-title: "How Addiction Therapy Actually Works for Recovery"
+title: "Therapy for Addiction: Which Types Work and How to Start"
 date: 2026-07-06T16:42:06.105144+00:00
-draft: false
-description: "Discover effective therapy options for addiction including CBT, group counseling, and holistic approaches to help you achieve lasting sobriety and recovery."
+description: "Compare addiction therapies, see what research shows about each, learn when medicine helps and find out how to start treatment today."
 image: "/img/heroes/9064384.jpg"
 categories: ["Conditions"]
 tags: ["addiction", "group therapy", "therapy types"]
@@ -11,88 +10,116 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "therapy-for-addiction"
-affiliate_disclosure: true
 faqs:
-  - q: "Is therapy alone enough to treat addiction?"
-    a: "It depends on the substance and the severity. For alcohol and stimulant use disorders, therapy (especially CBT) can be highly effective on its own. For opioid use disorder, the research strongly supports combining therapy with medication. Relying on therapy alone for opioids puts people at significantly higher risk of relapse and overdose."
-  - q: "How long does addiction therapy usually take?"
-    a: "There's no standard timeline, and anyone who gives you one without assessing your specific situation is guessing. Short-term Motivational Interviewing might run 4 to 8 sessions. An outpatient CBT program might be 12 to 20 sessions. Many people in recovery continue some form of ongoing support for years, not because they're failing, but because maintenance matters."
-  - q: "Can I do therapy online for addiction?"
-    a: "Yes, and current research (including studies published since telehealth expanded post-2020) suggests outcomes are comparable to in-person for outpatient addiction therapy in most cases. The exception is if you need medical monitoring or intensive programming, where in-person is typically required. Platforms that connect you with licensed addiction-specialized therapists have improved considerably."
-  - q: "What's the difference between a therapist and a counselor for addiction?"
-    a: "'Therapist' usually refers to someone with a master's or doctoral degree (LCSW, LPC, PhD/PsyD) trained in a clinical modality like CBT. 'Addiction counselor' often refers to someone with a CADC or LADC credential, which specifically covers substance use treatment. Both can be effective; the credential that matters most is whether they have specific, supervised training in addiction, not just general mental health."
-  - q: "What if I'm not ready to stop completely?"
-    a: "This is more common than programs acknowledge, and it's worth knowing that harm reduction therapy is a legitimate approach. Some people enter treatment with a goal of reducing use rather than full abstinence, and a skilled therapist can work with that. Motivational Interviewing, in particular, is designed for exactly this stage. You don't have to be 'ready' in the way people imagine to benefit from talking to someone."
-lastmod: 2026-11-16T16:00:00Z
+  - q: "Can I get medicine for alcohol use disorder without joining a program?"
+    a: "A primary care provider or other health care provider can prescribe these medicines, and they may be used alone or with counseling. SAMHSA notes they work best for people who take part in a treatment program."
+  - q: "Do rewards for not using drugs stop working once they end?"
+    a: "A 2021 review of 23 trials found people who had contingency management still had modestly better odds of drug-free urine tests up to a year after rewards ended, compared with other treatments. It doesn't work that way for everyone."
+  - q: "Is there a support group that isn't religious?"
+    a: "SMART Recovery says its meetings have no religious content. According to the organization, its groups are free, led by trained facilitators and offered online and in person."
+  - q: "How can family members get help finding treatment?"
+    a: "Family members can call SAMHSA's National Helpline at 1-800-662-4357 for free, confidential referrals in English or Spanish. It connects callers with local treatment and support but doesn't provide counseling."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+Therapy can help people with alcohol or drug problems, and for alcohol and opioids it's often paired with medicine. No single approach is right for everyone, so a good first step is an assessment with a health care provider who can talk through your options.
 
-Many people who finally call a treatment center do it a few days after a crisis, not during it. The rock-bottom Friday night or the awful Sunday morning rarely produces the call. It comes once the dust has settled enough to pick up the phone. And the first thing callers often say is: "I don't even know what kind of help I need."
+You don't need to know which therapy you want before you ask for help. You can call [SAMHSA's National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline) at 1-800-662-4357 any time, or talk with a primary care provider.
 
-This is where to start. Addiction therapy isn't one thing. It's a collection of different approaches, and which one fits depends on a lot of factors that a Google search won't sort out. What follows is a walk through what actually works, what the research says (and where the research is honestly murky), and how to find care without burning through savings or patience.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Behavioral therapies can help with alcohol and drug use, and no single one is right for everyone.</li><li style="margin:5px 0">FDA-approved medicines are available for alcohol and opioid use disorders and can be combined with therapy.</li><li style="margin:5px 0">Alcohol withdrawal can include seizures, so talk with a health care provider before you stop or cut back.</li><li style="margin:5px 0">SAMHSA's National Helpline, 1-800-662-4357, offers free, confidential treatment referrals at any hour.</li></ul></div>
 
----
+## Check withdrawal risk before you stop drinking
 
-## What Therapy for Addiction Actually Looks Like
+Alcohol withdrawal can be more than a rough few days. The [National Institute on Alcohol Abuse and Alcoholism (NIAAA)](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help) lists symptoms such as shakiness, sweating, a racing heart, seizures and sensing things that aren't there.
 
-A common assumption is that "therapy" for addiction means sitting in a circle in a church basement, sharing war stories. That's one version of peer support, and it helps some people. But clinical therapy for addiction is a different category entirely.
+Talk with a health care provider before you stop or cut back, especially if you've had withdrawal symptoms before. Call 911 for a seizure or any other immediate danger. If you're thinking about suicide, call or text 988.
 
-The approaches with the strongest evidence base, as of 2026, are Cognitive Behavioral Therapy (CBT), Motivational Interviewing (MI), and Contingency Management (CM). A 2019 meta-analysis published in *JAMA Psychiatry* looked at over 400 randomized trials and found CBT produced significant reductions in substance use across alcohol, cannabis, and stimulant disorders. Not dramatic remission numbers across the board, but consistent, measurable effect. That's more than you can say for a lot of interventions.
+## Which addiction therapies have evidence behind them
 
-Motivational Interviewing is different. It's less about teaching coping skills and more about a therapist helping you resolve your own ambivalence about change. Sounds soft until you've sat across from someone who's been told to "just stop" a hundred times and had zero success. MI meets people where they are without pretending the behavior is fine. It tends to be shorter-term (4 to 12 sessions is common) and works particularly well as a first step before entering a more intensive program.
+| Approach | What it involves | What's known |
+|---|---|---|
+| Cognitive behavioral therapy (CBT) | Spotting the feelings and situations that lead to use, and practicing ways to cope | Helps compared with no or minimal treatment; not clearly better than other specific therapies |
+| Contingency management | Tangible rewards for measurable goals, such as drug-free tests or attendance | Modest long-term edge for drug use in a review of 23 trials |
+| Motivational approaches | Short-term work on your reasons for change, a plan and confidence | Recognized options; CBT hasn't clearly outperformed motivational enhancement when medicine is also used |
+| Mutual support groups | Peer help, such as 12-step groups or SMART Recovery | Evidence suggests they can help people make and keep changes |
+| Medicines | Prescriptions for alcohol or opioid use disorder | FDA-approved options that can be combined with therapy |
 
-Contingency Management is the one most people haven't heard of, and honestly, the research behind it is stronger than the reputation. It uses tangible rewards (gift cards, vouchers) for verified abstinence or treatment compliance. A study published in *Drug and Alcohol Dependence* found CM produced abstinence rates roughly double those of standard counseling for stimulant use disorder. The VA health system has rolled it out broadly. If you're dealing with methamphetamine or cocaine use specifically, this approach deserves serious consideration, not dismissal as a "bribe."
+### Cognitive behavioral therapy
 
----
+CBT can be one-on-one or in small groups. A [2019 review of 30 randomized trials](https://pubmed.ncbi.nlm.nih.gov/31599606/) found it had a moderate effect on how often and how much people used, compared with no treatment or minimal treatment.
 
-## Medication-Assisted Treatment: The Part People Skip
+The advantage was less lasting against usual care or general counseling. CBT did better in the first six months, but not clearly at eight months or later. It performed about the same as other specific therapies.
 
-Here's the blunt version: the most common mistake in seeking addiction treatment is treating medication as optional or as "cheating." For opioid use disorder specifically, this framing costs lives.
+### Contingency management
 
-Buprenorphine (Suboxone), methadone, and naltrexone are FDA-approved medications that, when combined with therapy, significantly outperform therapy alone for opioid addiction. A landmark study from the National Institute on Drug Abuse found that patients on buprenorphine had retention rates in treatment nearly three times higher than those receiving only counseling. Three times. That's not a marginal difference.
+This approach may give vouchers or other rewards when you meet an agreed goal. A [2021 review of 23 randomized trials](https://pubmed.ncbi.nlm.nih.gov/33507776/) looked at stimulant, opioid and multiple-drug use, checked by urine tests.
 
-Medication-Assisted Treatment (MAT) isn't a crutch. It's a treatment. The therapy component matters too, but if a program is telling you that you need to be completely substance-free before starting, including free from FDA-approved medications, that's a red flag. The American Society of Addiction Medicine has been clear on this point for years.
+Up to a year after rewards ended, people who'd had contingency management had modestly better odds of not using than people in comparison treatments. Longer active treatment was linked with better results. Ask programs directly whether they offer it.
 
----
+### Motivational approaches
 
-## How to Actually Find a Therapist Who Knows What They're Doing
+Motivational interviewing and motivational enhancement can help if you have mixed feelings about change. Enhancement therapy is brief and covers the pros and cons of treatment, a plan and the skills to stick with it.
 
-This is where things get frustrating, so here is the useful part.
+### Support groups
 
-Not every licensed therapist has meaningful training in addiction. A general practice therapist with an LCSW or LPC may be wonderful for depression or anxiety, but addiction requires specific competencies. When you're vetting someone, ask directly: "Do you have training in CBT for substance use disorders?" and "Are you comfortable working alongside a prescriber if medication is part of my treatment?" How they answer tells you a lot.
+Alcoholics Anonymous and other 12-step groups are one route. [SMART Recovery](https://smartrecovery.org/) is another, with free meetings online and in person and no religious content, according to the organization. NIAAA notes that groups can add a valuable layer to professional care. The comparison of [support groups and therapy](/support-groups-vs-therapy/) explains how they differ.
 
-[SAMHSA's treatment locator at findtreatment.gov](https://findtreatment.gov/) is the most efficient place to start for finding licensed programs and providers in your area. Filter by "outpatient," by substance type, and by whether they offer MAT. It's not perfect, since some listings are outdated, but it's the most comprehensive database available in the U.S. and it's free.
+## When medicine is part of treatment
 
-[Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) is useful for finding individual therapists and lets you filter by "substance use" as a specialty. The profiles also show insurance accepted, which saves a lot of phone tag.
+According to [SAMHSA](https://www.samhsa.gov/substance-use/treatment/options), the federal substance use and mental health agency, these are the most common medicines:
 
-For example, suppose someone with alcohol use disorder has been seeing a general therapist and isn't making progress. It may make sense to ask for a referral to a counselor with addiction-specific credentials, such as a CADC (Certified Alcohol and Drug Counselor), and to ask a prescriber whether medication such as naltrexone is appropriate. In a case like this, the specific credential matters.
+- **Alcohol use disorder:** acamprosate, disulfiram and naltrexone
+- **Opioid use disorder:** buprenorphine, methadone and naltrexone
 
-Residential treatment isn't the only option. If you can't take leave from work, ask whether an intensive outpatient program (IOP), which may include MAT, is appropriate for you. IOP works. Don't let anyone tell you it's the lesser option by default.
+These aren't simply swapping one drug for another. For opioid use disorder, they can be used for months or a lifetime, and you should talk with your doctor before stopping one.
 
-If you aren't ready for a formal program or don't want to label yourself as having an "addiction," a few sessions of Motivational Interviewing can be a place to start. It's designed to help people work through ambivalence and decide on next steps on their own terms. Sometimes meeting someone where they are is the whole intervention.
+A [2020 review of 30 trials](https://pubmed.ncbi.nlm.nih.gov/32558914/) looked at CBT combined with medicine, mostly for alcohol, cocaine or opioid use. CBT plus medicine had a small advantage over usual care plus medicine. It wasn't better than other evidence-based therapies, and adding it on top of usual care and medicine had mixed results.
 
----
+If opioids are involved, ask a provider or pharmacist about naloxone or nalmefene, which are FDA-approved to reverse overdoses.
 
-## The Money Problem (And How to Work Around It)
+## How much care you might need
 
-Let's talk cost, because it matters and most articles won't be direct about it.
+Care ranges from weekly outpatient visits to [intensive outpatient programs](/intensive-outpatient-program-explained/), [partial hospitalization](/partial-hospitalization-program-explained/) and inpatient or residential stays.
 
-Outpatient addiction therapy sessions typically run between $100 and $250 per session without insurance, depending on your region and the provider's credentials. Intensive outpatient programs can run significantly more per week. Residential treatment, if clinically warranted, can cost thousands per month. These are real barriers and should not be glossed over.
+Ask the person assessing you which level they recommend and why. Your withdrawal risk, health, home life and work schedule are all worth raising. A 28-day inpatient stay is only one of many options.
 
-What most people don't realize is that the Mental Health Parity and Addiction Equity Act requires most insurance plans to cover substance use disorder treatment at the same level as medical or surgical treatment. That means if your plan covers 20 therapy sessions for depression, it should cover 20 sessions for addiction. Insurers sometimes apply this inconsistently, and appealing a denial is often worth it.
+## If you also have depression or anxiety
 
-Community mental health centers and federally qualified health centers offer sliding-scale fees. SAMHSA's locator will help you find these. There are also state-funded programs for people without insurance, with eligibility varying by state.
+Many people with a substance use disorder also have depression, anxiety, bipolar disorder or another mental health condition. Symptoms can overlap, so the [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health) advises seeing providers experienced in both.
 
-For self-directed support between sessions, some people find structured CBT workbooks helpful. *The Addiction Recovery Workbook* by Paula A. Zimbrean is one option to consider. You can find it on Amazon (note: this site may earn a small commission on purchases made through these links). It's not a substitute for a therapist, but it gives you something to do with the hours between appointments. Bring the exercises you complete to your next session so your therapist can build on them.
+Integrated care treats both in one coordinated place. When you call, ask, "Can you assess and treat mental health and substance use together?" For more on mood symptoms, see [therapy for depression](/therapy-for-depression/).
 
----
+## How to start today
+
+1. Call 1-800-662-4357 (TTY 1-800-487-4889). It's free, confidential, open all day, every day, and offers English and Spanish. You can also text your ZIP code to 435748 for referrals in English.
+2. Search FindTreatment.gov for programs near you. For alcohol, NIAAA also has its Alcohol Treatment Navigator at alcoholtreatment.niaaa.nih.gov.
+3. Book a primary care visit if you can. A provider can assess your drinking, check your health, discuss medicine and refer you.
+4. If cost is a concern, tell the helpline. It can refer people without enough insurance to state-funded programs. You can also check [free or low-cost options](/free-or-low-cost-therapy-options/), or confirm [what your insurance covers](/does-insurance-cover-therapy/).
+
+## What to ask a program
+
+- Which therapies do you use, and what training do staff have in them?
+- Do you prescribe medicine for alcohol or opioid use disorder, or work with someone who does?
+- Can I join if I already take one of these medicines?
+- How do you handle withdrawal?
+- How many hours a week is it, and for how long?
+- What happens if I use again during treatment?
+- What will I pay, and what support comes after the program ends?
+
+You can also ask how your records are protected. Federal rules give certain substance use treatment information [extra confidentiality protection](https://www.samhsa.gov/substance-use/treatment/options), though there are [limits to confidentiality](/how-confidential-is-therapy/) worth asking about.
+
+If strict entry rules are keeping you out, ask about "low-barrier" care. This model reduces requirements that can make treatment hard to get.
 
 ## Sources
 
-- [JAMA Psychiatry (2019)](https://jamanetwork.com/journals/jamapsychiatry): Meta-analysis of CBT efficacy across substance use disorders, 400+ randomized trials reviewed
-- [Drug and Alcohol Dependence (Prendergast et al., 2006)](https://www.sciencedirect.com/journal/drug-and-alcohol-dependence): Meta-analysis on Contingency Management showing approximately double abstinence rates vs. standard counseling for stimulant use
-- [National Institute on Drug Abuse (NIDA)](https://nida.nih.gov): Research summaries on buprenorphine retention rates and MAT outcomes for opioid use disorder
-- [SAMHSA Treatment Locator](https://findtreatment.gov/): Official U.S. government database for licensed substance use and mental health treatment programs
-- [American Society of Addiction Medicine (ASAM)](https://www.asam.org): Clinical practice guidelines on MAT and evidence-based treatment standards, current as of July 2026
+- [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline)
+- [National Institute on Alcohol Abuse and Alcoholism, finding treatment for alcohol problems](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help)
+- [Magill et al., 2019, Journal of consulting and clinical psychology: A meta-analysis of cognitive-behavioral therapy for alcohol or other drug use disorders: Treatment efficacy by contrast condition](https://pubmed.ncbi.nlm.nih.gov/31599606/)
+- [Ginley et al., 2021, Journal of consulting and clinical psychology: Long-term efficacy of contingency management treatment based on objective indicators of abstinence from illicit substance use up to 1 year following treatment: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33507776/)
+- [SMART Recovery](https://smartrecovery.org/)
+- [SAMHSA, substance use treatment options](https://www.samhsa.gov/substance-use/treatment/options)
+- [Ray et al., 2020, JAMA network open: Combined Pharmacotherapy and Cognitive Behavioral Therapy for Adults With Alcohol or Substance Use Disorders: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/32558914/)
+- [National Institute of Mental Health, substance use and mental health](https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health)
 
 ---
 

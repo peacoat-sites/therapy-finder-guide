@@ -134,7 +134,7 @@ Maybe you imagine your 80th birthday and what you'd want said about how you live
 **Step 6: Committed action planning**
 From values, you build goals and behavioral experiments. Small, specific, values-aligned. Not "fix my anxiety," but "take my son to the park this Saturday even if I feel nervous the whole time."
 
-If you want structured exercises to do between sessions, *The Happiness Trap* by Russ Harris is one of the most accessible books on ACT written for regular people, and therapists recommend it all the time. You can grab it on Amazon, and any purchase through our links means a small commission for us at no extra cost to you.
+If you want structured exercises to do between sessions, *The Happiness Trap* by Russ Harris is one of the most accessible books on ACT written for regular people, and therapists recommend it all the time. Many public libraries carry it.
 
 ---
 

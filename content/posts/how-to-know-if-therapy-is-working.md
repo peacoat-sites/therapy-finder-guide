@@ -16,7 +16,7 @@ faqs:
  - q: "What if I like my therapist but don't feel like we're making progress?"
    a: "Liking your therapist matters a lot, and the therapeutic alliance is one of the strongest predictors of good outcomes. But warmth alone isn't treatment. You can like someone and still need a different approach, a different modality, or even an adjunct resource like a structured workbook. Try having a direct conversation about your goals and whether the current approach is aligned with them. Psychology Today's therapist directory lets you filter by specialty and modality if you ever do need to find someone new."
  - q: "Can I track my progress between sessions on my own?"
-   a: "Absolutely, and it is encouraged. Journaling between sessions is one of the most consistent predictors of therapy outcomes. You don't have to write essays. Even brief notes about your mood, a reaction you had, or a pattern you noticed can give you and your therapist valuable data. A structured mindfulness or CBT workbook can provide prompts if blank pages feel daunting. (Disclosure: this site may earn a commission from qualifying purchases.)"
+   a: "Absolutely, and it is encouraged. You don't have to write essays. Even brief notes about your mood, a reaction you had, or a pattern you noticed can give you and your therapist valuable data. A structured mindfulness or CBT workbook can provide prompts if blank pages feel daunting."
  - q: "Should I switch therapists if I'm not sure therapy is working?"
    a: "Not necessarily, and not immediately. The first step is a direct conversation with your current therapist. Switching too quickly can sometimes replicate an avoidance pattern rather than solve a real problem. But if you've had that honest conversation, given it a fair amount of time, and still see no movement and no explanation you find credible, then seeking a second opinion or a different provider is a legitimate and healthy choice. It's not betrayal. It's self-advocacy."
 author: "Therapy Finder Guide Editorial Team"
@@ -102,7 +102,7 @@ The *timeline* and *texture* of progress look different depending on what kind o
 
 **DBT (Dialectical Behavior Therapy)** focuses on skills. Progress is trackable through your use of those skills in real situations: distress tolerance, emotional regulation, interpersonal effectiveness.
 
-Knowing your modality helps you evaluate your progress honestly. A tool like [this CBT journal on Amazon](https://www.amazon.com/s?k=CBT+journal+therapy+workbook) can help you track patterns between sessions and see movement you might otherwise miss. *(As an Amazon Associate this site earns from qualifying purchases.)*
+Knowing your modality helps you evaluate your progress honestly. A simple notebook or a CBT thought record can help you track patterns between sessions and see movement you might otherwise miss.
 
 ## A Practical Way to Assess Your Own Progress
 

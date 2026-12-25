@@ -1,8 +1,7 @@
 ---
-title: "Your Therapist May Be Using AI to Record Your Sessions"
+title: "AI Note-Taking in Therapy: What to Ask Before You Consent"
 date: 2026-06-23T16:13:36.782947+00:00
-draft: false
-description: "Discover how AI is quietly entering therapy sessions to record and analyze conversations, what it means for your privacy, and what rights you have as a patient."
+description: "Is your therapist using AI to record sessions? Learn what to ask, how to say no, and what to do if you found out after the fact."
 image: "/img/heroes/5699456.jpg"
 categories: ["trending"]
 tags: ["ai", "therapist credentials"]
@@ -11,67 +10,100 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "your-therapist-may-be-using-ai-to-record-your-sessions"
-affiliate_disclosure: true
-lastmod: 2026-07-07
+faqs:
+  - q: "Does an AI note tool keep the audio of my session?"
+    a: "It depends on the tool and the practice. One company, Berries, told NPR in 2026 that it deletes audio immediately but stores transcripts on U.S. servers, so ask about each one separately."
+  - q: "Is a HIPAA-compliant AI tool safe from data breaches?"
+    a: "No system comes with that guarantee. A medical ethics researcher told NPR in 2026 that plenty of fully HIPAA-compliant systems still have major data breaches."
+  - q: "Is signing a consent form enough?"
+    a: "A signature doesn't show that you understood or felt free to say no. A medical ethics researcher interviewed by NPR said any recording should also be discussed out loud, and you can ask for that conversation."
+  - q: "Who is responsible if the AI gets something wrong in my notes?"
+    a: "Berries, one company that sells these tools, says the clinician remains fully responsible for the final documentation. Ask your therapist whether they check every draft before saving it and how you can raise an error."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
-When Molly Quinn realized her therapist had been using an AI tool to record her sessions, she didn't just feel surprised. She left. After two years of building trust with that therapist, the disclosure came mid-session rather than upfront, and that was enough. NPR's Morning Edition covered her story on May 26, 2026, and the response was immediate: therapy forums lit up, mental health Twitter argued in circles, and a lot of patients started quietly wondering what was happening inside their own sessions.
+If your therapist wants to use AI to record sessions, you can ask exactly what's captured, where it goes and how long it's kept before you answer. You can also say you're not comfortable, and ask the practice to confirm in writing what happens next.
 
-This is the conversation the mental health field has been putting off, and it's now unavoidable.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">You can ask for a clear explanation and the practice's written policy before agreeing to any AI recording.</li><li style="margin:5px 0">Some AI note tools record the conversation, create a transcript and draft a note for your therapist to review.</li><li style="margin:5px 0">Ask separately about the audio, the transcript and the note, because they may be stored for different lengths of time.</li><li style="margin:5px 0">If you found out after a session, you can ask to stop future recording and find out what was saved.</li></ul></div>
 
-## What's Actually Happening in the Room
+## What AI note tools do
 
-| AI Use in Therapy Practice | Percentage | Source |
-| --- | --- | --- |
-| Psychologists who have used AI at least once | 56% | APA 2025 Practitioner Pulse Survey (March 2026) |
-| Psychologists who use AI monthly | 29% | APA 2025 Practitioner Pulse Survey (March 2026) |
-| Psychologists concerned about privacy implications | 67% | APA 2025 Practitioner Pulse Survey (March 2026) |
+These tools help with paperwork. In a [May 2026 NPR report](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust), one such system records the conversation, turns it into a transcript and drafts a clinical note. The therapist can edit or discard the draft, or save it to a medical record.
 
-AI scribing tools, designed to record, transcribe, and auto-generate clinical notes, have moved from novelty to common practice faster than most patients realize. According to the APA's 2025 Practitioner Pulse Survey, released in March 2026, 56% of psychologists have used AI in their practice at least once, and 29% use it monthly. Those numbers jumped significantly from 2024. The APA responded by releasing specific guidelines for evaluating AI scribing technologies in March 2026, which tells you something: this escalated fast enough to require formal professional guidance within a single year.
+The main draw is time. One therapist told NPR that notes used to take her 15 to 20 minutes per client and now take about two. That's one person's experience, and she also works as a consultant for Berries, a company that sells one of these tools.
 
-The appeal for therapists is real and worth acknowledging. Documentation is a genuine burden. Clinical note-writing after sessions takes time that could go toward other patients or, frankly, toward the therapist's own mental health. A tool that transcribes a session and drafts a SOAP note automatically has obvious practical value. That doesn't make the consent problem disappear, but it does explain why adoption is outpacing the ethics conversation.
+## What NPR reported about consent and privacy
 
-## The Data Problem Is More Specific Than "Privacy Concerns"
+NPR described a patient who had asked for time to research an AI tool before agreeing to it. Partway through a later session, the patient realized it was being recorded and afterward felt violated.
 
-Here's what most coverage glosses over: when a HIPAA-compliant AI tool records a therapy session, the audio doesn't just stay between you and your therapist. It gets transmitted to a private tech company's servers, transcribed, and processed there. Your trauma history, your diagnoses, the thing you finally said out loud for the first time, all of it sits with a third party you've never heard of and almost certainly never consented to share with.
+The report also raised these concerns:
 
-"HIPAA-compliant" is doing a lot of work in those vendor marketing materials. HIPAA compliance means a company has agreed to certain data handling standards. It doesn't mean your data is invulnerable, it doesn't mean it can't be used for model training under certain contract terms, and it doesn't mean you have meaningful visibility into who at that company can access your file. Patients in online therapy communities, including Reddit, have been raising exactly these questions since at least 2025, often getting vague answers or none at all.
+- **Data breaches.** Kellie Owens, a medical ethics professor at NYU, said systems that fully comply with HIPAA, a federal health privacy law, can still be breached.
+- **Consent forms.** Owens said a signed form alone doesn't show an informed choice, since people may skim it or feel pressured. In her view, any recording calls for a spoken conversation.
+- **Openness in session.** Marisa Cohen, a couples and sex therapist, said knowing that AI is listening can subtly change what clients share.
+- **Errors.** Cohen also warned that a mistake the therapist doesn't catch can become part of your record.
 
-Two thirds of psychologists surveyed by the APA, 67%, reported remaining concerned about the privacy implications of AI tools in clinical settings. That's the people using the tools flagging the problem. That number should get more attention than it does.
+Many people share the unease. A [KFF survey cited by NPR](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust) in 2026 found that about 77% of Americans worry about how AI systems would store and use their health information.
 
-## Consent Is the Actual Fault Line
+## What to ask before you agree
 
-The Quinn case in NPR's reporting crystallized something important: the issue isn't only whether AI is used, it's how and when patients are told. There's a significant difference between a therapist who discusses AI note-taking during intake, explains what the tool is, names the third-party vendor, and gets written acknowledgment versus one who starts recording and mentions it when the patient notices a small icon on the screen.
+Ask these out loud, then request the practice's written policy. HIPAA compliance by itself won't answer all of them.
 
-The APA's March 2026 guidelines address informed consent explicitly, which is good. What's murkier is enforcement. Licensing boards vary by state. Informed consent standards in mental health care are already inconsistent. A guideline from the APA carries professional weight but isn't law, and a therapist who buries AI recording disclosure in a standard intake form's dense paragraph isn't technically violating it.
+| Question | What a clear answer covers |
+|---|---|
+| Are you recording audio? | Whether it captures audio, makes a transcript or only helps write notes |
+| Which company handles it? | The company's name and its privacy policy |
+| Who can see or hear it? | Access by the practice, the company and any outside service |
+| How long is it kept? | Separate timelines for audio, transcript, draft and final note |
+| Is it used to train AI models? | A yes or no, backed by written terms |
+| Can it be deleted? | What can be erased, what stays and how to ask |
+| Do you check every note? | Who reviews the draft and how errors get fixed |
+| Can I say no? | How your choice is recorded and whether you can change it later |
+| Does saying no change my care? | Any effect on appointments, fees or who you can see |
 
-The practical question for patients isn't "is this ethical in the abstract?" It's "did my therapist tell me clearly, before we started, exactly what is being recorded, where it goes, and who can access it?" If you're not sure, that's worth asking directly.
+Answers can differ from one tool to another. Berries, for example, [told NPR](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust) that audio is processed in real time and deleted immediately, transcripts are stored on U.S. servers that comply with HIPAA, and therapy content isn't used to train its AI. Those are the company's statements about its own product. "The audio is deleted" also doesn't tell you how long a transcript stays.
 
-## What You Can Reasonably Do Right Now
+Recording is one part of privacy. It's also worth knowing the general [limits of therapy confidentiality](/how-confidential-is-therapy/).
 
-You have the right to ask your therapist whether any AI tools are used to record or transcribe your sessions. You have the right to ask which company hosts that data, whether you can opt out, and what happens to recordings after notes are generated. A therapist who responds defensively to those questions is giving you information.
+## How to say no
 
-If you're starting with a new therapist, this belongs in your first-session checklist alongside questions about their approach and fees. The GBH/TPR coverage from May 2026 noted that some therapists are now proactively addressing AI use in their intake process, partly in response to this public conversation. That's the right direction, and it's reasonable to expect it.
+You don't need a technical argument. Here's an example you can say or send before your next session:
 
-If you've already been in therapy and this is new information, take a breath before assuming the worst. Many therapists using these tools do have consent language somewhere in their paperwork. The problem is often opacity and timing rather than deliberate deception. A direct conversation with your therapist about what specifically is recorded and stored is usually the right first step before deciding whether to stay or go.
+> "Please don't record or transcribe these sessions with an AI tool. Regular notes are fine. Can you confirm that the tool will be off, and say whether this changes anything about appointments or fees?"
 
-And if you're considering leaving, that's a valid choice. The therapeutic relationship depends on trust more than almost any other professional relationship you have. As [AllAboutCookies reported in June 2026](https://allaboutcookies.org/ai-therapy-notes-privacy), patients are increasingly factoring data practices into their therapy decisions, the same way they might ask a new doctor about their records system.
+If you're undecided, try this:
 
-## The Broader Stakes
+> "Please hold off on recording until there's been a chance to read the written policy and talk it over."
 
-The mental health field has spent years working to reduce barriers to care, to make therapy feel safer, more accessible, and less stigmatized. AI note-taking tools, handled well, could help with that by reducing therapist burnout and administrative load. Handled badly, they erode the one thing therapy actually runs on.
+Ask for the reply in writing, and check at the start of later sessions that the tool is off. If you're meeting someone new, you can raise it before or during your [first therapy session](/what-to-expect-first-therapy-session/).
 
-The APA's 67% of worried psychologists aren't Luddites. They're practitioners who understand that a patient disclosing abuse or suicidal ideation or addiction in a session is extending an enormous amount of trust, and that trust has a data trail now. The profession is figuring out how to hold both things at once: the efficiency gains and the ethical weight. Patients deserve to be part of that conversation, not surprised by it mid-session.
+## What to do if you found out afterward
 
-If you're in therapy or considering it, you don't need to become an AI policy expert. You do need to feel like you know what happens in your sessions. That's not a high bar. It's the baseline.
+Feeling upset, confused or unbothered are all understandable reactions. These steps can help you get the facts:
 
----
+1. Ask the therapist to stop recording while you sort it out.
+2. Ask which sessions were captured and what exists now: audio, transcript, draft or final note.
+3. Ask what you agreed to, and request a copy of any consent form with your signature.
+4. Ask whether the recording and transcript can be deleted, and request written confirmation of what was done.
+5. Ask how to see your notes and request a correction if something's wrong.
+6. Write down the dates and what you were told.
+
+If the answers don't satisfy you, ask who handles privacy concerns at the practice. You can also contact your therapist's state licensing board and ask how concerns are reviewed. The guide to [therapist license types](/therapist-credentials-explained/) explains how to look up a license.
+
+## Deciding whether to stay
+
+Your working relationship with a therapist matters. A [2018 review of 295 studies](https://pubmed.ncbi.nlm.nih.gov/29792475/) with more than 30,000 patients found that a stronger alliance between patient and therapist was consistently linked with better therapy results. The review didn't test AI tools, and a link alone doesn't prove cause.
+
+Still, it's a good reason to say what's bothering you if you feel able to. You might ask, "What happens if this still doesn't feel comfortable?" A therapist who explains plainly, respects your answer and follows through gives you something to build on.
+
+If trust doesn't come back, it's reasonable to think about [changing therapists](/when-to-switch-therapists/). When you [look for a new therapist](/how-to-find-a-therapist/), ask about AI recording on the first call.
+
+If worry or distress starts to feel like a crisis, you can call or text [988](/988-suicide-and-crisis-lifeline-how-it-works/), or call 911 if you're in immediate danger.
 
 ## Sources
 
-- [Mental health therapists who use AI to take notes face questions about trust](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust) (May 26, 2026)
-- [AI in the therapist's office: Uptake increases, caution persists](https://www.apa.org/monitor/2026/03/ai-reshaping-therapy) (March 1, 2026)
-- [Your Therapist May Be Using AI to Record Your Sessions. Here's What Happens to That Data](https://allaboutcookies.org/ai-therapy-notes-privacy) (June 2026)
-- [Therapists are using AI to take notes. Is it a useful tool or a breach of trust?](https://www.tpr.org/news/2026-05-26/therapists-are-using-ai-to-take-notes-is-it-a-useful-tool-or-a-breach-of-trust) (May 26, 2026)
+- [NPR, AI and talk therapy, May 2026](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust)
+- [Flückiger et al., 2018, Psychotherapy: The alliance in adult psychotherapy: A meta-analytic synthesis](https://pubmed.ncbi.nlm.nih.gov/29792475/)
 
 ---
 

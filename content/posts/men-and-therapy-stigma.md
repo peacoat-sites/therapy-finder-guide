@@ -1,9 +1,7 @@
 ---
-title: "Why Men Avoid Therapy and How to Change That"
+title: "Therapy for Men: Why Many Avoid It and What Helps"
 date: 2026-08-05T15:41:20.605717+00:00
-lastmod: 2026-11-16T16:00:00Z
-draft: false
-description: "Men face unique barriers to mental health treatment. Explore the stigma, misconceptions, and practical steps to build a healthier approach to therapy."
+description: "Men get mental health treatment less often than women. See the signs, what keeps men away, what helps, and what to say on a first call."
 image: "/img/heroes/7447247.jpg"
 categories: ["Getting Started"]
 tags: ["stress", "finding a therapist"]
@@ -12,93 +10,126 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "men-and-therapy-stigma"
-affiliate_disclosure: true
 faqs:
-  - q: "Is therapy actually effective for men, or is it designed for women?"
-    a: "Therapy is effective for men, with strong evidence particularly for CBT and ACT approaches. Some modalities were historically designed in ways that fit better with certain communication styles, but therapist training has shifted considerably, and requesting a structured, goal-oriented approach from the start makes a meaningful difference."
-  - q: "How do I find a therapist who has experience working with men?"
-    a: "The Psychology Today therapist directory lets you filter by specialty, including 'men's issues.' Reading a therapist's profile for language about solution-focused or CBT approaches is a practical shortcut. Don't be afraid to ask directly during an initial call: 'Do you have a lot of male clients? What does your typical approach look like?'"
-  - q: "What if I try therapy and it doesn't feel right?"
-    a: "A poor fit with a specific therapist isn't evidence that therapy doesn't work. Therapeutic alliance, essentially how well you connect with your therapist, is one of the strongest predictors of outcome. It's entirely appropriate to try two or three therapists before settling on one. Most therapists expect this."
-  - q: "Will anyone find out I'm in therapy?"
-    a: "Therapy is confidential under HIPAA, with narrow exceptions (imminent danger to yourself or others, or a court order). Your employer cannot access your therapy records. If you use an EAP, those sessions are typically handled separately from your standard health insurance claims, adding another layer of privacy."
-  - q: "How long does therapy usually take to work?"
-    a: "This depends on what you're working on. For specific, situational issues like grief, work stress, or anxiety around a particular event, many men notice meaningful shifts within 6 to 10 sessions. For longer-standing patterns or more complex presentations, a realistic timeframe is often 3 to 6 months of weekly sessions. There's no universal answer, but 'I'll try it for 8 sessions and reassess' is a reasonable approach for someone who's skeptical."
+  - q: "Can a man be depressed without seeming sad?"
+    a: "Symptoms can differ from person to person, and men may show anger, irritability, risk-taking, substance misuse or physical complaints. These signs can have other causes, so a health care provider is a good person to sort them out."
+  - q: "Should a man see a regular doctor or a therapist first?"
+    a: "Either can be a way in. A primary care provider is a good starting point because they can check for physical causes and refer you to a mental health professional."
+  - q: "Is there a type of therapy made for men?"
+    a: "There's no need to look for one before getting started. The approach often depends on the condition being treated, so ask a therapist what they would use for your concern and why."
+  - q: "What if a man tries therapy and it doesn't seem to help?"
+    a: "Tell the therapist if you aren't improving after what feels like a reasonable amount of time. You can also look into a different approach or a different professional."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
+Many men stay away from therapy partly because of ideas about how a man should act, such as handling problems alone. It can help to start with a concrete problem, like poor sleep or a short temper, and a provider who explains what you'll be doing and why.
 
-Most men don't book their [first therapy](/what-to-expect-first-therapy-session/) appointment because they want to. They book it because something finally gets bad enough that they don't see another option. A divorce. A job loss. Waking up at 3am for the fourteenth night in a row. By the time they're sitting across from a therapist, they've usually spent months, sometimes years, talking themselves out of it.
+If you're thinking about suicide or are in emotional distress, call or text 988. Call 911 if someone is in immediate danger. Veterans can call 988 and press 1. Read more on [how the 988 lifeline works](/988-suicide-and-crisis-lifeline-how-it-works/).
 
-That's not weakness. That's the predictable result of a culture that spent decades telling men that needing help was the same as failing.
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">In 2022, 41.6% of U.S. men with a mental illness got treatment, compared with 56.9% of women.</li><li style="margin:5px 0">Mental health trouble can show up as anger, risk-taking, substance misuse or unexplained aches, along with sadness or worry.</li><li style="margin:5px 0">Research links traditional ideas about manhood with how men show depression and whether they seek help for it.</li><li style="margin:5px 0">You don't need to be good at talking about feelings to start, and you can ask a therapist how they work before you commit.</li></ul></div>
 
-Many men arrive at therapy convinced their hesitation is unique. It isn't. The reluctance is nearly universal, and importantly, it can be addressed once you understand where it comes from.
+## How big is the treatment gap?
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Men are less likely than women to seek mental health treatment.</li><li style="margin:5px 0">Stigma is a common barrier for men, alongside practical ones such as cost and access.</li><li style="margin:5px 0">Structured approaches such as CBT and solution-focused therapy may appeal to men who are skeptical of "just talking."</li><li style="margin:5px 0">Teletherapy can make the first appointment easier, particularly for men in rural areas.</li><li style="margin:5px 0">Therapy can help with symptoms, even for people who start out skeptical.</li></ul></div>
+Men are less likely than women to get care. These [2022 national survey figures from the National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov/health/statistics/mental-illness) cover U.S. adults:
 
-## Where the Stigma Actually Comes From
-
-It would be easy to blame toxic masculinity and leave it there. But that framing, as accurate as it is in some respects, doesn't give men anything useful to work with. A more specific look is needed.
-
-The stigma around men and therapy has at least three distinct layers, and they operate differently. The first is external: what men fear other people will think. The second is internal: what they think about themselves for considering it. The third, and most underrated, is institutional: the ways that mental health systems historically weren't designed with men in mind.
-
-The external fear is real but often overestimated. Men may expect more judgment from their friends than those friends actually feel. In other words, men are often hiding from a judgment that isn't as severe as they imagine.
-
-The internal stigma is trickier. This is the voice that says therapy is for people who can't handle things themselves, that talking about feelings is self-indulgent, that a real adult just gets on with it. These beliefs don't come from nowhere. They come from upbringing, from modeling, from a thousand small messages absorbed over decades. You can't argue someone out of that in a single conversation.
-
-The institutional piece is something that does not get discussed enough. Historically, a lot of therapy was developed and delivered in styles that map more naturally onto how women tend to communicate: emotionally exploratory, relationship-focused, comfortable with ambiguity. That's not inherently wrong, but it does mean that some men walk into a therapy office and immediately feel like the space wasn't built for them. The good news is that this has shifted. More therapists today are trained in structured, goal-oriented approaches that tend to fit better with how a lot of men prefer to engage.
-
-## What the Numbers Actually Look Like
-
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Men vs. Women Seeking Mental Health Treatment (% who report unmet need)</div><div class="sc-row"><span class="sc-label">Men with unmet need</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">57%</span></div><div class="sc-row"><span class="sc-label">Women with unmet need</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">38%</span></div><div class="sc-row"><span class="sc-label">Men who sought care</span><span class="sc-track"><span class="sc-bar" style="width:42%"></span></span><span class="sc-val">24%</span></div><div class="sc-row"><span class="sc-label">Women who sought care</span><span class="sc-track"><span class="sc-bar" style="width:63%"></span></span><span class="sc-val">36%</span></div><div class="sc-src">Source: SAMHSA National Survey on Drug Use and Health, 2025</div></div>
-
-These numbers matter because they show the gap isn't marginal. As of 2026, men account for roughly 75% to 80% of deaths by suicide in the United States, while being far less likely to be in active mental health treatment. That's not a coincidence. It's a crisis that's been hiding in plain sight for a long time.
-
-Cost is a real barrier too, and worth addressing honestly. Here's a general look at what therapy options tend to run, because the fear of cost sometimes stops men before they've even checked:
-
-| Option | Estimated cost per session | Notes |
+| 2022 | Men | Women |
 |---|---|---|
-| Private pay, in-person (major metro) | $150 to $250 | Varies widely by city and specialty |
-| Private pay, teletherapy | $80 to $150 | Platforms like Talkspace or BetterHelp vary monthly |
-| With insurance (copay) | $20 to $60 | Depends heavily on your plan and deductible |
-| Community mental health centers | Sliding scale, sometimes $0 to $40 | Income-based; quality varies by location |
-| Employee Assistance Programs (EAPs) | Often 6 to 12 free sessions | Drastically underused by men specifically |
+| Had any mental illness in the past year | 19.7% | 26.4% |
+| Of those, got mental health treatment | 41.6% | 56.9% |
 
-EAP benefits rank among the most underused mental health resources available to working adults, and many men don't know they have them. Call HR and ask if your employer offers an EAP. You might have up to 8 free sessions available.
+Treatment here means inpatient or outpatient care, counseling or prescription medicine for mental health. By this measure, more than half of men with a mental illness got none of these that year.
 
-## Therapy That Actually Works for Men Who Are Skeptical
+A lower rate of illness doesn't mean the stakes are low. [Men are more likely than women to die by suicide](https://www.nimh.nih.gov/health/topics/men-and-mental-health), according to the Centers for Disease Control and Prevention, as cited by NIMH.
 
-The assumption that a reluctant man just needs convincing that "talking helps" misses something important. The format matters at least as much as the persuasion. Therapists who specialize in men's mental health find that structured, goal-oriented approaches often resonate better than open-ended exploration.
+## What signs can look different in men?
 
-Cognitive Behavioral Therapy (CBT) tends to have strong initial uptake with skeptical men because it's structured. There are homework assignments. You're identifying thought patterns and changing specific behaviors. It feels less like sitting in a room confessing your feelings and more like troubleshooting a system. That's not a knock on other approaches; Acceptance and Commitment Therapy (ACT) and Solution-Focused Brief Therapy (SFBT) have similar strengths for this population. But if you're recommending therapy to a man who's resistant, asking specifically for a CBT-oriented therapist is a concrete starting point that sidesteps a lot of the vagueness that makes men nervous.
+Men and women can get most of the same conditions, but [their symptoms may differ](https://www.nimh.nih.gov/health/topics/men-and-mental-health). NIMH's list of common symptoms includes:
 
-Activity-based therapy is worth mentioning too. Some therapists conduct walking sessions. Others integrate things like exercise or skill-building into treatment. The research here is still developing, but clinically, therapists who work extensively with men often report that removing the face-to-face, sitting still, "tell me how you feel" setup can dramatically lower the initial activation energy.
+- Anger, irritability or aggression
+- Misusing alcohol, drugs or both
+- High-risk activities
+- Headaches, aches or stomach problems without a clear cause
+- Changes in sleep, appetite, mood or energy
+- Trouble concentrating, restlessness or feeling on edge
+- Worry, stress, sadness, hopelessness or feeling flat
+- Obsessive thinking or compulsive behavior
+- Thoughts or actions that get in the way of work, family or social life
+- Thoughts of death or suicide, or a suicide attempt
 
-Scenario one, a hypothetical example: say a construction foreman has had panic attacks for two years before he tells anyone. He finally tells his wife, who finds a therapist through the [Psychology Today therapist directory](https://www.psychologytoday.com/us/therapists) who specializes in men and lists CBT as a primary approach. By session six, he has a panic response toolkit he actually uses. By session twelve, his attacks have dropped from roughly weekly to two in a month. Treat those numbers as an illustration, not a promise. What carries over is the pattern: filter the directory for men's issues and CBT, and measure progress by how often the attacks happen.
+One item on this list doesn't tell you what's wrong. A health care provider can help figure that out, including whether a physical health problem is behind it. Thoughts of suicide need help right away.
 
-For example: someone grieving after a parent's death, not sleeping and irritable with family, might assume therapy costs $200 per session they can't afford. A call to HR could reveal that the company's EAP covers ten free sessions. Many people find that initial awkwardness fades quickly.
+## What keeps men from getting help?
 
-## Talking to the Men in Your Life
+A [2016 review of 37 studies](https://pubmed.ncbi.nlm.nih.gov/27664823/) looked at masculinity and depression. It found that sticking closely to traditional masculine norms affected three things: how men experienced and showed symptoms, whether they wanted and sought help, and how they managed symptoms on their own.
 
-If you're reading this not for yourself but because you're worried about someone, this section is for you.
+In everyday terms, the pressure to be tough and self-reliant can shape what a man notices and what he does about it. That won't describe every man, and the review focused on depression, so it may not apply the same way to other concerns.
 
-The research on how to approach this is pretty clear, and most people do it wrong at first. Leading with "you should see a therapist" almost always activates defensiveness. What works better is specific, observational language: "I've noticed you seem exhausted lately" or "you haven't seemed like yourself since X." You're not diagnosing. You're reflecting back something concrete.
+Practical worries can matter too. If money is one, check [what therapy costs without insurance](/how-much-does-therapy-cost-without-insurance/) before ruling it out.
 
-From there, offering to help with logistics matters more than people expect. Finding a therapist is tedious. Insurance verification, waitlists, the awkward first call. If you offer to sit with someone while they make that first call, or help them look through a directory, you're removing friction at exactly the moment it's highest. [NAMI, the National Alliance on Mental Illness](https://www.nami.org/), has a helpline (1-800-950-6264) that can help connect people to local resources, and it's a useful first call for family members who aren't sure where to start.
+## What makes help easier to accept?
 
-One more thing, and this is the part that's easy to skip: don't disappear after the suggestion. Following up a week later with "did you ever look into that?" keeps the door open without pressure.
+A [2019 review of programs aimed at men](https://pubmed.ncbi.nlm.nih.gov/31184251/) found several features that may improve men's attitudes toward help, their plans to seek it or their actual help-seeking:
 
-If you're looking for structured support between sessions, some men find CBT workbooks useful for building skills. One option worth knowing about: *Mind Over Mood* by Greenberger and Padesky is a clinically grounded CBT workbook that a lot of therapists actually assign to clients. (Disclosure: links to products on Amazon may earn this site a commission.) It's not a substitute for professional support, but it's a practical tool.
+- Role models who share information
+- Plain education about mental health
+- Help recognizing and managing symptoms
+- Active problem-solving tasks
+- Encouragement to make a change
+- Clear directions to services
+- Content that builds on traits such as responsibility and strength
 
-The first appointment is the hardest part. Everything that comes after it is more manageable than the months you spend avoiding it.
+The evidence is limited. Only nine studies qualified, they differed too much to combine their results, and their quality ranged from strong to weak. They also don't show that these features make therapy itself work better.
+
+Still, you can borrow the ideas. You might frame a first visit as a way to solve a specific problem or to show up better for people who count on you.
+
+## What if talking about feelings isn't your style?
+
+You can start with facts: what's changed, how long it's been going on and what it's getting in the way of.
+
+Therapy can be more hands-on than you might expect. Depending on the approach, it [may include](https://www.nimh.nih.gov/health/topics/psychotherapies) problem-solving, tracking moods and behaviors, or practicing coping skills. Cognitive behavioral therapy (CBT), for example, involves noticing unhelpful thoughts, questioning them and changing behavior patterns.
+
+The right approach often depends on the condition. If low mood is the main issue, compare the options for [depression therapy](/therapy-for-depression/).
+
+Before committing, you can ask a therapist:
+
+- What approach would you use for this, and what's the evidence for it?
+- What would the goals be, and how will progress be checked?
+- About how long might it take?
+- What stays private, and what are the limits?
+
+Feeling comfortable and trusting the therapist's skill both matter. If the first conversation feels off, it's reasonable to talk with someone else. It also helps to know [what happens in a first session](/what-to-expect-first-therapy-session/).
+
+## What can you say on a first call?
+
+A primary care provider is a good place to start and can refer you to a mental health professional. You can also contact a therapist directly. This guide explains [how to find a therapist](/how-to-find-a-therapist/).
+
+Here's an example script. Change it to fit, or read it straight off your phone:
+
+1. "Hi, my name is ___. Calling to ask about an appointment."
+2. "For about ___ weeks or months, there's been trouble with ___." (Sleep, anger, drinking, worry, focus or whatever fits.)
+3. "Not big on talking about feelings. How do you usually work with someone like that?"
+4. "Do you take my insurance? What's the fee, and is there a sliding scale?"
+5. "What's your next opening?"
+
+If you get voicemail, leave your name, number, a good time to call and one line about why. You don't have to explain everything on a message.
+
+## How can a partner or friend bring it up?
+
+Pick a calm, private moment. Describe what you've noticed without naming a diagnosis, and offer one specific next step.
+
+For example: "You haven't been sleeping much, and you've seemed on edge for a few weeks. No need to have it all figured out. Would you be willing to see your doctor about it? Happy to help set it up."
+
+Appealing to what matters to him may help, such as his health, his work or being there for his kids. Offering to find names or sit nearby during the call gives him a clear way to begin. If he says no, you can leave the door open and ask again later. There's more on [encouraging someone to try therapy](/how-to-convince-someone-to-go-to-therapy/).
+
+Don't wait for the right moment if he talks about suicide or wanting to die. Call or text 988 for support, and call 911 if his life is in immediate danger.
 
 ## Sources
 
-- [SAMHSA (2025), Key Substance Use and Mental Health Indicators in the US: Results from the 2024 NSDUH](https://www.samhsa.gov/data/sites/default/files/reports/rpt56287/2024-nsduh-annual-national/2024-nsduh-annual-national-html-071425-edited/2024-nsduh-annual-national.htm): Annual national report covering mental health treatment
-- [CDC NCHS, Data Brief 572: Changes in Suicide Rates in the United States From 2023 to 2024](https://www.cdc.gov/nchs/products/databriefs/db572.htm): Official suicide mortality data by sex and age groups
-- [Addis & Mahalik (2003), American Psychologist: Men, masculinity, and the contexts of help seeking](https://doi.org/10.1037/0003-066x.58.1.5): foundational paper on men's help seeking
-
----
-
-*Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*
+- [National Institute of Mental Health, mental illness statistics](https://www.nimh.nih.gov/health/statistics/mental-illness)
+- [National Institute of Mental Health, men and mental health](https://www.nimh.nih.gov/health/topics/men-and-mental-health)
+- [Seidler et al., 2016, Clinical psychology review: The role of masculinity in men's help-seeking for depression: A systematic review](https://pubmed.ncbi.nlm.nih.gov/27664823/)
+- [Sagar-Ouriaghli et al., 2019, American journal of men's health: Improving Mental Health Service Utilization Among Men: A Systematic Review and Synthesis of Behavior Change Techniques Within Interventions Targeting Help-Seeking](https://pubmed.ncbi.nlm.nih.gov/31184251/)
+- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
 
 ---
 

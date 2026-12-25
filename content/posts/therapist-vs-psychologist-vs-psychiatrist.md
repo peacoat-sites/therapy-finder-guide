@@ -86,7 +86,7 @@ A pediatrician can be a starting point. When you contact a therapist or psychiat
 
 You might see one person for therapy and another for medication. For example, you could meet with a counselor for sessions and see a psychiatrist or nurse practitioner to manage a prescription.
 
-Therapy [can be used instead of medication or alongside it](https://www.nimh.nih.gov/health/topics/psychotherapies). Even when medication eases symptoms, therapy can help with things like unhelpful thought patterns or trouble coping at work or home. Read more about [combining therapy and antidepressants](/antidepressants-and-therapy-combined/).
+Therapy [can be used instead of medication or alongside it](https://www.nimh.nih.gov/health/topics/psychotherapies). Even when medication eases symptoms, therapy can help with things like unhelpful thought patterns or trouble coping at work or home. Read more about [combining therapy and antidepressants](/therapy-vs-medication-for-depression-which-is-better/).
 
 If you have two providers, ask each one:
 

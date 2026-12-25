@@ -1,10 +1,7 @@
 ---
-title: "The VA Is Testing MDMA-Assisted Therapy for PTSD Right Now"
+title: "VA MDMA-Assisted Therapy Trial for PTSD: What Veterans Should Know"
 date: 2026-06-20T15:25:36.599914+00:00
-draft: false
-description: "Here is a meta description within the 140-155 character range:
-
-The VA is actively testing MDMA-assisted therapy to treat PTSD in veterans. Learn how this groun"
+description: "VA is testing MDMA-assisted therapy for PTSD and alcohol use disorder. See who can join, what it involves and care you can get now."
 image: "/img/heroes/7467846.jpg"
 categories: ["trending"]
 tags: ["ptsd", "veterans", "psychedelics"]
@@ -13,65 +10,123 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "the-va-is-testing-mdma-assisted-therapy-for-ptsd-right-now"
-affiliate_disclosure: true
-lastmod: 2026-11-16T16:00:00Z
+faqs:
+  - q: "Can I ask my VA doctor to prescribe MDMA for PTSD?"
+    a: "No. MDMA isn't approved to treat PTSD, and VA says it will only consider clinical use outside research once the FDA approves it."
+  - q: "Can veterans outside New England join the VA MDMA trial?"
+    a: "VA says veterans will be recruited from the Providence, Rhode Island, campus and VA Connecticut in West Haven. If you live elsewhere, ask the study team whether you could take part before making any plans."
+  - q: "Will I know if I got the full dose of MDMA?"
+    a: "The trial is designed so that participants, care providers, investigators and outcome assessors aren't told who is in which group. You'd have an equal chance of being assigned to the full dose or the low dose."
+  - q: "When will the VA MDMA trial have results?"
+    a: "The trial record estimates that the study will finish in May 2030. That date can change."
+lastmod: 2026-12-25T21:00:00Z
+draft: false
 ---
-Picture a veteran you know. Maybe it's someone in your family, or a neighbor who came back from deployment quieter than they left. They've probably tried the standard routes: SSRIs, talk therapy, maybe a residential program. And maybe it helped a little, or maybe it didn't touch what they were actually carrying. That's not a failure of the veteran, and it's not a failure of their therapist. It's a reflection of how stubbornly difficult treatment-resistant PTSD can be. What's happening right now at the VA, though, is different from anything seen before.
+VA is running a clinical trial to find out whether MDMA-assisted therapy is safe and helps veterans who have both PTSD and alcohol use disorder. It's research only: MDMA isn't an approved PTSD treatment, and you can't get it as regular VA care.
 
-On May 18, 2026, the Department of Veterans Affairs began enrolling participants in its first-ever federal clinical trial of MDMA-assisted therapy. That sentence deserves a moment. The VA, a federal healthcare system operating under a government where MDMA is still a DEA Schedule I controlled substance, is now actively recruiting veterans to participate in a randomized, placebo-controlled trial pairing pharmaceutical-grade MDMA with psychotherapy. This is not a small university pilot. This is a direct, government-funded signal that the conversation about psychedelic medicine in mainstream mental health care has shifted.
+If you're interested, ask your VA provider about the study and look up its number, NCT07118839, on ClinicalTrials.gov.
 
-## What the Trial Actually Looks Like
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">VA's trial plans to enroll about 80 veterans who have both PTSD and alcohol use disorder, with sites tied to Rhode Island and Connecticut.</li><li style="margin:5px 0">Everyone in the trial gets the same therapy, but half get a full dose of MDMA and half get a low dose.</li><li style="margin:5px 0">MDMA isn't approved to treat PTSD, and VA will only consider using it outside research if the FDA approves it.</li><li style="margin:5px 0">You don't have to wait for this study to ask VA about proven PTSD treatment.</li></ul></div>
 
-The study, formally titled "MDMA-Assisted Therapy for PTSD and Alcohol Use Disorder in U.S. Veterans," is targeting approximately 80 participants. It's led by principal investigator Dr. Erica M. Eaton, PhD, at the VA Providence Healthcare System in Rhode Island, with additional recruitment happening through VA Connecticut's West Haven campus.
+## Trial facts at a glance
 
-What most people don't realize when they hear "MDMA therapy" is how structured and clinician-intensive the protocol is. This isn't a participant taking a pill and sitting alone. The trial involves three once-monthly experimental sessions where pharmaceutical-grade MDMA is administered alongside active psychotherapy, plus a series of preparatory and integrative non-drug sessions before and after each treatment. The therapeutic container is deliberate. The MDMA is the catalyst, not the treatment itself, and that distinction matters enormously for how researchers are thinking about outcomes.
+| Question | Answer |
+| --- | --- |
+| Who is it for? | Veterans with both PTSD and alcohol use disorder |
+| How many people? | About 80 planned |
+| Where? | VA Providence, with recruitment there and at VA Connecticut in West Haven |
+| Comparison | Full-dose vs. low-dose MDMA, both with the same therapy |
+| Started | May 18, 2026 |
+| Status | Listed as recruiting (record updated November 2026) |
+| Expected finish | May 2030 (estimate) |
 
-Enrollment is expected to complete by late 2026, with preliminary results potentially available in 2027, according to the trial's listing on ClinicalTrials.gov (NCT07118839).
+[VA's announcement](https://news.va.gov/press-room/va-launches-mdma-assisted-mental-health-therapy-trial/) describes the size and sites. The [trial record](https://clinicaltrials.gov/study/NCT07118839) gives the dates and design, and labels it a Phase 2/3 study.
 
-## The Political and Regulatory Context You Need to Understand
+## What the trial tests
 
-| Event | Date | Context |
-| --- | --- | --- |
-| FDA declines MDMA-assisted therapy approval | August 2024 | Cited concerns about trial design and safety data from MAPS PBC research |
-| Executive order signed | April 2026 | "Accelerating Medical Treatment for Serious Mental Illness" directed FDA/HHS to fast-track psychedelic therapy evaluation |
-| VA trial enrollment begins | May 18, 2026 | First federal clinical trial of MDMA-assisted therapy for PTSD and alcohol use disorder |
-| Expected enrollment completion | Late 2026 | ~80 participants targeted |
-| Preliminary results expected | 2027 | Timeline for initial outcome data |
+Participants are randomly assigned to one of two groups. Both get therapy before, during and after three medicine sessions held once a month.
 
-To understand why this trial is happening now, you have to back up to August 2024. That's when the FDA declined to approve MDMA-assisted therapy for PTSD, citing concerns about trial design and safety data from MAPS PBC's earlier research. It was a significant setback for advocates who had hoped the treatment would be moving toward broad clinical availability.
+- **Full-dose group:** 180 mg of MDMA per session, split into two doses
+- **Comparison group:** 40 mg of MDMA per session, called an "active placebo," plus placebo capsules
 
-Fast forward to April 2026. President Trump signed an executive order titled "Accelerating Medical Treatment for Serious Mental Illness," directing the FDA and HHS to fast-track evaluation of psychedelic therapies. The order explicitly cited the veteran suicide rate, which runs more than 1.5 times higher than the rate among the general adult population. That context matters. The executive order didn't change the FDA's prior decision or reschedule MDMA, but it created political and institutional pressure for agencies to move. The VA trial, which began enrollment just weeks later, is the most concrete result of that pressure so far.
+The main measures are changes in PTSD symptoms and in day-to-day functioning about 16 weeks after the starting assessment. Researchers will also track drinking, including heavy drinking days and days without alcohol. Follow-ups continue to 6 months after treatment.
 
-Many policy announcements in mental health amount to little more than press releases. This feels different, partly because there's now real federal money and a real protocol behind it, and partly because the VA enrolling participants means actual veterans are sitting in clinics in Rhode Island and Connecticut right now, beginning this process.
+## Who can and can't join
 
-## Why the Cost Argument Is Getting Louder
+According to the trial record, you need to:
 
-If you work in behavioral health or you've followed the psychedelic therapy space, you've probably heard the argument that MDMA-assisted therapy could be cost-effective at scale. A 2024 study from the University of California, Berkeley put some numbers behind that: researchers estimated that MDMA-assisted therapy could generate potential societal savings of $5.6 billion compared to current PTSD treatment costs, when factoring in outcomes like reduced disability, fewer hospitalizations, and lower long-term care needs.
+- Be at least 18
+- Have both PTSD and alcohol use disorder
+- Be currently enrolled in VA care
+- Have started, and then stopped or finished, at least one first-line (standard first choice) treatment
 
-That figure has started showing up in policy conversations in a way it wasn't before. Policymakers who might have been skeptical of psychedelic therapy on ideological grounds are paying attention when the economic case is this stark, especially against a backdrop of ongoing concern about veteran care costs and the human cost of treatment-resistant PTSD. This is one reason Behavioral Health Business noted in late May 2026 that the VA trial signals something significant not just for veterans but for how providers across the system might eventually think about psychedelic-assisted modalities.
+So veterans who aren't in VA care, or haven't tried a first-line treatment, don't meet these rules as listed. There are more requirements than these. Ask the study team which past treatments count, and which health conditions or medicines would rule you out.
 
-## What This Means If You're Not a Veteran
+Don't stop or change a medicine on your own to try to qualify. Talk with the clinician who prescribes it.
 
-If you're a clinician, a patient, or someone who has a loved one struggling with PTSD, you're probably wondering what this means for you. The honest answer is: not immediately very much, and also potentially quite a lot over the next few years.
+## Why MDMA isn't available as VA care
 
-MDMA remains Schedule I. It is not available outside of approved clinical trials. If someone offers you "MDMA therapy" outside of a registered trial, that is not this, and the safety profile is completely different when pharmaceutical-grade dosing and clinical supervision aren't part of the picture. Please be cautious about that distinction.
+MDMA is still a [Schedule I drug](https://www.ptsd.va.gov/professional/treat/txessentials/psychedelics_assisted_therapy.asp), a federal category for drugs with high abuse potential and no currently accepted medical use, according to VA's National Center for PTSD in 2026.
 
-What the VA trial does is add federal institutional weight to the evidence base. If the 2027 preliminary results are promising, that data will be used to support future FDA review. It could also influence whether other healthcare systems, not just the VA, start developing protocols for psychedelic-assisted care. The infrastructure questions, therapist training, liability, insurance coverage, all of that is still unresolved. But trials like this one are where the answers eventually come from.
+The FDA has given MDMA "breakthrough therapy" status, which allows faster review. That isn't the same as approval. VA says it will consider clinical use outside research only after the FDA approves it.
 
-For veterans specifically: if you're interested in the VA trial, the place to start is talking to your VA provider and looking up NCT07118839 on ClinicalTrials.gov, where eligibility criteria are listed. Participation in a clinical trial is never something to rush into, and professional consultation with your existing care team is important before pursuing enrollment.
+VA also strongly discourages using psychedelics on your own or in place of other mental health treatment. A trial uses pharmaceutical-grade drugs, safety rules and structured therapy.
 
-For everyone else watching this unfold: the PTSD treatment landscape is changing, more slowly than advocates want and faster than skeptics expected. The VA's move into this space doesn't mean psychedelic therapy is ready for your local clinic. What it means is that the question of whether it could be has moved from the margins into a federal research agenda, and that's a real shift worth paying attention to.
+Psilocybin is a different drug with its own research, covered in the page on [psilocybin therapy and FDA approval](/psilocybin-therapy-is-at-the-fdas-door-will-insurance-pay/).
 
-This is still early. The research has to hold up. Treatment breakthroughs in mental health have a history of false starts, so the useful habit is to watch for specific markers: whether enrollment finishes on schedule in late 2026, whether the preliminary results in 2027 are posted on the ClinicalTrials.gov listing (NCT07118839), and whether the FDA responds to that data. If those steps happen, this is worth watching closely.
+## What an earlier phase 3 study found
 
----
+A [2023 phase 3 trial](https://pubmed.ncbi.nlm.nih.gov/37709999/) included 104 people with moderate to severe PTSD. They got therapy plus either MDMA or a placebo.
+
+On an 80-point PTSD symptom scale, scores fell by an average of about 24 points with MDMA and about 15 points with placebo. Day-to-day functioning also improved more with MDMA. Both groups got better on average, and these averages don't tell you how any one person would do.
+
+Side effects rated severe occurred in 5 of 53 people in the MDMA group (9.4%) and 2 of 51 in the placebo group (3.9%). There were no deaths and no events classed as serious.
+
+The National Center for PTSD reports that this was one of two placebo-controlled phase 3 trials of the same treatment program, and both found a large benefit for PTSD symptoms.
+
+## What's still unknown
+
+The VA study can add information on several points:
+
+- **Alcohol use:** whether the approach is safe and helpful for veterans who have alcohol use disorder along with PTSD
+- **Dose:** how a full dose compares with a low dose when the therapy is identical
+- **Lasting effects:** how people are doing 3 and 6 months after treatment
+
+With about 80 people at a limited number of sites, one study is unlikely to settle every question. There are also practical ones about safety, setting and time. The most studied program uses 6 to 8 hour medicine sessions with two therapists, plus many 90-minute therapy visits. Ask the study team what schedule this trial requires.
+
+## PTSD treatment you can get through VA now
+
+VA says [proven, evidence-based treatments](https://news.va.gov/press-room/va-launches-mdma-assisted-mental-health-therapy-trial/) are available at its facilities. These include talk therapy and medicine.
+
+For medicines, the National Center for PTSD says the [ones with the most evidence](https://www.ptsd.va.gov/understand_tx/tx_basics.asp) are paroxetine, sertraline and venlafaxine. They take time to work, and their benefits end after you stop taking them. A provider can help you weigh side effects and dosing.
+
+If alcohol is part of the picture, raise it too. You can read about [therapy options for addiction](/therapy-for-addiction/) before your visit.
+
+## How to get started
+
+1. If you aren't enrolled in VA health care, apply. You can send questions through Ask VA on VA.gov.
+2. Ask your VA provider for a PTSD evaluation or a review of your current treatment.
+3. Ask which talk therapies and medicines for PTSD are offered near you, and how long the wait is.
+4. For the trial, bring the number NCT07118839 and ask how to reach the study team. VA also reports being involved in other psychedelic trials, so you can ask about those.
+
+Questions worth asking about the study include how much time it takes, what risks you'd face, whether travel costs are covered and what happens to your usual care.
+
+If you're already in therapy and unsure it's helping, see [how to tell whether therapy is working](/how-to-know-if-therapy-is-working/). If you aren't a veteran or want care outside VA, start with the guide to [finding a therapist](/how-to-find-a-therapist/).
+
+## If you need help right away
+
+Veterans, service members and those who support them can reach the [Veterans Crisis Line](https://www.veteranscrisisline.net/) any time: dial 988 then press 1, text 838255 or chat online. It's free and confidential, and you don't need to be enrolled in VA care. Call 911 if someone is in immediate danger.
+
+Anyone else can call or text 988, and see [how the 988 lifeline works](/988-suicide-and-crisis-lifeline-how-it-works/).
 
 ## Sources
-- [VA Launches MDMA-Assisted Mental Health Therapy Trial](https://news.va.gov/press-room/va-launches-mdma-assisted-mental-health-therapy-trial/) (June 15, 2026)
-- [VA Launches Clinical Trial Using Hallucinogen to Treat PTSD and Alcohol Addiction in Veterans, Stars and Stripes](https://www.stripes.com/veterans/2026-06-02/ptsd-clinical-trial-mdma-va-21852986.html) (June 2, 2026)
-- [What the VA's New MDMA-Assisted Therapy Trial Signals for Providers, Behavioral Health Business](https://bhbusiness.com/2026/05/28/what-the-vas-new-mdma-assisted-therapy-trial-signals-for-providers/) (May 28, 2026)
-- [VA First Federal MDMA-Assisted Therapy Trial for Veterans, Rainier Rehab](https://rainierrehab.org/blog/2026-05-27-va-mdma-therapy-trial-veterans) (May 27, 2026)
-- [ClinicalTrials.gov, NCT07118839: MDMA-Assisted Therapy for Veterans With PTSD and AUD](https://clinicaltrials.gov/study/NCT07118839) (May 2026)
+
+- [VA News, MDMA-assisted therapy trial](https://news.va.gov/press-room/va-launches-mdma-assisted-mental-health-therapy-trial/)
+- [ClinicalTrials.gov, study NCT07118839](https://clinicaltrials.gov/study/NCT07118839)
+- [National Center for PTSD, psychedelic-assisted therapy](https://www.ptsd.va.gov/professional/treat/txessentials/psychedelics_assisted_therapy.asp)
+- [Mitchell et al., 2023, Nature medicine: MDMA-assisted therapy for moderate to severe PTSD: a randomized, placebo-controlled phase 3 trial](https://pubmed.ncbi.nlm.nih.gov/37709999/)
+- [National Center for PTSD, treatment basics](https://www.ptsd.va.gov/understand_tx/tx_basics.asp)
+- [Veterans Crisis Line](https://www.veteranscrisisline.net/)
 
 ---
 
