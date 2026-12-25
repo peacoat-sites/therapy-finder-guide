@@ -19,7 +19,7 @@ faqs:
     a: "The application is for treatment-resistant depression, not all major depression. Ask a prescriber whether your treatment history would fit that description."
   - q: "Will veterans be able to get it through the VA?"
     a: "Compass has said it plans to donate the drug to the VA for veterans with treatment-resistant depression if the FDA approves it. Veterans can ask their VA care team about eligibility and timing."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 As of late December 2026, a psilocybin drug for hard-to-treat depression has been submitted to the FDA, but no approval has been announced. Nobody can count on insurance paying for it yet.

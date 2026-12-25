@@ -19,7 +19,7 @@ faqs:
     a: "Yes, it can. A 2020 review found relapse rates of 0% to 14% after 3 to 12 months, but only six trials reported them, mostly for panic disorder."
   - q: "Is group CBT as effective as one-on-one CBT?"
     a: "A 2018 review found individual CBT had stronger effects than group CBT for social anxiety disorder and PTSD. The National Institute of Mental Health notes that group CBT can still offer unique benefits for social anxiety."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Cognitive behavioral therapy (CBT), especially with exposure practice, is the best-supported place to start for most anxiety disorders. Therapy is often worth trying if worry or fear is getting in the way of your life, though it helps some people much more than others.

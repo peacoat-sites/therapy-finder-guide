@@ -20,7 +20,7 @@ faqs:
   - q: "What if the best-studied therapy isn't available near me?"
     a: "For depression, availability and your own preference are reasonable ways to choose among the main therapies. For a problem like OCD or borderline personality disorder, ask providers what they offer that has been tested for it, including by video."
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 No single type of therapy is most effective for everyone. For adult depression, [most main types do about equally well](https://pubmed.ncbi.nlm.nih.gov/34002502/), while for some problems, such as obsessive-compulsive disorder (OCD) or borderline personality disorder, it makes more sense to look for a therapy that has been tested for that specific problem.

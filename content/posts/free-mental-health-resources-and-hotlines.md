@@ -19,7 +19,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 For free crisis support right now, call or text 988, or use the online chat. If someone's life is in immediate danger, [call 911 or go to the nearest emergency room](https://www.nimh.nih.gov/health/find-help).

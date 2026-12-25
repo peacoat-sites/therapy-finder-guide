@@ -19,7 +19,7 @@ faqs:
     a: "Yes. Ask whether a longer session fits your treatment, what it will cost, and whether your insurance plan will cover it before you book."
   - q: "What should I do if my sessions always feel cut off?"
     a: "Tell your therapist. You can ask to set an agenda, start the hardest topic earlier, save time to wrap up, or try a different length or schedule."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 No single session length is best for everyone. A good length depends on the type of therapy, your goals and how you handle the time, so ask a therapist how many minutes they plan and why.

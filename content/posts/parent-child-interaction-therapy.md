@@ -19,7 +19,7 @@ faqs:
     a: "Some PCIT therapists offer it by telehealth, and the PCIT International provider directory includes in-person and telehealth options. Ask how live coaching would work in your home and what equipment you'd need."
   - q: "Will my child be in the sessions?"
     a: "Yes. Parent and child attend together, and the parent practices skills with the child while the therapist coaches."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Parent-Child Interaction Therapy (PCIT) is a behavior treatment for young children in which a therapist coaches you, live, while you play and interact with your child. It's meant for children [typically ages 2 to 7](https://www.pcit.org/what-is-pcit.html) who have frequent tantrums, aggression, defiance or trouble managing emotions.

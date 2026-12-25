@@ -19,7 +19,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Group therapy generally works about as well as individual therapy, not better, when the two offer comparable treatment. Its benefits are real, so the choice can turn on your condition, your comfort with sharing and what you want to practice.

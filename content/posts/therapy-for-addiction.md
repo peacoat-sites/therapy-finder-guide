@@ -19,7 +19,7 @@ faqs:
     a: "SMART Recovery says its meetings have no religious content. According to the organization, its groups are free, led by trained facilitators and offered online and in person."
   - q: "How can family members get help finding treatment?"
     a: "Family members can call SAMHSA's National Helpline at 1-800-662-4357 for free, confidential referrals in English or Spanish. It connects callers with local treatment and support but doesn't provide counseling."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Therapy can help people with alcohol or drug problems, and for alcohol and opioids it's often paired with medicine. No single approach is right for everyone, so a good first step is an assessment with a health care provider who can talk through your options.

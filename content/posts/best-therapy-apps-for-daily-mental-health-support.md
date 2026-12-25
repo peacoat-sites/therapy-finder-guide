@@ -19,7 +19,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Mental health apps can help some people feel a bit better, but on average the effect is small and they aren't a replacement for care. A sensible place to start is with a free app from the Department of Veterans Affairs (VA), or with any app that can show you its evidence and clearly explain what it does with your data.

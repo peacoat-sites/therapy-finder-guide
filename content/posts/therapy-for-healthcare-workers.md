@@ -19,7 +19,7 @@ faqs:
     a: "Research suggests some individual programs may reduce stress or burnout symptoms, though certainty is mostly low and long-term effects are unclear. They don't change staffing, hours or documentation demands."
   - q: "Will my employer know if I use the employee assistance program?"
     a: "Employee assistance programs are generally described as confidential, but details can differ. Before sharing anything, ask what your employer receives, what the exceptions are and whether a manager's referral changes the rules."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Health care workers can get therapy through several routes, including an employee assistance program, a therapist outside their own health system and, for physicians and medical students, a dedicated support line. If you're worried about your license or job, check the exact questions your board and employer ask, and learn each service's privacy limits before you share details.

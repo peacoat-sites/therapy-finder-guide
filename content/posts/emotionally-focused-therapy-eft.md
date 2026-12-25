@@ -19,7 +19,7 @@ faqs:
     a: "A 2019 analysis found EFT couples were still better off on average at 6 months. It had no 12-month result for EFT, and longer-term outcomes are less certain."
   - q: "Is EFT only for couples in serious trouble?"
     a: "EFT is used to address relationship distress, and you can ask a therapist whether your concerns are a good match. A 2020 analysis of couple therapy in general found that couples who started out more distressed tended to gain more."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Emotionally Focused Therapy (EFT) is a talk therapy that helps couples change the painful patterns between them and build a more secure bond. It draws mainly on [attachment theory](https://iceeft.com/what-is-eft/), which looks at our need to feel safely connected to the people close to us.

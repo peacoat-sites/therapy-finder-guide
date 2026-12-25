@@ -19,7 +19,7 @@ faqs:
     a: "A signature doesn't show that you understood or felt free to say no. A medical ethics researcher interviewed by NPR said any recording should also be discussed out loud, and you can ask for that conversation."
   - q: "Who is responsible if the AI gets something wrong in my notes?"
     a: "Berries, one company that sells these tools, says the clinician remains fully responsible for the final documentation. Ask your therapist whether they check every draft before saving it and how you can raise an error."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 If your therapist wants to use AI to record sessions, you can ask exactly what's captured, where it goes and how long it's kept before you answer. You can also say you're not comfortable, and ask the practice to confirm in writing what happens next.

@@ -19,7 +19,7 @@ faqs:
     a: "The Cochrane findings in favor of music therapy came from adding it to usual care, so they don't show it can replace other treatment. Talk with your prescriber before changing any medicine."
   - q: "Does music therapy help autistic children?"
     a: "It's uncertain. A large trial of 364 children found no difference in social communication symptoms when music therapy was added to standard care, although some smaller studies have had promising results."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Music therapy may ease depression symptoms in the short term when it's added to usual care, and early research suggests it may help with anxiety and pain. How much you can count on those benefits depends on the condition, because many studies are small or have design problems.

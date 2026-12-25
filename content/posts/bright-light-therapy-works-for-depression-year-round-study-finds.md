@@ -19,7 +19,7 @@ faqs:
     a: "In a 2025 review, the light therapy groups already did better than comparison groups in results measured at under four weeks. That is a group average, so your own timing could differ, or you might not improve."
   - q: "Does light therapy help summer-pattern seasonal depression?"
     a: "The National Institute of Mental Health lists light therapy as a treatment for winter-pattern seasonal depression, not the summer pattern. Psychotherapy and antidepressants are options to discuss for summer symptoms."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Bright light therapy can help some people with depression, including depression that doesn't follow the seasons. The research on nonseasonal depression mostly supports it as an addition to other care, and it won't work for everyone.

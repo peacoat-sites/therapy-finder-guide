@@ -19,7 +19,7 @@ faqs:
     a: "In the earlier 2019 study, coaches were graduate-level psychologists who attended two days of training and had regular supervision."
   - q: "Does the trial show that adapted self-help is better than therapy with a therapist?"
     a: "No. The 2026 trial compared it with usual care, not head to head with therapist-led therapy."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 A structured program called guided self-help, adapted for autistic adults, has good evidence behind it for depression. In a [2026 randomized trial of 266 autistic adults](https://pubmed.ncbi.nlm.nih.gov/43024490/), people offered the program had fewer depression symptoms on average than people who got their usual care.

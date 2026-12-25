@@ -19,7 +19,7 @@ faqs:
     a: "Yes. The Asian Mental Health Collective directory has a language filter, and Latinx Therapy lets you search by language. Confirm on the first call that the therapist can hold full sessions in that language."
   - q: "Is there financial help for Black women looking for therapy?"
     a: "The Loveland Therapy Fund offers financial assistance to Black women and nonbinary people across the US, supporting 4 to 12 sessions. Its signup form opens quarterly, so check whether it's open or join the waitlist."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Culturally competent therapy is therapy where your provider takes your culture, identity and experiences seriously and adjusts how they work with you. To find it, ask specific questions before you book, then pay attention to whether you feel heard and can correct the therapist when something is off.

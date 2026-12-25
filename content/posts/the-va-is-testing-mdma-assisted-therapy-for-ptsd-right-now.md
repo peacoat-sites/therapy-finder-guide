@@ -19,7 +19,7 @@ faqs:
     a: "The trial is designed so that participants, care providers, investigators and outcome assessors aren't told who is in which group. You'd have an equal chance of being assigned to the full dose or the low dose."
   - q: "When will the VA MDMA trial have results?"
     a: "The trial record estimates that the study will finish in May 2030. That date can change."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 VA is running a clinical trial to find out whether MDMA-assisted therapy is safe and helps veterans who have both PTSD and alcohol use disorder. It's research only: MDMA isn't an approved PTSD treatment, and you can't get it as regular VA care.

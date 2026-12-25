@@ -19,7 +19,7 @@ faqs:
     a: "Not necessarily. A 2023 review of expressive writing studies found that the benefit, which was small, tended to show up at later follow-ups."
   - q: "Should I write about a traumatic experience?"
     a: "These prompts aren't designed for that. If trauma memories keep coming up or you go out of your way to avoid them, ask a health care provider about PTSD treatment."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 The most useful journaling prompts ask about one specific thing, such as a worry, a moment or a conversation. Pick the goal that fits today, choose one prompt and write a few honest lines.

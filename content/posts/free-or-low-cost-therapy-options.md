@@ -19,7 +19,7 @@ faqs:
     a: "Possibly. Open Path serves people who lack insurance or whose plan doesn't provide adequate mental health benefits, and who also can't afford market rates."
   - q: "Is SAMHSA's helpline a counseling line?"
     a: "No. It's a free, confidential referral service that connects you with treatment facilities, support groups and community organizations."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 To find free or low-cost therapy, start with any insurance or workplace benefit you already have, then try community clinics, training clinics and reduced-fee networks. You can contact several at once, and the script below can help.

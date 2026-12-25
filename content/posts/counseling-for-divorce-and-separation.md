@@ -19,7 +19,7 @@ faqs:
     a: "No, you can see a therapist at any stage, including before anyone has filed. The Danish online program was tested mostly around the time of legal divorce, so its results may not apply to earlier stages."
   - q: "How many sessions of separation counseling will I need?"
     a: "There isn't a set number that fits everyone. Ask the therapist what goals you'll work toward, when you'll review progress and what happens if you aren't improving."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Separation counseling can mean couples therapy while you're deciding, joint sessions to help you part with less conflict, or individual therapy for yourself. To choose, start with the question you most need answered right now.

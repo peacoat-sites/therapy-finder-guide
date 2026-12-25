@@ -19,7 +19,7 @@ faqs:
     a: "You can ask. The National Institute on Aging advises asking hospice workers for bereavement support even if hospice wasn't used before the death, and each program can tell you what it offers."
   - q: "Can children have prolonged grief disorder?"
     a: "Yes. For children and teens, the diagnosis can be considered at least 6 months after the death, and research suggests cognitive behavioral therapy can help young people with prolonged grief symptoms."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Grief therapy is talk therapy that helps you live with a death and accept it over time. Most people don't need it, because [grief usually eases without mental health treatment](https://www.psychiatry.org/patients-families/prolonged-grief-disorder), but it's worth considering if your grief is making daily life hard or isn't letting up.

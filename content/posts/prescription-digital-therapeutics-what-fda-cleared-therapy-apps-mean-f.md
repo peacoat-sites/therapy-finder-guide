@@ -19,7 +19,7 @@ faqs:
     a: "The opioid use disorder trial analysis described here tested an app added to buprenorphine and clinician visits, not used in place of them. Talk with your prescriber before making any change to your medicine."
   - q: "What happens if I stop using the app partway through?"
     a: "Some health systems have a navigator or nurse who sees your activity and checks in if you stop. Ask your prescriber who follows your progress and what the next step is if the app isn't a good fit."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Prescription digital therapeutics are software programs, usually apps or websites, that treat a health condition and are prescribed by a clinician. Unlike general wellness apps, they're [evaluated for safety and effectiveness and authorized by the FDA](https://pubmed.ncbi.nlm.nih.gov/36242730/), according to a 2022 journal commentary.

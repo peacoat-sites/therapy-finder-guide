@@ -19,7 +19,7 @@ faqs:
     a: "There's no need to look for one before getting started. The approach often depends on the condition being treated, so ask a therapist what they would use for your concern and why."
   - q: "What if a man tries therapy and it doesn't seem to help?"
     a: "Tell the therapist if you aren't improving after what feels like a reasonable amount of time. You can also look into a different approach or a different professional."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Many men stay away from therapy partly because of ideas about how a man should act, such as handling problems alone. It can help to start with a concrete problem, like poor sleep or a short temper, and a provider who explains what you'll be doing and why.

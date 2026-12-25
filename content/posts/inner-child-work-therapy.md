@@ -19,7 +19,7 @@ faqs:
     a: "A 2017 review reported an average of 4.5 sessions, with a range of 1 to 16, across studies of several conditions. That describes what researchers delivered and doesn't predict how many you'd need."
   - q: "Do I have to choose between this kind of therapy and medication?"
     a: "No. The National Institute of Mental Health says psychotherapy can be used instead of or alongside medication, depending on your needs and medical situation. Talk with your prescriber before changing any medicine."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Inner child work is a loose label for therapy that looks at how childhood experiences and unmet needs may show up in your life now. The research below doesn't test it under that name, but two related methods, imagery rescripting and schema therapy, have been studied.

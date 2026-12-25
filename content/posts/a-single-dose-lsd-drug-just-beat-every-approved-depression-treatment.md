@@ -19,7 +19,7 @@ faqs:
     a: "No cure has been shown. At week 6 of the depression trial, 24% of people given DT120 were in remission, so most were not, and the placebo-controlled results reported so far run only through week 12."
   - q: "Can DT120 replace my antidepressant?"
     a: "DT120 isn't approved, and the depression trial didn't compare it with any antidepressant. Don't stop or change a medicine without talking with the person who prescribes it."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 DT120, an LSD-based drug for depression and anxiety, is not FDA approved and can't be prescribed. In one company-run depression trial, people who got a single dose improved more than people who got a placebo (a look-alike tablet with no drug), but important questions remain.

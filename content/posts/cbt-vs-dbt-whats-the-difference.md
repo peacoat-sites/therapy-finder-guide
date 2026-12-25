@@ -19,7 +19,7 @@ faqs:
     a: "Neither is better for everyone. The better starting point depends on the problem you want help with, your safety needs and which programs you can actually get into."
   - q: "Do I have to join a group to do DBT?"
     a: "Full DBT usually includes group sessions along with individual ones. Some therapists teach DBT skills one-on-one, but that isn't the same as a full program."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 CBT (cognitive behavioral therapy) helps you spot and change thought and behavior patterns that keep a problem going. DBT (dialectical behavior therapy) grew out of CBT and was built for people with intense emotions, especially those with borderline personality disorder (BPD), including those who self-harm.

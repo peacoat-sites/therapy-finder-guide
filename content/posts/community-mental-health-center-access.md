@@ -19,7 +19,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 To get an appointment at a community mental health center, find one near you through FindTreatment.gov, 211 or a national helpline, then call and ask for an intake, which is the first step in becoming a patient. Ask whether it's a Certified Community Behavioral Health Clinic (CCBHC), because those clinics have to meet federal standards for who they serve and what they offer.

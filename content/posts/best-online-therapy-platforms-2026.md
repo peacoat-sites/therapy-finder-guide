@@ -19,7 +19,7 @@ faqs:
     a: "BetterHelp says it accepts HSA and FSA cards and that most providers of these accounts treat it as an eligible expense. Confirm with your own account administrator before you pay."
   - q: "Can I use online therapy for court-ordered sessions?"
     a: "BetterHelp says its service isn't right for people required by a court or other authority to attend therapy. For any other option, ask the court what it accepts and ask the therapist whether they can provide it."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 There's no single online therapy platform that suits everyone. Start with your insurance: if you have it, check which options are in your plan's network, and if you don't, compare the full monthly cost and what you get for it.

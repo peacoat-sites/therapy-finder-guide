@@ -19,7 +19,7 @@ faqs:
     a: "A 2017 study of 106 gay and lesbian couples found relationship satisfaction improved after 11 sessions. It had no comparison group, so it can't show that the therapy alone caused the change."
   - q: "Is a Gottman workshop or course the same as therapy?"
     a: "No. A course teaches relationship skills, while therapy begins with an assessment of your relationship and uses it to guide the work with a therapist."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Gottman Method couples therapy may help, but the research behind it is modest rather than strong. Couples in several studies felt better about their relationships, though those studies have limits that keep anyone from saying how likely it is to help you.

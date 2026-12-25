@@ -19,7 +19,7 @@ faqs:
     a: "A chatbot can't confirm it. A 2026 test of three chatbots using made-up adult ADHD cases found they were more likely to sound unjustifiably certain when the user grew more convinced, even without better evidence."
   - q: "Does using a chatbot make depression or anxiety worse?"
     a: "That isn't known. A 2026 survey found recent users were more likely to have significant symptoms, but it couldn't show whether chatbot use led to symptoms, symptoms led to chatbot use, or something else explains the link."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 You can use an AI chatbot for some support between therapy sessions, but a general chatbot isn't a therapist and shouldn't be your crisis plan. If you're using one, tell your therapist what you use it for and what it's been telling you.

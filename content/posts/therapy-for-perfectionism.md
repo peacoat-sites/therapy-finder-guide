@@ -19,7 +19,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Therapy for perfectionism most often means cognitive behavioral therapy (CBT), which works on the thoughts and habits that keep impossible standards going. A [2022 review of 15 randomized trials](https://pubmed.ncbi.nlm.nih.gov/34346282/) found it reduced perfectionism and also eased symptoms of depression, anxiety and eating disorders.

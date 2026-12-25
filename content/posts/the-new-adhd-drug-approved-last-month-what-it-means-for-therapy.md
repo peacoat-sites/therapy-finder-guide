@@ -19,7 +19,7 @@ faqs:
     a: "No study has compared them directly. An indirect comparison across separate trials suggested it works about as well as Ritalin and less well than Vyvanse, with fewer safety issues than either."
   - q: "Can Simtriyo be taken with antidepressants?"
     a: "Some combinations are a concern. It must not be taken with a monoamine oxidase inhibitor (MAOI) or within 14 days of stopping one, and other drugs that affect serotonin can raise the risk of serotonin syndrome, so give your prescriber a full medicine list."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Simtriyo (centanafadine) is a new once-daily ADHD medicine that [reached US pharmacies by prescription in December 2026](https://www.understood.org/en/articles/fda-approves-simtriyo-adhd) as a Schedule III controlled substance, after FDA approval in July. It gives people another option to discuss with a prescriber, but its arrival doesn't settle whether it's right for a particular person or take therapy off the table.

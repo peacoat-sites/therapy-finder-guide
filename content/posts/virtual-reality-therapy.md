@@ -19,7 +19,7 @@ faqs:
     a: "It has been tested for PTSD, but only five trials were included in a 2019 review of VR for anxiety-related disorders. The VA describes trauma-focused talk therapies, such as Prolonged Exposure, as the treatments that work best for PTSD."
   - q: "Do I have to have a phobia to try VR therapy?"
     a: "No. Trials have also looked at social or performance anxiety, PTSD and panic disorder, though some of these have much less research behind them than others."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 Virtual reality (VR) therapy for anxiety is a form of exposure therapy that uses a simulated scene, usually seen through a headset, to help you practice facing something you fear. It has been tested mostly for phobias, social anxiety, PTSD and panic disorder, and overall it has performed about as well as real-life exposure, with some important limits.

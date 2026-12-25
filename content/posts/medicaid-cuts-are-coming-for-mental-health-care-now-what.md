@@ -19,7 +19,7 @@ faqs:
     a: "Yes, monthly income of at least 80 times the federal minimum wage counts, which is $580 in 2026. Seasonal workers have a different calculation."
   - q: "If I lose Medicaid over the work rules, can I get help paying for a Marketplace plan?"
     a: "Under the 2025 law, people denied or dropped from Medicaid because of the work rules can't get Marketplace premium tax credits. Ask your state agency about reapplying for Medicaid."
-lastmod: 2026-12-25T21:00:00Z
+lastmod: 2026-12-25T05:00:00Z
 draft: false
 ---
 If you're exempt from Medicaid's new work rules or can show you meet them, you can keep the coverage that pays for your therapy or psychiatric medicine, as long as you still qualify otherwise. Many people with a disabling mental disorder or a substance use disorder can be exempt, so find out now how your state will confirm that.
