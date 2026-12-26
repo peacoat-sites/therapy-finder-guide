@@ -1,5 +1,5 @@
 ---
-title: "60% of Therapy Patients Struggle to Open Up—Here's Why"
+title: "How to Open Up in Therapy When It Feels Hard"
 date: 2026-07-14T15:12:56.456813+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z

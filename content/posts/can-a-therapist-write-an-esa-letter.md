@@ -19,9 +19,11 @@ faqs:
   - q: "Does the letter have to list my diagnosis?"
     a: "No. Many letters confirm only that you have a qualifying condition and that the animal helps. You generally shouldn't have to disclose your diagnosis to a landlord."
   - q: "Is an ESA registration or certificate legally required?"
-    a: "No. Registries, ID cards, and vests have no legal standing under federal law. A letter from a licensed professional is what housing providers look for."
+    a: "No. Registries, ID cards, and vests have no legal standing under federal law. If you're asking for a housing accommodation, a letter from a licensed professional who has evaluated you carries more weight."
   - q: "Can I use an ESA letter to fly with my animal?"
     a: "Generally not anymore. Current Department of Transportation rules don't require airlines to treat ESAs differently from pets, so check your airline's policy directly."
+  - q: "Does my landlord have to accept an ESA letter in 2026?"
+    a: "Not automatically. HUD dropped its emotional support animal guidance on May 22, 2026, and now pursues federal complaints only over individually trained animals. State law may still protect you, and you can still bring your own case in court."
   - q: "What if my therapist says no?"
     a: "Ask why and what would change their answer. You can wait until they know you better, or seek a licensed clinician who does these evaluations, preferably one who'll actually assess you."
 ---
@@ -31,7 +33,7 @@ Yes, a licensed therapist can write an ESA letter. A licensed mental health prof
 Here's the part that surprises people: an ESA letter isn't a therapy intervention. It's a document supporting a housing accommodation request. Therapists write them as an add-on to care, not as the care itself.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Licensed therapists can write ESA letters, but they aren't required to, and many decline.</li><li style="margin:5px 0">A letter should come from a professional who actually knows your condition and history.</li><li style="margin:5px 0">ESA letters mainly matter for housing under the Fair Housing Act, not for most flights or public places.</li><li style="margin:5px 0">Instant online "registration" and certificates carry no legal weight.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Licensed therapists can write ESA letters, but they aren't required to, and many decline.</li><li style="margin:5px 0">A letter should come from a professional who actually knows your condition and history.</li><li style="margin:5px 0">ESA letters are mainly used for housing, and since May 2026 how much they help depends heavily on your state's law.</li><li style="margin:5px 0">Instant online "registration" and certificates carry no legal weight.</li></ul></div>
 
 
 ## What an ESA letter actually is
@@ -40,13 +42,13 @@ An emotional support animal is a companion animal that eases symptoms of a menta
 
 The letter is documentation from a licensed professional saying two things: you have a disability (in the legal sense, a condition that substantially limits a major life activity), and the animal helps with it. It doesn't need to name your diagnosis. In fact, many therapists leave the diagnosis out on purpose, because you shouldn't have to hand a landlord your mental health history.
 
-Where this gets its force is the federal Fair Housing Act. Housing providers must consider reasonable accommodations for people with disabilities, which can include waiving a no-pets rule or pet fees for an assistance animal. The U.S. Department of Housing and Urban Development (HUD) has issued guidance on how this applies to assistance animals, and that guidance is the best place to see what a landlord can and can't ask for.
+The legal ground under these letters shifted in 2026. HUD used to tell landlords to treat emotional support animals as assistance animals, not pets. On May 22, 2026, it [permanently rescinded that guidance](https://www.hklaw.com/en/insights/publications/2026/06/hud-rescinds-emotional-support-animal-guidance), and it now pursues federal fair housing complaints only when the animal is individually trained to help with the person's disability. The Fair Housing Act itself didn't change. State and local laws still apply, and tenants can still file their own lawsuit.
 
 ## Why a therapist is a good source, and when they're not
 
 A therapist who has treated you can speak from real knowledge. That's what makes the letter credible. A provider who has seen you over time can honestly say how your symptoms show up and how living with an animal fits your treatment.
 
-HUD's guidance treats this kind of reliable, individualized information as the point. A letter from someone who never met you is weaker, and a landlord is allowed to push back on it. The question isn't whether a person has a license. It's whether that person has a real basis for what they're writing.
+A letter from someone who never met you is weaker, and a landlord has good reason to question it. The question isn't whether a person has a license. It's whether that person has a real basis for what they're writing.
 
 There are reasons a good therapist might say no, and none of them mean you're being judged:
 
@@ -63,15 +65,15 @@ This is where most of the confusion lives.
 
 | Setting | Does an ESA letter apply? |
 | --- | --- |
-| Rental housing covered by the Fair Housing Act | Yes, as support for a reasonable accommodation request |
+| Rental housing | Sometimes. It can support an accommodation request, but federal enforcement now covers only trained animals, so state law matters most |
 | Airlines | Generally no. U.S. Department of Transportation rules no longer require airlines to treat ESAs differently from pets |
 | Restaurants, stores, public spaces | No. The ADA covers trained service dogs, not ESAs |
 | Workplaces | Not automatic. Handled case by case as an accommodation request |
-| College housing | Often yes, under fair housing rules, but schools have their own process |
+| College housing | Sometimes. Section 504 and state rules may still apply, and schools have their own process |
 
 The airline change catches people out. If an older article told you an ESA letter gets your animal in the cabin for free, check the current Department of Transportation rules and your airline's policy before you book.
 
-Housing is the main use, and it's a real protection. Some housing is exempt from the Fair Housing Act, such as certain owner-occupied buildings with a small number of units, so look at your specific situation.
+Housing is the main use, but it's no longer a sure thing. Look up your state's fair housing rules first, because some states protect support animals more broadly than the federal government now does. Some housing is also exempt from the Fair Housing Act, such as certain owner-occupied buildings with a small number of units.
 
 ## How to get a letter from a therapist, step by step
 
@@ -89,7 +91,7 @@ Housing is the main use, and it's a real protection. Some housing is exempt from
 
 ## Online ESA services: read this part twice
 
-Many websites sell letters after a short questionnaire, sometimes with a brief video or phone call. Some are staffed by licensed professionals and some operate in a gray area. The problem isn't that online care is bad. [Telehealth therapy](/telehealth-therapy-explained/) is widely used and legitimate. The problem is that a letter written without any real evaluation is exactly what a landlord can reasonably doubt, and HUD guidance has specifically cautioned about documents that are sold without an individualized assessment.
+Many websites sell letters after a short questionnaire, sometimes with a brief video or phone call. Some are staffed by licensed professionals and some operate in a gray area. The problem isn't that online care is bad. [Telehealth therapy](/telehealth-therapy-explained/) is widely used and legitimate. The problem is that a letter written without any real evaluation is exactly what a landlord can reasonably doubt.
 
 Things that signal a weak product:
 
@@ -100,11 +102,17 @@ Things that signal a weak product:
 
 If you go online, confirm the clinician is licensed in the state where you live and ask whether they're doing a real clinical evaluation. A therapist you already see is generally the stronger route.
 
-## What a landlord can and can't ask
+## What a landlord can say now
 
-A housing provider can ask for reliable documentation when your disability isn't obvious. They generally can't demand your medical records, your diagnosis, or details of your treatment. They can't charge a pet deposit or pet rent for a legitimate assistance animal in most cases, though you can still be responsible for damage the animal causes. They can deny a request if the specific animal poses a direct threat or would cause substantial damage that can't be reduced by other means.
+Under federal policy, a landlord is no longer presumed to be in the wrong for turning down an untrained support animal or charging the usual pet fees for one. Requests for animals trained to do a specific job for a disability are still treated as presumptively reasonable, and that can include animals other than dogs.
 
-If you're denied, don't just drop it. HUD accepts fair housing complaints, and local fair housing organizations can often explain your options at no cost. Speaking with a housing attorney or tenant advocate is sensible if the stakes are high.
+That isn't the end of your options:
+
+- **State and local law.** The federal change [doesn't affect state laws or complaints filed under them](https://dredf.org/huds-esa-policy-reversal/). Your state's civil rights or fair housing agency can tell you what applies where you live.
+- **Section 504 and the ADA.** Complaints under these laws aren't affected either. Section 504 can matter in federally funded housing and at many colleges.
+- **Your own lawsuit.** The Fair Housing Act lets a tenant [sue within two years](https://www.hklaw.com/en/insights/publications/2026/06/hud-rescinds-emotional-support-animal-guidance) of the discrimination. Courts look at the facts of each case, so talk to a housing attorney or tenant advocate first.
+
+It also still helps to ask. Plenty of landlords will agree to a polite written request backed by a letter from someone who knows you.
 
 ## A note on the clinical side
 
@@ -114,7 +122,9 @@ If you're unsure what kind of therapy would suit you, the [Which Therapy Type](/
 
 ## Sources
 
-- [U.S. Department of Housing and Urban Development (HUD), FHEO Notice on Assistance Animals](https://www.hud.gov/program_offices/fair_housing_equal_opp/assistance_animals): HUD's guidance on assistance animals and documentation under the Fair Housing Act.
+- [Holland & Knight, HUD Rescinds Emotional Support Animal Guidance](https://www.hklaw.com/en/insights/publications/2026/06/hud-rescinds-emotional-support-animal-guidance): what the May 2026 change does and what it leaves in place.
+- [Disability Rights Education and Defense Fund, HUD's Policy Reversal on Emotional Support Animals](https://dredf.org/huds-esa-policy-reversal/): the change explained for tenants.
+- [Federal Register, withdrawal of fair housing guidance documents](https://www.federalregister.gov/d/2026-06624): HUD's notice listing the 2013 and 2020 assistance animal notices as withdrawn.
 - [U.S. Department of Transportation, Service Animal Air Travel Rule](https://www.transportation.gov/individuals/aviation-consumer-protection/service-animals): current rules on animals on flights.
 - [ADA.gov, Service Animals](https://www.ada.gov/resources/service-animals-2010-requirements/): definition of service animals and where they're covered.
 - [SAMHSA, Behavioral Health Treatment Services Locator](https://findtreatment.gov/): search for licensed treatment providers.
