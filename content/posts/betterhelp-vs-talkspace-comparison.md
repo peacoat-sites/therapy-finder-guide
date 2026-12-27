@@ -85,7 +85,7 @@ BetterHelp's subscription model centers on the messaging feature. You and your t
 
 Talkspace originally built its reputation on messaging therapy and has since pushed harder toward live video. The session structure depends on your plan tier. If you subscribe to a plan that includes live sessions, expect something close to a traditional 45-minute appointment.
 
-My honest take: if you process verbally and need the interactive back-and-forth of real conversation, prioritize getting a live session plan from whichever platform you choose. Messaging therapy works, but it works differently. Don't buy a messaging-only plan expecting it to replicate weekly sessions.
+If you process verbally and need the interactive back-and-forth of real conversation, prioritize getting a live session plan from whichever platform you choose. Messaging therapy works, but it works differently. Don't buy a messaging-only plan expecting it to replicate weekly sessions.
 
 ---
 
