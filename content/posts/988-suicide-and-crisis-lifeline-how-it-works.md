@@ -4,7 +4,7 @@ date: 2026-06-20T15:23:08.254483+00:00
 draft: false
 description: "Learn how the 988 Suicide and Crisis Lifeline works, who answers your call, and what to expect when you reach out for immediate mental health support."
 image: "/img/heroes/7128188.jpg"
-categories: ["Crisis"]
+categories: ["Finding Help"]
 tags: ["crisis support", "depression"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"

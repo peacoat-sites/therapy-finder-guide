@@ -13,7 +13,7 @@
 {{- $pick := slice -}}{{- $seen := slice -}}
 {{- range first 3 (sort $rows "k" "desc") -}}{{- $pick = $pick | append .it -}}{{- $seen = $seen | append .it.url -}}{{- end -}}
 {{- range $defs -}}{{- if and (lt (len $pick) 3) (not (in $seen .url)) -}}{{- $pick = $pick | append . -}}{{- $seen = $seen | append .url -}}{{- end -}}{{- end -}}
-<section class="authority-sources nx-box" aria-label="{{ $r.title }}">
+<section class="authority-sources dw-sources" aria-label="{{ $r.title }}">
   <h2 class="authority-sources-title">{{ $r.title }}</h2>
   <p class="authority-sources-intro">{{ $r.intro }}</p>
   <ul class="nx-list">
@@ -21,16 +21,9 @@
     {{- range $pick }}{{ partial "nx-item.html" . }}{{ end }}
   </ul>
 </section>
-<style>
-.nx-box .nx-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-.nx-box .nx-list li{padding:10px 12px;border:1px solid var(--border,#e2e8f0);border-radius:8px;line-height:1.45}
-.nx-box .nx-list a{font-weight:600;font-size:.96rem}
-.nx-box .nx-host{font-size:.75rem;color:var(--muted,#64748b);margin-left:6px;white-space:nowrap}
-.nx-box .nx-note{display:block;font-size:.88rem;color:var(--muted,#64748b);margin-top:2px}
-</style>
 {{- else -}}
 {{- with .Site.Data.authority_sources }}
-<section class="authority-sources" aria-label="Further reading">
+<section class="authority-sources dw-sources" aria-label="Further reading">
   <h2 class="authority-sources-title">Further Reading</h2>
   <ul class="authority-sources-list">
     {{- range . }}

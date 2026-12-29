@@ -26,7 +26,7 @@ For adults with depression, therapy and antidepressants work about equally well 
 
 That doesn't make one choice right for everyone. How severe your symptoms are, what you've tried before, your health, your budget and your own preferences all matter.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">In the short term, therapy alone and antidepressants alone work about equally well for adult depression.</li><li style="margin:5px 0">Using both together gives a better chance of a strong response than using either one alone.</li><li style="margin:5px 0">Over about a year, starting with therapy or combined treatment kept more people well than starting with medication alone.</li><li style="margin:5px 0">Talk with your prescriber before stopping an antidepressant, and don't quit one suddenly.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>In the short term, therapy alone and antidepressants alone work about equally well for adult depression.</li><li>Using both together gives a better chance of a strong response than using either one alone.</li><li>Over about a year, starting with therapy or combined treatment kept more people well than starting with medication alone.</li><li>Talk with your prescriber before stopping an antidepressant, and don't quit one suddenly.</li></ul></div>
 
 ## What the research says about the short term
 

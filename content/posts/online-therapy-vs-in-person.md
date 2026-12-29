@@ -27,7 +27,7 @@ For many people, therapy by live video is a reasonable alternative to meeting in
 
 If you're in crisis, [call or text 988](https://www.nimh.nih.gov/health/topics/psychotherapies) for the Suicide & Crisis Lifeline. Call 911 for an immediate medical emergency.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Live video therapy and in-person therapy produced similar symptom results in pooled studies.</li><li style="margin:5px 0">The evidence on the client-therapist working relationship over video is less certain.</li><li style="margin:5px 0">These findings don't tell you whether text-based therapy or self-guided apps work as well.</li><li style="margin:5px 0">Before booking, ask about privacy, state licensing, cost and what happens if the call drops.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Live video therapy and in-person therapy produced similar symptom results in pooled studies.</li><li>The evidence on the client-therapist working relationship over video is less certain.</li><li>These findings don't tell you whether text-based therapy or self-guided apps work as well.</li><li>Before booking, ask about privacy, state licensing, cost and what happens if the call drops.</li></ul></div>
 
 ## What studies show about video therapy
 

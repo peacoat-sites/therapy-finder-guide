@@ -1,57 +1,94 @@
 [
-  {
-    "label": "CBT Thought Record",
-    "url": "/cbt-thought-record-worksheet/",
-    "icon": "📝",
-    "match": [
-      "cbt",
-      "thought",
-      "record"
-    ],
-    "desc": "Work through a guided CBT thought record to reframe anxious thinking."
-  },
-  {
-    "label": "First Session Checklist",
-    "url": "/first-therapy-session-checklist/",
-    "icon": "✅",
-    "match": [
-      "first",
-      "session"
-    ],
-    "desc": "Know what to expect and what to ask in your first therapy session."
-  },
-  {
-    "label": "Which Therapy Type",
-    "url": "/which-therapy-type/",
-    "icon": "🧭",
-    "match": [
-      "which",
-      "type"
-    ],
-    "desc": "Answer a few questions to find the therapy approach that fits you."
-  },
-  {
-    "label": "Therapy Types Compared",
-    "url": "/types-of-therapy-compared/",
-    "icon": "⚖️",
-    "match": [
-      "types"
-    ],
-    "desc": "Compare CBT, DBT, and other therapy types side by side."
-  },
-  {
-    "label": "Therapist Shortage by State",
-    "url": "/therapist-shortage-by-state/",
-    "spotlight": true,
-    "icon": "📊",
-    "match": [
-      "find a therapist",
-      "finding a therapist",
-      "shortage",
-      "rural",
-      "waitlist",
-      "access"
-    ],
-    "desc": "See how hard it is to find a therapist in your state."
-  }
+ {
+  "label": "Therapy Cost Calculator",
+  "url": "/therapy-cost-calculator/",
+  "match": [
+   "cost",
+   "price",
+   "afford"
+  ],
+  "desc": "Work out what therapy costs per session and per month, with or without insurance."
+ },
+ {
+  "label": "GAD-7 Anxiety Check",
+  "url": "/gad7-anxiety-screening/",
+  "match": [
+   "anxiety",
+   "worry",
+   "panic"
+  ],
+  "desc": "Answer seven questions about the last two weeks and see where your score falls."
+ },
+ {
+  "label": "PHQ-9 Depression Check",
+  "url": "/phq9-depression-screening/",
+  "match": [
+   "depression",
+   "low mood"
+  ],
+  "desc": "Answer nine questions about the last two weeks and see where your score falls."
+ },
+ {
+  "label": "Which Therapy Type",
+  "url": "/which-therapy-type/",
+  "icon": "🧭",
+  "match": [
+   "which",
+   "type"
+  ],
+  "desc": "Answer a few questions to find the therapy approach that fits you."
+ },
+ {
+  "label": "First Session Checklist",
+  "url": "/first-therapy-session-checklist/",
+  "icon": "✅",
+  "match": [
+   "first",
+   "session"
+  ],
+  "desc": "Know what to expect and what to ask in your first therapy session."
+ },
+ {
+  "label": "CBT Thought Record",
+  "url": "/cbt-thought-record-worksheet/",
+  "icon": "📝",
+  "match": [
+   "cbt",
+   "thought",
+   "record"
+  ],
+  "desc": "Work through a guided CBT thought record to reframe anxious thinking."
+ },
+ {
+  "label": "Therapy Types Compared",
+  "url": "/types-of-therapy-compared/",
+  "icon": "⚖️",
+  "match": [
+   "types"
+  ],
+  "desc": "Compare CBT, DBT, and other therapy types side by side."
+ },
+ {
+  "label": "Therapist Shortage by State",
+  "url": "/therapist-shortage-by-state/",
+  "spotlight": true,
+  "icon": "📊",
+  "match": [
+   "find a therapist",
+   "finding a therapist",
+   "shortage",
+   "rural",
+   "waitlist",
+   "access"
+  ],
+  "desc": "See how hard it is to find a therapist in your state."
+ },
+ {
+  "label": "Therapy Cost by State",
+  "url": "/therapy-cost-by-state/",
+  "match": [
+   "state"
+  ],
+  "desc": "Compare Medicare session rates and teletherapy rules in every state."
+ }
 ]

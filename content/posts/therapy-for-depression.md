@@ -29,7 +29,7 @@ The main evidence is a [2021 network meta-analysis of 331 randomized trials with
 
 It found that most therapies didn't differ significantly from each other. That isn't proof they're identical, and it doesn't tell you which one will suit you. It also studied adults, so it shouldn't be applied to children or teens.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">In studies of adults with depression, most main therapy types didn't differ significantly from each other.</li><li style="margin:5px 0">Non-directive supportive counseling helped, but less than the other types in a large analysis.</li><li style="margin:5px 0">Ask a health care provider about medication, especially if your depression is moderate or severe.</li><li style="margin:5px 0">If you're thinking about suicide, call or text 988, and call 911 if a life is in danger.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>In studies of adults with depression, most main therapy types didn't differ significantly from each other.</li><li>Non-directive supportive counseling helped, but less than the other types in a large analysis.</li><li>Ask a health care provider about medication, especially if your depression is moderate or severe.</li><li>If you're thinking about suicide, call or text 988, and call 911 if a life is in danger.</li></ul></div>
 
 ## When to get help right away
 

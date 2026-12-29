@@ -27,7 +27,7 @@ To find a therapist, decide what you want help with, gather a few names from you
 
 If you're in crisis or thinking about suicide, call or text [988](https://www.nimh.nih.gov/health/topics/psychotherapies), or chat at 988lifeline.org. In an immediate medical emergency, call 911.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Write down what you want help with before you search, so you can screen for relevant experience.</li><li style="margin:5px 0">Check your insurer's list, a primary care provider, your employer's assistance program and local clinics.</li><li style="margin:5px 0">Ask about license, experience, therapy approach, fees and openings, then verify the license with the state board.</li><li style="margin:5px 0">If there's a waitlist, contact several places and ask what support you can get in the meantime.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Write down what you want help with before you search, so you can screen for relevant experience.</li><li>Check your insurer's list, a primary care provider, your employer's assistance program and local clinics.</li><li>Ask about license, experience, therapy approach, fees and openings, then verify the license with the state board.</li><li>If there's a waitlist, contact several places and ask what support you can get in the meantime.</li></ul></div>
 
 ## Start with what you want help with
 

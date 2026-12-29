@@ -1,26 +1,10 @@
 {{ with after 1 (partialCached "related-list.html" . .RelPermalink) }}
-<section class="related-articles-inline">
-  <h3>Related Articles</h3>
-  <div class="rai-grid">
+<section class="dw-related" aria-labelledby="dw-rel-h">
+  <h2 id="dw-rel-h">Related guides</h2>
+  <ol class="dw-rowlist dw-rowlist-compact has-thumb">
     {{ range . }}
-    <a href="{{ .Permalink }}" class="rai-card">
-      {{ if .Params.image }}<img src="{{ .Params.image }}" alt="{{ .Title }}" class="rai-thumb" loading="lazy" />{{ end }}
-      <div class="rai-body">
-        <h4 class="rai-title">{{ .Title }}</h4>
-        <span class="rai-time">{{ .ReadingTime }} min read</span>
-      </div>
-    </a>
+    <li data-path="{{ .RelPermalink }}"><span class="dw-rl-time">{{ .ReadingTime }} min</span><div><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>{{ with .Params.image }}<img class="dw-thumb" src="{{ . }}" alt="" width="300" height="200" loading="lazy" decoding="async">{{ else }}<span></span>{{ end }}<svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg></li>
     {{ end }}
-  </div>
-
-  <style>
-  .rai-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:16px}
-  .rai-card{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:center;padding:8px;border-radius:8px;border:1px solid var(--border,#e7e5e4);background:var(--surface,#fff);text-decoration:none;color:inherit;transition:background .2s,transform .2s}
-  .rai-card:hover{transform:translateY(-1px);background:var(--surface2,#f5f2ec)}
-  .rai-thumb{width:70px;height:50px;object-fit:cover;border-radius:5px}
-  .rai-body{display:flex;flex-direction:column;gap:3px;min-width:0}
-  .rai-title{font-size:.88rem;font-weight:600;color:var(--text,#1c1917);margin:0;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-  .rai-time{font-size:.76rem;color:var(--muted,#a8a29e)}
-  </style>
+  </ol>
 </section>
 {{ end }}

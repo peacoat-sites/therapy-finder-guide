@@ -1,197 +1,65 @@
 {{ define "main" }}
-<div class="posts-section search-page">
-
-  <div class="posts-hero">
-    <div class="posts-hero-inner">
-      <p class="section-label">Search</p>
-      <h1 class="posts-hero-title">Search articles and tools</h1>
-      <form class="search-form-large" id="search-form-page" role="search">
-        <div class="search-form-inner">
-          <svg class="search-form-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input type="search" id="search-input-page" aria-label="Search articles and tools" class="search-input-large" placeholder="Search articles and tools…" autocomplete="off" autofocus>
-        </div>
+<div class="dw-page dw-listpage">
+  <header class="dw-sheet-head">
+    <div class="dw-art-tb">
+      <span class="dw-tbc"><small>Guides</small>{{ len (where .Site.RegularPages "Section" "posts") }}</span>
+    </div>
+    <div class="dw-art-main">
+      <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Home</a></nav>
+      <h1 class="dw-h1">Search the guides</h1>
+      <form class="dw-search dw-search-lg" id="dw-sform" role="search">
+        <label class="dw-sr" for="dw-sq">Search guides</label>
+        <input type="search" id="dw-sq" placeholder="Try: anxiety, insurance, first session" autocomplete="off" autofocus>
+        <button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.5 15.5L21 21"/></svg></button>
       </form>
     </div>
+  </header>
+  <div class="dw-page-body">
+    <p id="dw-sstatus" class="dw-sstatus" role="status"></p>
+    <ol id="dw-sresults" class="dw-rowlist"></ol>
+    <section id="dw-sbrowse" class="dw-listblock" aria-labelledby="dw-sbh">
+      <h2 id="dw-sbh">Or browse a topic</h2>
+      <ul class="dw-topic-list">
+        {{ range .Site.Taxonomies.categories.ByCount }}{{ if ne .Name "trending" }}
+        <li><a href="{{ .Page.RelPermalink }}">{{ partial "topic-label.html" .Page.Title }}</a><span>{{ .Count }}</span></li>
+        {{ end }}{{ end }}
+      </ul>
+    </section>
   </div>
-
-  <div id="search-status" class="search-status"></div>
-  <div id="search-results"></div>
-
 </div>
-
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
 <script>
-(function() {
-  var fuse = null;
-  var allData = [];
-
-  fetch('/index.json')
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      allData = data;
-      fuse = new Fuse(data, {
-        keys: [
-          { name: 'title',      weight: 3 },
-          { name: 'categories', weight: 1 },
-          { name: 'summary',    weight: 1 },
-        ],
-        threshold: 0.35,
-        includeScore: true,
-        minMatchCharLength: 2,
-      });
-      var q = new URLSearchParams(window.location.search).get('q') || '';
-      var input = document.getElementById('search-input-page');
-      if (q) { input.value = q; doSearch(q); }
-      else { displayBrowse(); }
-    })
-    .catch(function() {
-      document.getElementById('search-status').textContent = 'Search index could not be loaded.';
-    });
-
-  function slugify(s) {
-    return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-  }
-
-  function esc(s) {
-    var d = document.createElement('div');
-    d.textContent = String(s || '');
-    return d.innerHTML;
-  }
-
-  /* title-case with acronym map — frontmatter category casing is inconsistent */
-  var UPPER = {pm:1,seo:1,diy:1,rv:1,roi:1,llc:1,ui:1,ux:1,api:1,hvac:1,ac:1};
-  function tc(s) {
-    return String(s || '').replace(/\w+/g, function(w) {
-      var lw = w.toLowerCase();
-      return UPPER[lw] ? w.toUpperCase() : w.charAt(0).toUpperCase() + lw.slice(1);
-    });
-  }
-
-  function displayBrowse() {
-    var statusEl  = document.getElementById('search-status');
-    var resultsEl = document.getElementById('search-results');
-    statusEl.textContent = '';
-
-    /* build category map */
-    var cats = {};
-    allData.forEach(function(item) {
-      if (item.kind === 'page') return;
-      var cat = (item.categories && item.categories.length) ? item.categories[0] : 'General';
-      if (!cats[cat]) cats[cat] = [];
-      cats[cat].push(item);
-    });
-
-    /* sort articles within each category by date */
-    Object.keys(cats).forEach(function(cat) {
-      cats[cat].sort(function(a, b) { return new Date(b.date) - new Date(a.date); });
-    });
-
-    /* sort categories by count desc */
-    var sorted = Object.keys(cats).sort(function(a, b) { return cats[b].length - cats[a].length; });
-
-    /* category sections */
-    resultsEl.innerHTML = '<div class="posts-body">' + sorted.map(function(cat) {
-      var articles = cats[cat];
-      var lead = articles[0];
-      var tiles = articles.slice(1, 4);
-
-      var leadHtml =
-        '<a href="' + esc(lead.url) + '" class="cat-lead">' +
-          (lead.image ? '<div class="cat-lead-img"><img src="' + esc(lead.image) + '" alt="' + esc(lead.title) + '" loading="lazy"></div>' : '') +
-          '<div class="cat-lead-body">' +
-            '<span class="cat-lead-topic">' + esc(tc(cat)) + '</span>' +
-            '<h3 class="cat-lead-title">' + esc(lead.title) + '</h3>' +
-            '<p class="cat-lead-excerpt">' + esc(lead.summary || '') + '</p>' +
-            '<div class="cat-lead-meta">' +
-              '<span>' + esc(lead.date || '') + '</span>' +
-              (lead.readingtime ? '<span>' + lead.readingtime + ' min read</span>' : '') +
-              '<span class="cat-lead-cta">Read article →</span>' +
-            '</div>' +
-          '</div>' +
-        '</a>';
-
-      var tilesHtml = tiles.length
-        ? '<div class="cat-tiles">' + tiles.map(function(t) {
-            return '<a href="' + esc(t.url) + '" class="cat-tile">' +
-              (t.image ? '<div class="cat-tile-img"><img src="' + esc(t.image) + '" alt="' + esc(t.title) + '" loading="lazy"></div>' : '') +
-              '<div class="cat-tile-body">' +
-                '<h4 class="cat-tile-title">' + esc(t.title) + '</h4>' +
-                (t.readingtime ? '<span class="cat-tile-meta">' + t.readingtime + ' min read</span>' : '') +
-              '</div>' +
-            '</a>';
-          }).join('') + '</div>'
-        : '';
-
-      return '<div class="cat-section" id="cat-' + slugify(cat) + '">' +
-        '<div class="cat-section-header">' +
-          '<h2 class="cat-section-name">' + esc(tc(cat)) + '</h2>' +
-          '<span class="cat-section-count">' + articles.length + ' articles</span>' +
-          '<a href="/categories/' + slugify(cat) + '/" class="cat-view-all">View all →</a>' +
-        '</div>' +
-        '<div class="cat-layout">' + leadHtml + tilesHtml + '</div>' +
-      '</div>';
-    }).join('') + '</div>';
-  }
-
+(function(){
+  var fuse=null,input=document.getElementById('dw-sq'),status=document.getElementById('dw-sstatus'),list=document.getElementById('dw-sresults'),browse=document.getElementById('dw-sbrowse');
+  function esc(s){var t=document.createElement('textarea');t.innerHTML=String(s||'');var d=document.createElement('div');d.textContent=t.value;return d.innerHTML}
+  var read=[];try{read=JSON.parse(localStorage.getItem('dw-read')||'[]')}catch(e){}
+  var all=[];
   function find(q){
     var w=q.toLowerCase().split(/\s+/).filter(Boolean),seen={};
-    var hits=allData.filter(function(d){var h=(' '+d.title+' '+(d.categories||[]).join(' ')+' '+d.summary).toLowerCase();return w.every(function(x){return h.indexOf(' '+x)>-1})})
+    var hits=all.filter(function(d){var h=(' '+d.title+' '+(d.categories||[]).join(' ')+' '+d.summary).toLowerCase();return w.every(function(x){return h.indexOf(' '+x)>-1})})
       .map(function(d){var t=' '+d.title.toLowerCase();return{item:d,n:w.filter(function(x){return t.indexOf(' '+x)>-1}).length+(d.kind==='page'?.5:0)}})
       .sort(function(a,b){return b.n-a.n});
     hits.forEach(function(h){seen[h.item.url]=1});
     return hits.concat(fuse.search(q).filter(function(r){return !seen[r.item.url]}));
   }
-
-  function doSearch(query) {
-    var statusEl  = document.getElementById('search-status');
-    var resultsEl = document.getElementById('search-results');
-    query = (query || '').trim();
-
-    if (!query) {
-      statusEl.textContent = '';
-      resultsEl.innerHTML  = '';
-      displayBrowse();
-      return;
-    }
-
-    if (!fuse) { statusEl.textContent = 'Loading…'; return; }
-
-    var results = find(query).slice(0, 12);
-    statusEl.textContent = results.length
-      ? results.length + ' result' + (results.length !== 1 ? 's' : '') + ' for "' + query + '"'
-      : '';
-
-    if (!results.length) {
-      resultsEl.innerHTML = '<p class="search-no-results">Nothing found for "<strong>' + esc(query) + '</strong>". Try a different term.</p>';
-      return;
-    }
-
-    resultsEl.innerHTML = '<div class="search-results-grid">' + results.map(function(r) {
-      var item = r.item;
-      var cat  = (item.categories && item.categories.length) ? item.categories[0] : '';
-      return '<a href="' + esc(item.url) + '" class="article-card">' +
-        (item.image ? '<div class="article-card-image"><img src="' + esc(item.image) + '" alt="' + esc(item.title) + '" loading="lazy"></div>' : '') +
-        '<div class="article-card-body">' +
-          (cat ? '<span class="article-cat">' + esc(tc(cat)) + '</span>' : '') +
-          '<h2 class="article-title">' + esc(item.title) + '</h2>' +
-          '<p class="article-excerpt">' + esc(item.summary || '') + '</p>' +
-          '<div class="article-meta"><span>' + esc(item.date || '') + '</span>' +
-            (item.readingtime ? '<span>' + item.readingtime + ' min read</span>' : '') +
-            '<span class="card-read-more">Read more →</span></div>' +
-        '</div>' +
-      '</a>';
-    }).join('') + '</div>';
+  function run(q){
+    q=(q||'').trim();
+    if(!q){status.textContent='';list.innerHTML='';browse.hidden=false;return}
+    if(!fuse){status.textContent='Loading the index…';return}
+    var r=find(q).slice(0,15);
+    browse.hidden=r.length>0;
+    status.textContent=r.length?r.length+(r.length===1?' guide':' guides')+' for “'+q+'”':'No guides matched “'+q+'”. Try a shorter phrase, or browse a topic below.';
+    list.innerHTML=r.map(function(x){var it=x.item,p=new URL(it.url,location.href).pathname;return '<li class="'+(read.indexOf(p)>-1?'is-read':'')+'"><time>'+esc(it.date)+'</time><div><a href="'+esc(it.url)+'">'+esc(it.title)+'</a><p>'+esc(it.summary)+'</p></div><svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg></li>'}).join('');
   }
-
-  document.getElementById('search-input-page').addEventListener('input', function() {
-    var q = this.value;
-    history.replaceState(null, '', q ? '/search/?q=' + encodeURIComponent(q) : '/search/');
-    if (q) { doSearch(q); } else { displayBrowse(); }
-  });
-
-  document.getElementById('search-form-page').addEventListener('submit', function(e) {
-    e.preventDefault();
-  });
+  fetch('/index.json').then(function(r){return r.json()}).then(function(data){
+    all=data;
+    fuse=new Fuse(data,{keys:[{name:'title',weight:3},{name:'categories',weight:1},{name:'summary',weight:1}],threshold:0.35,minMatchCharLength:2});
+    var q=new URLSearchParams(location.search).get('q')||'';
+    if(q){input.value=q}
+    run(q);
+  }).catch(function(){status.textContent='The search index could not be loaded. Browse a topic below.'});
+  input.addEventListener('input',function(){var q=this.value;history.replaceState(null,'',q?'/search/?q='+encodeURIComponent(q):'/search/');run(q)});
+  document.getElementById('dw-sform').addEventListener('submit',function(e){e.preventDefault();run(input.value)});
 })();
 </script>
 {{ end }}

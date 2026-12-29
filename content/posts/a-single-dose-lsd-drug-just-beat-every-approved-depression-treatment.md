@@ -26,7 +26,7 @@ DT120, an LSD-based drug for depression and anxiety, is not FDA approved and can
 
 DT120 is a tablet form of lysergide, another name for LSD, that dissolves in the mouth. Its maker is Definium Therapeutics.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">DT120 is not FDA approved and can't be prescribed.</li><li style="margin:5px 0">In one company-reported trial of 149 adults with major depression, 24% of those given DT120 were in remission at week 6, compared with 3% given placebo.</li><li style="margin:5px 0">People can often tell whether they got a psychedelic, which can affect how much better they report feeling.</li><li style="margin:5px 0">The depression trial didn't compare DT120 with any approved antidepressant.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>DT120 is not FDA approved and can't be prescribed.</li><li>In one company-reported trial of 149 adults with major depression, 24% of those given DT120 were in remission at week 6, compared with 3% given placebo.</li><li>People can often tell whether they got a psychedelic, which can affect how much better they report feeling.</li><li>The depression trial didn't compare DT120 with any approved antidepressant.</li></ul></div>
 
 ## What the depression trial found
 

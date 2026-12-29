@@ -3,7 +3,7 @@ title: "Counseling for Divorce and Separation: Types and How to Get Help"
 date: 2026-07-13T16:08:56.633039+00:00
 description: "Separation counseling can mean several things. Compare couples, individual, co-parenting and child therapy, and see what research shows."
 image: "/img/heroes/3958379.jpg"
-categories: ["Life Events"]
+categories: ["Relationship"]
 tags: ["couples therapy", "family therapy", "children"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
@@ -24,7 +24,7 @@ draft: false
 ---
 Separation counseling can mean couples therapy while you're deciding, joint sessions to help you part with less conflict, or individual therapy for yourself. To choose, start with the question you most need answered right now.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The right kind of separation counseling depends on whether you're still deciding, working out how to part, recovering, or worried about a child.</li><li style="margin:5px 0">Couples therapy has good evidence for improving relationship satisfaction, but that doesn't tell you whether to stay together.</li><li style="margin:5px 0">An online divorce program reduced anxiety and depression symptoms in a large Danish trial.</li><li style="margin:5px 0">If you're afraid of your partner, seek help on your own before agreeing to any joint session.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>The right kind of separation counseling depends on whether you're still deciding, working out how to part, recovering, or worried about a child.</li><li>Couples therapy has good evidence for improving relationship satisfaction, but that doesn't tell you whether to stay together.</li><li>An online divorce program reduced anxiety and depression symptoms in a large Danish trial.</li><li>If you're afraid of your partner, seek help on your own before agreeing to any joint session.</li></ul></div>
 
 ## Which kind of help fits your question
 

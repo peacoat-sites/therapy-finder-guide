@@ -29,7 +29,7 @@ The best therapy modality for you depends mostly on what you're struggling with,
 
 That's the short version. The longer one matters because people often pick a modality from a list of acronyms, then feel like they failed when it doesn't click. Often the problem was the match, or the therapist, or the timing. Not you.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Match the modality to the problem: CBT for anxiety, trauma-focused therapy for PTSD, DBT for intense emotions.</li><li style="margin:5px 0">The therapeutic relationship predicts outcomes about as well as the specific method for many conditions.</li><li style="margin:5px 0">Give a new therapist roughly 3 to 5 sessions before deciding it's a poor fit.</li><li style="margin:5px 0">Many therapists blend approaches, so ask how they'd treat your specific concern.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Match the modality to the problem: CBT for anxiety, trauma-focused therapy for PTSD, DBT for intense emotions.</li><li>The therapeutic relationship predicts outcomes about as well as the specific method for many conditions.</li><li>Give a new therapist roughly 3 to 5 sessions before deciding it's a poor fit.</li><li>Many therapists blend approaches, so ask how they'd treat your specific concern.</li></ul></div>
 
 ## Start with the problem, not the label
 

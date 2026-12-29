@@ -4,7 +4,7 @@ date: 2026-06-16T18:21:35.435534+00:00
 draft: false
 description: "A partial hospitalization program (PHP) is daytime mental health treatment, usually 5 to 6 hours, Monday to Friday, with you sleeping at home each night."
 image: "/img/heroes/5711032.jpg"
-categories: ["Level of Care"]
+categories: ["Therapy Types"]
 tags: ["therapy types", "crisis support"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"

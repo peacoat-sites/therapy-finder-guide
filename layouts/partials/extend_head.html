@@ -32,12 +32,12 @@
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
-{{ with .Params.image }}<meta property="og:image" content="{{ . }}">{{ end }}
+{{ with .Params.image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
 <!-- Twitter Card -->
 <meta name="twitter:card" content="{{ if .Params.image }}summary_large_image{{ else }}summary{{ end }}">
 <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
 <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-{{ with .Params.image }}<meta name="twitter:image" content="{{ . }}">{{ end }}
+{{ with .Params.image }}<meta name="twitter:image" content="{{ . | absURL }}">{{ end }}
 
 {{- /* consent v1 (2026-12-10): honor the cookie banner's Decline before ads or analytics load */ -}}
 <script>try{if(localStorage.getItem('cookie_consent')==='declined'){(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1}}catch(e){}</script>
@@ -162,16 +162,4 @@
 }
 </script>
 {{- end }}
-
-{{/* title-font */}}
-<style>:root{--serif:'Crimson Pro', Georgia, serif}.post-title{letter-spacing:-.01em}</style>
-<style>
-.hero-authority, .post-hero {
-  --hero-c1: {{ .Site.Params.hero_color_1 | default "#0f172a" }};
-  --hero-c2: {{ .Site.Params.hero_color_2 | default "#1e3a8a" }};
-  --hero-c3: {{ .Site.Params.hero_color_3 | default "#c9a84c" }};
-  --hero-c4: {{ .Site.Params.hero_color_4 | default "#1a2744" }};
-}
-</style>
-<!-- Hero gradient CSS variables from config (2026-07-05) -->
-{{ partial "modern.html" . }}
+{{ if .IsHome }}<link rel="stylesheet" href="/css/home.css?v={{ now.Unix }}">{{ end }}

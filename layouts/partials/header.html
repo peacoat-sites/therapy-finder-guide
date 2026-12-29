@@ -1,23 +1,42 @@
-<header class="site-header">
-  <div class="header-inner">
-    <a href="/" class="site-logo">
-      {{ partial "brand-mark.html" . }}
-      {{- $t1 := .Site.Params.logo_text_1 | default .Site.Params.logo_text -}}
-      {{- $t2 := .Site.Params.logo_text_2 -}}
-      <span class="site-logo-text">{{- $t1 -}}{{- if $t2 }}<em>{{ $t2 }}</em>{{ end -}}</span>
-    </a>
-    <form class="site-search" action="/search/" method="get" role="search">
-      <input type="search" name="q" class="search-input" placeholder="Search articles…" aria-label="Search articles" autocomplete="off">
-      <button type="submit" class="search-btn" aria-label="Search">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+{{- $ui := site.Data.site_ui -}}
+{{- $n := len (where site.RegularPages "Section" "posts") -}}
+{{- $ph := printf "Search %d+ guides" (mul (div $n 10) 10) -}}
+<a class="dw-skip" href="#main">Skip to content</a>
+{{- with $ui.notice }}
+<p class="dw-notice">{{ . | safeHTML }}</p>
+{{- end }}
+<header class="dw-top">
+  <div class="dw-top-in">
+    <a href="/" class="dw-mark" aria-label="{{ site.Title }}, home">{{ index $ui.brand 0 }} <span>{{ index $ui.brand 1 }}</span></a>
+    <button class="dw-menu-btn" type="button" aria-expanded="false" aria-controls="dw-nav">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="1.8"/></svg>
+      <span>Menu</span>
+    </button>
+    <nav class="dw-nav" id="dw-nav" aria-label="Main">
+      <form class="dw-search dw-nav-search" action="/search/" method="get" role="search">
+        <label class="dw-sr" for="dw-q-m">Search guides</label>
+        <input id="dw-q-m" type="search" name="q" placeholder="{{ $ph }}" autocomplete="off">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+      </form>
+      {{- range $ui.nav }}
+      <a href="{{ .url }}">{{ .label }}</a>
+      {{- end }}
+      {{ partial "tools-menu.html" . }}
+      {{- if not $ui.no_about }}
+      <a href="/about/">About</a>
+      {{- end }}
+    </nav>
+    <form class="dw-search" action="/search/" method="get" role="search">
+      <label class="dw-sr" for="dw-q">Search guides</label>
+      <input id="dw-q" type="search" name="q" placeholder="{{ $ph }}" autocomplete="off">
+      <button type="submit" aria-label="Search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.5 15.5L21 21"/></svg>
       </button>
     </form>
-    <nav class="site-nav">
-      {{ partial "tools-menu.html" . }}
-      <a href="/types-of-therapy-compared/">Therapy Types</a>
-      <a href="/about/">About</a>
-      <a href="/contact/">Contact</a>
-    </nav>
-    <button class="nav-toggle" aria-label="Menu">&#9776;</button>
   </div>
 </header>
+<script>
+(function(){var b=document.querySelector('.dw-menu-btn'),n=document.getElementById('dw-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));n.classList.toggle('is-open',!o)})})();
+</script>

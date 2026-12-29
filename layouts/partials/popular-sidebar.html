@@ -2,18 +2,12 @@
 {{- range partialCached "related-list.html" . .RelPermalink -}}{{- $skip = $skip | append .RelPermalink -}}{{- end -}}
 {{- $list := first 8 (where (partialCached "popular-posts.html" site "all") "RelPermalink" "not in" $skip) -}}
 {{- with $list -}}
-<div class="widget">
-  <div class="widget-title">{{ if partialCached "pop-scores.html" site "pop" }}Popular guides{{ else }}More guides{{ end }}</div>
-  <div class="related-articles">
-    {{- range . -}}
-    <a href="{{ .Permalink }}" class="ra-card">
-      {{ if .Params.image }}<img src="{{ .Params.image }}" alt="{{ .Title }}" class="ra-thumb" loading="lazy" />{{ end }}
-      <div class="ra-body">
-        <h4 class="ra-title">{{ .Title }}</h4>
-        <span class="ra-time">{{ .ReadingTime }} min read</span>
-      </div>
-    </a>
+<section class="dw-aside-sec">
+  <h2>{{ if partialCached "pop-scores.html" site "pop" }}Most read{{ else }}More guides{{ end }}</h2>
+  <ol class="dw-aside-num">
+    {{- range $i, $p := . -}}
+    <li data-path="{{ $p.RelPermalink }}"><span>{{ printf "%02d" (add $i 1) }}</span><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></li>
     {{- end -}}
-  </div>
-</div>
+  </ol>
+</section>
 {{- end -}}

@@ -8,7 +8,7 @@ author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 
-Every field has its jargon, and therapy and mental health care is worse than most. This glossary covers the 37 terms that come up again and again in our guides and in the questions readers send us. Definitions are short on purpose: enough to unblock you, with links to deeper guides throughout the site when you want the full story.
+Every field has its jargon, and therapy and mental health care is worse than most. This glossary covers the 37 terms that come up again and again in our guides. Definitions are short on purpose: enough to unblock you, with links to deeper guides throughout the site when you want the full story.
 
 ### Anxiety
 

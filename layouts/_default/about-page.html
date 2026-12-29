@@ -1,126 +1,22 @@
 {{ define "main" }}
-{{ $slug := .Params.author_slug }}
-
-{{ if $slug }}
-<div class="about-hero">
-  <div class="about-photo-wrap">
-    <img class="about-photo" src="/img/authors/{{ $slug }}.jpg" alt="{{ .Params.person_name | default .Params.author_name }}"
-         onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="about-photo-fallback" aria-hidden="true">{{ substr (.Params.person_name | default .Params.author_name) 0 1 | upper }}</div>
-  </div>
-  {{ with .Params.person_name }}<div class="about-name">{{ . }}</div>{{ end }}
+{{- $body := trim (string .Content) " \r\n" -}}
+{{- $title := .Title -}}
+{{- if hasPrefix $body "<h2" -}}
+  {{- with findRESubmatch `(?s)^<h2[^>]*>(.*?)</h2>` $body 1 -}}{{- $title = index (index . 0) 1 | plainify | htmlUnescape -}}{{- end -}}
+  {{- $body = replaceRE `(?s)^<h2[^>]*>.*?</h2>` "" $body 1 -}}
+{{- end -}}
+<div class="dw-page">
+  <header class="dw-sheet-head">
+    <div class="dw-art-tb">
+      {{ if gt .Lastmod.Year 2000 }}<span class="dw-tbc"><small>Updated</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>{{ end }}
+    </div>
+    <div class="dw-art-main">
+      <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Home</a></nav>
+      <h1 class="dw-h1">{{ $title }}</h1>
+    </div>
+  </header>
+  <article class="dw-page-body dw-prose">
+    {{ $body | safeHTML }}
+  </article>
 </div>
-{{ end }}
-
-<article class="about-content">
-  <div class="about-wrap">
-    {{ if and (hasPrefix (trim (string .Content) " \r\n") "<h2") (not (in (string .Content) "<h1")) }}{{ replaceRE "(?s)^(\\s*)<h2([^>]*)>(.*?)</h2>" "$1<h1$2>$3</h1>" .Content 1 | safeHTML }}{{ else }}{{ .Content }}{{ end }}
-  </div>
-</article>
-
-<style>
-.about-hero {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 18px;
-  padding: 60px 24px 40px;
-  background: var(--bg, #fff);
-}
-
-.about-name {
-  font-family: var(--serif);
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--heading, #1e293b);
-  text-align: center;
-}
-
-.about-photo-wrap {
-  flex-shrink: 0;
-}
-
-.about-photo {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  object-fit: cover;
-  display: block;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
-}
-
-.about-photo-fallback {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  background: var(--accent, #4338ca);
-  color: #fff;
-  font-size: 4rem;
-  font-weight: 800;
-  display: none;
-  align-items: center;
-  justify-content: center;
-}
-
-.about-content {
-  max-width: 780px;
-  margin: 0 auto;
-  padding: 0 24px 80px;
-}
-
-.about-wrap {
-  font-size: 0.97rem;
-  line-height: 1.82;
-  color: var(--text, #334155);
-}
-
-.about-wrap h1,
-.about-wrap h2 {
-  margin: 32px 0 18px;
-  font-weight: 700;
-  color: var(--heading, #1e293b);
-}
-
-.about-wrap h1 {
-  font-size: 1.8rem;
-}
-
-.about-wrap h2 {
-  font-size: 1.3rem;
-}
-
-.about-wrap p {
-  margin: 0 0 18px;
-}
-
-.about-wrap ul,
-.about-wrap ol {
-  margin: 0 0 18px 24px;
-}
-
-.about-wrap li {
-  margin: 0 0 8px;
-}
-
-@media (max-width: 600px) {
-  .about-hero {
-    padding: 40px 24px 30px;
-  }
-
-  .about-photo,
-  .about-photo-fallback {
-    width: 140px;
-    height: 140px;
-  }
-
-  .about-photo-fallback {
-    font-size: 2.8rem;
-  }
-
-  .about-content {
-    padding: 0 24px 60px;
-  }
-}
-</style>
 {{ end }}

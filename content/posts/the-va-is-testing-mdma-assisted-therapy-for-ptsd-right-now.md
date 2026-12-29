@@ -26,7 +26,7 @@ VA is running a clinical trial to find out whether MDMA-assisted therapy is safe
 
 If you're interested, ask your VA provider about the study and look up its number, NCT07118839, on ClinicalTrials.gov.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">VA's trial plans to enroll about 80 veterans who have both PTSD and alcohol use disorder, with sites tied to Rhode Island and Connecticut.</li><li style="margin:5px 0">Everyone in the trial gets the same therapy, but half get a full dose of MDMA and half get a low dose.</li><li style="margin:5px 0">MDMA isn't approved to treat PTSD, and VA will only consider using it outside research if the FDA approves it.</li><li style="margin:5px 0">You don't have to wait for this study to ask VA about proven PTSD treatment.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>VA's trial plans to enroll about 80 veterans who have both PTSD and alcohol use disorder, with sites tied to Rhode Island and Connecticut.</li><li>Everyone in the trial gets the same therapy, but half get a full dose of MDMA and half get a low dose.</li><li>MDMA isn't approved to treat PTSD, and VA will only consider using it outside research if the FDA approves it.</li><li>You don't have to wait for this study to ask VA about proven PTSD treatment.</li></ul></div>
 
 ## Trial facts at a glance
 

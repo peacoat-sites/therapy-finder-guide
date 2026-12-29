@@ -1,109 +1,40 @@
 {{ define "main" }}
-
-{{/* Sort categories by article count descending; preserve display name casing from frontmatter */}}
-{{ $catList := slice }}
-{{ range $name, $pages := .Site.Taxonomies.categories }}
-  {{ $display := replace $name "-" " " | title }}
-  {{ with index $pages.Pages 0 }}
-    {{ range .Params.categories }}
-      {{ if eq (. | urlize) $name }}{{ $display = . | title }}{{ end }}
-    {{ end }}
-  {{ end }}
-  {{/* Fix acronyms that title-case incorrectly */}}
-  {{ $display = replace $display "Pm " "PM " }}{{ $display = replace $display "Seo " "SEO " }}
-  {{ $display = replace $display "Diy " "DIY " }}{{ $display = replace $display "Rv " "RV " }}
-  {{ $display = replace $display "Roi " "ROI " }}{{ $display = replace $display "Llc " "LLC " }}
-  {{ $display = replace $display "Ui " "UI " }}{{ $display = replace $display "Ux " "UX " }}
-  {{ $display = replace $display "Api " "API " }}{{ $display = replace $display "Hvac " "HVAC " }}
-  {{ $display = replace $display "Ac " "AC " }}
-  {{ $display = strings.TrimRight " " $display }}
-  {{ if hasSuffix $display " Pm" }}{{ $display = printf "%s PM" (strings.TrimSuffix " Pm" $display) }}{{ end }}
-  {{ if hasSuffix $display " Rv" }}{{ $display = printf "%s RV" (strings.TrimSuffix " Rv" $display) }}{{ end }}
-  {{ $catList = $catList | append (dict "name" $name "display" $display "pages" $pages "count" (len $pages)) }}
-{{ end }}
-{{ $catList = sort $catList "count" "desc" }}
-
-<section class="posts-section">
-
-  <div class="posts-hero">
-    <div class="posts-hero-inner">
-      <p class="section-label">All Articles</p>
-      <h1 class="posts-hero-title">Browse by Topic</h1>
+{{- $cats := slice -}}
+{{- range $name, $tax := .Site.Taxonomies.categories -}}{{- if ne $name "trending" -}}{{- $cats = $cats | append (dict "name" $name "label" (partial "topic-label.html" $name) "pages" $tax.Pages "count" (len $tax.Pages)) -}}{{- end -}}{{- end -}}
+{{- $cats = sort $cats "count" "desc" -}}
+<div class="dw-page dw-listpage">
+  <header class="dw-sheet-head">
+    <div class="dw-art-tb">
+      <span class="dw-tbc"><small>Guides</small>{{ len .Pages }}</span>
+      <span class="dw-tbc"><small>Topics</small>{{ len $cats }}</span>
     </div>
-    {{/* Quick-jump topic nav — sorted by count */}}
-    <nav class="posts-topic-nav" aria-label="Jump to topic">
-      {{ range $catList }}
-      {{ if ge .count 1 }}
-      <a href="#cat-{{ .name | urlize }}" class="posts-topic-pill">{{ .display }}</a>
-      {{ end }}
-      {{ end }}
-    </nav>
-  </div>
-
-  <div class="posts-body">
-    {{ range $catList }}
-    {{ $catName := .name }}
-    {{ $catDisplay := .display }}
-    {{ $sorted := .pages.Pages.ByPublishDate.Reverse }}
-    {{ if ge (len $sorted) 1 }}
-
-    <div class="cat-section" id="cat-{{ $catName | urlize }}">
-
-      <div class="cat-section-header">
-        <h2 class="cat-section-name">{{ $catDisplay }}</h2>
-        <span class="cat-section-count">{{ len $sorted }} articles</span>
-        <a href="/categories/{{ $catName | anchorize }}/" class="cat-view-all">View all &rarr;</a>
+    <div class="dw-art-main">
+      <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Home</a></nav>
+      <h1 class="dw-h1">Every guide, by topic</h1>
+      <p class="dw-lede">Each topic lists its newest guides first. Jump to a topic or search for a specific question.</p>
+      <nav class="dw-jump" aria-label="Jump to topic">
+        {{ range $cats }}<a href="#t-{{ .name | anchorize }}">{{ .label }}<span>{{ .count }}</span></a>{{ end }}
+      </nav>
+    </div>
+  </header>
+  <div class="dw-page-body">
+    {{ range $cats }}
+    <section class="dw-listblock" id="t-{{ .name | anchorize }}" aria-labelledby="h-{{ .name | anchorize }}">
+      <div class="dw-listblock-head">
+        <h2 id="h-{{ .name | anchorize }}">{{ .label }}</h2>
+        <a href="/categories/{{ .name | anchorize }}/">All {{ .count }} {{ lower (.label | htmlUnescape) }} guides</a>
       </div>
-
-      <div class="cat-layout">
-
-        {{/* Lead card: most recent article in this category */}}
-        {{ with index $sorted 0 }}
-        <a href="{{ .Permalink }}" class="cat-lead">
-          {{ if .Params.image }}
-          <div class="cat-lead-img">
-            <img src="{{ .Params.image }}" alt="{{ .Title }}" loading="lazy">
-          </div>
-          {{ end }}
-          <div class="cat-lead-body">
-            {{ if .Params.categories }}
-            <span class="cat-lead-topic">{{ index .Params.categories 0 }}</span>
-            {{ end }}
-            <h3 class="cat-lead-title">{{ .Title }}</h3>
-            <p class="cat-lead-excerpt">{{ .Summary | plainify | truncate 200 }}</p>
-            <div class="cat-lead-meta">
-              <span>{{ .PublishDate.Format "Jan 2, 2006" }}</span>
-              <span>{{ .ReadingTime }} min read</span>
-              <span class="cat-lead-cta">Read article &rarr;</span>
-            </div>
-          </div>
-        </a>
+      <ol class="dw-rowlist dw-rowlist-compact">
+        {{ range first 8 .pages.ByPublishDate.Reverse }}
+        <li data-path="{{ .RelPermalink }}">
+          <time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate.Format "Jan 2, 2006" }}</time>
+          <div><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+          <svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg>
+        </li>
         {{ end }}
-
-        {{/* Compact tiles: next 3 articles */}}
-        <div class="cat-tiles">
-          {{ range after 1 (first 4 $sorted) }}
-          <a href="{{ .Permalink }}" class="cat-tile">
-            {{ if .Params.image }}
-            <div class="cat-tile-img">
-              <img src="{{ .Params.image }}" alt="{{ .Title }}" loading="lazy">
-            </div>
-            {{ end }}
-            <div class="cat-tile-body">
-              <h4 class="cat-tile-title">{{ .Title }}</h4>
-              <span class="cat-tile-meta">{{ .ReadingTime }} min read</span>
-            </div>
-          </a>
-          {{ end }}
-        </div>
-
-      </div>{{/* end cat-layout */}}
-
-    </div>{{/* end cat-section */}}
-
+      </ol>
+    </section>
     {{ end }}
-    {{ end }}
-  </div>{{/* end posts-body */}}
-
-</section>
+  </div>
+</div>
 {{ end }}

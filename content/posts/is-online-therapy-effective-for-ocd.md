@@ -30,7 +30,7 @@ Yes, [online therapy](/online-therapy-vs-in-person/) works for OCD, as long as i
 That distinction is the whole game, so most of this article is about how to tell the difference.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">ERP delivered by video has performed comparably to in-person ERP in clinical trials.</li><li style="margin:5px 0">The therapist's training in ERP matters more than whether you meet online or in an office.</li><li style="margin:5px 0">General talk therapy and reassurance-focused sessions can make OCD worse, in any format.</li><li style="margin:5px 0">Online care may be harder in severe OCD, active suicidal thoughts, or when you have no private space.</li><li style="margin:5px 0">Ask any prospective therapist how they conduct exposures before you book.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>ERP delivered by video has performed comparably to in-person ERP in clinical trials.</li><li>The therapist's training in ERP matters more than whether you meet online or in an office.</li><li>General talk therapy and reassurance-focused sessions can make OCD worse, in any format.</li><li>Online care may be harder in severe OCD, active suicidal thoughts, or when you have no private space.</li><li>Ask any prospective therapist how they conduct exposures before you book.</li></ul></div>
 
 
 ## What "effective" means here

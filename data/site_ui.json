@@ -1,0 +1,89 @@
+{
+ "name": "Therapy Finder Guide",
+ "brand": [
+  "Therapy Finder",
+  "Guide"
+ ],
+ "notice": "In crisis? <a href=\"tel:988\">Call</a> or <a href=\"sms:988\">text 988</a>, any time.",
+ "no_about": true,
+ "nav": [
+  {
+   "label": "Find a therapist",
+   "url": "/categories/finding-help/"
+  },
+  {
+   "label": "Cost",
+   "url": "/categories/cost--access/"
+  },
+  {
+   "label": "Types of therapy",
+   "url": "/categories/therapy-types/"
+  },
+  {
+   "label": "Conditions",
+   "url": "/categories/conditions/"
+  },
+  {
+   "label": "All guides",
+   "url": "/posts/"
+  }
+ ],
+ "foot_links": [
+  {
+   "label": "Crisis help",
+   "url": "/988-suicide-and-crisis-lifeline-how-it-works/"
+  }
+ ],
+ "foot_note": "General information, not medical advice. A licensed professional can help with your own situation.",
+ "tool_rules": [
+  {
+   "re": "cost|insurance|afford|sliding|\\bpay|low-cost|reimburs|fsa|in-network|medicaid|tricare",
+   "url": "/therapy-cost-calculator/"
+  },
+  {
+   "re": "depress|postpartum",
+   "url": "/phq9-depression-screening/"
+  },
+  {
+   "re": "anxi|worry|panic|phobia",
+   "url": "/gad7-anxiety-screening/"
+  },
+  {
+   "re": "first (therapy )?session|first appointment|cry in",
+   "url": "/first-therapy-session-checklist/"
+  },
+  {
+   "re": "\\bcbt|cognitive|thought|perfection|journal",
+   "url": "/cbt-thought-record-worksheet/"
+  },
+  {
+   "re": "shortage|online therapy|telehealth|waitlist",
+   "url": "/therapist-shortage-by-state/"
+  }
+ ],
+ "tool_by_category": {
+  "Therapy Types": "/which-therapy-type/",
+  "Conditions": "/which-therapy-type/",
+  "Finding Help": "/first-therapy-session-checklist/",
+  "Getting Started": "/first-therapy-session-checklist/",
+  "Relationship": "/first-therapy-session-checklist/",
+  "Specialized": "/first-therapy-session-checklist/",
+  "Cost & Access": "/therapy-cost-calculator/"
+ },
+ "fonts_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Sans+3:ital,wght@0,400..700;1,400&display=swap",
+ "tokens": {
+  "--dw-paper-2": "#f4f1f9",
+  "--dw-tint": "#efeaf7",
+  "--dw-ink": "#3a2c47",
+  "--dw-red": "#6b4f93",
+  "--dw-red-2": "#54416a",
+  "--dw-grey": "#5d5168",
+  "--dw-faint": "#e6e1ec",
+  "--dw-line": "#d3cbdd",
+  "--dw-track": "#efeaf7",
+  "--dw-r": "12px",
+  "--dw-sans": "\"Bricolage Grotesque\",system-ui,-apple-system,\"Segoe UI\",sans-serif",
+  "--dw-serif": "\"Source Sans 3\",system-ui,-apple-system,\"Segoe UI\",sans-serif"
+ },
+ "extra_css": "/* Therapy Finder Guide: three doors */\n.dw-notice{margin:0;background:var(--dw-ink);color:#fff;text-align:center;font:400 16px/1.4 var(--dw-sans);padding:9px 16px}\n.dw-notice a{font-weight:600;text-underline-offset:.18em}\n.dw-mark{font-size:21px;font-weight:700}.dw-mark span{color:inherit}\n.dw-top{border-bottom-color:var(--dw-faint)}\n.dw-nav>a,.nav-tools-btn{font-weight:500;font-size:16px;padding:12px 11px}\n.dw-search{width:220px;border-radius:10px}\n.dw-btn{border-color:var(--dw-ink);border-width:1.5px}.dw-btn:hover{background:var(--dw-red-2);border-color:var(--dw-red-2)}\n.dw-art,.dw-sheet-head,.dw-page>.dw-sheet-head{border:0;background:var(--dw-tint);border-radius:20px;padding:0;overflow:hidden}\n.dw-art-tb,.dw-tbc{border-color:#d8cfe6}\n.dw-h1{font-weight:700;letter-spacing:-.022em}\n.dw-prose h2,.dw-faq h2,.dw-related h2,.dw-listblock h2{font-weight:700;letter-spacing:-.015em}\n.dw-foot{max-width:none;margin:72px 0 0;background:var(--dw-ink);color:#fff}\n.dw-foot-in{background:none;max-width:var(--dw-max);margin:0 auto;border:0;border-radius:0;padding:36px 20px 30px}\n.dw-foot .dw-tb+.dw-tb,.dw-foot .dw-tb-cell,.dw-foot .dw-tb-wide{border-color:#ffffff30}\n.dw-foot .dw-tb-cell{border-right:0;font-size:16px;gap:10px}\n.dw-foot .dw-tb-cell a,.dw-foot .dw-tb-name{color:#fff}.dw-foot .dw-tb small,.dw-foot .dw-tb-cell p{color:#ffffffcc}\n.dw-foot .dw-tb-cell a:hover{text-decoration-color:#fff}\n"
+}

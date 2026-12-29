@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Explore the key differences between inpatient and outpatient mental health treatment to help you choose the right level of care for your needs and recovery goal"
 image: "/img/heroes/6129211.jpg"
-categories: ["Level of Care"]
+categories: ["Therapy Types"]
 tags: ["therapy types", "crisis support"]
 slug: "inpatient-vs-outpatient-mental-health-treatment"
 affiliate_disclosure: true

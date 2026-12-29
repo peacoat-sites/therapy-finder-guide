@@ -1,39 +1,18 @@
-{{ $tools := .Site.Data.tools }}
-{{ if $tools }}
-  {{ $hay := lower (printf "%s %s %s" .Title (delimit (.Params.categories | default slice) " ") (delimit (.Params.tags | default slice) " ")) }}
-  {{ $best := false }}{{ $bestScore := 0 }}
-  {{ $self := .RelPermalink }}
-  {{ range $tools }}
-    {{ $score := 0 }}
-    {{ if eq (strings.TrimSuffix "/" .url) (strings.TrimSuffix "/" $self) }}{{ $score = -100 }}{{ end }}
-    {{ range (.match | default slice) }}
-      {{ if in $hay . }}{{ $score = add $score 1 }}{{ end }}
-    {{ end }}
-    {{ if gt $score $bestScore }}{{ $bestScore = $score }}{{ $best = . }}{{ end }}
-  {{ end }}
-  {{ $title := "" }}{{ with $best }}{{ $title = .label }}{{ end }}
-  {{ with and $best (site.GetPage (strings.TrimSuffix "/" $best.url)) }}{{ $title = replaceRE `\s*[:,(].*$` "" .Title }}{{ end }}
-  {{ if $best }}
-  <aside class="rt-card" aria-label="Related tool">
-    <div class="rt-ic" aria-hidden="true">{{ $best.icon }}</div>
-    <div class="rt-main">
-      <span class="rt-kicker">Free tool</span>
-      <div class="rt-title">{{ $title }}</div>
-      <p class="rt-sub">{{ $best.desc | default "A free interactive tool. Get results tailored to your situation in under a minute." }}</p>
-    </div>
-    <a href="{{ $best.url }}" class="rt-cta">Open tool &rarr;</a>
-  </aside>
-  <style>
-  .rt-card{display:flex;align-items:center;gap:16px;margin:34px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}
-  .rt-ic{font-size:1.9rem;line-height:1;flex-shrink:0}
-  .rt-main{flex:1;min-width:0}
-  .rt-kicker{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#4338ca)}
-  .rt-title{font-size:1.12rem;font-weight:700;margin:2px 0 3px;color:var(--heading,#1e293b)}
-  .rt-sub{font-size:.85rem;color:var(--muted,#64748b);margin:0;line-height:1.5}
-  .rt-card a.rt-cta{flex-shrink:0;display:inline-block;padding:10px 17px;border-radius:8px;background:var(--accent,#4338ca);color:#fff;font-size:.85rem;font-weight:600;text-decoration:none;white-space:nowrap}
-  .rt-card a.rt-cta:visited{color:#fff}
-  .rt-card a.rt-cta:hover{opacity:.92;color:#fff;text-decoration:none}
-  @media(max-width:560px){.rt-card{flex-wrap:wrap}.rt-cta{width:100%;text-align:center}}
-  </style>
-  {{ end }}
-{{ end }}
+{{- $ui := site.Data.site_ui -}}
+{{- $t := lower .Title -}}
+{{- $cat := index (.Params.categories | default (slice "")) 0 -}}
+{{- $url := "" -}}
+{{- range $ui.tool_rules -}}{{- if and (not $url) (findRE .re $t) -}}{{- $url = .url -}}{{- end -}}{{- end -}}
+{{- if not $url -}}{{- $url = index ($ui.tool_by_category | default dict) $cat | default "" -}}{{- end -}}
+{{- $desc := "" -}}{{- $title := "" -}}
+{{- range site.Data.tools -}}{{- if eq .url $url -}}{{- $desc = .desc -}}{{- $title = .label -}}{{- end -}}{{- end -}}
+{{- if and $url (ne $url .RelPermalink) $title -}}
+<aside class="dw-panel dw-panel-tool" aria-label="Related tool">
+  <div>
+    <small>Free tool</small>
+    <h2 class="dw-panel-title">{{ $title }}</h2>
+    <p>{{ $desc }}</p>
+  </div>
+  <a href="{{ $url }}" class="dw-btn">Open the tool</a>
+</aside>
+{{- end -}}

@@ -1,0 +1,478 @@
+{
+ "cost--access": {
+  "h1": "Work out how to pay for therapy",
+  "intro": "Estimate what therapy could cost you, then compare ways to pay for it or lower the price. Start with any insurance or workplace benefit you already have.",
+  "tool_heading": "What will therapy cost you?",
+  "list_heading": "Ways to pay less for therapy",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Health insurance",
+    "text": "Many plans cover therapy, but your costs and rules depend on the specific plan. Call the number on your card to ask about your copay, deductible, prior approval and which in-network therapists are taking new patients.",
+    "url": "/does-insurance-cover-therapy/"
+   },
+   {
+    "name": "TRICARE",
+    "text": "TRICARE covers outpatient therapy with authorized providers. Referral rules and costs depend on your plan and beneficiary category, and active duty members should start with their military clinic.",
+    "url": "/does-tricare-cover-therapy-sessions/"
+   },
+   {
+    "name": "Out-of-network reimbursement",
+    "text": "Some plans, often PPOs, pay back part of the fee for a therapist outside their network. You usually pay upfront and send your insurer a superbill, which is an itemized receipt.",
+    "url": "/out-of-network-therapy-reimbursement/"
+   },
+   {
+    "name": "Employee assistance program (EAP)",
+    "text": "If your employer offers an EAP, you may be able to get free, confidential, short-term counseling. Ask how many sessions are covered and what happens when they run out.",
+    "url": "/free-or-low-cost-therapy-options/"
+   },
+   {
+    "name": "Community health centers",
+    "text": "These clinics set fees based on income and see people without insurance. Ask whether therapy is offered on site or through a referral.",
+    "url": "/federally-qualified-health-center-therapy/"
+   },
+   {
+    "name": "Certified community behavioral health clinics",
+    "text": "These clinics must serve people seeking mental health or substance use care regardless of ability to pay, though care is not necessarily free. If you are in crisis, call or text 988 without waiting for an appointment.",
+    "url": "/community-mental-health-center-access/"
+   },
+   {
+    "name": "Sliding scale fees",
+    "text": "Some therapists and clinics lower the fee based on your financial situation. You may need to ask, so say what you can afford and agree on a price before you start.",
+    "url": "/sliding-scale-therapy-how-does-it-work/"
+   },
+   {
+    "name": "Open Path Collective",
+    "text": "This nonprofit network is for people in financial need who lack adequate coverage. It lists a $65 one-time membership fee and individual sessions at $40 to $70.",
+    "url": "/free-or-low-cost-therapy-options/"
+   },
+   {
+    "name": "FSA or HSA",
+    "text": "You can generally use these pre-tax accounts to pay for therapy with a licensed professional that treats a mental health condition. Check with your plan administrator if you are unsure whether a service qualifies.",
+    "url": "/fsa-hsa-for-therapy-costs/"
+   }
+  ],
+  "meta": "Estimate your therapy cost and compare ways to pay, including insurance, TRICARE, EAPs, sliding scale fees, community clinics and FSA or HSA funds."
+ },
+ "therapy-types": {
+  "h1": "Compare types of therapy",
+  "intro": "You can use this to compare common types of therapy and decide which ones to ask a therapist about. A licensed professional can assess what fits you, and if you are in crisis, call or text 988.",
+  "list_heading": "Common approaches",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Cognitive behavioral therapy (CBT)",
+    "text": "You learn to notice and question unhelpful thoughts and change the behaviors that keep a problem going. It is a common place to start for anxiety and is also used for depression.",
+    "url": "/cbt-worksheets-explained/"
+   },
+   {
+    "name": "Exposure therapy",
+    "text": "A form of CBT in which you face feared things in planned steps with support. Anxiety can rise for a while, so pacing matters and a trained therapist should guide it.",
+    "url": "/can-exposure-therapy-make-anxiety-worse/"
+   },
+   {
+    "name": "Dialectical behavior therapy (DBT)",
+    "text": "DBT grew out of CBT and balances accepting intense emotions with changing behavior. It was designed for borderline personality disorder, including when self-harm is a concern.",
+    "url": "/cbt-vs-dbt-whats-the-difference/"
+   },
+   {
+    "name": "Acceptance and commitment therapy (ACT)",
+    "text": "Instead of arguing with difficult thoughts, you practice making room for them while acting on what matters to you. It may suit you if fighting anxious thoughts has left you feeling stuck.",
+    "url": "/acceptance-and-commitment-therapy-act/"
+   },
+   {
+    "name": "EMDR",
+    "text": "You briefly focus on an upsetting memory while following movements, sounds or taps. Its main use is treating PTSD, and support for other concerns is less settled.",
+    "url": "/what-is-emdr-therapy-used-for/"
+   },
+   {
+    "name": "Psychodynamic therapy",
+    "text": "You explore how earlier experiences and relationship patterns may shape what you feel now. The conversation is open-ended, usually without set homework.",
+    "url": "/psychodynamic-therapy-vs-cognitive-behavioral-therapy/"
+   },
+   {
+    "name": "Person-centered therapy",
+    "text": "You set the direction while the therapist listens with empathy, honesty and acceptance. It tends to suit concerns about self-worth and identity.",
+    "url": "/humanistic-therapy-rogers-approach/"
+   },
+   {
+    "name": "Mindfulness-based cognitive therapy (MBCT)",
+    "text": "A group course that teaches you to notice and step back from thoughts. It is mainly meant to help prevent depression from returning in people who have had several episodes and are currently well.",
+    "url": "/what-is-mindfulness-based-cognitive-therapy/"
+   },
+   {
+    "name": "Schema therapy",
+    "text": "A longer-term therapy that works on deep patterns often rooted in unmet childhood needs. Its strongest evidence is for borderline personality disorder.",
+    "url": "/schema-therapy-explained/"
+   }
+  ],
+  "compare": {
+   "caption": "Types of therapy by common use, session activity and typical length",
+   "columns": [
+    "Therapy",
+    "Often used for",
+    "What you do in sessions",
+    "Typical length"
+   ],
+   "rows": [
+    [
+     "CBT",
+     "Anxiety, depression, OCD, PTSD",
+     "Question thoughts and practice new behaviors",
+     "Often 12 to 20 sessions, sometimes longer"
+    ],
+    [
+     "Exposure therapy",
+     "Phobias, OCD, panic, social anxiety, PTSD",
+     "Face feared things in planned steps",
+     "Varies by problem and plan"
+    ],
+    [
+     "DBT",
+     "Borderline personality disorder, self-harm",
+     "Build skills; full programs include individual and group",
+     "For BPD, may be a year or longer"
+    ],
+    [
+     "ACT",
+     "Anxiety",
+     "Practice acceptance, mindfulness and values-based action",
+     "Varies, so ask your therapist"
+    ],
+    [
+     "EMDR",
+     "PTSD",
+     "Process memories with movements, sounds or taps",
+     "Often 6 to 12 sessions for a single event"
+    ],
+    [
+     "Psychodynamic",
+     "Depression, long-standing relationship or identity patterns",
+     "Explore patterns through open conversation",
+     "Six months to a few years, or shorter versions"
+    ],
+    [
+     "Person-centered",
+     "Self-worth, identity, grief, life changes",
+     "Lead the conversation while the therapist reflects",
+     "No fixed end date"
+    ],
+    [
+     "MBCT",
+     "Preventing depression relapse",
+     "Meditate, discuss and practice at home",
+     "Eight weeks"
+    ],
+    [
+     "Schema therapy",
+     "Personality disorders, long-standing patterns",
+     "Use imagery, chair exercises and behavior change",
+     "Often 50 to 100+ sessions for complex cases"
+    ]
+   ]
+  },
+  "meta": "Compare CBT, DBT, ACT, EMDR and other types of therapy by what they're used for, what sessions involve and how long they may take."
+ },
+ "finding-help": {
+  "h1": "Find a therapist or support",
+  "intro": "Start here to decide where to look for therapy or support and which kind of professional to contact. Before you book with a therapist, check that the person holds a current license in your state.",
+  "list_heading": "Where to look",
+  "ordered": false,
+  "items": [
+   {
+    "name": "988 Suicide and Crisis Lifeline",
+    "text": "If you're in crisis or emotional distress, call or text 988 for free, confidential support at any hour. If a life is in immediate danger, call 911.",
+    "url": "/988-suicide-and-crisis-lifeline-how-it-works/"
+   },
+   {
+    "name": "Your insurance plan",
+    "text": "Ask your insurer for mental health providers in your plan's network. Lists can be out of date, so confirm with both the therapist's office and the insurer.",
+    "url": "/insurance-network-therapy-providers/"
+   },
+   {
+    "name": "A primary care provider",
+    "text": "This is a good first stop if you aren't sure what's wrong or whom to see. A provider can check for physical causes and refer you to a mental health professional.",
+    "url": "/therapist-vs-psychologist-vs-psychiatrist/"
+   },
+   {
+    "name": "Employee assistance program (EAP)",
+    "text": "If your employer has one, it may offer free, confidential assessment, short-term counseling and referrals. Ask what's included and what happens when the short-term counseling ends.",
+    "url": "/how-to-find-a-therapist/"
+   },
+   {
+    "name": "Community and training clinics",
+    "text": "Community mental health centers and university training clinics may offer lower-cost care. Ask about fees, income-based pricing and waitlists.",
+    "url": "/community-mental-health-center-access/"
+   },
+   {
+    "name": "SAMHSA National Helpline",
+    "text": "Call 1-800-662-4357 at any hour for free, confidential treatment referrals, or search FindTreatment.gov yourself. The helpline does not provide counseling.",
+    "url": "/free-mental-health-resources-and-hotlines/"
+   },
+   {
+    "name": "Culturally focused directories",
+    "text": "Some directories help you search for therapists by background, language or identity. Treat a listing as a lead, then ask about the person's experience, license, openings and fees.",
+    "url": "/culturally-competent-therapy/"
+   },
+   {
+    "name": "Online therapy",
+    "text": "You can use a subscription platform or see a local therapist who offers video. Check your insurance, the total cost, the format and the privacy settings before you sign up.",
+    "url": "/best-online-therapy-platforms/"
+   },
+   {
+    "name": "Free online support groups",
+    "text": "Peer groups let you connect with people who have had similar experiences. They can add support, but they aren't therapy or crisis care.",
+    "url": "/free-mental-health-support-groups-online/"
+   }
+  ],
+  "compare": {
+   "caption": "Kinds of mental health professionals. Titles and rules vary by state.",
+   "columns": [
+    "Professional",
+    "Typical training",
+    "Consider for",
+    "Can prescribe medication"
+   ],
+   "rows": [
+    [
+     "Psychologist",
+     "Doctorate (PhD or PsyD)",
+     "Psychological testing, diagnosis and therapy",
+     "Usually not; some states allow it with extra training"
+    ],
+    [
+     "Licensed counselor (such as LPC)",
+     "Master's degree",
+     "Talk therapy",
+     "No"
+    ],
+    [
+     "Marriage and family therapist (LMFT)",
+     "Master's degree",
+     "Relationship or family concerns, also individual therapy",
+     "No"
+    ],
+    [
+     "Clinical social worker (such as LCSW)",
+     "Master's in social work",
+     "Therapy, plus help connecting with services",
+     "No"
+    ],
+    [
+     "Psychiatrist",
+     "Medical degree and psychiatry residency",
+     "Medication questions and psychiatric evaluation",
+     "Yes"
+    ],
+    [
+     "Psychiatric nurse practitioner",
+     "Advanced nursing degree with psychiatric focus",
+     "Assessment, diagnosis and therapy",
+     "In some states"
+    ]
+   ]
+  },
+  "meta": "Find a therapist or support: where to look, what each option offers, and how types of mental health professionals compare."
+ },
+ "relationship": {
+  "h1": "Get help with a relationship",
+  "intro": "You're here to find support for a relationship with a partner, an ex or your family. Start with what's happening now, then choose the kind of help that fits and who should attend.",
+  "list_heading": "Choose the help that fits your situation",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Couples or marriage counseling",
+    "text": "You and your partner work with a therapist on how you relate to each other. It can help many couples, but results depend partly on timing, commitment and fit with the therapist.",
+    "url": "/does-marriage-counseling-actually-work/"
+   },
+   {
+    "name": "Emotionally Focused Therapy (EFT)",
+    "text": "EFT helps you spot the painful pattern between you and share the feelings and needs underneath it. It has modest research support, and you can ask a therapist what EFT training they've completed.",
+    "url": "/emotionally-focused-therapy-eft/"
+   },
+   {
+    "name": "Gottman Method",
+    "text": "This structured couples approach starts with an assessment, then works on friendship, conflict and shared meaning. Its research support is also modest, so it may help but isn't a sure thing.",
+    "url": "/gottman-method-couples-therapy/"
+   },
+   {
+    "name": "Premarital counseling",
+    "text": "Before marrying, you can talk through money, children, family, intimacy and how you handle disagreements. A licensed therapist or a faith-based program may offer it.",
+    "url": "/premarital-counseling-benefits/"
+   },
+   {
+    "name": "Separation and divorce counseling",
+    "text": "You might attend together to part with less conflict, or on your own to cope and decide what comes next. When you call, say which of these you want.",
+    "url": "/counseling-for-divorce-and-separation/"
+   },
+   {
+    "name": "Co-parenting therapy",
+    "text": "This helps separated parents work as a parenting team, with a focus on communication and decisions about the children. You don't need to become friends or agree on why the relationship ended.",
+    "url": "/co-parenting-therapy/"
+   },
+   {
+    "name": "Family therapy for conflict with a teen",
+    "text": "A therapist works on the patterns between family members instead of treating the teen as the only problem. A teen with depression, anxiety or trauma may also need individual care from a licensed professional.",
+    "url": "/family-therapy-for-parent-teen-conflict/"
+   },
+   {
+    "name": "Blended family therapy",
+    "text": "This addresses stepfamily strains such as loyalty conflicts, stepparent roles and tension with an ex. Starting with the couple is often useful, and it helps to ask for a therapist with stepfamily training.",
+    "url": "/therapy-for-blended-families/"
+   },
+   {
+    "name": "Private help if you feel unsafe",
+    "text": "If a partner threatens, hurts or controls you, contact a therapist or domestic violence advocate on your own before any joint session. Call 911 if you're in immediate danger, or call or text 988 if you're in a crisis.",
+    "url": "/counseling-for-divorce-and-separation/"
+   }
+  ],
+  "meta": "Find help for couples, separation, co-parenting, teen conflict or blended families, and learn when to seek private support first."
+ },
+ "getting-started": {
+  "h1": "Get ready to start therapy",
+  "intro": "You're here to set up therapy or get more out of it once it begins. These steps help you decide what kind of help to look for, what to ask and when to make a change.",
+  "list_heading": "Steps from first search to follow-up",
+  "ordered": true,
+  "items": [
+   {
+    "name": "Name what you want help with",
+    "text": "Describe what is happening, such as worry, poor sleep or conflict, to help narrow which approaches to ask about; a licensed professional can tell whether a diagnosis applies. If you're thinking about suicide or are in crisis, call or text 988 now.",
+    "url": "/what-therapy-modality-is-best-for-me/"
+   },
+   {
+    "name": "Contact a therapist",
+    "text": "You can reach out to a therapist directly or ask a primary care provider for a referral. On the first call, say what has been troubling you and ask about the next opening.",
+    "url": "/how-to-find-a-therapist/"
+   },
+   {
+    "name": "Check what you will pay",
+    "text": "Before booking, ask whether the therapist takes your insurance, what the fee is, how long each session lasts and whether there is a sliding scale. If cost is a barrier, look into free or low-cost options.",
+    "url": "/free-or-low-cost-therapy-options/"
+   },
+   {
+    "name": "Ask what stays private",
+    "text": "Therapy is confidential with some exceptions, including imminent danger to yourself or others, abuse of a child or vulnerable adult, and certain court orders. Rules vary by state, so ask your therapist to explain the limits before you share sensitive details.",
+    "url": "/how-confidential-is-therapy/"
+   },
+   {
+    "name": "Prepare for the first session",
+    "text": "Jot down why you're coming, what you've noticed, any past treatment and a few questions of your own. The first visit is usually for getting to know your situation and seeing whether the therapist is a good fit.",
+    "url": "/what-to-expect-first-therapy-session/"
+   },
+   {
+    "name": "Keep notes between sessions",
+    "text": "A few lines about what happened and how you felt can help you choose what to discuss next time. If writing leaves you feeling worse, stop, and tell a therapist or doctor if it keeps happening.",
+    "url": "/journaling-between-therapy-sessions/"
+   },
+   {
+    "name": "Check whether it is helping",
+    "text": "Look for small changes, such as pausing before you react or handling a hard moment differently. If you feel stuck or worse, raise it directly with your therapist.",
+    "url": "/how-to-know-if-therapy-is-working/"
+   },
+   {
+    "name": "Switch therapists if the fit is wrong",
+    "text": "If you keep feeling judged, misunderstood or stuck after talking it over, it's reasonable to look for someone else. Decide what you want to be different before you search again.",
+    "url": "/when-to-switch-therapists/"
+   }
+  ],
+  "meta": "Steps for starting therapy: find a therapist, check costs, understand privacy, prepare for your first session and see whether it is helping."
+ },
+ "specialized": {
+  "h1": "Find therapy that fits your situation",
+  "intro": "Use this page to find a starting point for your child, your teen or yourself, and to decide what to ask a provider. If anyone is in crisis, call or text 988, or call 911 if there is immediate danger.",
+  "list_heading": "Choose who needs support",
+  "ordered": false,
+  "items": [
+   {
+    "name": "A child you're concerned about",
+    "text": "Start with your child's pediatrician if a worrying behavior or emotion lasts weeks or longer, causes distress, or gets in the way at home, school or with friends. A licensed child mental health professional can evaluate what is going on.",
+    "url": "/child-therapy-guide-for-parents/"
+   },
+   {
+    "name": "Parent-Child Interaction Therapy (PCIT)",
+    "text": "A therapist coaches you live as you interact with your child, typically ages 2 to 7. Ask about it for frequent tantrums, aggression, defiance or trouble managing emotions.",
+    "url": "/parent-child-interaction-therapy/"
+   },
+   {
+    "name": "Play therapy",
+    "text": "Play helps children express problems they may not be able to talk about. One form, child-centered play therapy, is designed for ages 3 to 10 and has some research support, so compare it with other options for your child's concern.",
+    "url": "/play-therapy-for-children/"
+   },
+   {
+    "name": "Therapy for a teen",
+    "text": "Options include cognitive behavioral therapy, interpersonal therapy, family counseling and group therapy, sometimes with medication from a qualified prescriber. Get an evaluation to guide the choice, and ask about privacy and consent before starting.",
+    "url": "/teen-therapy-options/"
+   },
+   {
+    "name": "Care for first responders",
+    "text": "Look for a licensed clinician with emergency services experience and ask which trauma treatments they use. If your department offers an employee assistance program, ask whether its counselors have worked with first responders.",
+    "url": "/therapy-for-first-responders/"
+   },
+   {
+    "name": "Care for health care workers",
+    "text": "You can use an employee assistance program or see a therapist outside your health system, and physicians have a dedicated support line. Check privacy limits, and read your licensing board's current questions if your license is a concern.",
+    "url": "/therapy-for-healthcare-workers/"
+   },
+   {
+    "name": "LGBTQ-affirming therapy",
+    "text": "Affirming is not a certification, so a directory label alone may not tell you much. Ask a therapist about their training and their experience with concerns like yours.",
+    "url": "/therapy-for-lgbtq-affirming-counselors/"
+   }
+  ],
+  "meta": "Find therapy for a child or teen, first responders, health care workers or LGBTQ adults, and learn what to ask before you start."
+ },
+ "conditions": {
+  "h1": "Find therapy for what you're facing",
+  "intro": "Pick the concern closest to yours to see which kind of therapy or first step to ask about, even if you don't have a diagnosis. If you are thinking about suicide or harming yourself, call or text 988, and call 911 if there is immediate danger.",
+  "list_heading": "Choose your main concern",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Anxiety and worry",
+    "text": "A short questionnaire called the GAD-7 can help you describe your symptoms to a provider, though it can't diagnose you. Cognitive behavioral therapy (CBT) is one common treatment to ask about.",
+    "url": "/gad7-anxiety-screening/"
+   },
+   {
+    "name": "Depression and low mood",
+    "text": "Most main therapy types have performed about similarly in studies of adults, so look for a licensed provider you're comfortable with who uses a tested approach. Ask a health care provider about medication too, especially if symptoms are moderate or severe.",
+    "url": "/therapy-for-depression/"
+   },
+   {
+    "name": "Panic attacks",
+    "text": "CBT designed for panic disorder is usually the first choice and includes safely practicing feared body sensations with a therapist. Get a medical check as well, since symptoms like chest pain or shortness of breath can have physical causes.",
+    "url": "/therapy-for-panic-attacks/"
+   },
+   {
+    "name": "Unwanted thoughts and compulsions (OCD)",
+    "text": "Exposure and response prevention (ERP) is the therapy with the most support for OCD. Ask any therapist whether they have specific training in it, because general CBT training is not the same.",
+    "url": "/therapy-for-ocd/"
+   },
+   {
+    "name": "Grief after a death",
+    "text": "Grief usually eases without mental health treatment, but you can seek support at any point. See a licensed professional if it stays intense or keeps disrupting daily life.",
+    "url": "/therapy-for-grief-and-loss/"
+   },
+   {
+    "name": "Alcohol or drug use",
+    "text": "Start with an assessment by a health care provider, or call SAMHSA's National Helpline at 1-800-662-4357 for free, confidential referrals. Talk with a provider before cutting back on alcohol, because withdrawal can be dangerous.",
+    "url": "/therapy-for-addiction/"
+   },
+   {
+    "name": "Eating and body image",
+    "text": "The right care depends on whether this is everyday dissatisfaction, body dysmorphic disorder or an eating disorder, and a qualified professional can tell them apart. Changes in eating, such as skipping meals, call for a prompt medical checkup.",
+    "url": "/therapy-for-body-image-issues/"
+   },
+   {
+    "name": "Ongoing trouble sleeping",
+    "text": "CBT for insomnia (CBT-I) works on the thoughts and habits that keep you awake. It is recommended as the first treatment for chronic insomnia, and a provider can help you check whether it suits you.",
+    "url": "/therapy-for-insomnia-cbt-i/"
+   },
+   {
+    "name": "Work stress and burnout",
+    "text": "If rest alone hasn't helped, skills-based therapy such as CBT can work on patterns like perfectionism and overwork. A licensed therapist can also check whether depression or anxiety is part of the picture.",
+    "url": "/therapy-for-work-stress-and-burnout/"
+   }
+  ],
+  "meta": "Find therapy options and first steps for anxiety, depression, panic, OCD, grief, substance use, eating concerns, sleep problems and burnout."
+ }
+}

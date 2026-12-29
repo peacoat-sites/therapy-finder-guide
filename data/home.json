@@ -1,0 +1,196 @@
+{
+ "doors": [
+  {
+   "id": "need",
+   "label": "Do I need therapy?",
+   "left": "30.000%",
+   "width": "7.578%",
+   "center": "33.75%",
+   "size": "1319.59% 324.32%",
+   "pos": "32.460% 44.980%",
+   "right": false
+  },
+  {
+   "id": "find",
+   "label": "How do I find someone?",
+   "left": "46.719%",
+   "width": "7.578%",
+   "center": "50.55%",
+   "size": "1319.59% 324.32%",
+   "pos": "50.549% 44.980%",
+   "right": false
+  },
+  {
+   "id": "cost",
+   "label": "What will it cost?",
+   "left": "63.984%",
+   "width": "6.953%",
+   "center": "67.34%",
+   "size": "1438.20% 324.32%",
+   "pos": "68.766% 44.980%",
+   "right": true
+  }
+ ],
+ "need": [
+  {
+   "label": "anxiety",
+   "say": "anxiety"
+  },
+  {
+   "label": "depression",
+   "say": "depression"
+  },
+  {
+   "label": "trauma",
+   "say": "trauma"
+  },
+  {
+   "label": "grief",
+   "say": "grief after a loss"
+  },
+  {
+   "label": "my relationship",
+   "say": "my relationship"
+  },
+  {
+   "label": "burnout",
+   "say": "burnout from work"
+  },
+  {
+   "label": "my child",
+   "say": "my child"
+  },
+  {
+   "label": "a mix of things",
+   "say": "a mix of things I'm still working out"
+  }
+ ],
+ "pay": [
+  {
+   "label": "my insurance",
+   "say": "Do you take my insurance, and are you in network?"
+  },
+  {
+   "label": "my own money",
+   "say": "What do you charge per session, and can I have a written estimate?"
+  },
+  {
+   "label": "as little as possible",
+   "say": "Do you offer a sliding scale, and are there reduced-fee spots open?"
+  },
+  {
+   "label": "an FSA or HSA",
+   "say": "What do you charge, and can you give me an itemized receipt?"
+  }
+ ],
+ "meet": [
+  {
+   "label": "by video",
+   "say": "Do you offer video sessions, and are you licensed in my state?"
+  },
+  {
+   "label": "in person",
+   "say": "Where is your office, and what times do you have open?"
+  },
+  {
+   "label": "either way",
+   "say": "Do you see people in person, by video, or both?"
+  }
+ ],
+ "prices": [
+  {
+   "amount": "$143.26",
+   "what": "Average private session without insurance",
+   "note": "2024 study of 175,083 listed providers",
+   "url": "/how-much-does-therapy-cost-without-insurance/"
+  },
+  {
+   "amount": "$40 to $70",
+   "what": "Individual session through Open Path",
+   "note": "After a one-time $65 fee, if you qualify",
+   "url": "/sliding-scale-therapy-how-does-it-work/"
+  },
+  {
+   "amount": "By income",
+   "what": "Community health centers",
+   "note": "You don't need insurance",
+   "url": "/federally-qualified-health-center-therapy/"
+  },
+  {
+   "amount": "Free",
+   "what": "Short-term counseling through work",
+   "note": "If your employer has an assistance program",
+   "url": "/free-or-low-cost-therapy-options/"
+  }
+ ],
+ "types": [
+  {
+   "name": "CBT",
+   "do": "Noticing and changing the thoughts and habits that keep a problem going",
+   "used": "Anxiety, depression, OCD",
+   "url": "/cbt-worksheets-explained/"
+  },
+  {
+   "name": "DBT",
+   "do": "Skills for intense emotions, often taught in a group",
+   "used": "Emotions that feel out of control, BPD",
+   "url": "/cbt-vs-dbt-whats-the-difference/"
+  },
+  {
+   "name": "EMDR",
+   "do": "Working through a memory while following a movement or sound",
+   "used": "PTSD",
+   "url": "/what-is-emdr-therapy-used-for/"
+  },
+  {
+   "name": "ACT",
+   "do": "Making room for hard feelings and acting on what matters to you",
+   "used": "Anxiety, chronic pain",
+   "url": "/acceptance-and-commitment-therapy-act/"
+  },
+  {
+   "name": "Psychodynamic",
+   "do": "Open-ended talk about patterns and where they come from",
+   "used": "Relationships, patterns that repeat",
+   "url": "/psychodynamic-therapy-vs-cognitive-behavioral-therapy/"
+  },
+  {
+   "name": "Couples",
+   "do": "Sessions with both partners",
+   "used": "Conflict, distance, big decisions",
+   "url": "/emotionally-focused-therapy-eft/"
+  }
+ ],
+ "tools": [
+  {
+   "url": "/gad7-anxiety-screening/",
+   "name": "Anxiety check",
+   "text": "The GAD-7, seven questions"
+  },
+  {
+   "url": "/phq9-depression-screening/",
+   "name": "Depression check",
+   "text": "The PHQ-9, nine questions"
+  },
+  {
+   "url": "/which-therapy-type/",
+   "name": "Which type of therapy",
+   "text": "Five questions, then types to ask about"
+  },
+  {
+   "url": "/therapy-cost-calculator/",
+   "name": "Cost calculator",
+   "text": "Per session and per month"
+  },
+  {
+   "url": "/first-therapy-session-checklist/",
+   "name": "First session checklist",
+   "text": "What to bring and what to ask"
+  },
+  {
+   "url": "/cbt-thought-record-worksheet/",
+   "name": "Thought record",
+   "text": "A CBT worksheet you fill in here"
+  }
+ ]
+}

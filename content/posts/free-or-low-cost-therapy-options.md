@@ -26,7 +26,7 @@ To find free or low-cost therapy, start with any insurance or workplace benefit 
 
 If you're in crisis or thinking about suicide, call or text 988. Call 911 if there's immediate danger.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Check your insurance, possible Medicaid eligibility, and any employee assistance program before paying out of pocket.</li><li style="margin:5px 0">Community health centers charge based on income, and certified community behavioral health clinics serve people regardless of insurance status.</li><li style="margin:5px 0">Open Path lists individual sessions at $40 to $70 after a one-time $65 membership fee for people who qualify.</li><li style="margin:5px 0">Calling several places and joining more than one waitlist gives you more chances at an opening.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Check your insurance, possible Medicaid eligibility, and any employee assistance program before paying out of pocket.</li><li>Community health centers charge based on income, and certified community behavioral health clinics serve people regardless of insurance status.</li><li>Open Path lists individual sessions at $40 to $70 after a one-time $65 membership fee for people who qualify.</li><li>Calling several places and joining more than one waitlist gives you more chances at an opening.</li></ul></div>
 
 ## Which options to try first
 

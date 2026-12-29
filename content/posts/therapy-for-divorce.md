@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Discover how therapy helps during divorce. Learn costs, timelines, and what to expect from professional support through separation."
 image: "/img/heroes/7176226.jpg"
-categories: ["Life Events"]
+categories: ["Conditions"]
 tags: ["couples therapy", "cost"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
@@ -33,7 +33,7 @@ Research published in the *Journal of Divorce & Remarriage* found that roughly 4
 
 Divorce therapy isn't a luxury add-on for people who have extra time and money. For a lot of people, it's the thing that determines whether they come out of this with some functional version of themselves intact, or spend the next three years making decisions driven by grief, rage, or fear.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">~40% of divorced adults meet criteria for major depression within the first year (Journal of Divorce &amp; Remarriage).</li><li style="margin:5px 0">CBT and emotionally focused therapy (EFT) have the strongest research backing for divorce-related distress.</li><li style="margin:5px 0">Co-parenting therapy is separate from individual therapy and often more immediately effective for reducing conflict.</li><li style="margin:5px 0">Therapist cost ranges from $0 (community mental health) to $300+ per session; insurance now covers more than most people realize.</li><li style="margin:5px 0">Starting therapy before the divorce is finalized produces better outcomes than waiting until after.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>~40% of divorced adults meet criteria for major depression within the first year (Journal of Divorce &amp; Remarriage).</li><li>CBT and emotionally focused therapy (EFT) have the strongest research backing for divorce-related distress.</li><li>Co-parenting therapy is separate from individual therapy and often more immediately effective for reducing conflict.</li><li>Therapist cost ranges from $0 (community mental health) to $300+ per session; insurance now covers more than most people realize.</li><li>Starting therapy before the divorce is finalized produces better outcomes than waiting until after.</li></ul></div>
 
 ## The Biggest Mistake People Make (And It's Easy to Repeat)
 

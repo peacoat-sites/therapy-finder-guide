@@ -1,44 +1,50 @@
 <!-- ── COOKIE CONSENT BANNER ── -->
-<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" style="display:none">
-  <div class="cookie-banner-inner">
-    <p class="cookie-text">
+<div id="cookie-banner" class="dw-cookie" role="dialog" aria-label="Cookie consent" hidden>
+  <div class="dw-cookie-in">
+    <p>
       We use cookies for analytics and ads (Google Analytics and Google AdSense).
       Accept to allow them, or Decline to turn off analytics and ad personalization on this device.
-      Details are in our <a href="/privacy/" class="cookie-link">Privacy Policy</a>.
+      Details are in our <a href="/privacy/">Privacy Policy</a>.
     </p>
-    <div class="cookie-actions">
-      <button id="cookie-decline" class="cookie-btn cookie-btn-outline">Decline</button>
-      <button id="cookie-accept" class="cookie-btn cookie-btn-primary">Accept</button>
+    <div class="dw-cookie-actions">
+      <button id="cookie-decline" class="dw-btn dw-btn-2 dw-btn-sm" type="button">Decline</button>
+      <button id="cookie-accept" class="dw-btn dw-btn-sm" type="button">Accept</button>
     </div>
   </div>
 </div>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="footer-logo">{{ .Site.Params.logo_text }}</div>
-        <p>{{ .Site.Params.description }}</p>
+{{- $ui := site.Data.site_ui -}}
+<footer class="dw-foot">
+  <div class="dw-foot-in">
+    <div class="dw-tb">
+      <div class="dw-tb-cell dw-tb-wide"><span class="dw-tb-name">{{ site.Title }}</span><p>{{ .Site.Params.description }}</p></div>
+      <div class="dw-tb-cell"><small>Guides</small>
+        {{- range $ui.nav }}
+        <a href="{{ .url }}">{{ .label }}</a>
+        {{- end }}
+        <a href="/glossary/">Glossary</a>
+        {{- range $ui.foot_links }}
+        <a href="{{ .url }}">{{ .label }}</a>
+        {{- end }}
       </div>
-      <div class="footer-col">
-        <div class="footer-col-title">Explore</div>
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/about/">About</a></li>
-          <li><a href="/contact/">Contact</a></li>
-          <li><a href="/privacy/">Privacy Policy</a></li>
-          <li><a href="#" data-cookie-settings>Cookie settings</a></li>
-          <li><a href="/disclaimer/">Disclaimer</a></li>
-          <li><a href="/editorial-standards/">Editorial Standards</a></li>
-          <li><a href="/glossary/">Glossary</a></li>
-          {{ with .Site.Params.youtube_channel }}<li><a href="https://www.youtube.com/channel/{{ . }}" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="#FF0000" style="vertical-align:-2px;margin-right:4px" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>YouTube</a></li>{{ end }}
-        </ul>
+      <div class="dw-tb-cell"><small>Tools</small>
+        {{- range first 5 site.Data.tools }}
+        <a href="{{ .url }}">{{ .label }}</a>
+        {{- end }}
+      </div>
+      <div class="dw-tb-cell"><small>About</small>
+        <a href="/about/">About</a>
+        <a href="/editorial-standards/">How we write</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="#" data-cookie-settings>Cookie settings</a>
+        {{ with .Site.Params.youtube_channel }}<a href="https://www.youtube.com/channel/{{ . }}" target="_blank" rel="noopener">YouTube</a>{{ end }}
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>&copy; {{ now.Year }} {{ .Site.Title }}. All rights reserved.</p>
-      <p class="disclaimer">The information on this site is for general educational purposes only and does not constitute professional advice. Always consult a qualified professional for advice specific to your situation.</p>
-      {{ if not site.Params.hide_amazon }}<p class="affiliate-disclosure">This site participates in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. We may earn a commission on qualifying purchases at no extra cost to you.</p>{{ end }}
+    <div class="dw-tb dw-tb-notes">
+      <div class="dw-tb-cell dw-tb-wide"><p>{{ $ui.foot_note }} Every article carries one editorial-team byline. Articles are drafted with AI writing tools from public sources and pass an automated accuracy check.{{ if not site.Params.hide_amazon }} As an Amazon Associate we earn from qualifying purchases.{{ end }}</p></div>
+      <div class="dw-tb-cell"><span>&copy; {{ now.Year }} {{ .Site.Title }}</span></div>
     </div>
   </div>
 </footer>

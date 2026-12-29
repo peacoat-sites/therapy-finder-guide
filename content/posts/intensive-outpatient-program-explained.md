@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Learn how intensive outpatient programs work, what to expect during sessions, who qualifies, and how IOP compares to other levels of mental health care."
 image: "/img/heroes/5711129.jpg"
-categories: ["Level of Care"]
+categories: ["Therapy Types"]
 tags: ["therapy types", "addiction"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"

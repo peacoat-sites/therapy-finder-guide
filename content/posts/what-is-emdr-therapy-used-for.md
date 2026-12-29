@@ -27,7 +27,7 @@ EMDR (Eye Movement Desensitization and Reprocessing) is mainly used to treat pos
 
 In EMDR, you call an upsetting memory to mind while paying attention to a [back-and-forth movement or sound](https://www.ptsd.va.gov/understand_tx/emdr.asp). The aim is to process the memory so it becomes less distressing.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">PTSD is the use of EMDR with strong support.</li><li style="margin:5px 0">Research on EMDR for other conditions is less settled, so ask what evidence applies to your concern.</li><li style="margin:5px 0">You'll think about a distressing memory during sessions, but in most cases you won't have to describe it in detail.</li><li style="margin:5px 0">Ask a therapist about their EMDR training, your other options and what happens if you don't improve.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>PTSD is the use of EMDR with strong support.</li><li>Research on EMDR for other conditions is less settled, so ask what evidence applies to your concern.</li><li>You'll think about a distressing memory during sessions, but in most cases you won't have to describe it in detail.</li><li>Ask a therapist about their EMDR training, your other options and what happens if you don't improve.</li></ul></div>
 
 ## EMDR's main use is treating PTSD
 

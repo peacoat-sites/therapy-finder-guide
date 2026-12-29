@@ -1,26 +1,30 @@
 {{ define "main" }}
-<div style="max-width:640px;margin:72px auto;text-align:center;padding:0 24px">
-  <h1 style="font-size:96px;font-weight:800;color:var(--accent);margin:0;line-height:1;font-family:var(--serif);letter-spacing:-4px">404</h1>
-  <h2 style="font-size:22px;margin:18px 0 12px;color:var(--text);font-family:var(--serif)">Page Not Found</h2>
-  <p style="color:var(--muted);font-size:15px;line-height:1.7;margin:0 auto 26px;max-width:440px">
-    That page doesn't exist or may have moved. While you're here, here's something useful:
-  </p>
-  <div style="text-align:left;background:var(--surface2,#f5f2ec);border-left:4px solid var(--accent);border-radius:10px;padding:18px 22px;max-width:500px;margin:0 auto 32px;display:flex;gap:14px;align-items:flex-start">
-    <span style="font-size:22px;line-height:1.1;flex-shrink:0" aria-hidden="true">&#128161;</span>
-    <p style="margin:0;color:var(--text);font-size:14.5px;line-height:1.66">A gentle reminder: if the first therapist isn’t the right fit, that’s normal and common. Finding the right match matters far more than starting with the first name you find.</p>
-  </div>
-  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:40px">
-    <a href="/" style="display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:0.02em">&#8592; Back to Home</a>
-    <a href="/search/" style="display:inline-block;background:transparent;color:var(--accent);border:1.5px solid var(--accent);padding:11.5px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:0.02em">Search Articles</a>
-  </div>
-  {{ $posts := first 4 (where .Site.RegularPages "Section" "posts") }}
-  {{ with $posts }}
-  <div style="text-align:left;max-width:500px;margin:0 auto">
-    <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px">Popular reads</div>
-    {{ range . }}
-    <a href="{{ .RelPermalink }}" style="display:block;padding:11px 0;border-top:1px solid var(--border);color:var(--text);text-decoration:none;font-size:14.5px;font-weight:500">{{ .Title }} <span style="color:var(--accent)">&#8594;</span></a>
-    {{ end }}
-  </div>
+<div class="dw-page">
+  <header class="dw-sheet-head">
+    <div class="dw-art-tb">
+      <span class="dw-tbc"><small>Status</small>Not on file</span>
+    </div>
+    <div class="dw-art-main">
+      <h1 class="dw-h1">That page is not in the set.</h1>
+      <p class="dw-lede">It may have moved or been merged into another guide. Search for your question, or start from the homepage.</p>
+      <form class="dw-search dw-search-lg" action="/search/" method="get" role="search">
+        <label class="dw-sr" for="dw-q404">Search guides</label>
+        <input id="dw-q404" type="search" name="q" placeholder="What are you trying to find out?" autocomplete="off">
+        <button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.5 15.5L21 21"/></svg></button>
+      </form>
+      <div class="dw-actions">
+        <a class="dw-btn" href="/">Back to the index</a>
+        <a class="dw-btn dw-btn-2" href="/posts/">Browse all guides</a>
+      </div>
+    </div>
+  </header>
+  {{ with first 6 (partialCached "popular-posts.html" site "all") }}
+  <section class="dw-page-body dw-listblock" aria-labelledby="dw-pop404">
+    <h2 id="dw-pop404">Most-read guides</h2>
+    <ol class="dw-sheetlist dw-sheetlist-1">
+      {{ range $i, $p := . }}<li data-path="{{ $p.RelPermalink }}"><span class="dw-sl-n">{{ printf "%02d" (add $i 1) }}</span><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a><span class="dw-sl-cat">{{ $p.ReadingTime }} min read</span><svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg></li>{{ end }}
+    </ol>
+  </section>
   {{ end }}
 </div>
 {{ end }}

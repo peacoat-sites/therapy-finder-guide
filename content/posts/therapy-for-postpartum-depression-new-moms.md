@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Discover effective therapy options for postpartum depression to help new moms heal, regain balance, and bond with their baby during this challenging time."
 image: "/img/heroes/7176029.jpg"
-categories: ["Life Events"]
+categories: ["Conditions"]
 tags: ["depression", "parenting"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"

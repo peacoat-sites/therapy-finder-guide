@@ -3,7 +3,7 @@ title: "Mental Health Apps: Which Are Worth Using and How to Choose"
 date: 2026-06-07T15:13:07.108103+00:00
 description: "Mental health apps can ease symptoms a little. See what trials found, three free VA apps, and a checklist for judging any other app."
 image: "/img/heroes/36729380.jpg"
-categories: ["Resources"]
+categories: ["Finding Help"]
 tags: ["apps", "anxiety", "stress"]
 slug: "best-therapy-apps-for-daily-mental-health-support"
 faqs:
@@ -24,7 +24,7 @@ draft: false
 ---
 Mental health apps can help some people feel a bit better, but on average the effect is small and they aren't a replacement for care. A sensible place to start is with a free app from the Department of Veterans Affairs (VA), or with any app that can show you its evidence and clearly explain what it does with your data.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">On average, apps produce small improvements in depression and anxiety symptoms in clinical trials.</li><li style="margin:5px 0">Many people don't use an app as much as intended, so pick one you can see yourself opening again.</li><li style="margin:5px 0">PTSD Coach, Mindfulness Coach and CBT-i Coach are free VA apps, but CBT-i Coach is meant for use with a provider.</li><li style="margin:5px 0">Before trusting any other app, check its evidence, privacy policy, total cost and crisis plan.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>On average, apps produce small improvements in depression and anxiety symptoms in clinical trials.</li><li>Many people don't use an app as much as intended, so pick one you can see yourself opening again.</li><li>PTSD Coach, Mindfulness Coach and CBT-i Coach are free VA apps, but CBT-i Coach is meant for use with a provider.</li><li>Before trusting any other app, check its evidence, privacy policy, total cost and crisis plan.</li></ul></div>
 
 ## What trials say apps can do
 

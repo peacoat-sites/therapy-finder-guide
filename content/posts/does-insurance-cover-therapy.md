@@ -27,7 +27,7 @@ Often, yes. All Marketplace plans and Medicare Part B cover therapy, and many jo
 
 What you'll pay depends on your specific plan. Check the type of plan you have, then call the number on your insurance card before you book.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">All Marketplace plans must cover psychotherapy and counseling, but your costs and benefits depend on your state and plan.</li><li style="margin:5px 0">Federal parity law doesn't force every employer plan to offer mental health benefits.</li><li style="margin:5px 0">Before your first visit, call your plan and ask about your network, costs, visit limits and prior approval.</li><li style="margin:5px 0">If a claim is denied, you can ask for an internal appeal and then an independent external review.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>All Marketplace plans must cover psychotherapy and counseling, but your costs and benefits depend on your state and plan.</li><li>Federal parity law doesn't force every employer plan to offer mental health benefits.</li><li>Before your first visit, call your plan and ask about your network, costs, visit limits and prior approval.</li><li>If a claim is denied, you can ask for an internal appeal and then an independent external review.</li></ul></div>
 
 ## What federal rules require for each type of plan
 

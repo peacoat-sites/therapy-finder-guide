@@ -4,7 +4,7 @@ date: 2026-06-18T16:46:32.362340+00:00
 draft: false
 description: "Discover free mental health support groups online to connect with others, share experiences, and find emotional support from the comfort of your home."
 image: "/img/heroes/8512131.jpg"
-categories: ["Resources"]
+categories: ["Finding Help"]
 tags: ["group therapy", "online therapy", "cost"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
