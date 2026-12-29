@@ -1,8 +1,8 @@
 ---
-title: "Why You Cry in Therapy (And Why It's Actually Healthy)"
+title: "Is It Normal to Cry in Therapy? What Tears Do and Don't Mean"
 date: 2026-12-28T23:33:59.294879+00:00
 draft: false
-description: "Crying during therapy is completely normal and beneficial. Learn what it means, why it happens, and how to work through emotions with your therapist."
+description: "Yes, crying in therapy is normal, and so is not crying. See what small studies found about tears in sessions, what to do in the moment, and when to slow down."
 image: "/img/heroes/g-is-it-normal-to-cry-in-therapy.jpg"
 image_alt: ""
 categories: ["Getting Started"]
@@ -50,6 +50,16 @@ Crying isn't limited to sadness, either. Frustration, anger, relief, shame, and 
 Sometimes. Not reliably.
 
 There's a popular idea that a big cry equals a breakthrough, and that no tears means you're holding back. Neither half of that holds up. Some people make real progress without ever crying, because they process through talking, writing, anger, humor, or changes in behavior. Others cry every week and still feel stuck. Tears are one way emotion gets expressed, not a scoreboard.
+
+The research is thin, but it points the same way. These are small studies, so treat them as hints:
+
+| Study | Who took part | What it found |
+| --- | --- | --- |
+| [Interviews, 2017](https://pubmed.ncbi.nlm.nih.gov/28922008/) | 18 psychology doctoral students who had been clients themselves | They described benefits from crying as clients: a stronger relationship with the therapist, deeper work and more insight |
+| [Early sessions, 2015](https://pubmed.ncbi.nlm.nih.gov/24339383/) | 52 patients at a university clinic | Sessions with more crying felt rougher and less positive, but the bond with the therapist didn't suffer |
+| [First sessions, 2026](https://pubmed.ncbi.nlm.nih.gov/42059596/) | 58 patients at a community clinic | More crying spells went with sessions that felt harder. Longer, more intense crying went with greater improvement in anxiety symptoms |
+
+So a session where you cry can feel hard and still be useful. None of these studies shows that crying causes progress, or that you need to cry to get better.
 
 Here's a more useful way to judge progress: over weeks and months, are you understanding your patterns better, coping differently, or handling situations that used to flatten you? Those are the signals that matter. If you cry plenty but nothing shifts, that's a conversation to have with your therapist about whether the approach fits.
 
@@ -114,6 +124,9 @@ None of this replaces individualized care. A licensed professional can help you 
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): Education, support groups, and the NAMI HelpLine for people starting to look for care.
 - [SAMHSA Behavioral Health Treatment Services Locator](https://findtreatment.gov/): Federal directory for finding mental health treatment facilities and providers.
 - [988 Suicide & Crisis Lifeline](https://988lifeline.org/): Free, confidential call, text, or chat support at 988, available at any hour in the U.S.
+- [Crying in psychotherapy: The perspective of therapists and clients (2017)](https://pubmed.ncbi.nlm.nih.gov/28922008/)
+- [Patient Crying in Psychotherapy: Who Cries and Why? (2015)](https://pubmed.ncbi.nlm.nih.gov/24339383/)
+- [Patient Early Treatment Crying Experiences With Psychotherapy Process and Outcome (2026)](https://pubmed.ncbi.nlm.nih.gov/42059596/)
 - [American Psychological Association: Understanding Psychotherapy](https://www.apa.org/topics/psychotherapy): Plain-language overview of what therapy involves and how it works.
 
 
