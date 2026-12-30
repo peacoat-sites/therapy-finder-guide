@@ -13,14 +13,12 @@ faqs:
   - q: "Does Medicare cover therapy?"
     a: "Medicare Part B covers outpatient psychotherapy with certain Medicare-enrolled professionals, as state rules allow. After the Part B deductible, you generally pay 20% of the Medicare-approved amount, and hospital outpatient settings may charge more."
   - q: "Can I get therapy online or by phone?"
-    a: "Some therapists provide care at a distance. Ask whether they can see you where you live, whether your insurance covers it and how they protect your privacy."
-  - q: "Can I bring someone to a health care appointment?"
-    a: "You can consider bringing a trusted friend or relative to help take notes and remember what was said. You can also meet with the provider alone first and have them join later."
+    a: "Often, yes. The therapist generally needs a license in the state you're in during the session, or permission through an agreement between states. Our state lookup shows the rules where you live."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T21:40:00Z
+lastmod: 2026-12-30T18:00:00Z
 draft: false
 ---
 To find a therapist, decide what you want help with, gather a few names from your insurer, doctor, employer or local clinics, then contact them with the same short set of questions. Before you book, check that the person holds a current license in your state.
@@ -107,11 +105,11 @@ Keep the description short. You can share private details once you're speaking w
 
 ## Check the license with the state board
 
-Get the therapist's full legal name, license type, license number and state. Then find the state board that handles that profession. Psychologists, for example, are [licensed by state boards](https://www.nami.org/treatments-and-approaches/types-of-mental-health-professionals/).
+Ask for the therapist's full legal name, license type and license number. Then use [our state lookup](/find-help-by-state/), which links to each state's official boards for social workers, psychologists and family therapists.
 
-On the board's official website, look for a license search or verification tool. Check that the name and license type match, the status is current, and whether any disciplinary action is listed. If something is unclear or you can't find a record, contact the board before booking.
+Check that the name and license type match, the status is current, and whether any disciplinary action is listed. If something is unclear or you can't find a record, contact the board before booking.
 
-For online therapy, tell the therapist which state you'll be in during sessions and ask whether they're allowed to treat you there. The board can confirm the rule.
+For online therapy, tell the therapist which state you'll be in during sessions and ask whether they're allowed to treat you there. The [state lookup](/find-help-by-state/) covers the video rules, and the board can confirm them.
 
 ## Judge the fit after you've talked
 

@@ -19,7 +19,7 @@ faqs:
     a: "Possibly. Open Path serves people who lack insurance or whose plan doesn't provide adequate mental health benefits, and who also can't afford market rates."
   - q: "Is SAMHSA's helpline a counseling line?"
     a: "No. It's a free, confidential referral service that connects you with treatment facilities, support groups and community organizations."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T18:00:00Z
 draft: false
 ---
 To find free or low-cost therapy, start with any insurance or workplace benefit you already have, then try community clinics, training clinics and reduced-fee networks. You can contact several at once, and the script below can help.
@@ -45,7 +45,7 @@ If you're in crisis or thinking about suicide, call or text 988. Call 911 if the
 
 If you have a health plan, call the number on your card. Ask what you'd pay for outpatient therapy, whether you need approval first and which therapists are taking new patients. The guide to [whether insurance covers therapy](/does-insurance-cover-therapy/) walks through benefits calls and appeals.
 
-If you're uninsured, see whether you qualify for Medicaid or a Marketplace plan. [All Marketplace plans cover mental health and substance use services](https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/), including therapy, though your costs and benefits depend on the plan and state. Check HealthCare.gov for current enrollment deadlines.
+If you're uninsured, see whether you qualify for Medicaid or a Marketplace plan. [All Marketplace plans cover mental health and substance use services](https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/), including therapy, though your costs and benefits depend on the plan and state. Check HealthCare.gov for current enrollment deadlines, and see [whether your state has opened Medicaid to most low-income adults](/find-help-by-state/).
 
 If you already have Medicaid, find out how [the 2027 Medicaid work rules](/medicaid-cuts-are-coming-for-mental-health-care-now-what/) could affect your coverage.
 

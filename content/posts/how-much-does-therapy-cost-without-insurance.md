@@ -19,7 +19,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T18:00:00Z
 draft: false
 ---
 Therapy without insurance averaged $143.26 per session in [a 2024 study of private practice therapists](https://pubmed.ncbi.nlm.nih.gov/39301411/). You may pay more or less, and some routes cost much less, so ask for the price in writing before you start.
@@ -43,7 +43,7 @@ Twelve is only a round number for budgeting. It isn't a recommended length of tr
 
 ## What can change your price
 
-- **Where you live and who you see.** Rates depend on location and provider. You can check [session costs by state](/therapy-cost-by-state/), then confirm with individual therapists.
+- **Where you live and who you see.** Rates depend on location and provider. For a low-end comparison, look up [Medicare's session rate in your state](/find-help-by-state/), then ask individual therapists.
 - **Type of session.** Couples or family sessions may be priced differently from individual ones.
 - **Training level.** Student interns may charge less than other providers in a reduced-fee network.
 - **Session length.** A lower price may buy a shorter visit, so ask how many minutes you get.
