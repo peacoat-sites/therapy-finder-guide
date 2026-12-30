@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "How Mindfulness-Based Therapy Rewires Your Brain"
 date: 2026-05-19T18:00:39.183874+00:00
-draft: false
 description: "Discover how mindfulness-based therapy combines ancient meditation practices with modern psychology to reduce stress, anxiety, and depression effectively."
 image: "/img/heroes/6793195.jpg"
 categories: ["Therapy Types"]

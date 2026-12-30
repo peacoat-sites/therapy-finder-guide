@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "how-long-does-therapy-take"
 title: "How Long Should Therapy Sessions Be? What Works Best"
 date: 2026-11-24T23:15:42.905962+00:00
 description: "No one session length is best for everyone. See what research shows about length and frequency, and what to ask your therapist."
@@ -20,7 +22,6 @@ faqs:
   - q: "What should I do if my sessions always feel cut off?"
     a: "Tell your therapist. You can ask to set an agenda, start the hardest topic earlier, save time to wrap up, or try a different length or schedule."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 No single session length is best for everyone. A good length depends on the type of therapy, your goals and how you handle the time, so ask a therapist how many minutes they plan and why.
 

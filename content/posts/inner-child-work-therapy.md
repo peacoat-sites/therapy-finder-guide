@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Inner Child Work in Therapy: What It Is and What Has Been Studied"
 date: 2026-07-24T15:17:02.234543+00:00
 description: "Inner child work is a loose label. See what research on imagery rescripting and schema therapy found, and what to ask a therapist first."
@@ -20,7 +22,6 @@ faqs:
   - q: "Do I have to choose between this kind of therapy and medication?"
     a: "No. The National Institute of Mental Health says psychotherapy can be used instead of or alongside medication, depending on your needs and medical situation. Talk with your prescriber before changing any medicine."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Inner child work is a loose label for therapy that looks at how childhood experiences and unmet needs may show up in your life now. The research below doesn't test it under that name, but two related methods, imagery rescripting and schema therapy, have been studied.
 

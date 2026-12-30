@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "VA MDMA-Assisted Therapy Trial for PTSD: What Veterans Should Know"
 date: 2026-06-20T15:25:36.599914+00:00
 description: "VA is testing MDMA-assisted therapy for PTSD and alcohol use disorder. See who can join, what it involves and care you can get now."
@@ -20,7 +22,6 @@ faqs:
   - q: "When will the VA MDMA trial have results?"
     a: "The trial record estimates that the study will finish in May 2030. That date can change."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 VA is running a clinical trial to find out whether MDMA-assisted therapy is safe and helps veterans who have both PTSD and alcohol use disorder. It's research only: MDMA isn't an approved PTSD treatment, and you can't get it as regular VA care.
 

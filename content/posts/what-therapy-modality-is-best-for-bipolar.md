@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Best Therapy for Bipolar Disorder: Evidence-Based Approaches"
 date: 2026-12-10T04:33:09.636007+00:00
-draft: false
 description: "Explore therapy options for bipolar disorder, including CBT, DBT, and interpersonal therapy. Find which evidence-based approaches work best."
 image: "/img/heroes/5699493.jpg"
 categories: ["Conditions"]

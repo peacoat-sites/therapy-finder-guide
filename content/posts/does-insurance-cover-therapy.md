@@ -20,7 +20,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T21:40:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Often, yes. All Marketplace plans and Medicare Part B cover therapy, and many job-based plans do too, but federal law doesn't require every employer plan to include it.
@@ -78,6 +78,19 @@ For other plans, don't assume either way. Ask these questions:
 
 Then ask the therapist how they expect to bill the sessions.
 
+## How TRICARE covers therapy
+
+Most people with TRICARE [don't need a referral or pre-authorization](https://www.tricare.mil/CoveredServices/Mental/MentalHealthAppts) for outpatient mental health visits. Psychoanalysis and outpatient treatment for substance use are exceptions, and hospital stays always need approval.
+
+If you're on active duty, start with a military hospital or clinic. You need a referral and pre-authorization before you see a civilian provider. Ask your provider about confidentiality limits and command notification too.
+
+Before booking:
+
+- Confirm that the provider is TRICARE-authorized.
+- Check your DEERS record in [milConnect](https://milconnect.dmdc.osd.mil), since old information can cause coverage problems.
+- Ask your regional contractor what approval you need for intensive outpatient or partial hospital care.
+- Look up [what you'd owe](https://www.tricare.mil/Costs), which varies by plan and status.
+
 ## What to ask on your benefits call
 
 Have your insurance card ready, plus the therapist's name if you've picked one. Write down the date, the representative's name and any reference number.
@@ -92,7 +105,18 @@ Have your insurance card ready, plus the therapist's name if you've picked one. 
 - "Do I have out-of-network benefits? How do I file a claim?"
 - "Is mental health care handled by a separate company?"
 
-Ask where these answers appear in your plan documents. If you still need a provider, see how to [find in-network therapists](/insurance-network-therapy-providers/). If your preferred therapist isn't in network, read about [out-of-network reimbursement and superbills](/out-of-network-therapy-reimbursement/).
+Ask where these answers appear in your plan documents. If you still need a provider, see how to find in-network therapists. If your preferred therapist isn't in network, read about [out-of-network reimbursement and superbills](/out-of-network-therapy-reimbursement/).
+
+## How to find an in-network therapist with openings
+
+Insurer directories can be out of date. A listed therapist may have left your network or stopped taking new patients.
+
+1. Call member services. Ask which in-network therapists near your ZIP code are accepting new patients.
+2. Check a second list. [Psychology Today's directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance.
+3. Call each office. Give your exact plan name and group number, since a therapist may take one of an insurer's plans and not another.
+4. Ask what approach they use for your concern, such as CBT or DBT. A broad directory label like "anxiety" won't tell you this.
+
+If every call is a dead end, ask your insurer to help you locate an available provider. [SAMHSA's treatment locator](https://findtreatment.gov/) focuses mainly on substance use and crisis care, but it can also point you toward community mental health centers.
 
 ## How to appeal a denied claim
 
@@ -132,6 +156,10 @@ If you don't have an EAP or usable insurance, look into [free and low-cost thera
 - [HealthCare.gov, appealing a health plan decision](https://www.healthcare.gov/appeal-insurance-company-decision/appeals/)
 - [CMS, medical bill rights when not using insurance](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance)
 - [U.S. Office of Personnel Management, what an EAP is](https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/)
+- [TRICARE, mental health appointments](https://www.tricare.mil/CoveredServices/Mental/MentalHealthAppts)
+- [TRICARE, costs](https://www.tricare.mil/Costs)
+- [Psychology Today, therapist directory](https://www.psychologytoday.com/us/therapists)
+- [FindTreatment.gov, treatment locator](https://findtreatment.gov/)
 
 ---
 

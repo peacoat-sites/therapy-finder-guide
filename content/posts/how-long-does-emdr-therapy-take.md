@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "what-is-emdr-therapy-used-for"
 title: "How Long Does EMDR Therapy Take? Timeline and Factors"
 date: 2026-12-09T00:20:22.938280+00:00
-draft: false
 description: "Discover what to expect from EMDR therapy duration. Learn how many sessions you'll need and factors affecting treatment length."
 image: "/img/heroes/8560049.jpg"
 categories: ["Therapy Types"]

@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "therapist-credentials-explained"
 title: "Licensed Clinical Social Workers (LCSWs): What They Do"
 date: 2026-07-29T15:32:13.426107+00:00
 description: "Learn what a licensed clinical social worker does, how LCSWs compare with psychologists and counselors, what Medicare covers and what to ask."
@@ -20,7 +22,6 @@ faqs:
   - q: "Does Medicare cover therapy with a clinical social worker?"
     a: "Yes, Part B covers mental health services from clinical social workers. Confirm that the provider is enrolled in Medicare and ask what your share will be."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 A licensed clinical social worker (LCSW) is a mental health professional with a master's degree in social work who can evaluate your mental health and provide therapy. LCSWs don't prescribe medicine, but they're a solid option to consider if you're looking for someone to talk with and work with over time.
 

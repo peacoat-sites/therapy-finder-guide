@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "best-online-therapy-platforms"
 title: "BetterHelp or Talkspace: Which Therapy Fits You"
 date: 2026-05-28T19:51:58.693827+00:00
-draft: false
 description: "Comparing BetterHelp vs Talkspace? Discover pricing, therapist quality, features, and user experience to find the best online therapy platform for your needs."
 image: "/img/heroes/5217840.jpg"
 categories: ["Cost & Access"]

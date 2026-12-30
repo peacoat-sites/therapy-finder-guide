@@ -19,7 +19,7 @@ faqs:
     a: "Yes, monthly income of at least 80 times the federal minimum wage counts, which is $580 in 2026. Seasonal workers have a different calculation."
   - q: "If I lose Medicaid over the work rules, can I get help paying for a Marketplace plan?"
     a: "Under the 2025 law, people denied or dropped from Medicaid because of the work rules can't get Marketplace premium tax credits. Ask your state agency about reapplying for Medicaid."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 If you're exempt from Medicaid's new work rules or can show you meet them, you can keep the coverage that pays for your therapy or psychiatric medicine, as long as you still qualify otherwise. Many people with a disabling mental disorder or a substance use disorder can be exempt, so find out now how your state will confirm that.
@@ -100,8 +100,8 @@ Don't count on a discounted Marketplace plan as a backup. The law [bars premium 
 
 Tell your therapist and prescriber right away, and ask how to avoid a gap in care. These options may help:
 
-- [Federally qualified health centers](/federally-qualified-health-center-therapy/) for lower-cost care
-- [Community mental health centers](/community-mental-health-center-access/) for therapy and related services
+- [Federally qualified health centers](/free-or-low-cost-therapy-options/) for lower-cost care
+- [Community mental health centers](/free-or-low-cost-therapy-options/) for therapy and related services
 - [SAMHSA's National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline) at 1-800-662-4357, a free, confidential, 24/7 referral service in English and Spanish
 
 The helpline doesn't provide counseling, but it can connect you with state-funded programs and local providers. You can also look into other [free or low-cost therapy options](/free-or-low-cost-therapy-options/) or ask your current therapist about a [sliding scale fee](/sliding-scale-therapy-how-does-it-work/).

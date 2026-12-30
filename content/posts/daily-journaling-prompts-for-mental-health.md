@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Daily Journaling Prompts for Mental Health, Sorted by Goal"
 date: 2026-07-15T15:09:39.864013+00:00
 description: "30 journaling prompts for mental health, sorted by five goals, plus what studies show, how to start and what to do if writing makes you feel worse."
@@ -20,7 +22,6 @@ faqs:
   - q: "Should I write about a traumatic experience?"
     a: "These prompts aren't designed for that. If trauma memories keep coming up or you go out of your way to avoid them, ask a health care provider about PTSD treatment."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 The most useful journaling prompts ask about one specific thing, such as a worry, a moment or a conversation. Pick the goal that fits today, choose one prompt and write a few honest lines.
 

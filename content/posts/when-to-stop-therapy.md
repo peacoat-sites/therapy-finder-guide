@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "how-long-does-therapy-take"
 title: "Signs It's Time to Stop Therapy and Move Forward"
 date: 2026-11-18T21:35:00.780068+00:00
-draft: false
 description: "Learn the key indicators that therapy has achieved its goals and when it's healthy to end your therapeutic relationship with confidence."
 image: "/img/heroes/3812723.jpg"
 categories: ["Getting Started"]

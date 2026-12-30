@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Illinois Law Expands Insurance Access to Mental Health Care"
 date: 2026-12-06T21:31:08.546149+00:00
-draft: false
 description: "Illinois expands mental health insurance coverage, improving access to therapy and psychiatric care. Learn how the new law benefits residents seeking treatment."
 image: "/img/heroes/36729385.jpg"
 categories: ["trending"]

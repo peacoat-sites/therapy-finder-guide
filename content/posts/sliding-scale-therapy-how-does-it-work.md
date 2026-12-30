@@ -19,7 +19,7 @@ faqs:
     a: "No. According to Open Path, the $65 fee is paid once, and session fees are paid separately to your therapist."
   - q: "Can a sliding scale fee change later?"
     a: "It may, depending on the practice's policy. Ask how long your rate lasts, when it gets reviewed and how much notice you'll get before an increase."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Sliding scale therapy means a therapist or clinic charges you a lower session fee based on your financial situation, often your income. To get it, you usually need to find a provider that offers reduced fees, ask about openings and agree on a price before you start.
@@ -93,7 +93,7 @@ As an example, 10 individual sessions at $50 each plus the membership fee would 
 
 According to HealthCare.gov, what you pay at a [community health center](https://www.healthcare.gov/community-health-centers/) depends on your income. These centers are in both cities and rural areas, and they provide referrals for mental health care.
 
-When you call, ask whether therapy is offered on site, how to apply for the income-based fee and how long the wait is. The guide to [therapy at federally qualified health centers](/federally-qualified-health-center-therapy/) explains more about this route.
+When you call, ask whether therapy is offered on site, how to apply for the income-based fee and how long the wait is. The guide to [therapy at federally qualified health centers](/free-or-low-cost-therapy-options/) explains more about this route.
 
 ### Private therapists and other clinics
 

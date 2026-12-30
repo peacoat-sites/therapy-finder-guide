@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "what-type-of-therapy-is-best-for-anxiety"
 title: "Therapy for Health Anxiety: Breaking the Cycle of Worry"
 date: 2026-12-27T18:38:57.949165+00:00
-draft: false
 description: "Learn how therapy helps reduce health anxiety and constant worry about illness. Discover effective treatment approaches to manage health fears."
 image: "/img/heroes/g-therapy-for-health-anxiety.jpg"
 image_alt: ""

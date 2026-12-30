@@ -19,11 +19,13 @@ faqs:
    a: "Your insurance information if applicable, a list of any current medications, and anything you wrote down while preparing (notes on symptoms, questions you want to ask). You don't need files or records unless your therapist specifically requested them. Keep it simple."
  - q: "What if I realize mid-session that I don't want to be there?"
    a: "That happens, and it's worth unpacking rather than just fleeing. Sometimes that discomfort is avoidance, the same avoidance that might have delayed making the appointment in the first place. Sometimes it's a genuine signal that the therapist isn't the right fit. Try to finish the session if you can, and then reflect honestly on what you were feeling and why. One session of discomfort isn't necessarily a reason to stop. Consistent discomfort, or a therapist who feels unsafe, is a different story."
+ - q: "Does not crying mean I'm not making progress?"
+   a: "No. Progress shows up as changes in how you understand yourself and cope with life, not in how often you cry. Plenty of people do meaningful work without a single tear."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 ---
 Many people walk into their first therapy session without much preparation. Then the appointment arrives, they sit down across from a stranger, and the first question, "So, what brings you in today?", lands like a spotlight. If you've ever frozen in that moment, or skipped booking the appointment entirely because you weren't sure what you were walking into, you're not alone. That uncertainty can lead people to delay getting help they actually need.
 
@@ -83,6 +85,28 @@ Confidentiality has limits, and your therapist should explain these at the start
 
 ---
 
+## Crying, not crying, and when to slow down
+
+Tears aren't a measure of progress. Some people never cry and still do good work. Others cry often and feel stuck. Small studies offer hints:
+
+- [18 psychology doctoral students](https://pubmed.ncbi.nlm.nih.gov/28922008/) who had been clients described benefits from crying, including deeper work and more insight.
+- Among [52 university clinic patients](https://pubmed.ncbi.nlm.nih.gov/24339383/), sessions with more crying felt rougher, but the bond with the therapist didn't suffer.
+- Among [58 community clinic patients](https://pubmed.ncbi.nlm.nih.gov/42059596/), more crying spells went with harder sessions. Longer, more intense crying went with greater improvement in anxiety symptoms.
+
+None of these studies shows that crying causes progress.
+
+If tears start, try breathing slowly, with a longer exhale than inhale. You can say "I need a second," or ask for quiet or a short change of subject.
+
+Tell your therapist if you:
+
+- Can't function for the rest of the day after sessions
+- Feel worse for several days
+- Cry so hard you can't speak, think, or feel present
+- Feel numb or "floaty" when emotions get intense
+- Dread sessions because you expect to be overwhelmed
+
+This usually means the pace or method needs to change.
+
 ## Different Therapy Types: A Quick Comparison
 
 Not all therapy is the same. Your therapist may specialize in a particular modality, or use an integrative approach. Here's a practical overview of the most common types you'll encounter:
@@ -127,6 +151,9 @@ Therapy can change your life. Change happens slowly and unglamourously, not in d
 - [APA, What to Expect from Therapy](https://www.apa.org/topics/psychotherapy/understanding), Explains therapy process, what to expect, and how it works
 - [SAMHSA, Finding Help](https://www.samhsa.gov/find-help), Federal guidance on accessing mental health treatment
 - [NIMH, Psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies), Overview of therapy types and treatment approaches
+- [PubMed, Crying in psychotherapy: The perspective of therapists and clients (2017)](https://pubmed.ncbi.nlm.nih.gov/28922008/)
+- [PubMed, Patient Crying in Psychotherapy: Who Cries and Why? (2015)](https://pubmed.ncbi.nlm.nih.gov/24339383/)
+- [PubMed, Patient Early Treatment Crying Experiences With Psychotherapy Process and Outcome (2026)](https://pubmed.ncbi.nlm.nih.gov/42059596/)
 
 *Photo: [Vitaly Gariev](https://www.pexels.com/@silverkblack) via Pexels*
 

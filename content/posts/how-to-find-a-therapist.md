@@ -18,7 +18,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-30T18:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 To find a therapist, decide what you want help with, gather a few names from your insurer, doctor, employer or local clinics, then contact them with the same short set of questions. Before you book, check that the person holds a current license in your state.
@@ -58,7 +58,7 @@ The letters alone won't tell you whether someone suits your problem. The guide t
 
 ## Look in more than one place
 
-**Your insurer.** Ask for [mental health providers in your plan](https://www.nimh.nih.gov/health/topics/psychotherapies). Directory listings may be out of date, so confirm with both the office and the insurer. Here's more on [finding in-network therapists](/insurance-network-therapy-providers/).
+**Your insurer.** Ask for [mental health providers in your plan](https://www.nimh.nih.gov/health/topics/psychotherapies). Directory listings may be out of date, so confirm with both the office and the insurer. Here's more on [finding in-network therapists](/does-insurance-cover-therapy/).
 
 If you have Medicare, Part B [covers outpatient mental health care](https://www.medicare.gov/coverage/mental-health-care-outpatient), including psychotherapy with certain Medicare-enrolled professionals. Ask each provider whether they're enrolled and what you'd owe.
 
@@ -85,6 +85,17 @@ A [preliminary conversation](https://www.nimh.nih.gov/health/topics/psychotherap
 9. When is your next opening, and how often could we meet?
 
 For a child, also ask how parents or caregivers will be involved. You can read more about the [limits of confidentiality](/how-confidential-is-therapy/) beforehand.
+
+## Extra steps if you're looking for help with anxiety
+
+Anxiety can mean different things, such as generalized anxiety, panic, [social anxiety](/therapy-for-social-anxiety/), OCD, phobias or health anxiety. A profile that only says "anxiety" tells you little. Ask:
+
+- Which kinds of anxiety do you have the most experience with?
+- Do you use approaches such as cognitive behavioral therapy (CBT), acceptance and commitment therapy (ACT) or exposure and response prevention (ERP)? What training do you have in them?
+- How will you measure progress? A therapist might use a form such as the GAD-7 or Penn State Worry Questionnaire.
+- What is your cancellation policy?
+
+The [Psychology Today directory](https://www.psychologytoday.com/us/therapists) can help you filter by insurance, specialty and therapy type. [NAMI's helpline](https://www.nami.org/) is free and can point you to local resources.
 
 ## Copy this email to contact a therapist
 
@@ -143,6 +154,8 @@ Don't wait for a therapy opening if you're in crisis. Call or text 988 at any ho
 - [National Institute of Mental Health, talking with a health care provider](https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider)
 - [U.S. Office of Personnel Management, what an EAP is](https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/)
 - [Flückiger et al., 2018, the alliance in adult psychotherapy](https://pubmed.ncbi.nlm.nih.gov/29792475/)
+- [Psychology Today, therapist directory](https://www.psychologytoday.com/us/therapists)
+- [National Alliance on Mental Illness (NAMI)](https://www.nami.org/)
 
 ---
 

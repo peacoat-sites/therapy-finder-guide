@@ -1,7 +1,7 @@
 ---
 title: "CBT-I for Insomnia: How This Therapy Works"
 date: 2026-08-04T15:58:21.900342+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 description: "Discover how cognitive behavioral therapy for insomnia (CBT-I) helps 80% of patients sleep better. Learn costs, effectiveness, and what to expect."
 image: "/img/heroes/7640997.jpg"
@@ -76,7 +76,7 @@ Access is the honest problem with CBT-I. Trained CBT-I providers are not evenly 
 | Self-guided CBT-I workbook | $15-$30 one-time | Self-paced | No | Moderate |
 | App-only (general sleep apps) | $0-$60/year | Ongoing | No | Weak |
 
-As of August 2026, Somryst (formerly SHUTi) holds FDA clearance as a [prescription digital](/prescription-digital-therapeutics-what-fda-cleared-therapy-apps-mean-f/) therapeutic for chronic insomnia, meaning some insurance plans cover it. Sleepio, developed by Big Health, has been validated in multiple randomized controlled trials and is currently offered free to some NHS patients in the UK and through a growing number of U.S. employer health plans. Worth checking your benefits.
+As of August 2026, Somryst (formerly SHUTi) holds FDA clearance as a [prescription digital](/best-therapy-apps-for-daily-mental-health-support/) therapeutic for chronic insomnia, meaning some insurance plans cover it. Sleepio, developed by Big Health, has been validated in multiple randomized controlled trials and is currently offered free to some NHS patients in the UK and through a growing number of U.S. employer health plans. Worth checking your benefits.
 
 For people [without insurance](/how-much-does-therapy-cost-without-insurance/) or with high deductibles, a self-guided workbook is a reasonable starting point, not a consolation prize. Gregg Jacobs' book *Say Good Night to Insomnia* is among the most research-grounded self-help options available; it was developed from his work at Harvard Medical School and follows the same protocol used in clinical trials. (Amazon link: the site may earn a small commission if you purchase through it.)
 

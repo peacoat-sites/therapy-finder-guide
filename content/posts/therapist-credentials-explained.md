@@ -23,6 +23,9 @@ faqs:
     a: "Not reliably. A PhD carries more years of training than an LPC, but therapy outcomes depend heavily on the therapeutic relationship, the clinician's specific training in your concern area, and their experience level. A skilled LCSW with ten years specializing in trauma will generally produce better outcomes for a trauma client than a newly licensed psychologist with limited trauma-specific training."
   - q: "What does 'pre-licensed' or 'associate' therapist mean?"
     a: "It means the clinician has completed their degree but hasn't yet accumulated the supervised hours required for full licensure. They practice under a supervisor's license and are still building hours. Some titles vary by state: 'Associate LCSW' in California, 'Registered Intern' in Florida. Working with a pre-licensed therapist isn't inherently a problem, their work is supervised, but you should know their status and ask who their supervising clinician is."
+  - q: "Does Medicare cover therapy with a clinical social worker?"
+    a: "Yes, Medicare Part B covers mental health services from clinical social workers. Confirm that the provider is enrolled in Medicare and ask what your share will be."
+lastmod: 2026-12-30T20:00:00Z
 ---
 
 Most people searching for a therapist have no idea what the letters after a clinician's name actually mean. That's not a personal failing, the credentialing system in the United States is fragmented, with licensing requirements that vary by state, overlapping scopes of practice, and a pile of acronyms that weren't designed with consumer clarity in mind. The good news: you don't need to become an expert in licensure law. You just need to understand a few key distinctions well enough to make a smart choice for your situation.
@@ -68,6 +71,14 @@ An LPC (or its state variants: LPCC in California, LCPC in Maryland, LAC in some
 
 **Example:** Say you're looking for therapy to address childhood trauma and you're also navigating a complicated family system where multiple members are struggling. A starting assumption: individual sessions twice per month, possible family sessions. An LCSW or LMFT would be reasonable first choices given their training emphasis. If you later want formal psychological testing to understand a learning profile or attention issues, you'd add a psychologist to your care team. These aren't mutually exclusive.
 
+## More about social workers and marriage and family therapists
+
+Clinical social workers can evaluate your mental health and provide therapy. They're also [trained in case management and advocacy](https://www.nami.org/treatments-and-approaches/types-of-mental-health-professionals/). If stress about housing, work, caregiving or benefits is part of the picture, ask how much they can help with it. You may also see the title LICSW (licensed independent clinical social worker), since letters vary by state. Ask your state board whether that license allows diagnosis and therapy, and whether supervision is required.
+
+You don't need to be married or bring family to see an LMFT. They can work with individuals, couples, families and children. Even in one-on-one sessions, expect questions about your family and current relationships. Licensing includes a national exam from the [Association of Marital and Family Therapy Regulatory Boards](https://www.amftrb.org/).
+
+On a first call with either one, ask about experience with your exact concern, such as blended families or broken trust. Also ask how you'll set goals and check progress.
+
 ## Credentials You'll See That Mean Something Different
 
 A few letters appear in therapist profiles that indicate *specialty training* rather than a base license. These are worth recognizing:
@@ -100,6 +111,25 @@ The credential sets the floor. What you're really evaluating after that is exper
 
 If you're doing some early reading while working up to making an appointment, the workbook [*Mind Over Mood* by Greenberger and Padesky](https://www.amazon.com/Mind-Over-Mood-Second-Depression/dp/1462520421?tag=contentportfo-20) is a well-regarded CBT-based resource that complements (but doesn't replace) professional work. *(Disclosure: this site may earn a small commission on purchases made through that link.)*
 
+## Where to start if you're unsure
+
+In a crisis, [call or text 988](https://www.nimh.nih.gov/health/publications/depression). Call 911 if a life is in danger.
+
+If you don't know what's wrong, a primary care provider can [refer you](https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider) and help [rule out physical causes](https://www.nimh.nih.gov/health/topics/psychotherapies). Bring a list of your symptoms, medicines and supplements. For a child, a pediatrician is one place to start.
+
+For milder depression, [therapy is often tried first](https://www.nimh.nih.gov/health/publications/depression). Moderate or severe depression usually calls for medication as part of the first treatment plan.
+
+Besides psychiatrists, [others who may prescribe](https://www.nami.org/treatments-and-approaches/types-of-mental-health-professionals/) include:
+
+- Primary care doctors and pediatricians
+- Psychiatric nurse practitioners, in some states
+- Family nurse practitioners, based on state law
+- Psychiatric pharmacists, if state and practice rules allow
+
+If one person provides therapy and another prescribes, ask both how they'll share updates and what permission they need. Ask who to contact about side effects or worsening symptoms.
+
+For local referrals, SAMHSA's free, confidential National Helpline is open around the clock at [1-800-662-4357](https://www.nimh.nih.gov/health/topics/psychotherapies).
+
 ## Sources
 
 - [SAMHSA (Substance Abuse and Mental Health Services Administration)](https://findtreatment.gov/): Federal treatment locator and licensing information by state.
@@ -107,6 +137,11 @@ If you're doing some early reading while working up to making an appointment, th
 - [American Association for Marriage and Family Therapy (AAMFT)](https://www.aamft.org/): Credential standards and scope of practice for LMFTs.
 - [National Association of Social Workers (NASW)](https://www.socialworkers.org/): Standards for clinical social work licensure and specialty certifications.
 - [Psychology Today therapist directory](https://www.psychologytoday.com/us/therapists): Searchable database with credential and license information for listed providers.
+- [National Alliance on Mental Illness (NAMI), types of mental health professionals](https://www.nami.org/treatments-and-approaches/types-of-mental-health-professionals/)
+- [Association of Marital and Family Therapy Regulatory Boards (AMFTRB)](https://www.amftrb.org/)
+- [National Institute of Mental Health (NIMH), depression](https://www.nimh.nih.gov/health/publications/depression)
+- [National Institute of Mental Health (NIMH), talking with a health care provider](https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider)
+- [National Institute of Mental Health (NIMH), psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
 
 ---
 

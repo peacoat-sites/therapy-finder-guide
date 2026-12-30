@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "therapy-modality-effectiveness-research-2026"
 title: "Finding Your Therapy Match: 7 Modalities Explained"
 date: 2026-12-11T06:48:08.023016+00:00
-draft: false
 description: "Compare therapy types from CBT to psychodynamic. Discover which approach fits your needs, goals, and personality for better mental health outcomes."
 image: "/img/heroes/23496570.jpg"
 categories: ["Getting Started"]

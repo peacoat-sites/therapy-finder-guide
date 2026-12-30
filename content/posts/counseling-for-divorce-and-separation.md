@@ -19,7 +19,9 @@ faqs:
     a: "No, you can see a therapist at any stage, including before anyone has filed. The Danish online program was tested mostly around the time of legal divorce, so its results may not apply to earlier stages."
   - q: "How many sessions of separation counseling will I need?"
     a: "There isn't a set number that fits everyone. Ask the therapist what goals you'll work toward, when you'll review progress and what happens if you aren't improving."
-lastmod: 2026-12-25T05:00:00Z
+  - q: "Should stepchildren be included in family therapy sessions?"
+    a: "Not always, and not right away. It often makes sense to start with the couple or the most strained adult relationship. Ask the therapist why they recommend a certain format and what would change the plan."
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Separation counseling can mean couples therapy while you're deciding, joint sessions to help you part with less conflict, or individual therapy for yourself. To choose, start with the question you most need answered right now.
@@ -49,7 +51,22 @@ If one of you wants to stay and the other is unsure, say so at the start. Ask wh
 
 Counseling at this stage aims at practical peace: how to talk to each other, how to tell the children and how to handle handoffs. Good results for couples therapy on relationship satisfaction don't show that separation counseling works, so ask a provider what approach they use and what supports it.
 
-If you share children, [co-parenting therapy](/co-parenting-therapy/) focuses on your working relationship as parents. You don't have to agree about why the relationship ended to set goals for it.
+If you share children, co-parenting therapy focuses on your working relationship as parents. You don't have to agree about why the relationship ended to set goals for it.
+
+## What co-parenting therapy looks like
+
+Co-parenting therapy centers on how two adults work together as parents. It isn't the place to process the breakup or get your ex to admit fault. You don't have to forgive each other or become friends.
+
+The format varies. A therapist may first meet each parent alone, then hold joint sessions with a set agenda. Between sessions, you might practice with a shared calendar, message templates or rules for last-minute schedule changes. If your co-parent won't come, some therapists will work on these skills with you alone.
+
+| Signs it's helping | Reasons to raise concerns |
+|---|---|
+| Talk stays on current parenting issues | Old relationship complaints take over |
+| You practice new tools between sessions | The same argument repeats with nothing new to try |
+| You can disagree without personal attacks | Sessions keep ending with more tension |
+| The therapist holds both parents accountable | The therapist keeps taking one side |
+
+A child who shows real distress needs a separate therapist. That gives the child a neutral space of their own.
 
 ## When joint sessions aren't safe
 
@@ -88,6 +105,21 @@ Children can be sad, irritable or worried at times. The National Institute of Me
 
 A good first step is talking with your child's teacher and pediatrician. You can ask for a referral to someone experienced with children. The guide to [child therapy](/child-therapy-guide-for-parents/) explains what parents can expect.
 
+## Therapy for blended families
+
+A new partnership that brings children together can raise different problems. One is a loyalty bind, where a child feels that caring about a stepparent betrays a parent. Pushing for instant bonding or giving a stepparent equal authority early on can make things harder.
+
+| Format | When it may help |
+|---|---|
+| Couple therapy | A common starting point for disagreements about parenting |
+| Sessions with some family members | One relationship is strained, such as between stepsiblings |
+| Individual therapy | A stepparent needs private space for grief or resentment |
+| Child or play therapy | A child is withdrawn or struggling at school or home |
+
+Ask a therapist what specific stepfamily training they've had. You can also ask how they handle a parent in the other household who undermines a stepparent.
+
+Change can be slow. Clinician Patricia Papernow's work puts the average time for a stepfamily to settle at [about four to seven years](https://www.taylorfrancis.com/books/mono/10.4324/9780203813645/surviving-thriving-stepfamily-relationships-patricia-papernow). That describes gradual adjustment, and it doesn't mean years of constant conflict or therapy.
+
 ## Therapy, mediation and legal advice
 
 Therapy addresses emotions, behavior and relationships. Mediation helps two people negotiate agreements, and a lawyer advises you about your rights. Don't rely on a therapist to settle property, support or custody questions. A family law attorney or your local family court can tell you what applies where you live.
@@ -118,6 +150,7 @@ Get the privacy answers before joint sessions begin, and read up on the [limits 
 - [Hald et al., 2020, Journal of family psychology: Randomized controlled trial study of the effects of an online divorce platform on anxiety, depression, and somatization](https://pubmed.ncbi.nlm.nih.gov/32077737/)
 - [Sander et al., 2020, Applied psychology. Health and well-being: A Randomised Controlled Trial Study of the Effects of a Digital Divorce Platform on Mental and Physical Health](https://pubmed.ncbi.nlm.nih.gov/32767636/)
 - [National Institute of Mental Health, children and mental health](https://www.nimh.nih.gov/health/publications/children-and-mental-health)
+- [Papernow, 2013, Routledge: Surviving and Thriving in Stepfamily Relationships: What Works and What Doesn't](https://www.taylorfrancis.com/books/mono/10.4324/9780203813645/surviving-thriving-stepfamily-relationships-patricia-papernow)
 
 ---
 

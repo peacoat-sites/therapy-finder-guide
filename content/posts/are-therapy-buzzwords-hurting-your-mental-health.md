@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Are Therapy Buzzwords Hurting Your Mental Health?"
 date: 2026-12-25T19:28:04.003448+00:00
-draft: false
 description: "Discover how common therapy buzzwords might be hindering your mental health progress. Learn which terms to question and find authentic healing strategies today."
 image: "/img/heroes/7176317.jpg"
 image_alt: "Two people sit together while one takes notes during a conversation or counseling session"

@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "counseling-for-divorce-and-separation"
 title: "Blended Family Conflicts: A Guide to Healing Through Therapy"
 date: 2026-07-04T14:53:42.721509+00:00
-draft: false
 description: "Blended family therapy is counseling for stepfamilies. Learn the main formats, who to include, and what to ask a therapist about stepfamily training."
 image: "/img/heroes/7447261.jpg"
 categories: ["Relationship"]

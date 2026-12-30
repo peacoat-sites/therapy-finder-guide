@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "How Horses Heal: The Science Behind Equine Therapy"
 date: 2026-06-24T15:52:55.288947+00:00
-draft: false
 description: "Discover how equine therapy uses horses to support mental and physical health, who it helps, what a session looks like, and how to find a program near you."
 image: "/img/heroes/26745345.jpg"
 categories: ["Therapy Types"]

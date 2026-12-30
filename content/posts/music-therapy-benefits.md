@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Music Therapy Benefits: What the Research Shows"
 date: 2026-08-13T14:39:25.898131+00:00
 description: "What research shows about music therapy benefits for depression, anxiety and pain, how strong it is, and how to check a therapist's credential."
@@ -20,7 +22,6 @@ faqs:
   - q: "Does music therapy help autistic children?"
     a: "It's uncertain. A large trial of 364 children found no difference in social communication symptoms when music therapy was added to standard care, although some smaller studies have had promising results."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Music therapy may ease depression symptoms in the short term when it's added to usual care, and early research suggests it may help with anxiety and pain. How much you can count on those benefits depends on the condition, because many studies are small or have design problems.
 

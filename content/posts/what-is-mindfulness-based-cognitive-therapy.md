@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Mindfulness-Based Cognitive Therapy: How It Works"
 date: 2026-12-03T16:06:59.701623+00:00
-draft: false
 description: "Learn how MBCT combines mindfulness meditation with cognitive therapy to treat depression, anxiety, and chronic pain effectively."
 image: "/img/heroes/7113565.jpg"
 categories: ["Therapy Types"]

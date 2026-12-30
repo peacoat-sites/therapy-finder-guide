@@ -15,11 +15,13 @@ faqs:
     a: "VA says it isn't meant for self-care and should be used with a provider during cognitive behavioral therapy for insomnia. VA points people managing sleep problems on their own to a different app, Insomnia Coach."
   - q: "Are VA mental health apps private?"
     a: "VA says no identifying data is sent to VA or third parties, though the apps collect anonymous usage information that you can turn off in Settings. You're still responsible for protecting what's stored on your device."
+  - q: "Does Medicare pay for therapy apps?"
+    a: "Medicare has billing codes that let providers bill for supplying certain digital mental health treatments and for time spent managing your care. That doesn't cover every app, so ask about your specific product and what you'd owe."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Mental health apps can help some people feel a bit better, but on average the effect is small and they aren't a replacement for care. A sensible place to start is with a free app from the Department of Veterans Affairs (VA), or with any app that can show you its evidence and clearly explain what it does with your data.
@@ -97,7 +99,25 @@ Use this checklist before you sign up or pay.
 - Is a real person monitoring messages, and during what hours?
 - Are crisis contacts easy to find?
 
-Some products are regulated differently from ordinary wellness apps. See what it means for a therapy app to be [FDA-cleared and prescribed](/prescription-digital-therapeutics-what-fda-cleared-therapy-apps-mean-f/). If you want an app mainly to reach a licensed therapist, compare [online therapy platforms](/best-online-therapy-platforms/) instead.
+Some products are regulated differently from ordinary wellness apps. See what it means for a therapy app to be FDA-cleared and prescribed. If you want an app mainly to reach a licensed therapist, compare [online therapy platforms](/best-online-therapy-platforms/) instead.
+
+## Prescription therapy apps and FDA review
+
+Prescription digital therapeutics are software treatments that a clinician prescribes. Unlike general wellness apps, they're [evaluated for safety and effectiveness and authorized by the FDA](https://pubmed.ncbi.nlm.nih.gov/36242730/). A [2025 American Psychological Association article](https://www.apaservices.org/practice/business/technology/tech-talk/reimbursement-pathways-digital-therapeutics) named these FDA-cleared examples:
+
+| Condition | Product |
+|---|---|
+| Chronic insomnia | SleepioRx, Somryst |
+| Substance use disorders | RESET |
+| Opioid use disorder | RESET-O |
+| Depression | Rejoyn |
+| Postpartum depression | MamaLift Plus |
+
+Products can change or be withdrawn. Confirm yours is still offered, and check its status in the [FDA's device databases](https://www.fda.gov/medical-devices/digital-health-center-excellence/device-software-functions-including-mobile-medical-applications).
+
+In a [trial analysis of 170 adults with opioid use disorder](https://pubmed.ncbi.nlm.nih.gov/33140994/), everyone got buprenorphine, clinician visits and rewards. Adding an app raised abstinence in weeks 9 through 12 from about 62% to 77%. This doesn't show how long gains last.
+
+Medicare has [billing codes for digital mental health treatment](https://www.apaservices.org/practice/business/technology/tech-talk/reimbursement-pathways-digital-therapeutics), but they don't guarantee payment. Private coverage varies by plan. Ask your insurer if it covers the exact product, whether you need prior authorization and what you'll pay.
 
 ## When an app isn't enough
 
@@ -117,6 +137,10 @@ Don't wait on an app in a crisis. Call or text 988, or call 911 if you or someon
 - [VA Mobile, Mindfulness Coach](https://mobile.va.gov/app/mindfulness-coach)
 - [VA Mobile, CBT-i Coach](https://mobile.va.gov/app/cbt-i-coach)
 - [National Institute of Mental Health, technology and mental health treatment](https://www.nimh.nih.gov/health/topics/technology-and-the-future-of-mental-health-treatment)
+- [Brezing and Brixner, 2022, Advances in therapy: The Rise of Prescription Digital Therapeutics in Behavioral Health](https://pubmed.ncbi.nlm.nih.gov/36242730/)
+- [American Psychological Association Services, payment for digital therapeutics](https://www.apaservices.org/practice/business/technology/tech-talk/reimbursement-pathways-digital-therapeutics)
+- [FDA, device software functions and mobile medical apps](https://www.fda.gov/medical-devices/digital-health-center-excellence/device-software-functions-including-mobile-medical-applications)
+- [Maricich et al., 2021, Current medical research and opinion: Safety and efficacy of a prescription digital therapeutic as an adjunct to buprenorphine for treatment of opioid use disorder](https://pubmed.ncbi.nlm.nih.gov/33140994/)
 
 ---
 

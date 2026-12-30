@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "How Art Therapy Heals the Mind and Body"
 date: 2026-07-02T15:43:19.697439+00:00
-draft: false
 description: "Discover how art therapy works, who it helps, and what to expect in a session. Explore the mental health benefits of creative expression through guided art."
 image: "/img/heroes/7283256.jpg"
 categories: ["Therapy Types"]

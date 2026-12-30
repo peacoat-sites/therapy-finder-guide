@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "How Talk Therapy Rewires Your Brain's Neural Pathways"
 date: 2026-06-24T15:54:38.803222+00:00
-draft: false
 description: "Discover how talk therapy physically rewires neural pathways, reduces stress hormones, and creates lasting brain changes that improve mental health."
 image: "/img/heroes/8560049.jpg"
 categories: ["Getting Started"]

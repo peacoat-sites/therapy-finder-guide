@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "best-therapy-apps-for-daily-mental-health-support"
 title: "FDA-Cleared Therapy Apps: What Prescription Digital Therapeutics Are"
 date: 2026-07-08T15:51:58.509926+00:00
 description: "Prescription digital therapeutics are software treatments reviewed by the FDA. See examples, trial results, Medicare payment and what to ask."
@@ -20,7 +22,6 @@ faqs:
   - q: "What happens if I stop using the app partway through?"
     a: "Some health systems have a navigator or nurse who sees your activity and checks in if you stop. Ask your prescriber who follows your progress and what the next step is if the app isn't a good fit."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Prescription digital therapeutics are software programs, usually apps or websites, that treat a health condition and are prescribed by a clinician. Unlike general wellness apps, they're [evaluated for safety and effectiveness and authorized by the FDA](https://pubmed.ncbi.nlm.nih.gov/36242730/), according to a 2022 journal commentary.
 

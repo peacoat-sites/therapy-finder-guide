@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Therapy for Addiction: Which Types Work and How to Start"
 date: 2026-07-06T16:42:06.105144+00:00
 description: "Compare addiction therapies, see what research shows about each, learn when medicine helps and find out how to start treatment today."
@@ -20,7 +22,6 @@ faqs:
   - q: "How can family members get help finding treatment?"
     a: "Family members can call SAMHSA's National Helpline at 1-800-662-4357 for free, confidential referrals in English or Spanish. It connects callers with local treatment and support but doesn't provide counseling."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Therapy can help people with alcohol or drug problems, and for alcohol and opioids it's often paired with medicine. No single approach is right for everyone, so a good first step is an assessment with a health care provider who can talk through your options.
 

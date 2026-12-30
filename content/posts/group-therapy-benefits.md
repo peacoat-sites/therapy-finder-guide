@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Group Therapy: Benefits, Limits and How It Compares With Individual"
 date: 2026-05-24T12:27:25.440937+00:00
 description: "Group therapy works about as well as one-on-one when treatments match. See its limits, what to ask, how to find a group and Medicare coverage."
@@ -20,7 +22,6 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Group therapy generally works about as well as individual therapy, not better, when the two offer comparable treatment. Its benefits are real, so the choice can turn on your condition, your comfort with sharing and what you want to practice.
 

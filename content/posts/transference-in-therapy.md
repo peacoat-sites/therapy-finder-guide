@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Transference in Therapy: Why You Project Onto Your Therapist"
 date: 2026-12-24T19:41:56.621408+00:00
-draft: false
 description: "Understand transference in therapy: why clients project past relationships onto therapists and how this unconscious process can deepen healing."
 image: "/img/heroes/g-transference-in-therapy.jpg"
 image_alt: ""

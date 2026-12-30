@@ -16,11 +16,13 @@ faqs:
     a: "Tell your therapist if you've been in therapy for what feels like a reasonable time and aren't improving. You can also look at other approaches or another mental health professional, including one you can see in person."
   - q: "Where can I get help finding treatment?"
     a: "SAMHSA's National Helpline at 1-800-662-4357 offers free, confidential treatment referrals 24 hours a day. Your health plan may also have a list of participating mental health professionals."
+  - q: "What if I have a crisis during a telehealth session?"
+    a: "Talk about a safety plan before it happens. Your therapist should ask for your address and an emergency contact during intake so they can act if needed. Outside of sessions, call or text 988 for the Suicide & Crisis Lifeline, or go to the nearest emergency room in an emergency."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T21:40:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 For many people, therapy by live video is a reasonable alternative to meeting in an office, since studies show similar results for symptoms. Your choice can largely turn on privacy, internet access, comfort and which qualified therapist you can actually see, though the research has limits worth knowing.
@@ -67,7 +69,7 @@ Some [web programs and apps work without a therapist](https://www.nimh.nih.gov/h
 | Technology | Device and steady connection needed | Little or none needed |
 | What to check | State licensing, platform, backup plan | Location, hours, access |
 
-The guide to [how telehealth sessions work](/telehealth-therapy-explained/) explains more about the video format.
+The guide to how telehealth sessions work explains more about the video format.
 
 ## When to lean toward in person
 
@@ -95,6 +97,20 @@ Ask the therapist these questions before your first video visit:
 
 Then check your own setup. Pick a room with a door if you can, use headphones and turn off notifications. Think twice about using a work device or work network, and check who can see your calendar, email and billing messages. You can read more about the [limits of confidentiality in therapy](/how-confidential-is-therapy/).
 
+## What to expect from telehealth sessions
+
+Video is the most common format. Phone sessions can help if your internet is weak or you prefer talking without a camera. Some platforms also offer messaging back and forth over several days. Clinicians debate this option because it loses real-time connection.
+
+The first session or two is usually intake. Your therapist asks about your background, talks through your goals and explains how they work. They should also ask for your address and an emergency contact so they can get help to you if needed. Later sessions may include practice to do between visits.
+
+If home isn't private, try:
+
+- Booking a time when the house is quiet
+- Talking from a parked car
+- Telling the therapist up front, so they can suggest another setup
+
+Remote sessions can be especially helpful if travel is hard because of disability, illness, distance, child care or shift work. To look for providers, you can use [FindTreatment.gov](https://findtreatment.gov/), a free government treatment locator.
+
 ## Ask about state licensing
 
 Don't assume an online therapist can see you from anywhere. Ask: "Are you licensed to treat me in the state where I'll be during our sessions?"
@@ -118,7 +134,7 @@ If you're uninsured or won't be using insurance, providers usually must give you
 
 The therapist matters as well as the format. Ask about their credentials, their approach, the evidence for it and how you'll measure progress. These steps for [how to find a therapist](/how-to-find-a-therapist/) can help you build a short list.
 
-Once you start, agree on a goal and a time to review it. Notice whether you feel able to speak honestly and whether the problems that brought you in are changing. These [signs that therapy is working](/how-to-know-if-therapy-is-working/) give you something concrete to discuss. If the screen seems to be getting in the way, tell your therapist and ask about meeting in person.
+Once you start, agree on a goal and a time to review it. Notice whether you feel able to speak honestly and whether the problems that brought you in are changing. These [signs that therapy is working](/when-to-switch-therapists/) give you something concrete to discuss. If the screen seems to be getting in the way, tell your therapist and ask about meeting in person.
 
 ## Sources
 
@@ -128,6 +144,7 @@ Once you start, agree on a goal and a time to review it. Notice whether you feel
 - [Norwood et al., 2018, videoconferencing psychotherapy and working alliance](https://pubmed.ncbi.nlm.nih.gov/30014606/)
 - [Medicare.gov, outpatient mental health care](https://www.medicare.gov/coverage/mental-health-care-outpatient)
 - [CMS, medical bill rights when not using insurance](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance)
+- [SAMHSA, FindTreatment.gov treatment locator](https://findtreatment.gov/)
 
 ---
 

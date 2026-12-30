@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "does-insurance-cover-therapy"
 title: "TRICARE Therapy Coverage: What Mental Health Services Are Covered"
 date: 2026-12-23T19:44:15.962952+00:00
-draft: false
 description: "Learn which therapy and mental health services TRICARE covers for active duty, retirees, and family members, plus eligibility requirements."
 image: "/img/heroes/7467842.jpg"
 image_alt: "Military service member in uniform sits with civilians in group discussion or counseling session"

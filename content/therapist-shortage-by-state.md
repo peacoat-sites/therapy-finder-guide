@@ -43,7 +43,7 @@ Counselors are the largest group of mental health providers in most states. Psyc
 
 Telehealth has narrowed the gap more than anything else: a therapist licensed in your state can usually see you by video wherever you live in it. The comparison of [online therapy platforms](/best-online-therapy-platforms/) covers how they match you with a clinician and which ones take insurance.
 
-If cost is part of the problem, start with [free or low-cost therapy options](/free-or-low-cost-therapy-options/). [Community mental health centers](/community-mental-health-center-access/) are often the main source of care in shortage areas, and the ones that are federally certified (CCBHCs) must serve people regardless of ability to pay. For what sessions typically cost, see [how much therapy costs without insurance](/how-much-does-therapy-cost-without-insurance/) and the [therapy cost by state](/therapy-cost-by-state/) table.
+If cost is part of the problem, start with [free or low-cost therapy options](/free-or-low-cost-therapy-options/). [Community mental health centers](/free-or-low-cost-therapy-options/) are often the main source of care in shortage areas, and the ones that are federally certified (CCBHCs) must serve people regardless of ability to pay. For what sessions typically cost, see [how much therapy costs without insurance](/how-much-does-therapy-cost-without-insurance/) and the [therapy cost by state](/therapy-cost-by-state/) table.
 
 ## Methodology
 

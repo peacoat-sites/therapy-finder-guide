@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Mindfulness-Based Stress Reduction: How MBSR Works"
 date: 2026-12-19T17:51:41.901532+00:00
-draft: false
 description: "Learn what mindfulness-based stress reduction is, how the MBSR program works, and what science says about its benefits for stress and anxiety."
 image: "/img/heroes/6787204.jpg"
 categories: ["Therapy Types"]

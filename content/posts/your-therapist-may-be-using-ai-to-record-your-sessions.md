@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "your-therapist-knows-youre-using-ai-between-sessions"
 title: "AI Note-Taking in Therapy: What to Ask Before You Consent"
 date: 2026-06-23T16:13:36.782947+00:00
 description: "Is your therapist using AI to record sessions? Learn what to ask, how to say no, and what to do if you found out after the fact."
@@ -20,7 +22,6 @@ faqs:
   - q: "Who is responsible if the AI gets something wrong in my notes?"
     a: "Berries, one company that sells these tools, says the clinician remains fully responsible for the final documentation. Ask your therapist whether they check every draft before saving it and how you can raise an error."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 If your therapist wants to use AI to record sessions, you can ask exactly what's captured, where it goes and how long it's kept before you answer. You can also say you're not comfortable, and ask the practice to confirm in writing what happens next.
 

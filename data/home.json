@@ -114,7 +114,7 @@
    "amount": "By income",
    "what": "Community health centers",
    "note": "You don't need insurance",
-   "url": "/federally-qualified-health-center-therapy/"
+   "url": "/free-or-low-cost-therapy-options/"
   },
   {
    "amount": "Free",
@@ -128,13 +128,13 @@
    "name": "CBT",
    "do": "Noticing and changing the thoughts and habits that keep a problem going",
    "used": "Anxiety, depression, OCD",
-   "url": "/cbt-worksheets-explained/"
+   "url": "/psychodynamic-therapy-vs-cognitive-behavioral-therapy/"
   },
   {
    "name": "DBT",
    "do": "Skills for intense emotions, often taught in a group",
    "used": "Emotions that feel out of control, BPD",
-   "url": "/cbt-vs-dbt-whats-the-difference/"
+   "url": "/therapy-modality-effectiveness-research-2026/"
   },
   {
    "name": "EMDR",
@@ -158,7 +158,7 @@
    "name": "Couples",
    "do": "Sessions with both partners",
    "used": "Conflict, distance, big decisions",
-   "url": "/emotionally-focused-therapy-eft/"
+   "url": "/does-marriage-counseling-actually-work/"
   }
  ],
  "tools": [

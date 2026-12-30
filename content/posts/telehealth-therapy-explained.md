@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "online-therapy-vs-in-person"
 title: "Telehealth Therapy Sessions: How They Work in Practice"
 date: 2026-05-28T21:16:32.997617+00:00
-draft: false
 description: "Telehealth therapy explained: Learn how online mental health counseling works, its benefits, effectiveness, and what to expect from virtual therapy sessions."
 image: "/img/heroes/7195319.jpg"
 categories: ["Therapy Types"]

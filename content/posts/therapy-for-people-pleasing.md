@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "therapy-for-perfectionism"
 title: "Therapy for People-Pleasing: What Helps and How to Start"
 date: 2026-07-07T16:06:42.080666+00:00
 description: "People-pleasing isn't a diagnosis. Learn when it's costing you, which therapies may fit, ways to say no and how to find a therapist."
@@ -20,7 +22,6 @@ faqs:
   - q: "What if I keep agreeing with my therapist just to be polite?"
     a: "Say so, even if you have to write it down first. You might ask your therapist to check for honest disagreement, for example by asking what didn't fit about a session or a practice task."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Therapy can help with people-pleasing, usually by working on what drives it, such as harsh beliefs about yourself or fear of being judged. People-pleasing isn't a diagnosis, so a good first step is to describe what it's costing you and let a therapist help sort out why.
 

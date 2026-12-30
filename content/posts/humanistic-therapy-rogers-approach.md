@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Is Person-Centered Therapy Humanistic? What Rogers Taught"
 date: 2026-11-22T21:54:01.343698+00:00
-draft: false
 description: "Yes, person-centered therapy is a humanistic approach developed by Carl Rogers. Learn the three core conditions, what sessions involve, and who it suits."
 image: "/img/heroes/9064694.jpg"
 categories: ["Therapy Types"]

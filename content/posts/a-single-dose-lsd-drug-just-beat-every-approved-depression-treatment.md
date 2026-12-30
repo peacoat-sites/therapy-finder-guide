@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "LSD-Based Drug DT120 for Depression: What the Trials Found"
 date: 2026-07-04T14:51:22.890295+00:00
 description: "DT120, an LSD-based drug, isn't FDA approved. See what the 2026 depression and anxiety trials found, their limits, and what to ask now."
@@ -20,7 +22,6 @@ faqs:
   - q: "Can DT120 replace my antidepressant?"
     a: "DT120 isn't approved, and the depression trial didn't compare it with any antidepressant. Don't stop or change a medicine without talking with the person who prescribes it."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 DT120, an LSD-based drug for depression and anxiety, is not FDA approved and can't be prescribed. In one company-run depression trial, people who got a single dose improved more than people who got a placebo (a look-alike tablet with no drug), but important questions remain.
 

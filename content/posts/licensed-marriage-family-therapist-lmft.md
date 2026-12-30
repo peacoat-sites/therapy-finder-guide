@@ -1,8 +1,9 @@
 ---
+draft: true
+merged_into: "therapist-credentials-explained"
 title: "What Is an LMFT? Meaning, Training, and When to See One"
 date: 2026-08-16T13:55:11.207112+00:00
 lastmod: 2026-12-22T16:00:00Z
-draft: false
 description: "LMFT stands for Licensed Marriage and Family Therapist, a master's-level therapist trained in relational therapy. See what they treat and cost."
 image: "/img/heroes/7176286.jpg"
 categories: ["Finding Help"]

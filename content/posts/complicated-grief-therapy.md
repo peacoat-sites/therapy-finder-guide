@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "therapy-for-grief-and-loss"
 title: "Complicated Grief Therapy: How It Works and Who It Helps"
 date: 2026-08-15T13:54:21.748249+00:00
 description: "Learn how prolonged grief differs from typical grief, what specialized grief therapy involves, what studies found, and how to find help."
@@ -20,7 +22,6 @@ faqs:
   - q: "Will talking about the death in therapy make things worse?"
     a: "It can feel hard, and researchers note that many people find grief-focused cognitive behavioral therapy difficult. A 2024 trial of 100 adults that included recalling memories reported no adverse events, but it left out people at severe risk of suicide."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Complicated grief therapy is talk therapy built for grief that stays intense and keeps disrupting daily life long after a death. The formal name for this condition is prolonged grief disorder, and the best-studied treatments are forms of cognitive behavioral therapy (CBT) that focus directly on the loss.
 

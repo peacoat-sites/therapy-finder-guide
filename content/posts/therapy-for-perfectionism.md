@@ -15,11 +15,13 @@ faqs:
     a: "No. The 2022 review noted a lack of comparisons with other active treatments, so it can't tell you whether CBT works better than another therapy."
   - q: "What if I want my therapist to think I'm doing great?"
     a: "Consider saying so out loud, since that urge may be part of what you're there to work on. Reporting skipped or unfinished practice honestly gives your therapist something useful to work with."
+  - q: "Is people-pleasing a mental disorder?"
+    a: "No, people-pleasing isn't a diagnosis. It can show up alongside problems a provider can assess, such as social anxiety disorder, so it's worth describing what happens and how it affects your daily life."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Therapy for perfectionism most often means cognitive behavioral therapy (CBT), which works on the thoughts and habits that keep impossible standards going. A [2022 review of 15 randomized trials](https://pubmed.ncbi.nlm.nih.gov/34346282/) found it reduced perfectionism and also eased symptoms of depression, anxiety and eating disorders.
@@ -46,7 +48,7 @@ A yes doesn't mean you have a disorder. It does suggest the pattern is worth tal
 
 The 2017 analysis found that both parts of perfectionism were linked with various mental health problems. It looked at depression, anxiety disorders, obsessive-compulsive disorder (OCD), eating disorders, general distress, self-harm and suicidal thoughts. So high striving isn't automatically harmless. A link also doesn't show that perfectionism caused the problem.
 
-This matters when you seek care. Tell a provider about mood, worry, rituals and eating, even if perfectionism feels like the main issue. A related condition may need its own treatment plan. If checking or "just right" rituals are part of the picture, read about [exposure therapy for OCD](/therapy-for-ocd/). If food, weight or exercise rules are involved, look into [eating disorder care](/therapy-for-eating-disorders/).
+This matters when you seek care. Tell a provider about mood, worry, rituals and eating, even if perfectionism feels like the main issue. A related condition may need its own treatment plan. If checking or "just right" rituals are part of the picture, read about [exposure therapy for OCD](/therapy-for-ocd/). If food, weight or exercise rules are involved, look into eating disorder care.
 
 If you're thinking about suicide or harming yourself, call or text 988. Call 911 if you're in immediate danger.
 
@@ -87,6 +89,20 @@ The point is to learn something, whatever the result. Someone might reply with a
 
 Sessions may also cover self-criticism, avoidance, rest and ways to judge your worth that don't depend on performance. You should have a say in which experiments you try. It's fine to ask for a smaller step.
 
+## When people-pleasing is part of the picture
+
+People-pleasing isn't a diagnosis. Therapy usually works on what drives it. The UK's National Health Service notes that people with low self-esteem [often feel they have to say yes](https://www.nhs.uk/mental-health/self-help/tips-and-support/raise-low-self-esteem/). Social anxiety disorder involves [strong fear of being judged](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness), so ask a provider about it if that sounds familiar.
+
+You can also ask about acceptance and commitment therapy (ACT), which focuses on doing what matters to you, even with discomfort. A [2015 review of 39 trials](https://pubmed.ncbi.nlm.nih.gov/25547522/) on various mental and physical health problems found it did better overall than waitlists, placebo therapies or usual care. It didn't test people-pleasing itself.
+
+**Safety comes first.** If saying no could bring threats, violence, stalking or loss of money, housing or access to your children, don't practice refusals with that person. Privately ask a therapist or health care provider to connect you with a local domestic violence program. Call 911 if you're in immediate danger.
+
+Where it's safe, start small:
+
+- Buy time: "I need to think before I answer."
+- Set a limit: "I can help for part of it. I can't do the whole thing."
+- Turn down a minor favor from a safe person. Then compare what you feared with what happened.
+
 ## How to find a therapist who treats perfectionism
 
 A directory may not have a perfectionism filter. Try these searches and filters instead:
@@ -114,7 +130,7 @@ Pick two or three everyday signs with your therapist. You might notice that you 
 
 Your relationship with the therapist counts too. A [2018 analysis of 295 studies with more than 30,000 patients](https://pubmed.ncbi.nlm.nih.gov/29792475/) found that people with a stronger working alliance, meaning the collaborative bond with a therapist, tended to have better results. That link doesn't prove the bond alone causes improvement, but it's a good reason to speak up if something feels off.
 
-You could say, "I'm trying to get an A in therapy," or "I didn't do the practice because I couldn't do it well." Both give you something real to work on. If little is changing, the page on [telling whether therapy is working](/how-to-know-if-therapy-is-working/) can help you prepare for that talk.
+You could say, "I'm trying to get an A in therapy," or "I didn't do the practice because I couldn't do it well." Both give you something real to work on. If little is changing, the page on [telling whether therapy is working](/when-to-switch-therapists/) can help you prepare for that talk.
 
 ## Sources
 
@@ -122,6 +138,9 @@ You could say, "I'm trying to get an A in therapy," or "I didn't do the practice
 - [Limburg et al., 2017, Journal of clinical psychology: The Relationship Between Perfectionism and Psychopathology: A Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/28026869/)
 - [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
 - [Flückiger et al., 2018, Psychotherapy: The alliance in adult psychotherapy: A meta-analytic synthesis](https://pubmed.ncbi.nlm.nih.gov/29792475/)
+- [NHS, raising low self-esteem](https://www.nhs.uk/mental-health/self-help/tips-and-support/raise-low-self-esteem/)
+- [National Institute of Mental Health, social anxiety disorder](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness)
+- [A-Tjak et al., 2015, Psychotherapy and psychosomatics: A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems](https://pubmed.ncbi.nlm.nih.gov/25547522/)
 
 ---
 

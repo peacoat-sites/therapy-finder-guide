@@ -19,7 +19,9 @@ faqs:
     a: "You can ask. The National Institute on Aging advises asking hospice workers for bereavement support even if hospice wasn't used before the death, and each program can tell you what it offers."
   - q: "Can children have prolonged grief disorder?"
     a: "Yes. For children and teens, the diagnosis can be considered at least 6 months after the death, and research suggests cognitive behavioral therapy can help young people with prolonged grief symptoms."
-lastmod: 2026-12-25T05:00:00Z
+  - q: "Will talking about the death in therapy make things worse?"
+    a: "It can feel hard, and researchers note that many people find grief-focused cognitive behavioral therapy difficult. A 2024 trial of 100 adults that included recalling memories reported no adverse events, but it left out people at severe risk of suicide."
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Grief therapy is talk therapy that helps you live with a death and accept it over time. Most people don't need it, because [grief usually eases without mental health treatment](https://www.psychiatry.org/patients-families/prolonged-grief-disorder), but it's worth considering if your grief is making daily life hard or isn't letting up.
@@ -58,9 +60,9 @@ If you're thinking about suicide or feel unable to stay safe, call or text 988. 
 | Grief counseling | Regular talks with a grief counselor or therapist | You want one-on-one help accepting the death |
 | Specialized therapy | Structured treatment aimed at prolonged grief | Grief stays intense and keeps disrupting your life |
 
-Support groups may be open to any loss or focus on one kind, such as death from Alzheimer's disease. They can help you feel less alone, and you can use one alongside counseling. Read more on [how support groups and therapy differ](/support-groups-vs-therapy/).
+Support groups may be open to any loss or focus on one kind, such as death from Alzheimer's disease. They can help you feel less alone, and you can use one alongside counseling. Read more on [how support groups and therapy differ](/free-mental-health-support-groups-online/).
 
-If prolonged grief sounds familiar, read about [complicated grief therapy](/complicated-grief-therapy/) and ask a licensed mental health professional for an evaluation.
+If prolonged grief sounds familiar, read about complicated grief therapy and ask a licensed mental health professional for an evaluation.
 
 ## Which grief therapy approaches have been studied
 
@@ -75,6 +77,20 @@ Gains looked larger at later check-ins, but only seven studies measured that. Th
 **Online programs.** Some online treatments that have mourners write virtual notes to the person who died [have reduced symptoms](https://www.psychiatry.org/patients-families/prolonged-grief-disorder). That finding doesn't mean any grief app or website will do the same.
 
 If poor sleep is a major problem, ask about CBT for insomnia, which has been shown to improve sleep.
+
+## What specialized grief therapy involves
+
+One approach, Prolonged Grief Therapy, helps people [accept the reality of the death and work toward goals and satisfaction in life](https://www.psychiatry.org/patients-families/prolonged-grief-disorder) without the person. Grief-focused CBT can include:
+
+- Recalling memories of the person who died
+- Reworking painful or unhelpful thoughts about the loss
+- Planning social and enjoyable activities
+
+A [2024 trial of 100 adults with prolonged grief disorder](https://pubmed.ncbi.nlm.nih.gov/38656428/) compared this kind of CBT with mindfulness-based cognitive therapy. The CBT plan had 11 weekly one-on-one sessions of 90 minutes. Six months after treatment, the CBT group had greater drops in grief severity, depression and grief-related thinking. The researchers said both may be considered. This was one clinic, and people at severe risk of suicide weren't included.
+
+A [2024 review of 55 studies](https://pubmed.ncbi.nlm.nih.gov/38970900/) found that several therapy types, including behavioral, cognitive, family and psychodynamic, reduced grief symptoms more than a waiting list. Only CBT also did better on how well people accepted treatment. The authors said better studies are needed.
+
+General grief counselors may not have training in this area. Ask, "What training do you have in prolonged grief disorder?"
 
 ## What a first grief therapy appointment is like
 
@@ -108,6 +124,8 @@ Practical help matters too. A parent who's lost a spouse may suddenly have to ha
 - [MedlinePlus, bereavement](https://medlineplus.gov/bereavement.html)
 - [Komischke-Konnerup et al., 2024, Journal of consulting and clinical psychology: Grief-focused cognitive behavioral therapies for prolonged grief symptoms: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/38573714/)
 - [Moray et al., 2026, Death studies: Effectiveness of group therapy for prolonged grief symptoms: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40961269/)
+- [Bryant et al., 2024, JAMA psychiatry: Cognitive Behavior Therapy vs Mindfulness in Treatment of Prolonged Grief Disorder: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/38656428/)
+- [Hao et al., 2024, Asian journal of psychiatry: Psychotherapies for prolonged grief disorder in adults: A systematic review and network meta-analysis](https://pubmed.ncbi.nlm.nih.gov/38970900/)
 
 ---
 

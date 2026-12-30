@@ -26,6 +26,7 @@ faqs:
     a: "Not automatically. HUD dropped its emotional support animal guidance on May 22, 2026, and now pursues federal complaints only over individually trained animals. State law may still protect you, and you can still bring your own case in court."
   - q: "What if my therapist says no?"
     a: "Ask why and what would change their answer. You can wait until they know you better, or seek a licensed clinician who does these evaluations, preferably one who'll actually assess you."
+lastmod: 2026-12-30T20:00:00Z
 ---
 
 Yes, a licensed therapist can write an ESA letter. A licensed mental health professional (a psychologist, licensed clinical social worker, licensed professional counselor, marriage and family therapist, or psychiatrist) is generally the kind of person landlords and housing providers expect it to come from. But "can" and "should" aren't the same thing, and the letter isn't automatic. It depends on whether the therapist actually knows you, whether you have a condition that an animal helps with, and which laws apply to your situation.
@@ -91,7 +92,7 @@ Housing is the main use, but it's no longer a sure thing. Look up your state's f
 
 ## Online ESA services: read this part twice
 
-Many websites sell letters after a short questionnaire, sometimes with a brief video or phone call. Some are staffed by licensed professionals and some operate in a gray area. The problem isn't that online care is bad. [Telehealth therapy](/telehealth-therapy-explained/) is widely used and legitimate. The problem is that a letter written without any real evaluation is exactly what a landlord can reasonably doubt.
+Many websites sell letters after a short questionnaire, sometimes with a brief video or phone call. Some are staffed by licensed professionals and some operate in a gray area. The problem isn't that online care is bad. [Telehealth therapy](/online-therapy-vs-in-person/) is widely used and legitimate. The problem is that a letter written without any real evaluation is exactly what a landlord can reasonably doubt.
 
 Things that signal a weak product:
 

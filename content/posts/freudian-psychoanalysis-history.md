@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Freudian Psychoanalysis: 19th Century Origins and 20th Century Impact"
 date: 2026-11-21T20:15:06.935821+00:00
-draft: false
 description: "Explore how Freud's revolutionary psychoanalytic theory emerged in 1895 and shaped modern psychology through the 20th century."
 image: "/img/heroes/37503529.jpg"
 categories: ["Getting Started"]

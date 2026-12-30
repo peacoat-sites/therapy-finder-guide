@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "child-therapy-guide-for-parents"
 title: "Teen Therapy Options and How to Choose One"
 date: 2026-05-25T12:48:33.503757+00:00
 description: "Compare teen therapy options, see what depression research shows, and learn what to ask a therapist and when to get urgent help."
@@ -21,7 +23,6 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-22T21:40:00Z
-draft: false
 ---
 The main teen therapy options are cognitive behavioral therapy (CBT), interpersonal therapy, family counseling and group therapy, sometimes combined with medication. The right choice depends on what's going on, so a good first step is an evaluation by a health care provider or a mental health professional who works with teenagers.
 

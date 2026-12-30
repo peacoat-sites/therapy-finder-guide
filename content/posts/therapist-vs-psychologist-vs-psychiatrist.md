@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "therapist-credentials-explained"
 title: "Therapist vs Psychologist vs Psychiatrist: Who Do You Need?"
 date: 2026-05-18T06:57:23.565941+00:00
 description: "Compare therapists, psychologists and psychiatrists: who can diagnose, who can prescribe, who to see first and how to check a license."
@@ -21,7 +23,6 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-22T21:40:00Z
-draft: false
 ---
 See a therapist or psychologist if you mainly want talk therapy, and a psychiatrist if you need a medication evaluation. If you don't know which you need, a primary care provider is a reasonable first stop.
 

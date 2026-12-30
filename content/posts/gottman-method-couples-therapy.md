@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "does-marriage-counseling-actually-work"
 title: "Gottman Method Couples Therapy: Does It Work?"
 date: 2026-07-03T15:37:09.061675+00:00
 description: "What Gottman Method couples therapy involves, how strong the research is, how to check training and when to be careful with joint sessions."
@@ -20,7 +22,6 @@ faqs:
   - q: "Is a Gottman workshop or course the same as therapy?"
     a: "No. A course teaches relationship skills, while therapy begins with an assessment of your relationship and uses it to guide the work with a therapist."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Gottman Method couples therapy may help, but the research behind it is modest rather than strong. Couples in several studies felt better about their relationships, though those studies have limits that keep anyone from saying how likely it is to help you.
 

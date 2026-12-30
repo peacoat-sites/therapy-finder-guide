@@ -2,7 +2,7 @@
 title: "Does Marriage Counseling Work? What the Research Shows"
 date: 2026-06-10T16:51:20.178339+00:00
 draft: false
-description: "Marriage counseling often helps. EFT studies show 70-75% of couples improve significantly, but timing, commitment and therapist fit shape the results."
+description: "Marriage counseling often helps. Studies show moderate average gains, and timing, commitment and therapist fit shape the results."
 image: "/img/heroes/4098223.jpg"
 categories: ["Relationship"]
 tags: ["couples therapy", "therapy types"]
@@ -20,14 +20,16 @@ faqs:
  - q: "Should we try marriage counseling before deciding to divorce?"
    a: "It depends on whether ambivalence is real on both sides. If it is, discernment counseling (mentioned above) is a better fit than jumping into process therapy. If one person has emotionally checked out, therapy can clarify that faster than more years of limping along. Either outcome is information."
  - q: "What is the success rate of marriage counseling?"
-   a: "Studies of Emotionally Focused Therapy report about 70-75% of couples improving significantly and roughly 90% noticing some positive change. Most of these studies follow couples for only 3-6 months, so long-term success rates are less certain."
+   a: "There isn't one reliable success rate. A 2019 analysis of Emotionally Focused Therapy found moderate average gains that held at 6 months, and a 2026 review rated the main couple therapy models as having modest support."
+ - q: "Is Emotionally Focused Therapy the same as EFT tapping?"
+   a: "No. Tapping usually refers to Emotional Freedom Techniques, a different method with the same initials. Check which one a provider means before you book."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 ---
-**Marriage counseling can work, but whether it does depends on timing, both partners' commitment, and the fit with the therapist.** Research on approaches like Emotionally Focused Therapy and the Gottman Method is strong, though most studies track outcomes only months after treatment, and couples who stop practicing the skills tend to slide back. It tends to struggle when one partner has already mentally left, when addiction is untreated, or when domestic violence is present.
+**Marriage counseling can work, but whether it does depends on timing, both partners' commitment, and the fit with the therapist.** Reviews of approaches like Emotionally Focused Therapy and the Gottman Method find modest support, and many studies follow couples for only a few months. Counseling tends to struggle when one partner has already mentally left, when addiction is untreated, or when domestic violence is present.
 
 The rest of this article covers the research and its limits, when counseling tends to fail, how the main approaches differ, what to look for in a therapist, and what couples can do between sessions.
 
@@ -44,17 +46,17 @@ The rest of this article covers the research and its limits, when counseling ten
 
 ## The Research Is Good, With Caveats
 
-[Emotionally Focused Therapy (EFT)](/emotionally-focused-therapy-eft/), one of the most studied approaches to couples work, shows about a 70-75% success rate in terms of significant improvement, with roughly 90% of couples reporting some positive change after treatment. Those numbers come from research largely developed by Sue Johnson, whose work on attachment theory in couples has been published extensively since the 1980s. That's impressive for any psychological intervention.
+Emotionally Focused Therapy (EFT) is one of the most studied approaches to couples work. A [2019 analysis](https://pubmed.ncbi.nlm.nih.gov/29781200/) found moderate average gains that held at 6 months, with no clear difference from behavioral couple therapy.
 
-[The Gottman Method](/gottman-method-couples-therapy/), the other major player in couples therapy, has decades of longitudinal research behind it. John Gottman's lab at the University of Washington spent years literally watching couples argue in a research apartment and measuring physiological stress responses. His ability to predict divorce with over 90% accuracy (based on patterns like contempt, stonewalling, defensiveness, and criticism) became famous after it was covered in Malcolm Gladwell's *Blink*. The therapeutic method built on that research has solid evidence backing it.
+The Gottman Method grew out of John Gottman's research lab at the University of Washington, where he studied how couples argue. The section on EFT and Gottman therapy below shows what studies of the therapy itself have found.
 
-So yes, couples therapy works. The catch: most studies track outcomes at 3-6 months post-treatment. Long-term follow-up data is thinner. While short-term gains are well-documented, relapse is a real risk, especially when the underlying attachment injuries or communication patterns weren't fully resolved. Couples who do well in therapy and then never practice what they learned tend to slide back.
+So couples therapy can help. Many studies follow couples for only a few months, so less is known about how long the gains last.
 
 ---
 
 ## Does marriage counseling actually work?
 
-Yes, for many couples. Research on Emotionally Focused Therapy shows about 70-75% of couples improving significantly, and roughly 90% reporting some positive change. Results depend heavily on the couple's situation, not just the method.
+Yes, for many couples. Studies find moderate average gains. Results depend heavily on the couple's situation, not just the method.
 
 **It tends to work best when:**
 
@@ -73,6 +75,21 @@ Yes, for many couples. Research on Emotionally Focused Therapy shows about 70-75
 
 Two limits are worth knowing. Most studies track outcomes only 3-6 months after treatment, so long-term data is thinner. Couples who stop practicing the skills they learned tend to slide back.
 
+## Counseling before marriage
+
+Premarital counseling is structured work with a counselor before the wedding. It can be faith-based or secular. You don't need to have problems to go. Research links premarital education with [stronger relationship outcomes](https://www.apa.org/topics/marriage-divorce), though it can't guarantee a lasting marriage.
+
+Sessions often cover topics that feel awkward to raise on your own:
+
+- **Money:** debt, spending, and comfort with risk
+- **Children:** whether to have them, when, and how to raise them
+- **Family:** holidays, boundaries, and in-law conflict
+- **Sex:** what happens when desire differs
+- **Work:** whose career comes first in a clash
+- **Household load:** who tracks chores, appointments, and plans
+
+Start early enough to work through hard topics before wedding pressure builds. Ask a counselor what model or assessment they use with engaged couples. PREPARE/ENRICH is one premarital assessment tool.
+
 ## When Counseling Tends Not to Work
 
 Marriage counseling doesn't work when one partner has already mentally left and hasn't told anyone, sometimes not even themselves. Therapists call this a "secret exit." The person shows up, sessions feel stuck or performative, and six months later someone files papers. If you're sitting in a therapist's office wondering whether your partner even wants to be there, that's worth naming out loud. Good therapists will ask directly.
@@ -84,6 +101,10 @@ Domestic violence gets trickier. Most couples therapists screen for it, and most
 Timing matters more than most people acknowledge. Couples tend to wait an average of six years after problems begin before seeking help. Six years. By then, negative interaction patterns are deeply grooved, resentment has compounded, and sometimes the emotional connection that makes repair feel worth it has eroded significantly. Earlier is better, and that's not just a therapy-industry talking point.
 
 ---
+
+## How to reach out safely if you're afraid
+
+Threats, forced sex, stalking, or controlling behavior are reasons to hold off on joint sessions. Contact a therapist or domestic violence advocate on your own, using a phone or device your partner can't check. Ask about safety planning. You don't need to tell your partner first. Call 911 if you're in immediate danger.
 
 ## What Type of Counseling You Choose Matters More Than Most People Think
 
@@ -101,6 +122,17 @@ Practically: ask any therapist you're considering what their primary modality is
 
 ---
 
+## What to expect from EFT and Gottman therapy
+
+A [2026 review of 40 studies](https://pubmed.ncbi.nlm.nih.gov/42599011/) rated both EFT and the Gottman Method as having modest support. No couple therapy model earned the strong rating.
+
+| Approach | How sessions work | What research shows |
+|---|---|---|
+| EFT | You spot your conflict cycle, name the feelings under it, share needs, and practice new responses | A [2019 analysis](https://pubmed.ncbi.nlm.nih.gov/29781200/) found moderate average gains that held at 6 months, with no clear difference from behavioral couple therapy |
+| Gottman | A joint session, individual interviews, questionnaires, and feedback come before exercises on friendship, conflict, and shared goals | Studies have limits, such as [no comparison group](https://pubmed.ncbi.nlm.nih.gov/28940625/) or a [very small sample](https://pubmed.ncbi.nlm.nih.gov/29997659/) |
+
+Gottman therapy also aims to [build respect, closeness, and empathy](https://www.gottman.com/about/the-gottman-method/), along with calming hostile arguments.
+
 ## The Therapist Matters More Than the Method
 
 A skilled therapist using a decent-but-not-perfect method will typically outperform a mediocre therapist using the gold-standard approach. The therapeutic relationship, the degree to which both partners feel heard and not ganged-up-on, accounts for a substantial chunk of outcome variance.
@@ -112,6 +144,18 @@ Also watch for a therapist who lets sessions turn into unstructured venting. Som
 Credentials worth knowing: Licensed Marriage and Family Therapists (LMFTs) are specifically trained in relational work, which individual psychologists and social workers often aren't, even if they see couples. That doesn't mean an LMFT is automatically better than a skilled clinical social worker with specific couples training, but if someone's entire practice is couples work and they hold an LMFT license, that's a reasonable starting signal.
 
 ---
+
+## How to check EFT or Gottman training
+
+A profile that says "trained" or "informed" may not tell you much. The International Centre for Excellence in Emotionally Focused Therapy (ICEEFT) offers [certification and a one-day introductory course](https://iceeft.com/what-is-eft/), which are very different levels of training. Some Gottman training is open to non-therapists, such as coaches and clergy.
+
+Ask these questions:
+
+- What training have you completed, and when?
+- Are you certified, or have you only taken courses?
+- How do you screen for abuse?
+
+Confirm certification with ICEEFT or the Gottman Institute. Check the state license separately.
 
 ## What You Can Do Between Sessions
 
@@ -132,6 +176,13 @@ The research on couples therapy is solid enough that dismissing it out of hand w
 - [The Gottman Institute, Research on Couples](https://www.gottman.com/about/research/), Supports contempt as divorce predictor and therapy timing research
 - [APA, Does Couples Therapy Work?](https://www.apa.org/topics/psychotherapy/relationships), Supports evidence base for couples therapy effectiveness
 - [SAMHSA, Substance Abuse and Family Therapy](https://www.samhsa.gov/families), Supports need for individual addiction treatment before couples work
+- [APA, Marriage and Divorce](https://www.apa.org/topics/marriage-divorce)
+- [Jackson et al., 2026, Empirically Supported Couple Therapy Models](https://pubmed.ncbi.nlm.nih.gov/42599011/)
+- [Rathgeber et al., 2019, Meta-Analysis of EFT and Behavioral Couples Therapy](https://pubmed.ncbi.nlm.nih.gov/29781200/)
+- [Garanzini et al., 2017, Gottman Method with Gay and Lesbian Couples](https://pubmed.ncbi.nlm.nih.gov/28940625/)
+- [Davoodvandi et al., 2018, Gottman Couple Therapy and Marital Adjustment](https://pubmed.ncbi.nlm.nih.gov/29997659/)
+- [The Gottman Institute, The Gottman Method](https://www.gottman.com/about/the-gottman-method/)
+- [ICEEFT, What Is EFT](https://iceeft.com/what-is-eft/)
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*
 

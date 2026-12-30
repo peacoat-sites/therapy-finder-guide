@@ -1,8 +1,9 @@
 ---
+draft: true
+merged_into: "therapy-for-depression"
 title: "How Therapy Helps New Moms Recover From Postpartum Depression"
 date: 2026-06-22T18:08:17.616881+00:00
 googlebot_noindex: true
-draft: false
 description: "Discover effective therapy options for postpartum depression to help new moms heal, regain balance, and bond with their baby during this challenging time."
 image: "/img/heroes/7176029.jpg"
 categories: ["Conditions"]

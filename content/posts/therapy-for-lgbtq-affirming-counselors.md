@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "culturally-competent-therapy"
 title: "Finding LGBTQ-Affirming Therapists Who Get It"
 date: 2026-06-04T12:22:39.612157+00:00
-draft: false
 description: "Find expert guidance on therapy for LGBTQ clients with affirming counselors who create safe, inclusive spaces for mental health and identity."
 image: "/img/heroes/18500700.jpg"
 categories: ["Specialized"]

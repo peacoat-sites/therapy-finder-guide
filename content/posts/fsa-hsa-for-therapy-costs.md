@@ -23,7 +23,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-30T20:00:00Z
 ---
 If you've finally decided to start therapy and then looked at the cost, you know that specific sinking feeling. Maybe your insurance has a high deductible you haven't met yet, or your plan barely covers mental health visits, or you're paying entirely out of pocket. Here's the part nobody mentions: you may already have a tax-advantaged account sitting in your benefits portal that can make therapy significantly more affordable. FSAs and HSAs don't get nearly enough attention in conversations about mental health access, and that's a real shame.
 
@@ -44,7 +44,7 @@ Both accounts use pre-tax dollars. If you're in a 22% federal tax bracket, every
 
 ## Does Therapy Qualify? (Yes, With Some Specifics)
 
-The IRS treats mental health care the same as physical health care when it comes to FSA and HSA eligibility. Sessions with a licensed [therapist, psychologist, or psychiatrist](/therapist-vs-psychologist-vs-psychiatrist/) are qualified medical expenses. Inpatient mental health treatment qualifies. Substance use disorder treatment qualifies.
+The IRS treats mental health care the same as physical health care when it comes to FSA and HSA eligibility. Sessions with a licensed [therapist, psychologist, or psychiatrist](/therapist-credentials-explained/) are qualified medical expenses. Inpatient mental health treatment qualifies. Substance use disorder treatment qualifies.
 
 Where it gets more nuanced is in the category of "general wellbeing." The IRS distinguishes between treatment for a diagnosed mental health condition and general wellness services. Therapy sessions you're attending to address depression, anxiety, PTSD, OCD, or another diagnosable condition? Covered. Coaching sessions with someone who isn't a licensed mental health professional? Generally not covered, even if those sessions feel therapeutic. Marriage counseling falls into a gray zone and is often not covered unless the provider is a licensed mental health clinician treating a specific condition.
 

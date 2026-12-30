@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "what-type-of-therapy-is-best-for-anxiety"
 title: "Does Exposure Therapy Make Anxiety Worse? What to Know"
 date: 2026-12-16T06:50:18.771972+00:00
-draft: false
 description: "Learn why exposure therapy can temporarily increase anxiety and how to tell if it's working as intended or if you need a different approach."
 image: "/img/heroes/8560213.jpg"
 categories: ["Therapy Types"]

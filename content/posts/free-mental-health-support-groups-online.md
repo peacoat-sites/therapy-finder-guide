@@ -23,7 +23,7 @@ faqs:
    a: "No well-run group will pressure you to share anything. Facilitators in reputable programs are specifically trained to make participation voluntary and to protect members from feeling cornered. You can attend several sessions before saying a word, and that's considered completely normal."
  - q: "How do I know if a group is legitimate and safe?"
    a: "Look for groups run by established organizations (NAMI, DBSA, SMART Recovery, MHA) rather than groups formed through random Facebook communities or Reddit threads. Established organizations train their facilitators, have conduct policies, and have reporting mechanisms if something goes wrong. That infrastructure matters more than people realize until something goes sideways."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 ---
 Maybe you've been sitting with something heavy for a few weeks, or maybe it's been years. You know you probably need to talk to someone, but the idea of finding a therapist, scheduling an appointment, and paying $150 to $250 a session feels like a whole other problem on top of the one you already have. So you've been Googling, half-hoping something free exists, half-suspecting it doesn't really.
 
@@ -39,6 +39,27 @@ Some are facilitated, meaning a trained peer specialist or mental health profess
 
 Peer support, specifically, is something the [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has championed for decades, and the evidence behind it is solid. People who have lived through depression, anxiety, grief, or addiction have a particular credibility when they say "I know what this feels like." It's different from talking to a therapist who understands your experience academically. Neither is better in every situation, but peer support fills a specific emotional gap that clinical support sometimes doesn't.
 
+## Support group or individual therapy
+
+A support group offers connection with people who share your experience. [Therapy](https://www.apa.org/topics/psychotherapy/understanding) is work with a licensed professional who assesses and treats your specific concerns. You can use both at the same time.
+
+| | Support group | Individual therapy |
+|---|---|---|
+| Led by | Peer or trained facilitator | Licensed clinician |
+| Main goal | Connection and shared experience | Assessment, treatment, and skill-building |
+| Methods | No clinical treatment | [Evidence-based therapies](https://www.nimh.nih.gov/health/topics/psychotherapies) such as CBT or DBT |
+
+Put individual therapy first if:
+
+- Symptoms are disrupting work, relationships, sleep, or self-care
+- Trauma is causing flashbacks, feeling on guard, or feeling disconnected
+- You want to change specific thought or behavior patterns
+- You've tried peer support and still feel stuck
+
+To find a therapist, ask your insurer for in-network providers or search [Psychology Today's directory](https://www.psychologytoday.com/us/therapists). Ask whether they're taking new clients, what approach they use, and whether they've treated concerns like yours. If cost is a barrier, university training clinics often offer reduced rates with supervised graduate students.
+
+For other group options, look at AA for alcohol addiction, Al-Anon for families affected by it, or GriefShare for loss.
+
 ## The Groups Worth Your Time
 
 If you're starting from scratch, don't just search "free support group" and click the first thing that comes up. The quality varies enormously, and a poorly moderated group can actually leave you feeling worse. Before you commit, check who runs the group, whether the facilitator has training, and whether the group has posted rules about respect and confidentiality.
@@ -49,7 +70,7 @@ If you're starting from scratch, don't just search "free support group" and clic
 
 **Mental Health America (MHA)** runs an online peer support community called MHA Screening's peer support section, and they offer a wide network of affiliate programs in different states that host virtual groups. Worth checking their site to see what's available in your state specifically.
 
-**The Depression and Bipolar Support Alliance (DBSA)** operates [free online support groups](/free-mental-health-resources-and-hotlines/) multiple times a week through their HealthUnlocked platform. They're specifically peer-led and specifically focused on mood disorders, which means the people in the room are dealing with something close to what you are. Facilitation quality still varies from group to group, so judge it for yourself in the first session or two. If depression or bipolar disorder is what's bringing you here, start here.
+**The Depression and Bipolar Support Alliance (DBSA)** operates [free online support groups](/988-suicide-and-crisis-lifeline-how-it-works/) multiple times a week through their HealthUnlocked platform. They're specifically peer-led and specifically focused on mood disorders, which means the people in the room are dealing with something close to what you are. Facilitation quality still varies from group to group, so judge it for yourself in the first session or two. If depression or bipolar disorder is what's bringing you here, start here.
 
 For addiction and recovery, **SMART Recovery** holds hundreds of free online meetings weekly. It's secular and science-based, which makes it a better fit than AA or NA for a lot of people, though that's a slightly contrarian take since the 12-step world has helped millions. SMART's approach uses CBT and rational emotive behavior therapy tools, so if you want to understand why you do what you do as part of recovery, it clicks differently.
 
@@ -81,3 +102,6 @@ If none of this feels like enough right now, that's okay. Sometimes the right ne
 
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/)
 - [SAMHSA's treatment locator](https://findtreatment.gov/)
+- [APA, Understanding Psychotherapy](https://www.apa.org/topics/psychotherapy/understanding)
+- [NIMH, Psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Psychology Today, Therapist Directory](https://www.psychologytoday.com/us/therapists)

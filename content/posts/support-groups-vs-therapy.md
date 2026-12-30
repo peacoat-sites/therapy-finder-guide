@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "free-mental-health-support-groups-online"
 title: "Support Groups vs Therapy: Which Works Best"
 date: 2026-05-18T09:53:00.110519+00:00
-draft: false
 description: "Explore the key differences between support groups and therapy to find the right mental health option for your needs, goals, and personal situation."
 image: "/img/heroes/5710922.jpg"
 categories: ["Therapy Types"]

@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "What Virtual Reality Therapy Treats and How It Works"
 date: 2026-11-22T20:28:31.075870+00:00
 description: "Virtual reality therapy uses simulated scenes to help you face fears. See what it's been tested for, where evidence is thin, and what to ask."
@@ -20,7 +22,6 @@ faqs:
   - q: "Do I have to have a phobia to try VR therapy?"
     a: "No. Trials have also looked at social or performance anxiety, PTSD and panic disorder, though some of these have much less research behind them than others."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Virtual reality (VR) therapy for anxiety is a form of exposure therapy that uses a simulated scene, usually seen through a headset, to help you practice facing something you fear. It has been tested mostly for phobias, social anxiety, PTSD and panic disorder, and overall it has performed about as well as real-life exposure, with some important limits.
 

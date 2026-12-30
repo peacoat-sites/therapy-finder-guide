@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "free-or-low-cost-therapy-options"
 title: "Affordable Therapy at Federally Qualified Health Centers"
 date: 2026-05-22T06:20:57.288732+00:00
-draft: false
 description: "FQHCs offer therapy on a sliding fee scale based on income and family size, with no insurance required. Learn who qualifies, what to bring, and how to find one."
 image: "/img/heroes/8460030.jpg"
 categories: ["Cost & Access"]

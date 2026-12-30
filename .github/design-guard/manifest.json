@@ -1,6 +1,6 @@
 {
  "files": {
-  "data/home.json": "e7366a508fdd103b8cb50605b6893908cf5b77da",
+  "data/home.json": "fcd7de9cb79a6392ff26ab47d35aa341f024672e",
   "layouts/404.html": "f307e532e854247294370d3a316bd0454e3398c6",
   "layouts/_default/_markup/render-image.html": "12abf774eb914652ddbaacf0f33e11fe9ceed966",
   "layouts/_default/_markup/render-link.html": "04d6903314e71cba3b831208b54887d667577c8a",
@@ -11,7 +11,7 @@
   "layouts/_default/page.html": "a0f672f3f9426c382faba76c1a2f722d61e90fb2",
   "layouts/_default/search.html": "83c9aeac9feac42081b42832ddd77242d3e7f4c3",
   "layouts/_default/state-help.html": "57fbb776c3fb243c6e4d194e467ab3e9824b6306",
-  "layouts/index.html": "71d3be92f34e89b752e0391aa2dba00b9b5afdc1",
+  "layouts/index.html": "b79cdf9efbb0f204b54808f7a10654f76ad42575",
   "layouts/index.json": "aa9505143f167faac00facb7fa6e789f8cb010e2",
   "layouts/partials/ad-inarticle.html": "b2898bbf103882229d1d9923658426fcd0cecf97",
   "layouts/partials/amazon-product-inline.html": "023f73b49388af01efa1c4e7113fc4748bd7f2ee",

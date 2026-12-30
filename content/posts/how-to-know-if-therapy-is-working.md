@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "when-to-switch-therapists"
 title: "How to Know if Therapy Is Working: Signs to Look For"
 date: 2026-05-29T12:49:28.167265+00:00
-draft: false
 description: "Therapy is working if you notice small shifts: more space before reacting, catching patterns, milder symptoms. Learn the signs and how to check your progress."
 image: "/img/heroes/23496501.jpg"
 categories: ["Getting Started"]

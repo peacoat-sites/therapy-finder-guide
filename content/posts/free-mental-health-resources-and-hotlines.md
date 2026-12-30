@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "988-suicide-and-crisis-lifeline-how-it-works"
 title: "Free Mental Health Resources and Hotlines That Help"
 date: 2026-06-01T15:34:55.702270+00:00
 description: "Free crisis lines and mental health helplines, with numbers, hours, who each one serves, and how to turn a call into ongoing care."
@@ -20,7 +22,6 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 For free crisis support right now, call or text 988, or use the online chat. If someone's life is in immediate danger, [call 911 or go to the nearest emergency room](https://www.nimh.nih.gov/health/find-help).
 

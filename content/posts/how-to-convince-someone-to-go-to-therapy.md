@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Getting Someone Into Therapy: What Actually Works"
 date: 2026-12-23T18:41:14.851020+00:00
-draft: false
 description: "Practical strategies for encouraging a reluctant friend or family member to seek professional mental health support without pushing them away."
 image: "/img/heroes/7176297.jpg"
 image_alt: "Two women sitting on a couch having a conversation in a modern living room"

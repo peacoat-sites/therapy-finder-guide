@@ -19,7 +19,7 @@ faqs:
     a: "No study has compared them directly. An indirect comparison across separate trials suggested it works about as well as Ritalin and less well than Vyvanse, with fewer safety issues than either."
   - q: "Can Simtriyo be taken with antidepressants?"
     a: "Some combinations are a concern. It must not be taken with a monoamine oxidase inhibitor (MAOI) or within 14 days of stopping one, and other drugs that affect serotonin can raise the risk of serotonin syndrome, so give your prescriber a full medicine list."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Simtriyo (centanafadine) is a new once-daily ADHD medicine that [reached US pharmacies by prescription in December 2026](https://www.understood.org/en/articles/fda-approves-simtriyo-adhd) as a Schedule III controlled substance, after FDA approval in July. It gives people another option to discuss with a prescriber, but its arrival doesn't settle whether it's right for a particular person or take therapy off the table.
@@ -111,7 +111,7 @@ If you're looking for care for a child, the [guide to child therapy](/child-ther
 
 ## Questions for your prescriber
 
-It helps to bring a list of medicines and supplements, plus any personal or family history of heart disease, mania, tics or addiction. If you're unsure [who can prescribe](/therapist-vs-psychologist-vs-psychiatrist/), check that before booking.
+It helps to bring a list of medicines and supplements, plus any personal or family history of heart disease, mania, tics or addiction. If you're unsure [who can prescribe](/therapist-credentials-explained/), check that before booking.
 
 - Why might this fit better or worse than what's being used now?
 - Do any health conditions or medicines make it unsafe?
@@ -125,7 +125,7 @@ It helps to bring a list of medicines and supplements, plus any personal or fami
 - What experience do you have with ADHD in this age group?
 - Which skills would we work on first, such as planning, time management or handling frustration?
 - How will parents or school be involved, if this is for a child?
-- How will we [tell whether therapy is helping](/how-to-know-if-therapy-is-working/)?
+- How will we [tell whether therapy is helping](/when-to-switch-therapists/)?
 - With permission, will you share observations with the prescriber?
 
 If a new medicine is started, short dated notes on sleep, appetite, mood and daily tasks can give both providers something concrete to review.

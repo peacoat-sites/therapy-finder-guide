@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Walk and Talk Therapy: How It Works, Privacy and Who It Suits"
 date: 2026-12-29T21:57:40.598044+00:00
-draft: false
 description: "Walk and talk therapy is regular therapy held outdoors on foot. See what early studies found, how privacy works, who should stay indoors, and how to find a therapist."
 image: "/img/heroes/g-walk-and-talk-therapy.jpg"
 image_alt: ""

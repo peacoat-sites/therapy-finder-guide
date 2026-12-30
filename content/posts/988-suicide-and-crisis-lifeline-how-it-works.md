@@ -23,7 +23,9 @@ faqs:
    a: "Texting 988 works the same way as calling in terms of the network you're reaching. Response times may be slightly longer via text, but many people strongly prefer it. Chat at 988lifeline.org is another fully text-based option."
  - q: "Does using 988 affect my insurance or medical records?"
    a: "Calling or texting 988 does not automatically create a medical record or affect your insurance. If emergency services are dispatched and you receive in-person care, that becomes a separate clinical encounter with its own documentation, but the 988 contact itself is not reported to insurers."
-lastmod: 2026-11-16T16:00:00Z
+ - q: "Do I need health insurance to call SAMHSA's National Helpline?"
+   a: "No, the referral service is free. If you're uninsured or underinsured, SAMHSA says you'll be referred to your state office that handles state-funded treatment programs."
+lastmod: 2026-12-30T20:00:00Z
 ---
 
 You're probably reading this because something is wrong right now, or because someone you love is struggling and you're trying to figure out what to do. Maybe you've seen the number 988 somewhere and you're not sure if it applies to you. Maybe you're not even sure your situation is "bad enough" to call.
@@ -54,7 +56,7 @@ A lot of people don't call because they don't know what to expect. That uncertai
 
 **If you use the chat:** Go to 988lifeline.org and you can chat online. Same network, same counselors. This is particularly useful if you're in a place where you can't speak privately, or if your voice is hard to use right now for any reason.
 
-There are also specialized sub-lines within 988. If you're a veteran or service member, press 1 after dialing to reach the Veterans Crisis Line, which is staffed specifically by people with military experience. There's a dedicated line for LGBTQ+ youth (press 3), and Spanish-language access is available as well.
+There are also specialized sub-lines within 988. If you're a veteran or service member, press 1 after dialing to reach the Veterans Crisis Line, which is staffed specifically by people with military experience. Press 2 for Spanish. The separate option for LGBTQ+ youth (press 3) [ended in July 2025](https://www.samhsa.gov/about/news-announcements/statements/2025/samhsa-statement-988-press-3-option), but 988 still answers everyone. The Trevor Project also runs its own line, listed below.
 
 ---
 
@@ -84,6 +86,24 @@ If you want to build some resilience before a crisis point, don't wait until dis
 
 ---
 
+## Other free hotlines and helplines
+
+If a life is in immediate danger, [call 911 or go to an emergency room](https://www.nimh.nih.gov/health/find-help). These free lines can also help:
+
+| Service | Best for | Contact and hours |
+|---|---|---|
+| [Crisis Text Line](https://www.crisistextline.org/text-us/) | Mental health challenges | Text HOME to 741741, 24/7 |
+| [The Trevor Project](https://www.thetrevorproject.org/get-help/) | LGBTQ+ young people | 1-866-488-7386, 24/7 |
+| [Disaster Distress Helpline](https://www.nimh.nih.gov/health/find-help) | Disaster-related distress | Call or text 1-800-985-5990, 24 hours |
+| [National Maternal Mental Health Hotline](https://postpartum.net/get-help/psi-helpline/) | Maternal mental health | Call or text 833-852-6262, 24/7, U.S. only |
+| [SAMHSA National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline) | Treatment referrals (no counseling) | 1-800-662-4357, 24/7 |
+| [NAMI HelpLine](https://www.nami.org/support-education/nami-helpline/) | Support for you or family (not for crises) | 1-800-950-6264, weekdays 10 a.m. to 10 p.m. ET, except federal holidays |
+| [211](https://www.211.org/) | Local help, including bills and housing | Call 211; hours vary |
+
+For peer support with depression or bipolar disorder, the Depression and Bipolar Support Alliance offers [groups online and in person](https://www.dbsalliance.org/support/).
+
+When a line refers you to care, ask for more than one option. Then ask each program about openings, wait times and cost.
+
 ## After the Call: What Comes Next
 
 988 isn't a treatment program. It's a crisis response. After a call, counselors may offer referrals to local services, follow-up contacts, or guidance on how to access more sustained support. Some centers have follow-up call programs where a counselor checks back in with you the next day.
@@ -106,3 +126,12 @@ The number is 988. You can call it right now, or save it for later, or share it 
 
 - [National Alliance on Mental Illness (NAMI)](https://www.nami.org/)
 - [SAMHSA's treatment locator](https://findtreatment.gov/)
+- [National Institute of Mental Health, find help](https://www.nimh.nih.gov/health/find-help)
+- [Crisis Text Line](https://www.crisistextline.org/text-us/)
+- [The Trevor Project, get help](https://www.thetrevorproject.org/get-help/)
+- [Postpartum Support International, helpline](https://postpartum.net/get-help/psi-helpline/)
+- [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline)
+- [NAMI HelpLine](https://www.nami.org/support-education/nami-helpline/)
+- [211, local services search](https://www.211.org/)
+- [Depression and Bipolar Support Alliance, support](https://www.dbsalliance.org/support/)
+- [SAMHSA, statement on the 988 press 3 option](https://www.samhsa.gov/about/news-announcements/statements/2025/samhsa-statement-988-press-3-option)

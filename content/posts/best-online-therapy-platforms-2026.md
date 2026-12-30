@@ -19,7 +19,9 @@ faqs:
     a: "BetterHelp says it accepts HSA and FSA cards and that most providers of these accounts treat it as an eligible expense. Confirm with your own account administrator before you pay."
   - q: "Can I use online therapy for court-ordered sessions?"
     a: "BetterHelp says its service isn't right for people required by a court or other authority to attend therapy. For any other option, ask the court what it accepts and ask the therapist whether they can provide it."
-lastmod: 2026-12-25T05:00:00Z
+  - q: "What if I need more support than an online therapy platform offers?"
+    a: "If your therapist says they aren't the right level of care for you, take that seriously and ask for a referral. You can also search Psychology Today's directory for in-person providers who work with your situation. Moving to more support is normal and doesn't mean online therapy failed you."
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 There's no single online therapy platform that suits everyone. Start with your insurance: if you have it, check which options are in your plan's network, and if you don't, compare the full monthly cost and what you get for it.
@@ -56,7 +58,7 @@ Using insurance changes what you get. [The company says](https://www.betterhelp.
 
 Talkspace says [most insured members have a $0 copay](https://www.talkspace.com/insurance), and it puts the average copay across members at $15 per session (2026). Neither figure tells you what your plan will charge. Deductibles and coverage rules can matter, so [confirm your mental health benefits](/does-insurance-cover-therapy/) with your insurer, and check again when your plan year renews.
 
-The company also says some people get free Talkspace therapy through an employer, school or EAP, and that you can switch providers at no extra cost. If you're deciding between these two subscriptions, see this [closer look at BetterHelp and Talkspace](/betterhelp-vs-talkspace-comparison/).
+The company also says some people get free Talkspace therapy through an employer, school or EAP, and that you can switch providers at no extra cost. If you're deciding between these two subscriptions, see this closer look at BetterHelp and Talkspace.
 
 ## What to know about Open Path and local therapists
 
@@ -98,6 +100,21 @@ Online messaging isn't for emergencies. If you're in crisis, call or text 988, o
 8. How do I cancel, when does billing stop and can I get a refund?
 9. What health data is collected, who receives it and can I refuse advertising use or ask for deletion?
 
+## How to tell if your choice is working
+
+Think about how you like to talk before you pick a plan. Messaging replies don't come in real time. If you think best out loud, choose a plan with live sessions. A messaging-only plan won't feel the same as weekly sessions.
+
+After the first couple of sessions, ask yourself:
+
+- Do I feel heard?
+- Does this therapist's approach fit what I want help with?
+
+If not, you can ask for a new match right away. Trying two or three therapists before finding a good fit is normal, and it doesn't mean you did something wrong.
+
+Set a second check at four weeks. Ask if you feel comfortable talking with your therapist and if you've noticed any change in how you're handling the problem that brought you in. If either answer is no, switch therapists or try another service.
+
+If you want a specific specialty, such as EMDR for trauma, a subscription platform may not be the best fit. You can filter [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) by specialty and contact therapists directly.
+
 ## Sources
 
 - [BetterHelp, how much it costs](https://www.betterhelp.com/advice/general/how-much-does-betterhelp-cost/)
@@ -107,6 +124,7 @@ Online messaging isn't for emergencies. If you're in crisis, call or text 988, o
 - [CMS, medical bill rights when not using insurance](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance)
 - [TechCrunch, FTC action on BetterHelp, March 2023](https://techcrunch.com/2023/03/02/betterhelp-owes-customers-7-8m-after-ftc-alleges-data-mishandling)
 - [Fernandez et al., 2021, Clinical psychology & psychotherapy: Live psychotherapy by video versus in-person: A meta-analysis of efficacy and its relationship to types and targets of treatment](https://pubmed.ncbi.nlm.nih.gov/33826190/)
+- [Psychology Today, therapist directory](https://www.psychologytoday.com/us/therapists)
 
 ---
 

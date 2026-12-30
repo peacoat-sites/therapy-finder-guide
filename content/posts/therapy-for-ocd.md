@@ -19,11 +19,13 @@ faqs:
    a: "ERP is adapted for children and adolescents and is equally effective. Family involvement is typically a bigger part of treatment with younger clients, since parents and caregivers can unintentionally reinforce compulsions by providing reassurance. A good child therapist will work with the whole family system. Our child therapy guide for parents has more on what to look for when finding a provider for a young person."
  - q: "Can online therapy work for OCD?"
    a: "Yes. Multiple studies have examined internet-delivered ERP and found outcomes comparable to in-person treatment. Telehealth has also meaningfully expanded access to OCD specialists for people in rural areas or regions where trained providers are scarce. The logistics are slightly different (doing exposures at home rather than in a clinic), but many therapists find this is actually an advantage since real-world contexts are built right into the sessions."
+ - q: "What if my OCD gets worse when I start therapy?"
+   a: "A temporary rise in anxiety during early exposures is common and usually expected. If you feel overwhelmed or unsafe, or have thoughts of harming yourself, tell your therapist right away. In the US, you can also call or text 988."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-30T20:00:00Z
 ---
 You've checked the stove four times. You know it's off. You watched yourself turn the knob. And yet the thought is already creeping back in, louder this time, more insistent. So you check again. This is the exhausting loop that millions of people live inside every day, and if it sounds familiar, you should know something important: effective treatment exists, and it works better than most people realize.
 
@@ -75,13 +77,34 @@ This is where a lot of people get stuck.
 
 **Step 2: Use the right directories.** Start with the IOCDF's "Find a Therapist" tool at iocdf.org. Then cross-reference with Psychology Today's therapist directory to read provider bios and check insurance.
 
-**Step 3: Sort out the insurance question early.** Don't wait until you've found someone you like to check coverage. Call your insurance company and ask: "Does my plan cover outpatient mental health services? Do I need a referral? Does [therapist's name] accept my plan?" Our article on [finding a therapist that takes insurance](/insurance-network-therapy-providers/) can help you prepare for that conversation.
+**Step 3: Sort out the insurance question early.** Don't wait until you've found someone you like to check coverage. Call your insurance company and ask: "Does my plan cover outpatient mental health services? Do I need a referral? Does [therapist's name] accept my plan?" Our article on [finding a therapist that takes insurance](/does-insurance-cover-therapy/) can help you prepare for that conversation.
 
 **Step 4: Ask about telehealth options.** Many OCD specialists now work fully online, which can open up access to better-trained therapists outside your immediate geographic area. Some research suggests online ERP is comparably effective to in-person delivery.
 
 **Step 5: Do a consultation call.** Most therapists offer a free 15-to-20-minute phone consultation. Use it. Ask about their approach, typical session structure, and what homework between sessions looks like. Trust your gut about the fit, but don't confuse discomfort with wrong fit. ERP is supposed to be somewhat uncomfortable. That's how it works.
 
 **Step 6: Give it a real try.** Symptoms typically don't shift dramatically in the first two or three sessions. If you're not seeing any improvement after 8 to 12 sessions, that's a reasonable time to reassess whether this particular therapist or approach is working.
+
+## Checking that online OCD therapy is a good fit
+
+Online, the key is making sure your therapist actually does ERP. Before booking, ask:
+
+- How do you run exposures over video?
+- Will we build a fear hierarchy together?
+- How do you handle reassurance seeking from me and my family?
+
+Be careful with sessions that mainly soothe or reassure you. For many people with OCD, [reassurance works like a compulsion](https://iocdf.org/) and feeds the cycle.
+
+Online-only care may not be enough if:
+
+| Situation | What to consider |
+| --- | --- |
+| You have active suicidal thoughts | [Call or text 988](https://988lifeline.org/) or local emergency services, and tell your treatment team |
+| You can't function at home, eat, or stay safe | Intensive outpatient, partial hospital, or residential care |
+| You lack privacy or a reliable connection | In-person sessions |
+| Another condition needs in-person monitoring, such as a medically unstable eating disorder | In-person or higher-level care |
+
+To track progress, ask if your therapist uses a standard measure such as the Y-BOCS (Yale-Brown Obsessive Compulsive Scale).
 
 ## Practical Tools to Support Your Treatment
 
@@ -99,6 +122,8 @@ Living with OCD is hard. The doubt, the rituals, the exhaustion of fighting your
 
 - [NIMH, Obsessive-Compulsive Disorder](https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd), Prevalence stats and clinical definition of OCD
 - [IOCDF, About OCD](https://iocdf.org/about-ocd/), Authoritative nonprofit resource on OCD symptoms and treatment
+- [IOCDF, International OCD Foundation](https://iocdf.org/)
+- [988 Suicide & Crisis Lifeline, Crisis support by call or text](https://988lifeline.org/)
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
 

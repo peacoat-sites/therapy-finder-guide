@@ -19,7 +19,9 @@ faqs:
     a: "Yes, it can. A 2020 review found relapse rates of 0% to 14% after 3 to 12 months, but only six trials reported them, mostly for panic disorder."
   - q: "Is group CBT as effective as one-on-one CBT?"
     a: "A 2018 review found individual CBT had stronger effects than group CBT for social anxiety disorder and PTSD. The National Institute of Mental Health notes that group CBT can still offer unique benefits for social anxiety."
-lastmod: 2026-12-25T05:00:00Z
+  - q: "Is health anxiety the same as hypochondria?"
+    a: "Hypochondriasis is the older term. Current diagnostic manuals split it into illness anxiety disorder and somatic symptom disorder, depending on whether physical symptoms are present."
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Cognitive behavioral therapy (CBT), especially with exposure practice, is the best-supported place to start for most anxiety disorders. Therapy is often worth trying if worry or fear is getting in the way of your life, though it helps some people much more than others.
@@ -59,6 +61,14 @@ OCD has its own approach to exposure, covered in [how exposure therapy treats OC
 The National Institute of Mental Health (NIMH) describes CBT as a common, well-studied choice for [generalized anxiety](https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad), [panic disorder](https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms) and [social anxiety](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness). The page on [social anxiety treatment](/therapy-for-social-anxiety/) goes into more detail.
 
 If you aren't sure which type fits, a primary care doctor, psychiatrist, psychologist or clinical social worker can assess you and check for physical causes.
+
+## What therapy for panic and health anxiety can involve
+
+For panic, CBT may include bringing on body sensations in a safe setting. Examples are spinning in a chair to feel dizzy or running in place to raise your heart rate. You may also work on dropping "safety behaviors," such as always sitting near the exit. Slow breathing can turn into one of these if you treat it as an emergency escape. A simple log of each attack's date, strength (0 to 10), length, and what you did can help track progress.
+
+Health anxiety is worry centered on illness. The [DSM-5-TR](https://www.psychiatry.org/psychiatrists/practice/dsm), a diagnostic manual, describes illness anxiety disorder (few or no physical symptoms) and somatic symptom disorder (real symptoms with outsized distress). A qualified professional can tell whether either fits.
+
+CBT for health anxiety works on repeated checking, asking for reassurance, and avoiding reminders of illness. You might practice facing a trigger without checking afterward. Keep seeing your doctor. It helps to agree on a plan for visits and tests that covers real concerns without feeding the checking. When looking for a therapist, ask about experience with health anxiety.
 
 ## How long the gains last
 
@@ -100,15 +110,31 @@ A therapist can list CBT on a profile without using much exposure. Ask these que
 
 Listen for a concrete plan tied to what you avoid. For panic, that may include safely bringing on sensations you fear. For social anxiety, it may mean gradually taking on social situations. You can ask why each step is there and discuss the pace.
 
-Exposure involves some discomfort. If that worries you, read about [whether exposure therapy can make anxiety worse](/can-exposure-therapy-make-anxiety-worse/).
+Exposure involves some discomfort. If that worries you, read about whether exposure therapy can make anxiety worse.
 
 NIMH points to directories from the Academy of Cognitive and Behavioral Therapies and the Association for Behavioral and Cognitive Therapies. A listing isn't an endorsement, so still ask your questions. Ask about fees and insurance too, and check [therapy costs without insurance](/how-much-does-therapy-cost-without-insurance/) if you're paying yourself.
+
+## When exposure feels like too much
+
+Exposure asks you to face fear, so plan ahead for hard moments. Ask what to do if you feel overwhelmed between sessions. Tell your therapist soon if:
+
+- Distress isn't easing after several weeks of steady practice
+- You're sleeping much worse or avoiding more than before
+- Fear is spreading to new situations
+- Panic attacks are stronger or more frequent, even outside exercises
+- You keep canceling because you dread sessions
+
+The plan may need smaller steps or a slower pace. Also check whether you're leaving exercises at the peak of fear or leaning on a safety behavior, like gripping your phone. Talk it through before you quit partway.
+
+Timing matters too. A clinician may help you get stable first if you're in crisis, severely depressed, using substances heavily to cope, or unsafe where you live.
+
+The method should match the problem. OCD is typically treated with [exposure and response prevention](https://iocdf.org/). For PTSD, look for training in a trauma-focused method such as [Prolonged Exposure](https://www.apa.org/ptsd-guideline).
 
 ## What to do if therapy isn't helping
 
 Finding the right treatment can take trial and error. If you've given it what feels like a reasonable time and aren't improving:
 
-1. Tell your therapist plainly, and compare where you are with your starting goals. These [signs that therapy is working](/how-to-know-if-therapy-is-working/) can help.
+1. Tell your therapist plainly, and compare where you are with your starting goals. These [signs that therapy is working](/when-to-switch-therapists/) can help.
 2. Ask whether you're doing exposure, how the between-session practice is going and whether something makes it hard to do.
 3. Ask whether depression, trauma, alcohol or drug use, or a physical condition needs attention too.
 4. Discuss another approach, such as ACT, or a medication evaluation.
@@ -125,6 +151,9 @@ If you're having thoughts of suicide or are in emotional crisis, call or text 98
 - [National Institute of Mental Health, social anxiety disorder](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness)
 - [van Dis et al., 2020, JAMA psychiatry: Long-term Outcomes of Cognitive Behavioral Therapy for Anxiety-Related Disorders: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/31758858/)
 - [A-Tjak et al., 2015, Psychotherapy and psychosomatics: A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems](https://pubmed.ncbi.nlm.nih.gov/25547522/)
+- [American Psychiatric Association, DSM-5-TR](https://www.psychiatry.org/psychiatrists/practice/dsm)
+- [International OCD Foundation, exposure and response prevention](https://iocdf.org/)
+- [American Psychological Association, Clinical Practice Guideline for the Treatment of PTSD](https://www.apa.org/ptsd-guideline)
 
 ---
 

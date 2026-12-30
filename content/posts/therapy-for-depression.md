@@ -20,7 +20,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T21:40:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Therapy can work for depression, and most of the main types have performed about similarly in studies of adults. You don't need to pick the perfect one before you start, so it makes sense to look for a licensed provider you're comfortable with who offers a tested approach.
@@ -70,13 +70,27 @@ NIMH also says other approaches, such as psychodynamic therapy used for a limite
 
 Depression treatment usually involves therapy, medication or both. According to NIMH, therapy is often tried first for milder depression, with medication added if the response isn't good enough. People with moderate or severe depression are usually prescribed medication as part of the first treatment plan.
 
-A health care provider can help you weigh your symptoms, preferences and medical situation. You can read more about [combining therapy and antidepressants](/therapy-vs-medication-for-depression-which-is-better/).
+A health care provider can help you weigh your symptoms, preferences and medical situation. You can read more about combining therapy and antidepressants.
 
 Antidepressants usually take 4 to 8 weeks to work. Sleep, appetite and concentration often improve before mood does.
 
 All medications can have side effects. Some children, teens and adults under 25 may have more suicidal thoughts or behavior on antidepressants, especially in the first few weeks or after a dose change. The FDA advises close monitoring for patients of all ages. Talk to your prescriber before starting or stopping any medication.
 
 If therapy and medication haven't reduced symptoms enough, ask your provider about other options, including brain stimulation therapy.
+
+## How therapy, medication and both compare
+
+A [2020 analysis of 101 trials](https://pubmed.ncbi.nlm.nih.gov/31922679/) in adults, mostly with moderate to severe depression, looked at short-term results:
+
+- Therapy alone and medication alone showed no meaningful difference.
+- Using both made a strong response about 25% more likely than medication alone and 27% more likely than therapy alone. These are relative figures, not extra people out of 100.
+- People were less likely to drop out of therapy or combined care than medication alone.
+
+Over about a year, a [2021 analysis](https://pubmed.ncbi.nlm.nih.gov/34505365/) found that starting with therapy or both helped more people get well and avoid relapse than starting with medication. People could get different care after the first treatment. The edge for therapy over continued medication was less certain.
+
+Antidepressants do help. In a [review of 522 trials](https://pubmed.ncbi.nlm.nih.gov/29477251/), all 21 drugs studied beat a placebo for short-term treatment of major depression in adults. The certainty of the evidence ranged from moderate to very low.
+
+Don't [stop an antidepressant](https://www.nimh.nih.gov/health/publications/depression) suddenly or on your own. Also list your supplements for your prescriber. St. John's wort, for example, can [interact dangerously with antidepressants](https://www.nimh.nih.gov/health/topics/mental-health-medications).
 
 ## How to find a therapist
 
@@ -85,6 +99,19 @@ If you don't know where to begin, a [primary care provider can refer you](https:
 Ask about fees, insurance and sliding scale rates based on income before you book. If price is a barrier, look into [free and low-cost therapy](/free-or-low-cost-therapy-options/). University training clinics and state or county health departments are other places to check.
 
 SAMHSA's National Helpline, 1-800-662-4357, offers free, confidential treatment referrals at any hour.
+
+## Finding help for postpartum depression
+
+If you're a new parent with depression, look for a therapist who specializes in perinatal mental health (care during pregnancy and after birth) or has a lot of experience with it. Two places to search:
+
+- [Postpartum Support International](https://postpartum.net/) has a provider directory of perinatal specialists.
+- [Psychology Today's directory](https://www.psychologytoday.com/us/therapists) lets you filter by postpartum depression and shows accepted insurance.
+
+You can ask, "Have you worked with postpartum depression specifically? What approaches do you use?" If child care or travel is a problem, ask about video visits.
+
+An OB, midwife or psychiatrist can talk with you about medication, including what it means for breastfeeding.
+
+If you're having thoughts of harming yourself or your baby, reach out now. Call or text the [988 Suicide & Crisis Lifeline](https://988lifeline.org/) at any hour.
 
 ## What to do before and during your first sessions
 
@@ -115,7 +142,7 @@ NIMH says you should gradually start to feel better once treatment begins. Compa
 
 Look at your mood, sleep, appetite, energy and concentration. Also check whether you're getting back to work, chores, people and activities you used to enjoy. Ask your therapist to review these with you against the goals you set.
 
-One hard session or bad week may not tell you much on its own. The overall direction is more useful to discuss. These are more [signs therapy is working](/how-to-know-if-therapy-is-working/).
+One hard session or bad week may not tell you much on its own. The overall direction is more useful to discuss. These are more [signs therapy is working](/when-to-switch-therapists/).
 
 ## When to ask for a change
 
@@ -132,6 +159,13 @@ Possible next steps include changing the focus, trying another type of therapy, 
 - [National Institute of Mental Health, depression](https://www.nimh.nih.gov/health/publications/depression)
 - [Veterans Crisis Line](https://www.veteranscrisisline.net/)
 - [National Institute of Mental Health, talking with a health care provider](https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider)
+- [Cuijpers et al., 2020, psychotherapy, medication and combined treatment for depression](https://pubmed.ncbi.nlm.nih.gov/31922679/)
+- [Furukawa et al., 2021, initial treatment choices for sustained response in depression](https://pubmed.ncbi.nlm.nih.gov/34505365/)
+- [Cipriani et al., 2018, antidepressants for major depression](https://pubmed.ncbi.nlm.nih.gov/29477251/)
+- [National Institute of Mental Health, mental health medications](https://www.nimh.nih.gov/health/topics/mental-health-medications)
+- [Postpartum Support International](https://postpartum.net/)
+- [Psychology Today, therapist directory](https://www.psychologytoday.com/us/therapists)
+- [988 Suicide & Crisis Lifeline](https://988lifeline.org/)
 
 ---
 

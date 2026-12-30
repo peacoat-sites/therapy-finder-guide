@@ -19,8 +19,10 @@ faqs:
     a: "Yes, the working relationship matters. A 2018 review of 295 studies linked a stronger alliance between client and therapist with better results, though that link alone doesn't prove one causes the other."
   - q: "What if the best-studied therapy isn't available near me?"
     a: "For depression, availability and your own preference are reasonable ways to choose among the main therapies. For a problem like OCD or borderline personality disorder, ask providers what they offer that has been tested for it, including by video."
+  - q: "Do I have to join a group to do DBT?"
+    a: "Full DBT usually includes group sessions along with individual ones. Some therapists teach DBT skills one-on-one, but that isn't the same as a full program."
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-25T05:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 No single type of therapy is most effective for everyone. For adult depression, [most main types do about equally well](https://pubmed.ncbi.nlm.nih.gov/34002502/), while for some problems, such as obsessive-compulsive disorder (OCD) or borderline personality disorder, it makes more sense to look for a therapy that has been tested for that specific problem.
@@ -65,9 +67,28 @@ Dropping out is also worth planning for. In the anxiety review's PTSD studies, 2
 
 The Cochrane review included 4,507 people, mostly female. It found moderate-quality evidence that psychotherapy eases overall symptoms by a clinically meaningful amount compared with usual treatment.
 
-The evidence was weaker for self-harm, suicide-related outcomes and daily functioning. Those improved, but not by enough to meet the reviewers' bar for a meaningful difference. DBT and MBT were studied most, with low-quality evidence for their individual benefits. The review found no clear evidence that one type of therapy beat another on symptoms or functioning. See more on [therapy for BPD](/what-therapy-modality-is-best-for-bpd/).
+The evidence was weaker for self-harm, suicide-related outcomes and daily functioning. Those improved, but not by enough to meet the reviewers' bar for a meaningful difference. DBT and MBT were studied most, with low-quality evidence for their individual benefits. The review found no clear evidence that one type of therapy beat another on symptoms or functioning.
 
 If you're thinking about suicide or self-harm, call or text 988. Call 911 if there's immediate danger.
+
+## Full DBT compared with DBT skills
+
+DBT grew out of CBT. It pairs accepting your emotions as real with working to change behavior. The UK's National Health Service (NHS) says DBT has been [particularly effective for women with BPD who have a history of self-harm and suicidal behavior](https://www.nhs.uk/mental-health/conditions/borderline-personality-disorder/treatment/). The UK's National Institute for Health and Care Excellence recommends it as the first treatment for this group to try.
+
+A full DBT program [usually includes](https://www.nhs.uk/mental-health/conditions/borderline-personality-disorder/treatment/):
+
+- Weekly individual therapy
+- Weekly group sessions
+- A number to call outside office hours if symptoms get worse
+- Therapists who work as a team
+
+Some therapists say they are "DBT-informed" or use DBT skills. This may mean they add some DBT tools to one-on-one therapy. Results from DBT trials may not carry over to a partial version.
+
+Ask these questions:
+
+- Is this full DBT or skills only?
+- Who can I contact between sessions, and when?
+- If there's a waiting list, what support can I get while I wait?
 
 ## Couples: therapy helps, but the method is less clear
 
@@ -100,9 +121,23 @@ This is a correlation. A good relationship may help people improve, but the numb
 2. When you [look for a therapist](/how-to-find-a-therapist/), ask which approach they'd use for that problem and what evidence supports it.
 3. Ask about their experience with your condition and age group.
 4. Ask how you'll both measure progress, and what happens if you aren't improving.
-5. After you start, notice whether you feel heard and agree on the goals. Check in on [whether therapy is working](/how-to-know-if-therapy-is-working/).
+5. After you start, notice whether you feel heard and agree on the goals. Check in on [whether therapy is working](/when-to-switch-therapists/).
 
 If you want to understand the names you're hearing, compare the [main types of therapy](/types-of-therapy-compared/) before your first calls.
+
+## Matching therapy to your needs and budget
+
+Your preferences can help you start the conversation with a therapist.
+
+| If you want | Ask about |
+|---|---|
+| Practical skills and practice between sessions | CBT, DBT or acceptance and commitment therapy (ACT) |
+| To understand repeating relationship patterns | Psychodynamic or interpersonal therapy |
+| A gentle, less directive space for grief or life changes | Humanistic (person-centered) therapy |
+
+Some conditions call for a more specific request. For OCD, ask about [exposure and response prevention (ERP)](https://iocdf.org/). For PTSD, you can also ask about [Prolonged Exposure or Cognitive Processing Therapy](https://www.apa.org/ptsd-guideline).
+
+To search, [Psychology Today's directory](https://www.psychologytoday.com/us/therapists) lets you filter by concern, therapy type, insurance and price. [FindTreatment.gov](https://findtreatment.gov/) can help you find community, sliding-scale or substance use services. If cost is a barrier, also ask about university training clinics.
 
 ## Sources
 
@@ -114,6 +149,11 @@ If you want to understand the names you're hearing, compare the [main types of t
 - [Roddy et al., 2020, Journal of consulting and clinical psychology: Meta-analysis of couple therapy: Effects across outcomes, designs, timeframes, and other moderators](https://pubmed.ncbi.nlm.nih.gov/32551734/)
 - [A-Tjak et al., 2015, Psychotherapy and psychosomatics: A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems](https://pubmed.ncbi.nlm.nih.gov/25547522/)
 - [Flückiger et al., 2018, Psychotherapy: The alliance in adult psychotherapy: A meta-analytic synthesis](https://pubmed.ncbi.nlm.nih.gov/29792475/)
+- [National Health Service, borderline personality disorder treatment](https://www.nhs.uk/mental-health/conditions/borderline-personality-disorder/treatment/)
+- [International OCD Foundation](https://iocdf.org/)
+- [American Psychological Association, clinical practice guideline for PTSD](https://www.apa.org/ptsd-guideline)
+- [Psychology Today, therapist directory](https://www.psychologytoday.com/us/therapists)
+- [SAMHSA, FindTreatment.gov](https://findtreatment.gov/)
 
 ---
 

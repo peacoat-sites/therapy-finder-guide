@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "therapy-for-depression"
 title: "Therapy vs Medication for Depression: Which Works Better?"
 date: 2026-06-07T15:15:33.212592+00:00
 description: "Therapy and antidepressants work about equally well for depression at first. Combining them helps more. Compare both and plan your next step."
@@ -20,7 +22,6 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 For adults with depression, therapy and antidepressants work about equally well in the short term, and using both works better than either one alone. Over the longer run, starting with therapy or with both has kept more people well than starting with medication alone.
 

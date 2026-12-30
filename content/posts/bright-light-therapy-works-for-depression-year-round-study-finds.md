@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Bright Light Therapy for Depression: Does It Work Year-Round?"
 date: 2026-11-16T16:00:30.081086+00:00
 description: "Bright light therapy may help depression beyond winter. See what studies show, how sessions usually work and who should check with a doctor first."
@@ -20,7 +22,6 @@ faqs:
   - q: "Does light therapy help summer-pattern seasonal depression?"
     a: "The National Institute of Mental Health lists light therapy as a treatment for winter-pattern seasonal depression, not the summer pattern. Psychotherapy and antidepressants are options to discuss for summer symptoms."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Bright light therapy can help some people with depression, including depression that doesn't follow the seasons. The research on nonseasonal depression mostly supports it as an addition to other care, and it won't work for everyone.
 

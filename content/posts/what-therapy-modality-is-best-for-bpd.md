@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Best Therapy for BPD: Which Treatment Actually Works"
 date: 2026-12-14T04:35:46.076185+00:00
-draft: false
 description: "Compare evidence-based therapy options for borderline personality disorder, including DBT, mentalization, and schema therapy approaches."
 image: "/img/heroes/23496570.jpg"
 categories: ["Conditions"]

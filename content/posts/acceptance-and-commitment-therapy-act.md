@@ -25,7 +25,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 ---
 **ACT therapy for anxiety helps you accept anxious thoughts and feelings instead of fighting them, while you take action guided by your values.** Developed by psychologist Steven Hayes in the 1980s, it aims to build psychological flexibility, the ability to stay present and act on what matters even when discomfort shows up. Unlike CBT, it does not focus on restructuring thoughts, and the goal is living better rather than feeling better. Whether it fits depends on the person and the provider.
 
@@ -78,7 +78,7 @@ Not resignation. Acceptance in ACT means letting difficult thoughts, feelings, a
 Creating distance between you and your thoughts. Instead of "I am a failure," defusion shifts it to "I'm having the thought that I'm a failure." That small language change isn't just semantics. It changes how much power the thought actually has.
 
 **3. Present-Moment Awareness**
-[ACT pulls heavily from mindfulness](/mindfulness-based-therapy/), specifically noticing what's happening right now without judgment. Not clearing your mind. Just watching your experience without getting hijacked by it.
+ACT pulls heavily from mindfulness, specifically noticing what's happening right now without judgment. Not clearing your mind. Just watching your experience without getting hijacked by it.
 
 **4. The Observing Self**
 The part of you that watches your thoughts and feelings without being those thoughts and feelings. ACT calls this the "self-as-context." It's the stable vantage point that stays there no matter what's spinning in your head on any given day.
@@ -103,7 +103,7 @@ Some of the most studied uses:
 - **Depression:** Instead of waiting to feel motivated, ACT encourages small, values-based actions that build momentum.
 - **Chronic pain:** ACT has particularly strong evidence here. People build meaningful lives despite ongoing physical discomfort.
 - **OCD:** Increasingly used with Exposure and Response Prevention (ERP) to weaken the grip of obsessive thoughts.
-- **PTSD:** Sometimes paired with or used instead of trauma-focused approaches like [EMDR therapy](/emdr-phases-explained/).
+- **PTSD:** Sometimes paired with or used instead of trauma-focused approaches like [EMDR therapy](/what-is-emdr-therapy-used-for/).
 - **Eating disorders and substance use:** Acceptance-based work can interrupt the shame spirals that trigger relapse.
 
 If anger's a big part of what you're navigating, note that ACT principles show up in some anger management therapy programs too, since a lot of anger comes from trying to avoid the pain underneath.

@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "child-therapy-guide-for-parents"
 title: "Parent-Child Interaction Therapy (PCIT): How It Works"
 date: 2026-06-30T16:09:00.099766+00:00
 description: "How Parent-Child Interaction Therapy coaches parents of kids ages 2 to 7, how long it takes, what research shows and how to find a certified therapist."
@@ -20,7 +22,6 @@ faqs:
   - q: "Will my child be in the sessions?"
     a: "Yes. Parent and child attend together, and the parent practices skills with the child while the therapist coaches."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Parent-Child Interaction Therapy (PCIT) is a behavior treatment for young children in which a therapist coaches you, live, while you play and interact with your child. It's meant for children [typically ages 2 to 7](https://www.pcit.org/what-is-pcit.html) who have frequent tantrums, aggression, defiance or trouble managing emotions.
 

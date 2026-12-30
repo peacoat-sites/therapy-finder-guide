@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "does-marriage-counseling-actually-work"
 title: "Premarital Counseling: 5 Conflicts It Prevents"
 date: 2026-05-21T17:44:44.539824+00:00
-draft: false
 description: "Discover the key benefits of premarital counseling and how it strengthens communication, builds trust, and prepares couples for a healthy, lasting marriage."
 image: "/img/heroes/7176182.jpg"
 categories: ["Relationship"]

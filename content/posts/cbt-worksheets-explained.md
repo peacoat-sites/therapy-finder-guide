@@ -1,7 +1,8 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "How CBT Worksheets Help Rewire Anxious Thoughts"
 date: 2026-06-15T18:12:12.414937+00:00
-draft: false
 description: "Discover how CBT worksheets work, what they cover, and how they help you challenge negative thoughts and build healthier thinking patterns."
 image: "/img/heroes/6532528.jpg"
 categories: ["Therapy Types"]

@@ -19,7 +19,9 @@ faqs:
     a: "Yes. The Asian Mental Health Collective directory has a language filter, and Latinx Therapy lets you search by language. Confirm on the first call that the therapist can hold full sessions in that language."
   - q: "Is there financial help for Black women looking for therapy?"
     a: "The Loveland Therapy Fund offers financial assistance to Black women and nonbinary people across the US, supporting 4 to 12 sessions. Its signup form opens quarterly, so check whether it's open or join the waitlist."
-lastmod: 2026-12-25T05:00:00Z
+  - q: "Do BIPOC therapist directories list therapists who take insurance?"
+    a: "Many do, but it varies by directory. Listings can be out of date, so call your insurer to confirm the therapist is in network before your first session."
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 Culturally competent therapy is therapy where your provider takes your culture, identity and experiences seriously and adjusts how they work with you. To find it, ask specific questions before you book, then pay attention to whether you feel heard and can correct the therapist when something is off.
@@ -36,7 +38,7 @@ Culturally competent therapy is therapy where your provider takes your culture, 
 - Fit goals to your values, so "set a boundary with your parents" isn't assumed to be the right answer
 - Admit what they don't know and do some learning outside your session time
 
-Culture includes more than race and ethnicity. Language, religion, disability, sexual orientation, gender identity, class and where you grew up can all matter. If you're looking for care that respects a queer or trans identity, see the guide to [finding LGBTQ-affirming therapists](/therapy-for-lgbtq-affirming-counselors/).
+Culture includes more than race and ethnicity. Language, religion, disability, sexual orientation, gender identity, class and where you grew up can all matter. If you're looking for care that respects a queer or trans identity, see the guide to finding LGBTQ-affirming therapists.
 
 ## What research says about adapted treatment
 
@@ -71,7 +73,23 @@ These resources can give you a starting point:
 - [Latinx Therapy](https://www.latinxtherapy.com/): lets you search for therapists by location, specialty, insurance, language and virtual care. It also lists psychiatrists and psychiatric nurse practitioners.
 - [Loveland Therapy Fund](https://thelovelandfoundation.org/loveland-therapy-fund/): provides financial help to Black women and nonbinary people nationally for 4 to 12 sessions. The signup form opens quarterly.
 
-You can find more options in the list of [BIPOC therapist directories](/bipoc-therapist-directory/), and the guide to [finding a therapist](/how-to-find-a-therapist/) covers the wider search. A directory listing is a lead, so confirm the provider's license, openings and fees. Check [what your insurance covers](/does-insurance-cover-therapy/), or look into [free and low-cost therapy](/free-or-low-cost-therapy-options/) if cost is a barrier.
+You can find more options in the list of BIPOC therapist directories, and the guide to [finding a therapist](/how-to-find-a-therapist/) covers the wider search. A directory listing is a lead, so confirm the provider's license, openings and fees. Check [what your insurance covers](/does-insurance-cover-therapy/), or look into [free and low-cost therapy](/free-or-low-cost-therapy-options/) if cost is a barrier.
+
+## More directories and search tips
+
+| Resource | What it's for |
+|---|---|
+| Therapy for Black Men | Black men and boys |
+| National Queer and Trans Therapists of Color Network (NQTTCN) | LGBTQ+ people of color. Access to the directory varies. |
+| Inclusive Therapists | People of color and LGBTQ+ people, with detailed filters |
+| Open Path Collective | People on tight budgets. It isn't only for people of color, but has filters for BIPOC-affirming care. |
+| [Psychology Today](https://www.psychologytoday.com/us/therapists) | A general directory with race, ethnicity and LGBTQ+ filters. Quality varies widely. |
+
+University training clinics are another option to ask about. Supervised graduate students provide the therapy there.
+
+To avoid burnout, start with two or three filters, such as therapy type, location or telehealth, and insurance. Search in short sessions and stop at three or four candidates.
+
+Before booking a full intake, you can send a short email: "I'm looking for a therapist with experience in [your context]. Is that something you actively work with?"
 
 ## What to ask on the first call
 
@@ -85,6 +103,20 @@ You don't need to share your whole story to screen someone. Pick two or three qu
 | "What happens if you say something that feels off?" | "I hope you'll tell me. I'll listen and we'll work out what to change." | "That's never been a problem." |
 
 An honest "I haven't done much of that" can be a useful answer, especially if the therapist explains how they'd learn or offers a referral.
+
+## Finding LGBTQ-affirming care
+
+A tolerant therapist avoids saying offensive things. An affirming therapist also works to understand your identity and the stress that comes from stigma, often called minority stress. Checking an "LGBTQ+" box on a profile doesn't prove this.
+
+You can ask:
+
+- "How have you helped clients with shame about being gay, bi or trans?"
+- "Are you familiar with minority stress and how it affects mental health?"
+- "What experience do you have with people who are [bisexual, nonbinary, queer and religious, or what fits you]?"
+
+Besides NQTTCN, you can search the provider lists from GLMA (Health Professionals Advancing LGBTQ+ Equality) and, for trans-related care, the World Professional Association for Transgender Health (WPATH). Local LGBTQ community centers may offer counseling too. [NAMI's helpline](https://www.nami.org/) (1-800-950-NAMI) can help you find regional and sliding-scale options.
+
+After a few months, check whether the things that weigh on you most have come up in sessions. If they haven't, raise them. If your therapist keeps steering away, consider looking for someone else.
 
 ## Getting therapy in your language
 
@@ -114,6 +146,8 @@ If you're in crisis while searching, call or text 988. Call 911 if you or someon
 - [Therapy for Black Girls](https://therapyforblackgirls.com/)
 - [Latinx Therapy](https://www.latinxtherapy.com/)
 - [Loveland Foundation, therapy fund](https://thelovelandfoundation.org/loveland-therapy-fund/)
+- [Psychology Today, therapist directory](https://www.psychologytoday.com/us/therapists)
+- [National Alliance on Mental Illness (NAMI)](https://www.nami.org/)
 
 ---
 

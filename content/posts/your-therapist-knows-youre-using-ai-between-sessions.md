@@ -19,7 +19,9 @@ faqs:
     a: "A chatbot can't confirm it. A 2026 test of three chatbots using made-up adult ADHD cases found they were more likely to sound unjustifiably certain when the user grew more convinced, even without better evidence."
   - q: "Does using a chatbot make depression or anxiety worse?"
     a: "That isn't known. A 2026 survey found recent users were more likely to have significant symptoms, but it couldn't show whether chatbot use led to symptoms, symptoms led to chatbot use, or something else explains the link."
-lastmod: 2026-12-25T05:00:00Z
+  - q: "Does an AI note tool keep the audio of my session?"
+    a: "It depends on the tool and the practice. One company, Berries, told NPR in 2026 that it deletes audio immediately but stores transcripts on U.S. servers, so ask about each one separately."
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 You can use an AI chatbot for some support between therapy sessions, but a general chatbot isn't a therapist and shouldn't be your crisis plan. If you're using one, tell your therapist what you use it for and what it's been telling you.
@@ -53,7 +55,7 @@ People were randomly assigned to use Therabot for four weeks or go on a waitlist
 
 This is encouraging, with limits. It was one fairly small study, funded by Dartmouth College, and it didn't compare the chatbot with a human therapist. The researchers said larger studies are needed.
 
-The results also don't apply to ChatGPT or other chatbots that weren't tested. If an app says it's backed by research, ask whether that exact product was studied and who monitors it for safety. Some digital programs have gone through federal review, which is explained in the guide to [FDA-cleared therapy apps](/prescription-digital-therapeutics-what-fda-cleared-therapy-apps-mean-f/).
+The results also don't apply to ChatGPT or other chatbots that weren't tested. If an app says it's backed by research, ask whether that exact product was studied and who monitors it for safety. Some digital programs have gone through federal review, which is explained in the guide to [FDA-cleared therapy apps](/best-therapy-apps-for-daily-mental-health-support/).
 
 ## What are the risks?
 
@@ -86,8 +88,6 @@ These lower-stakes uses haven't necessarily been tested, so treat them as practi
 | Practicing how to word a hard conversation | Decisions about starting, stopping or changing medicine |
 | Explaining a therapy term, which you then check | Judging whether a frightening belief is true |
 
-If writing helps you, you can also try [journaling between sessions](/journaling-between-therapy-sessions/) without a chatbot.
-
 ## What should you tell your therapist?
 
 Mention which tool you use, how often, when, what you ask it, and anything it said that stuck with you or upset you. Also say if you've been following its advice or using it in place of appointments.
@@ -114,7 +114,31 @@ As a precaution, leave out:
 - Names or identifying details of other people
 - Medical records or therapy notes you wouldn't want stored
 
-AI can show up on your provider's side too. If your therapist uses a recording or note tool, see [what to ask before you consent](/your-therapist-may-be-using-ai-to-record-your-sessions/).
+AI can show up on your provider's side too. If your therapist uses a recording or note tool, see what to ask before you consent.
+
+## AI recording and note tools in therapy
+
+Some AI tools [record a session, make a transcript and draft a note](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust) for the therapist to review. You can ask questions before you agree, and you can say you're not comfortable. Ask for the written policy and check:
+
+- Is audio recorded or a transcript made?
+- Which company handles it, and who has access?
+- How long are the audio, transcript and notes each kept?
+- Is any of it used to train AI, and can it be deleted?
+- Does the therapist check every draft for errors?
+- Does saying no affect appointments or fees?
+
+HIPAA is a federal health privacy law, but [even systems that fully comply with it can be breached](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust).
+
+To decline, you can say: "Please don't record or transcribe my sessions with an AI tool. Can you confirm it will be off?"
+
+If you find out after a session:
+
+1. Ask to stop future recording.
+2. Find out which sessions were captured and what was saved.
+3. Request a copy of any consent you signed.
+4. Ask for deletion and written confirmation.
+
+If the answers fall short, ask who handles privacy concerns at the practice, or contact the state licensing board.
 
 ## Sources
 
@@ -125,6 +149,7 @@ AI can show up on your provider's side too. If your therapist uses a recording o
 - [Kelly et al., 2026, Journal of medical Internet research: Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review](https://pubmed.ncbi.nlm.nih.gov/43097719/)
 - [Qin et al., 2026, Frontiers in psychiatry: When conviction outpaces evidence: diagnostic boundary failures of large language models in adult ADHD self-assessment](https://pubmed.ncbi.nlm.nih.gov/43066323/)
 - [Hudon and Stip, 2025, JMIR mental health: Delusional Experiences Emerging From AI Chatbot Interactions or "AI Psychosis"](https://pubmed.ncbi.nlm.nih.gov/41273266/)
+- [NPR, AI and talk therapy, May 2026](https://www.npr.org/2026/05/26/nx-s1-5826943/talk-therapy-mental-health-ai-artificial-intelligence-privacy-trust)
 
 ---
 

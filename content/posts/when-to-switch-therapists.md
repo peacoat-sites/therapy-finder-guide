@@ -23,7 +23,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 ---
 You've been seeing your therapist for eight months. You don't dread the appointments exactly, but you don't look forward to them either. Sessions feel a little like going through the motions. You talk, they nod, they ask a clarifying question or two, you wrap up. You leave feeling... fine. Not worse. But not better, either. And somewhere underneath the politeness of it all, you're starting to wonder: is this just how therapy works, or is something off? That quiet question, the one most people push down because they feel guilty even thinking it, is exactly what we need to talk about.
 
@@ -36,6 +36,33 @@ What's different is a persistent, weeks-long sense that you're not moving. Or a 
 A rough patch usually has texture to it. You're uncomfortable because you touched something real. A real problem tends to feel flat, repetitive, or even a little lonely. Knowing the difference matters, because switching therapists isn't free (financially or emotionally), and doing it too quickly can actually become its own pattern, one that keeps you from doing the deeper work.
 
 That said, staying too long with the wrong fit is one of the most common reasons people quietly give up on therapy altogether. So let's get specific.
+
+## How to tell if therapy is working
+
+Progress is often quiet and shows up between sessions. [Signs of progress](https://www.apa.org/topics/psychotherapy/understanding) can include:
+
+- More space between a trigger and your reaction, or faster recovery
+- Noticing a pattern while you're still in it
+- Milder symptoms, even if they haven't gone away
+- Facing hard feelings or tasks you used to avoid
+
+Progress can also [look different by therapy type](https://www.nimh.nih.gov/health/topics/psychotherapies):
+
+| Therapy type | What you might notice |
+|---|---|
+| CBT | Changes in behavior and symptom scores |
+| Psychodynamic | Better understanding of why patterns repeat |
+| EMDR | A painful memory feels more distant or neutral |
+| DBT | Using skills in real situations |
+
+To check your own progress:
+
+1. Write down the specific reasons you started therapy.
+2. Rate those concerns from 1 to 10, both then and now.
+3. List three recent moments you handled differently than before.
+4. Ask your therapist what progress they've seen.
+
+Look for an overall trend across several weeks.
 
 ## Signs It's Time to Find Someone New
 
@@ -108,6 +135,7 @@ The decision to switch therapists is rarely dramatic. It usually just starts wit
 - [APA, How to choose a psychologist](https://www.apa.org/topics/psychotherapy/choose-therapist), supports guidance on evaluating therapeutic fit and relationship
 - [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/national-helpline), authoritative mental health resource for treatment referrals
 - [NIMH, Psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies), supports that therapy effectiveness depends on therapeutic relationship
+- [APA, Understanding psychotherapy and how it works](https://www.apa.org/topics/psychotherapy/understanding)
 
 *Photo: [Timur Weber](https://www.pexels.com/@timur-weber) via Pexels*
 

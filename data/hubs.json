@@ -14,7 +14,7 @@
    {
     "name": "TRICARE",
     "text": "TRICARE covers outpatient therapy with authorized providers. Referral rules and costs depend on your plan and beneficiary category, and active duty members should start with their military clinic.",
-    "url": "/does-tricare-cover-therapy-sessions/"
+    "url": "/does-insurance-cover-therapy/#how-tricare-covers-therapy"
    },
    {
     "name": "Out-of-network reimbursement",
@@ -29,12 +29,12 @@
    {
     "name": "Community health centers",
     "text": "These clinics set fees based on income and see people without insurance. Ask whether therapy is offered on site or through a referral.",
-    "url": "/federally-qualified-health-center-therapy/"
+    "url": "/free-or-low-cost-therapy-options/#booking-therapy-at-a-federally-qualified-health-center"
    },
    {
     "name": "Certified community behavioral health clinics",
     "text": "These clinics must serve people seeking mental health or substance use care regardless of ability to pay, though care is not necessarily free. If you are in crisis, call or text 988 without waiting for an appointment.",
-    "url": "/community-mental-health-center-access/"
+    "url": "/free-or-low-cost-therapy-options/#what-certified-clinics-offer-and-how-to-prepare"
    },
    {
     "name": "Sliding scale fees",
@@ -63,17 +63,17 @@
    {
     "name": "Cognitive behavioral therapy (CBT)",
     "text": "You learn to notice and question unhelpful thoughts and change the behaviors that keep a problem going. It is a common place to start for anxiety and is also used for depression.",
-    "url": "/cbt-worksheets-explained/"
+    "url": "/psychodynamic-therapy-vs-cognitive-behavioral-therapy/"
    },
    {
     "name": "Exposure therapy",
     "text": "A form of CBT in which you face feared things in planned steps with support. Anxiety can rise for a while, so pacing matters and a trained therapist should guide it.",
-    "url": "/can-exposure-therapy-make-anxiety-worse/"
+    "url": "/what-type-of-therapy-is-best-for-anxiety/#when-exposure-feels-like-too-much"
    },
    {
     "name": "Dialectical behavior therapy (DBT)",
     "text": "DBT grew out of CBT and balances accepting intense emotions with changing behavior. It was designed for borderline personality disorder, including when self-harm is a concern.",
-    "url": "/cbt-vs-dbt-whats-the-difference/"
+    "url": "/therapy-modality-effectiveness-research-2026/#full-dbt-compared-with-dbt-skills"
    },
    {
     "name": "Acceptance and commitment therapy (ACT)",
@@ -93,12 +93,12 @@
    {
     "name": "Person-centered therapy",
     "text": "You set the direction while the therapist listens with empathy, honesty and acceptance. It tends to suit concerns about self-worth and identity.",
-    "url": "/humanistic-therapy-rogers-approach/"
+    "url": "/types-of-therapy-compared/"
    },
    {
     "name": "Mindfulness-based cognitive therapy (MBCT)",
     "text": "A group course that teaches you to notice and step back from thoughts. It is mainly meant to help prevent depression from returning in people who have had several episodes and are currently well.",
-    "url": "/what-is-mindfulness-based-cognitive-therapy/"
+    "url": "/types-of-therapy-compared/"
    },
    {
     "name": "Schema therapy",
@@ -187,12 +187,12 @@
    {
     "name": "Your insurance plan",
     "text": "Ask your insurer for mental health providers in your plan's network. Lists can be out of date, so confirm with both the therapist's office and the insurer.",
-    "url": "/insurance-network-therapy-providers/"
+    "url": "/does-insurance-cover-therapy/#how-to-find-an-in-network-therapist-with-openings"
    },
    {
     "name": "A primary care provider",
     "text": "This is a good first stop if you aren't sure what's wrong or whom to see. A provider can check for physical causes and refer you to a mental health professional.",
-    "url": "/therapist-vs-psychologist-vs-psychiatrist/"
+    "url": "/therapist-credentials-explained/#where-to-start-if-youre-unsure"
    },
    {
     "name": "Employee assistance program (EAP)",
@@ -202,12 +202,12 @@
    {
     "name": "Community and training clinics",
     "text": "Community mental health centers and university training clinics may offer lower-cost care. Ask about fees, income-based pricing and waitlists.",
-    "url": "/community-mental-health-center-access/"
+    "url": "/free-or-low-cost-therapy-options/"
    },
    {
     "name": "SAMHSA National Helpline",
     "text": "Call 1-800-662-4357 at any hour for free, confidential treatment referrals, or search FindTreatment.gov yourself. The helpline does not provide counseling.",
-    "url": "/free-mental-health-resources-and-hotlines/"
+    "url": "/988-suicide-and-crisis-lifeline-how-it-works/#other-free-hotlines-and-helplines"
    },
    {
     "name": "Culturally focused directories",
@@ -288,17 +288,17 @@
    {
     "name": "Emotionally Focused Therapy (EFT)",
     "text": "EFT helps you spot the painful pattern between you and share the feelings and needs underneath it. It has modest research support, and you can ask a therapist what EFT training they've completed.",
-    "url": "/emotionally-focused-therapy-eft/"
+    "url": "/does-marriage-counseling-actually-work/#what-to-expect-from-eft-and-gottman-therapy"
    },
    {
     "name": "Gottman Method",
     "text": "This structured couples approach starts with an assessment, then works on friendship, conflict and shared meaning. Its research support is also modest, so it may help but isn't a sure thing.",
-    "url": "/gottman-method-couples-therapy/"
+    "url": "/does-marriage-counseling-actually-work/#what-to-expect-from-eft-and-gottman-therapy"
    },
    {
     "name": "Premarital counseling",
     "text": "Before marrying, you can talk through money, children, family, intimacy and how you handle disagreements. A licensed therapist or a faith-based program may offer it.",
-    "url": "/premarital-counseling-benefits/"
+    "url": "/does-marriage-counseling-actually-work/#counseling-before-marriage"
    },
    {
     "name": "Separation and divorce counseling",
@@ -308,17 +308,17 @@
    {
     "name": "Co-parenting therapy",
     "text": "This helps separated parents work as a parenting team, with a focus on communication and decisions about the children. You don't need to become friends or agree on why the relationship ended.",
-    "url": "/co-parenting-therapy/"
+    "url": "/counseling-for-divorce-and-separation/#what-co-parenting-therapy-looks-like"
    },
    {
     "name": "Family therapy for conflict with a teen",
     "text": "A therapist works on the patterns between family members instead of treating the teen as the only problem. A teen with depression, anxiety or trauma may also need individual care from a licensed professional.",
-    "url": "/family-therapy-for-parent-teen-conflict/"
+    "url": "/child-therapy-guide-for-parents/#family-therapy-for-parent-teen-conflict"
    },
    {
     "name": "Blended family therapy",
     "text": "This addresses stepfamily strains such as loyalty conflicts, stepparent roles and tension with an ex. Starting with the couple is often useful, and it helps to ask for a therapist with stepfamily training.",
-    "url": "/therapy-for-blended-families/"
+    "url": "/counseling-for-divorce-and-separation/#therapy-for-blended-families"
    },
    {
     "name": "Private help if you feel unsafe",
@@ -337,7 +337,7 @@
    {
     "name": "Name what you want help with",
     "text": "Describe what is happening, such as worry, poor sleep or conflict, to help narrow which approaches to ask about; a licensed professional can tell whether a diagnosis applies. If you're thinking about suicide or are in crisis, call or text 988 now.",
-    "url": "/what-therapy-modality-is-best-for-me/"
+    "url": "/therapy-modality-effectiveness-research-2026/#matching-therapy-to-your-needs-and-budget"
    },
    {
     "name": "Contact a therapist",
@@ -362,12 +362,12 @@
    {
     "name": "Keep notes between sessions",
     "text": "A few lines about what happened and how you felt can help you choose what to discuss next time. If writing leaves you feeling worse, stop, and tell a therapist or doctor if it keeps happening.",
-    "url": "/journaling-between-therapy-sessions/"
+    "url": "/cbt-thought-record-worksheet/"
    },
    {
     "name": "Check whether it is helping",
     "text": "Look for small changes, such as pausing before you react or handling a hard moment differently. If you feel stuck or worse, raise it directly with your therapist.",
-    "url": "/how-to-know-if-therapy-is-working/"
+    "url": "/when-to-switch-therapists/#how-to-tell-if-therapy-is-working"
    },
    {
     "name": "Switch therapists if the fit is wrong",
@@ -391,17 +391,17 @@
    {
     "name": "Parent-Child Interaction Therapy (PCIT)",
     "text": "A therapist coaches you live as you interact with your child, typically ages 2 to 7. Ask about it for frequent tantrums, aggression, defiance or trouble managing emotions.",
-    "url": "/parent-child-interaction-therapy/"
+    "url": "/child-therapy-guide-for-parents/#play-therapy-and-parent-child-interaction-therapy"
    },
    {
     "name": "Play therapy",
     "text": "Play helps children express problems they may not be able to talk about. One form, child-centered play therapy, is designed for ages 3 to 10 and has some research support, so compare it with other options for your child's concern.",
-    "url": "/play-therapy-for-children/"
+    "url": "/child-therapy-guide-for-parents/#play-therapy-and-parent-child-interaction-therapy"
    },
    {
     "name": "Therapy for a teen",
     "text": "Options include cognitive behavioral therapy, interpersonal therapy, family counseling and group therapy, sometimes with medication from a qualified prescriber. Get an evaluation to guide the choice, and ask about privacy and consent before starting.",
-    "url": "/teen-therapy-options/"
+    "url": "/child-therapy-guide-for-parents/#therapy-for-teens"
    },
    {
     "name": "Care for first responders",
@@ -416,7 +416,7 @@
    {
     "name": "LGBTQ-affirming therapy",
     "text": "Affirming is not a certification, so a directory label alone may not tell you much. Ask a therapist about their training and their experience with concerns like yours.",
-    "url": "/therapy-for-lgbtq-affirming-counselors/"
+    "url": "/culturally-competent-therapy/#finding-lgbtq-affirming-care"
    }
   ],
   "meta": "Find therapy for a child or teen, first responders, health care workers or LGBTQ adults, and learn what to ask before you start."
@@ -440,7 +440,7 @@
    {
     "name": "Panic attacks",
     "text": "CBT designed for panic disorder is usually the first choice and includes safely practicing feared body sensations with a therapist. Get a medical check as well, since symptoms like chest pain or shortness of breath can have physical causes.",
-    "url": "/therapy-for-panic-attacks/"
+    "url": "/what-type-of-therapy-is-best-for-anxiety/#what-therapy-for-panic-and-health-anxiety-can-involve"
    },
    {
     "name": "Unwanted thoughts and compulsions (OCD)",
@@ -455,12 +455,7 @@
    {
     "name": "Alcohol or drug use",
     "text": "Start with an assessment by a health care provider, or call SAMHSA's National Helpline at 1-800-662-4357 for free, confidential referrals. Talk with a provider before cutting back on alcohol, because withdrawal can be dangerous.",
-    "url": "/therapy-for-addiction/"
-   },
-   {
-    "name": "Eating and body image",
-    "text": "The right care depends on whether this is everyday dissatisfaction, body dysmorphic disorder or an eating disorder, and a qualified professional can tell them apart. Changes in eating, such as skipping meals, call for a prompt medical checkup.",
-    "url": "/therapy-for-body-image-issues/"
+    "url": "/988-suicide-and-crisis-lifeline-how-it-works/#other-free-hotlines-and-helplines"
    },
    {
     "name": "Ongoing trouble sleeping",

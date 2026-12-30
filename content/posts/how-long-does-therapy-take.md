@@ -21,11 +21,13 @@ faqs:
    a: "This is a real and legitimate concern. A few options worth exploring: community mental health centers often offer sliding-scale fees. University training clinics provide supervised therapy at reduced cost. Many employers offer Employee Assistance Programs (EAPs) with free sessions. Open Path Collective is one organization that connects people with affordable therapists. NAMI's helpline at nami.org can help you identify local resources."
  - q: "How many therapy sessions do most people need?"
    a: "A frequently cited meta-analysis found about 50% of clients improved meaningfully after roughly 15 to 20 sessions, and closer to 75% by session 50. Short-term approaches like CBT often run 12 to 20 sessions, while deeper work can take a year or more."
+ - q: "Can I ask my therapist for a longer session?"
+   a: "Yes. Ask whether a longer session fits your treatment, what it will cost, and whether your insurance plan will cover it before you book."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-30T20:00:00Z
 ---
 Most people walk into their first therapy session secretly hoping someone will hand them a timeline. Six weeks, maybe eight, and you'll feel better. The real picture varies widely from person to person. Therapy does take time, but the bigger surprise is how much the *type* of problem, the *type* of therapy, and a handful of factors most people never think to ask about can shrink or stretch that timeline dramatically.
 
@@ -80,6 +82,21 @@ This is where the picture gets interesting, because different therapeutic modali
 **Psychodynamic therapy** doesn't operate on a predetermined timeline at all. It works by exploring unconscious patterns rooted in early relationships and life history. Some people stay in this kind of therapy for years, not because they're stuck, but because they're doing deep, layered work that takes time to unfold.
 
 If your therapist hasn't told you what modality they primarily use, ask. It's one of the most practical questions you can start with.
+
+## Session length and frequency
+
+No single session length is best for everyone. Ask how many minutes your therapist plans and why.
+
+In a [small trial of 39 veterans with PTSD](https://pubmed.ncbi.nlm.nih.gov/25892169/), 60-minute prolonged exposure sessions were not meaningfully worse than 90-minute ones. This may not apply to other therapies or conditions.
+
+Meeting more often may help early on. A [trial of 200 adults with depression](https://pubmed.ncbi.nlm.nih.gov/32029012/) found that twice-weekly therapy led to faster gains and fewer dropouts than weekly therapy. However, [the symptom advantage was gone by 24 months](https://pubmed.ncbi.nlm.nih.gov/37665012/).
+
+| Consider asking about | If |
+| --- | --- |
+| Longer sessions | You often run out of time during hard topics, or several people need to speak |
+| Shorter sessions | You lose focus early, a child struggles with the full time, or you only need lighter check-ins |
+
+Sometimes setting an agenda or raising the hardest topic first is enough. Before comparing fees, ask how many minutes each price covers.
 
 ## The Factors That Actually Predict Your Personal Timeline
 
@@ -143,11 +160,35 @@ Ending therapy doesn't mean you can never go back. Many people do a course of th
 
 The honest truth is that asking "how long will therapy take" before you start is like asking how long it takes to get fit before you've seen a doctor about what you're working with. It's a reasonable question, but the answer depends on too many variables to give you a single number. What can be said is that showing up consistently, being honest with your therapist, and asking hard questions along the way will shorten the timeline more than almost anything else. The process doesn't have to be perfect to be working. It just has to keep moving.
 
+## How to plan the end of therapy
+
+A few good weeks may not mean you're ready. Look at how you handle a stressful month, a conflict or a setback at work.
+
+Pause and talk with your therapist first if you want to stop mainly because:
+
+- The work feels uncomfortable
+- Something your therapist said stung
+- Scheduling or cost feels too hard to solve
+
+A planned ending often includes:
+
+- **Spacing out visits,** such as moving from weekly to every other week, then monthly
+- **Reviewing progress** from your first session to now
+- **Making a setback plan,** including who to call and when to return
+- **Saving a few sessions** to wrap up
+
+If therapy stopped suddenly, ask for one or two closing sessions. If insurance coverage is ending, ask about sliding scale fees, community mental health centers or less frequent visits.
+
+Feeling sad or afraid about ending is common. It doesn't have to mean you aren't ready.
+
 ## Sources & References
 
 - [APA, Understanding psychotherapy and how it works](https://www.apa.org/topics/psychotherapy/understanding), Supports general therapy effectiveness and what to expect from treatment
 - [NIMH, Psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies), Authoritative overview of therapy types and evidence-based approaches
 - [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/national-helpline), Official resource for mental health treatment information and referrals
+- [Nacasch et al., 2015, 60-minute versus 90-minute prolonged exposure sessions for PTSD](https://pubmed.ncbi.nlm.nih.gov/25892169/)
+- [Bruijniks et al., 2020, Once-weekly versus twice-weekly therapy for depression](https://pubmed.ncbi.nlm.nih.gov/32029012/)
+- [Bruijniks et al., 2024, Long-term outcomes of once-weekly versus twice-weekly therapy for depression](https://pubmed.ncbi.nlm.nih.gov/37665012/)
 
 *Photo: [Alex Green](https://www.pexels.com/@alex-green) via Pexels*
 

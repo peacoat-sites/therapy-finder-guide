@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Depression Therapy for Autistic Adults: What the Trials Show"
 date: 2026-07-14T15:10:21.547289+00:00
 description: "A 2026 trial of 266 autistic adults found adapted guided self-help eased depression more than usual care. Here is how to ask for it."
@@ -20,7 +22,6 @@ faqs:
   - q: "Does the trial show that adapted self-help is better than therapy with a therapist?"
     a: "No. The 2026 trial compared it with usual care, not head to head with therapist-led therapy."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 A structured program called guided self-help, adapted for autistic adults, has good evidence behind it for depression. In a [2026 randomized trial of 266 autistic adults](https://pubmed.ncbi.nlm.nih.gov/43024490/), people offered the program had fewer depression symptoms on average than people who got their usual care.
 

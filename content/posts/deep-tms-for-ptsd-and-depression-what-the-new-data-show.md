@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Deep TMS for PTSD and Depression: What the New Data Show"
 date: 2026-07-07T16:04:38.793224+00:00
 description: "Deep TMS for PTSD looked strong in a 2026 company report but trailed sham in a randomized trial. See the numbers and what to ask a clinic."
@@ -20,7 +22,6 @@ faqs:
   - q: "Did the randomized trial show that deep TMS never helps PTSD?"
     a: "No. It tested one setup: 12 sessions with one type of coil, each given after brief trauma exposure. It does raise real doubt about that approach, and other setups need their own controlled testing."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Deep TMS hasn't been shown to treat PTSD better than a fake version of the treatment. A large 2026 company report on people with both PTSD and depression looked very good, but it had no comparison group, and an earlier randomized trial for PTSD came out in favor of the fake treatment.
 

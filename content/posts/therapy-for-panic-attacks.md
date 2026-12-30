@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "what-type-of-therapy-is-best-for-anxiety"
 title: "Panic Attack Therapy: 5 Evidence-Based Treatments That Work"
 date: 2026-12-04T21:38:50.095707+00:00
-draft: false
 description: "Discover effective therapy options for panic attacks, from cognitive behavioral therapy to medication. Learn which treatments work best and how to find relief."
 image: "/img/heroes/3772612.jpg"
 categories: ["Conditions"]

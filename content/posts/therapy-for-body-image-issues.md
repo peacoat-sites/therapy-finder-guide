@@ -1,4 +1,6 @@
 ---
+draft: true
+hidden: "2026-12-30 therapy pilot"
 title: "Therapy for Body Image Issues: What Helps and When to Get Care"
 date: 2026-06-14T15:27:25.414491+00:00
 description: "How to tell everyday body dissatisfaction from BDD or an eating disorder, what therapy involves, and how to find experienced care."
@@ -20,7 +22,6 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 Therapy can help with body image concerns, and the right kind depends on what's going on. Everyday dissatisfaction, body dysmorphic disorder (BDD) and eating disorders can look alike, but they call for different care.
 

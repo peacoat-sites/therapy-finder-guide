@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "what-to-expect-first-therapy-session"
 title: "Is It Normal to Cry in Therapy? What Tears Do and Don't Mean"
 date: 2026-12-28T23:33:59.294879+00:00
-draft: false
 description: "Yes, crying in therapy is normal, and so is not crying. See what small studies found about tears in sessions, what to do in the moment, and when to slow down."
 image: "/img/heroes/g-is-it-normal-to-cry-in-therapy.jpg"
 image_alt: ""

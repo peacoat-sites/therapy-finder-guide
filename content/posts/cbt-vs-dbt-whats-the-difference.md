@@ -1,4 +1,6 @@
 ---
+draft: true
+merged_into: "therapy-modality-effectiveness-research-2026"
 title: "CBT vs DBT: What the Difference Means for You"
 date: 2026-08-07T14:34:36.704852+00:00
 description: "CBT vs DBT in plain language: how they differ, who usually starts with which, what full DBT includes and what to ask a therapist."
@@ -20,7 +22,6 @@ faqs:
   - q: "Do I have to join a group to do DBT?"
     a: "Full DBT usually includes group sessions along with individual ones. Some therapists teach DBT skills one-on-one, but that isn't the same as a full program."
 lastmod: 2026-12-25T05:00:00Z
-draft: false
 ---
 CBT (cognitive behavioral therapy) helps you spot and change thought and behavior patterns that keep a problem going. DBT (dialectical behavior therapy) grew out of CBT and was built for people with intense emotions, especially those with borderline personality disorder (BPD), including those who self-harm.
 

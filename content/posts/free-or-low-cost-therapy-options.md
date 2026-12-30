@@ -19,7 +19,9 @@ faqs:
     a: "Possibly. Open Path serves people who lack insurance or whose plan doesn't provide adequate mental health benefits, and who also can't afford market rates."
   - q: "Is SAMHSA's helpline a counseling line?"
     a: "No. It's a free, confidential referral service that connects you with treatment facilities, support groups and community organizations."
-lastmod: 2026-12-30T18:00:00Z
+  - q: "Can a child get care at a certified community behavioral health clinic?"
+    a: "Yes. These clinics must serve people of any age, including children and teens."
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 To find free or low-cost therapy, start with any insurance or workplace benefit you already have, then try community clinics, training clinics and reduced-fee networks. You can contact several at once, and the script below can help.
@@ -59,7 +61,18 @@ Ask human resources or check your benefits portal. Find out how many sessions ar
 
 These centers offer primary care and referrals to specialized care, including mental health, and [what you pay depends on your income](https://www.healthcare.gov/community-health-centers/). HealthCare.gov has a locator on that page.
 
-Ask whether the center has counselors on site or refers out, and what proof of income to bring. You can read more about [therapy at federally qualified health centers](/federally-qualified-health-center-therapy/).
+Ask whether the center has counselors on site or refers out, and what proof of income to bring. You can read more about therapy at federally qualified health centers.
+
+## Booking therapy at a federally qualified health center
+
+Many community health centers are federally qualified health centers (FQHCs). You can search for one by ZIP code with the [HRSA health center locator](https://findahealthcenter.hrsa.gov). When you call, ask:
+
+- Do you offer mental health counseling, and are you taking new patients?
+- How long is the wait for a first behavioral health visit?
+- Can anyone here prescribe medicine if I need it?
+- How do I apply for the sliding fee discount?
+
+You may be asked for ID, proof of household size and proof of income, such as pay stubs or a tax return. If you have no income records, ask about a self-attestation form. Settling the discount before your first visit helps you avoid surprise bills.
 
 ## Certified community behavioral health clinics
 
@@ -67,7 +80,27 @@ These clinics, often called CCBHCs, provide mental health and substance use care
 
 The National Council, which supports the model, reported that as of 2024 more than 500 CCBHCs and grant-funded clinics operated in 46 states, Washington, D.C., and Puerto Rico. It says the vast majority offer access within a week or less. Your local wait may differ, and access may not mean a first therapy session.
 
-Its page has a list by state. If none is near you, try [getting an appointment at a community mental health center](/community-mental-health-center-access/).
+Its page has a list by state. If none is near you, try getting an appointment at a community mental health center.
+
+## What certified clinics offer and how to prepare
+
+CCBHCs [must serve people of any age, wherever they live and whatever they can pay](https://www.samhsa.gov/communities/certified-community-behavioral-health-clinics). They must provide these services directly or through a partner:
+
+- 24/7 crisis care
+- Outpatient mental health and substance use care
+- Screening and diagnosis
+- Treatment planning
+- Care coordination for particular needs
+- Peer and family support
+- Help with daily living skills
+- Physical health screening
+- Community-based care for veterans
+
+A "community mental health center" without this certification may offer less. Ask if the clinic is certified, how long the wait is to see a prescriber and what number to call after hours.
+
+For your intake (first step as a patient), gather your insurance card, a medicine list, past treatment records and notes on when symptoms started. If something is missing, ask if you can send it later.
+
+If you've had thoughts of harming yourself or others, ask a clinician now about a [safety plan](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf). It lists your warning signs, ways to cope, crisis contacts and steps to make your surroundings safer. For urgent help, call or text 988.
 
 ## University training clinics
 
@@ -117,7 +150,7 @@ If you need more names, [call 211](https://www.211.org/) and ask about low-cost 
 - Ask whether there's a group, a cancellation slot or an earlier intake visit.
 - Set a date to check back, such as two weeks from now.
 - Ask whom to contact if your symptoms get worse while you wait.
-- Look into [free mental health resources and hotlines](/free-mental-health-resources-and-hotlines/) for support in the meantime.
+- Look into [free mental health resources and hotlines](/988-suicide-and-crisis-lifeline-how-it-works/) for support in the meantime.
 - Tell the other places once you've started, so your spot can go to someone else.
 
 ## Sources
@@ -131,6 +164,9 @@ If you need more names, [call 211](https://www.211.org/) and ask about low-cost 
 - [CMS, medical bill rights when not using insurance](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance)
 - [211, local services search](https://www.211.org/)
 - [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline)
+- [HRSA, health center locator](https://findahealthcenter.hrsa.gov)
+- [SAMHSA, Certified Community Behavioral Health Clinics](https://www.samhsa.gov/communities/certified-community-behavioral-health-clinics)
+- [CMS, Medicare mental health coverage booklet](https://www.cms.gov/files/document/mln1986542-medicare-mental-health-coverage.pdf)
 
 ---
 

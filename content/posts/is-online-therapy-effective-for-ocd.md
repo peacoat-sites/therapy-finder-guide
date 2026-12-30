@@ -1,7 +1,8 @@
 ---
+draft: true
+merged_into: "therapy-for-ocd"
 title: "Online Therapy for OCD: Does It Actually Work?"
 date: 2026-12-05T21:29:45.488901+00:00
-draft: false
 description: "Explore the evidence behind online OCD therapy, including effectiveness rates, best treatment types, and how virtual sessions compare to in-person care."
 image: "/img/heroes/6937836.jpg"
 categories: ["Therapy Types"]

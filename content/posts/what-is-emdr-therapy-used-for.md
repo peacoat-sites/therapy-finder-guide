@@ -16,11 +16,13 @@ faqs:
     a: "Yes, the back-and-forth stimulation can be delivered through telehealth as well as in person. Ask a therapist how they run remote EMDR sessions."
   - q: "Can veterans get EMDR through the VA?"
     a: "EMDR is offered in many specialized PTSD programs at VA medical centers. Smaller VA facilities that don't offer it may be able to connect you with a clinician at another location by video."
+  - q: "Is EMDR covered by insurance?"
+    a: "Coverage varies by plan. Call the number on your insurance card and ask about outpatient mental health coverage for EMDR with your therapist's license type. Also ask whether the therapist is in network, what your co-pay is and how many sessions are authorized."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T21:40:00Z
+lastmod: 2026-12-30T20:00:00Z
 draft: false
 ---
 EMDR (Eye Movement Desensitization and Reprocessing) is mainly used to treat post-traumatic stress disorder, or PTSD. It's also being studied for concerns such as anxiety and depression, but the support there is less settled.
@@ -80,7 +82,7 @@ People with PTSD often have other conditions too, and few studies have tested EM
 
 ## What happens in EMDR sessions
 
-EMDR is one-on-one. Treatment usually means weekly sessions of 50 to 90 minutes for about 3 months, though it can be shorter or longer depending on your needs. Many people start to notice improvement after a few sessions. You can read more about [how long EMDR takes](/how-long-does-emdr-therapy-take/).
+EMDR is one-on-one. Treatment usually means weekly sessions of 50 to 90 minutes for about 3 months, though it can be shorter or longer depending on your needs. Many people start to notice improvement after a few sessions. You can read more about how long EMDR takes.
 
 You won't usually start on the hardest material right away. The early work covers your history, how trauma affects the body and mind, whether you feel ready, and skills for handling stress.
 
@@ -88,7 +90,26 @@ Next, you pick a target memory. You'll identify the image, the negative belief t
 
 Then you hold the memory in mind in short sets while following your therapist's finger or a light, listening to alternating tones, or using taps. After each set, you talk about what you noticed. This continues until the distress drops, and then you work on strengthening the positive belief.
 
-Researchers still debate how EMDR works and whether the back-and-forth stimulation is needed. For a step-by-step breakdown, see [the eight EMDR phases](/emdr-phases-explained/).
+Researchers still debate how EMDR works and whether the back-and-forth stimulation is needed. For a step-by-step breakdown, see the eight EMDR phases.
+
+## The eight phases of EMDR
+
+EMDR follows [eight set phases](https://www.guilford.com/books/Eye-Movement-Desensitization-and-Reprocessing-EMDR-Therapy/Francine-Shapiro/9781462532766):
+
+| Phase | What happens |
+|---|---|
+| 1. History and planning | You and your therapist choose which memories to work on |
+| 2. Preparation | You learn grounding and calming skills |
+| 3. Assessment | You rate your distress and how true your preferred belief feels |
+| 4. Desensitization | You process the memory with back-and-forth stimulation |
+| 5. Installation | You strengthen the preferred belief |
+| 6. Body scan | You check for leftover tension or discomfort |
+| 7. Closure | Your therapist helps you feel steady before you leave |
+| 8. Reevaluation | The next session starts by checking what has changed |
+
+During processing, other memories, feelings or body sensations may come up. You report what you notice, and you don't need to filter it.
+
+A memory may not be finished when time runs out. In that case, your therapist can help you mentally set it aside, for example by picturing a container that holds it until next time. You can also jot down brief notes between sessions about anything that comes up.
 
 ## Risks and discomfort to expect
 
@@ -109,7 +130,7 @@ A licensed mental health professional can tell you whether it suits your situati
 
 If you have new changes in sleep, appetite, energy, mood or concentration, consider seeing a health care provider too. A medical problem can cause some of these, and an exam can help rule that out.
 
-If you've already started, these [signs therapy is working](/how-to-know-if-therapy-is-working/) can help you frame a check-in.
+If you've already started, these [signs therapy is working](/when-to-switch-therapists/) can help you frame a check-in.
 
 ## Questions to ask an EMDR therapist
 
@@ -125,6 +146,25 @@ A short call before booking can show whether the therapist is a good fit. Consid
 
 Comfort and trust matter, so notice whether you feel able to ask questions and get clear answers. If you don't have names yet, start with your insurer's provider list or these steps on [how to find a therapist](/how-to-find-a-therapist/).
 
+## Finding a trained therapist and checking progress
+
+The [EMDR International Association](https://www.emdria.org/) has a therapist directory and lists approved training programs. Some therapists also hold its certified credential, so ask what level of training yours has. If cost or access is a barrier, [SAMHSA's treatment locator](https://findtreatment.gov/) can help.
+
+A few more questions can help you plan:
+
+- How will you decide I'm ready to start processing memories?
+- How long might treatment take for what I'm bringing in?
+- What happens if a session ends in the middle of a memory?
+- How do you handle it if I dissociate (feel cut off or far away) during a session?
+
+It also helps to agree on a date to review your progress. Signs to look for include:
+
+- The memory feels less intense when you recall it
+- You're set off by reminders less often
+- The way you talk about yourself has shifted
+
+If nothing has changed and there's no clear reason, it's reasonable to ask whether the approach or the therapist is the right fit.
+
 ## Sources
 
 - [National Center for PTSD, EMDR for PTSD](https://www.ptsd.va.gov/understand_tx/emdr.asp)
@@ -133,6 +173,9 @@ Comfort and trust matter, so notice whether you feel able to ask questions and g
 - [Wright et al., 2024, EMDR and other therapies for PTSD](https://pubmed.ncbi.nlm.nih.gov/38173121/)
 - [Lepri, 2025, EMDR beyond PTSD](https://pubmed.ncbi.nlm.nih.gov/40982818/)
 - [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Shapiro, 2018, EMDR Therapy: Basic Principles, Protocols, and Procedures](https://www.guilford.com/books/Eye-Movement-Desensitization-and-Reprocessing-EMDR-Therapy/Francine-Shapiro/9781462532766)
+- [EMDR International Association, training and therapist directory](https://www.emdria.org/)
+- [SAMHSA, treatment locator](https://findtreatment.gov/)
 
 ---
 
