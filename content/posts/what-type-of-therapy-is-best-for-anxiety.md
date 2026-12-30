@@ -20,6 +20,7 @@ faqs:
     a: "Exposure is meant to be uncomfortable, so practice can raise your anxiety for a while. If you're avoiding more, sleeping much worse or dreading sessions, ask your therapist to slow down."
   - q: "How many sessions will I need?"
     a: "A course of CBT is often 5 to 15 sessions. It depends on the problem and how much you practice."
+reviewed: 2026-12-30
 ---
 
 For most kinds of anxiety, start with cognitive behavioral therapy (CBT) that includes exposure, which means facing what you fear in planned steps. It has the most research behind it. It helps many people, but not everyone.

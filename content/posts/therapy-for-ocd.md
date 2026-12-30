@@ -21,6 +21,7 @@ faqs:
     a: "Having an unwanted thought isn't the same as wanting it. If you're afraid you might hurt yourself or someone else, tell a professional or call or text 988."
   - q: "Is regular talk therapy enough for OCD?"
     a: "Look for a therapist trained in ERP. Sessions that mostly give reassurance can turn into another ritual."
+reviewed: 2026-12-30
 ---
 
 The main therapy for OCD is exposure and response prevention (ERP). You face the thoughts and situations that set off your OCD, in planned steps, and practice not doing the ritual that usually follows. It's a type of cognitive behavioral therapy (CBT), but general CBT isn't the same thing.

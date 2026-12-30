@@ -21,6 +21,7 @@ faqs:
     a: "Yes. Studies found it works in people who use sleep medicine. Don't stop a medicine on your own, because some need to be reduced slowly."
   - q: "Will I sleep more hours?"
     a: "Maybe not many more. Total sleep time changes the least. Most of the gain is falling asleep faster and being awake less at night."
+reviewed: 2026-12-30
 ---
 
 CBT-I is a short course of therapy, usually six to eight weeks, that retrains how you sleep. Doctors' guidelines recommend it before sleeping pills for long-term insomnia. You can do it with a therapist, by video or through an online program.

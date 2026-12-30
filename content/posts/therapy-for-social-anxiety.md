@@ -21,6 +21,7 @@ faqs:
     a: "Yes. One-on-one CBT made for social anxiety is the best-supported first choice, and it doesn't involve medication. Guided self-help is another option."
   - q: "How long does CBT for social anxiety take?"
     a: "British guidelines describe courses of about 14 to 16 sessions over roughly four months. Yours may be shorter or longer."
+reviewed: 2026-12-30
 ---
 
 The best-supported treatment for social anxiety is one-on-one cognitive behavioral therapy (CBT) designed for social anxiety. It usually takes about four months of weekly sessions. If you don't want therapy or can't get it, an SSRI or SNRI antidepressant is the medication with the most consistent evidence.

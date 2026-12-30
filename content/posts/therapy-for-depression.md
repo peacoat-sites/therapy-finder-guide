@@ -21,6 +21,7 @@ faqs:
     a: "No single type stands out. CBT, behavioral activation, interpersonal and problem-solving therapy did about equally well in a large analysis, so choose by fit and availability."
   - q: "Does video therapy work for depression?"
     a: "It works about as well as in-person therapy for most common problems. Meet in person if you're not safe or don't have a private place to talk."
+reviewed: 2026-12-30
 ---
 
 Therapy works for depression, and the main types work about equally well for adults. So don't get stuck picking one. Find a licensed therapist you're comfortable with who uses a tested approach, and start.
