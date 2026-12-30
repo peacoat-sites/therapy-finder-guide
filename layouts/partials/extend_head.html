@@ -162,4 +162,4 @@
 }
 </script>
 {{- end }}
-{{ if .IsHome }}<link rel="stylesheet" href="/css/home.css?v={{ now.Unix }}">{{ end }}
+{{ if or .IsHome (eq .Layout "state-help") }}<link rel="stylesheet" href="/css/home.css?v={{ now.Unix }}">{{ end }}

@@ -1,6 +1,5 @@
 {{- $ui := site.Data.site_ui -}}
-{{- $n := len (where site.RegularPages "Section" "posts") -}}
-{{- $ph := printf "Search %d+ guides" (mul (div $n 10) 10) -}}
+{{- $ph := "Search guides" -}}
 <a class="dw-skip" href="#main">Skip to content</a>
 {{- with $ui.notice }}
 <p class="dw-notice">{{ . | safeHTML }}</p>

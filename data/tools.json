@@ -1,5 +1,17 @@
 [
  {
+  "label": "Find Help by State",
+  "url": "/find-help-by-state/",
+  "match": [
+   "license",
+   "licensed",
+   "credentials",
+   "find a therapist",
+   "medicaid"
+  ],
+  "desc": "Get your state's license lookups, video rules, prices and low-cost care."
+ },
+ {
   "label": "Therapy Cost Calculator",
   "url": "/therapy-cost-calculator/",
   "match": [

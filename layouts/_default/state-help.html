@@ -1,0 +1,52 @@
+{{ define "main" }}
+{{- $d := site.Data.state_help -}}
+<div class="td sh">
+<section class="sh-top"><div class="wrap">
+<h1>Find a therapist in your state</h1>
+<p>Pick your state for its official license lookups, video rules, a price to compare and low-cost places to start.</p>
+<div class="sh-pick"><label for="sh-s">Your state</label><select id="sh-s"><option value="">Choose a state</option>{{ range $d.rows }}<option value="{{ .id }}">{{ .state }}</option>{{ end }}</select></div>
+</div></section>
+<div class="wrap" id="sh-list">
+{{ range $d.rows }}{{ $s := .state }}{{ $in := cond (eq .state "District of Columbia") "the District of Columbia" .state }}
+<section class="sh-st" id="{{ .id }}" tabindex="-1">
+<h2>{{ .state }}</h2>
+<p class="lead">{{ if .above }}{{ .share }} of people here live in an area short of mental health professionals, more than the 31% national figure. Ask to join more than one waiting list, and ask each office about video sessions.{{ else }}{{ .share }} of people here live in an area short of mental health professionals. The national figure is 31%. Openings still differ from town to town, so contact two or three offices at once.{{ end }}</p>
+<div class="sh-g">
+<div class="sh-lic"><h3>Check a license</h3><p>Look the person up before you book. Each button opens the licensing board's own site.</p><ul>
+<li><span>Social worker<small>LCSW, LMSW and similar</small></span><a class="btn" href="{{ .sw }}" rel="noopener" aria-label="Check a social worker's license in {{ $in }}">Look up</a></li>
+<li><span>Psychologist<small>PhD, PsyD</small></span><a class="btn alt" href="{{ .psy }}" rel="noopener" aria-label="Go to the psychology board for {{ $in }}">Go to board</a></li>
+<li><span>Family therapist<small>LMFT, and in many states counselors too</small></span><a class="btn alt" href="{{ .mft }}" rel="noopener" aria-label="Go to the family therapist board for {{ $in }}">Go to board</a></li>
+</ul></div>
+<div><h3>Seeing someone by video</h3>
+<p>{{ if eq .psypact "Member" }}A psychologist in another PSYPACT state can see you by video if they hold its authorization.{{ else if hasPrefix .psypact "Joining" }}The state has passed a law to join PSYPACT, the psychologists' video agreement, but it had not started as of July 2026. Until then, look for a psychologist licensed here.{{ else }}The state isn't in PSYPACT, the psychologists' video agreement. A psychologist generally needs a license here to see you by video.{{ end }}</p>
+<p>{{ if .counselor_compact }}Counselors from other live Counseling Compact states can also see you once they have permission to practice here.{{ else }}Counselors generally need a license here, because the Counseling Compact isn't live in {{ $in }} yet.{{ end }}</p></div>
+<div><h3>A price to compare</h3><p class="sh-n">{{ .cost }}</p><p>Medicare's 2026 rate for a 45-minute session. Private fees are often higher, so treat it as the low end when you ask about cost.</p></div>
+<div><h3>Medicaid</h3>
+<p>{{ if .medicaid }}Most adults under 65 can qualify on income alone, up to about $22,025 a year for one person in 2026. New work rules for many of these adults start by January 2027.{{ else }}The state hasn't opened Medicaid to all low-income adults. Children, pregnant people, some parents and people with disabilities may still qualify.{{ end }}</p>
+<p><a href="https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/" rel="noopener">See if you qualify</a></p></div>
+</div>
+</section>
+{{ end }}
+</div>
+<section class="sec tint"><div class="wrap two"><div><h2>Low-cost places to start</h2><p class="lead">These cover every state, and you don't need insurance to search them.</p></div>
+<ul class="tools">
+<li><a href="https://findahealthcenter.hrsa.gov/" rel="noopener"><strong>Community health centers</strong><span>Clinics that set fees by income. Ask if they offer counseling.</span></a></li>
+<li><a href="https://findtreatment.gov/" rel="noopener"><strong>FindTreatment.gov</strong><span>The federal search for mental health and substance use treatment.</span></a></li>
+<li><a href="https://www.211.org/" rel="noopener"><strong>Call 211</strong><span>A local person who knows the services near you.</span></a></li>
+<li><a href="/sliding-scale-therapy-how-does-it-work/"><strong>Sliding scale therapy</strong><span>How to ask a private therapist for a lower fee.</span></a></li>
+</ul></div></section>
+<section class="sec"><div class="wrap two"><div><h2>Before you book</h2><p class="acts"><a class="btn" href="/#find">Get the calling script</a><a class="btn alt" href="/how-to-find-a-therapist/">Read the full guide</a></p></div>
+<div class="sh-src"><h3>Where this comes from</h3>
+<p>License links come from the boards' national associations: <a href="https://www.aswb.org/licenses/protecting-the-public/look-up-license/" rel="noopener">social work</a>, <a href="https://asppb.net/contact-licensing-board/" rel="noopener">psychology</a> and <a href="https://amftrb.org/" rel="noopener">family therapy</a>. We gathered them on December 30, 2026.</p>
+<p>Shortage areas are from <a href="https://data.hrsa.gov/topics/health-workforce/shortage-areas" rel="noopener">HRSA</a>, December 2026. Medicaid status is from <a href="https://www.kff.org/medicaid/status-of-state-medicaid-expansion-decisions/" rel="noopener">KFF</a>. Compact status is from <a href="https://psypact.gov/" rel="noopener">PSYPACT</a>, July 2026, and the <a href="https://counselingcompact.gov/" rel="noopener">Counseling Compact</a>, December 2026. Session rates are worked out from Medicare's 2026 fee schedule.</p>
+<p>See every state side by side: <a href="/therapist-shortage-by-state/">shortages</a> and <a href="/therapy-cost-by-state/">costs</a>.</p></div></div></section>
+</div>
+<script>
+(function(){var s=document.getElementById('sh-s'),all=[].slice.call(document.querySelectorAll('.sh-st'));
+function show(id,go){var hit=all.filter(function(x){return x.id===id})[0];if(!hit){all.forEach(function(x){x.hidden=true});return}
+all.forEach(function(x){x.hidden=x!==hit});s.value=id;if(go)hit.scrollIntoView()}
+s.addEventListener('change',function(){show(s.value);history.replaceState(null,'',s.value?'#'+s.value:location.pathname)});
+window.addEventListener('hashchange',function(){show(location.hash.slice(1),1)});
+show(location.hash.slice(1),1)})();
+</script>
+{{ end }}
