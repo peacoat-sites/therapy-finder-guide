@@ -23,6 +23,7 @@ author_bio: "Therapy Finder Guide Editorial Team is the single byline for every 
 lastmod: 2026-12-30T20:00:00Z
 draft: false
 reviewed: 2026-12-30
+answer_first: true
 ---
 Often, yes. All Marketplace plans and Medicare Part B cover therapy, and many job-based plans do too, but federal law doesn't require every employer plan to include it.
 

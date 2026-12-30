@@ -22,6 +22,7 @@ faqs:
 lastmod: 2026-12-30T20:00:00Z
 draft: false
 reviewed: 2026-12-30
+answer_first: true
 ---
 Sliding scale therapy means a therapist or clinic charges you a lower session fee based on your financial situation, often your income. To get it, you usually need to find a provider that offers reduced fees, ask about openings and agree on a price before you start.
 

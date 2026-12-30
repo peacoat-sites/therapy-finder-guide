@@ -21,6 +21,7 @@ author_bio: "Therapy Finder Guide Editorial Team is the single byline for every 
 lastmod: 2026-12-30T20:00:00Z
 draft: false
 reviewed: 2026-12-30
+answer_first: true
 ---
 To find a therapist, decide what you want help with, gather a few names from your insurer, doctor, employer or local clinics, then contact them with the same short set of questions. Before you book, check that the person holds a current license in your state.
 

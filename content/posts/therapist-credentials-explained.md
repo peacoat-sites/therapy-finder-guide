@@ -20,6 +20,8 @@ faqs:
     a: "For most talk therapy, yes. Look at their experience with your problem. Choose a psychologist if you need formal testing."
   - q: "Does Medicare cover these providers?"
     a: "Part B covers care from psychiatrists, psychologists, clinical social workers, marriage and family therapists, mental health counselors and others. Confirm that the person takes Medicare."
+answer_first: true
+reviewed: 2026-12-30
 ---
 The letters after a therapist's name tell you two things: what they studied, and which state license they hold. For regular talk therapy, any of the main licenses can be a good choice. The letters matter most when you need medication or formal testing.
 

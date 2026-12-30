@@ -21,6 +21,7 @@ faqs:
   - q: "Can I bring someone with me?"
     a: "Ask the office first. Some therapists will let a partner, parent or friend join for part of the visit, and may still want time with you alone."
 reviewed: 2026-12-30
+answer_first: true
 ---
 Your first therapy session is mostly questions. The therapist asks what brought you in, about your history and what you'd like to change. You get to ask questions too, and you decide whether this is someone you can talk to.
 

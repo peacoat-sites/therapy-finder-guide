@@ -22,6 +22,7 @@ author_bio: "Therapy Finder Guide Editorial Team is the single byline for every 
 lastmod: 2026-12-30T18:00:00Z
 draft: false
 reviewed: 2026-12-30
+answer_first: true
 ---
 Therapy without insurance averaged $143.26 per session in [a 2024 study of private practice therapists](https://pubmed.ncbi.nlm.nih.gov/39301411/). You may pay more or less, and some routes cost much less, so ask for the price in writing before you start.
 

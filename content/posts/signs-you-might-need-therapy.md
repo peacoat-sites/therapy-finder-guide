@@ -21,6 +21,7 @@ faqs:
   - q: "What if I try it and it doesn't help?"
     a: "Tell the therapist. They may change the approach, or you can try someone else. One poor fit doesn't mean therapy can't help you."
 reviewed: 2026-12-30
+answer_first: true
 ---
 You don't need a diagnosis or a crisis to see a therapist. The National Institute of Mental Health says to [seek professional help](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health) if severe or distressing symptoms have lasted 2 weeks or more. You can also go sooner, or for a problem that has no medical name.
 

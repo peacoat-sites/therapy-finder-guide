@@ -20,6 +20,8 @@ faqs:
     a: "Often, but it depends on the plan. Ask your insurer, and ask your therapist to mark the sessions as telehealth on the superbill."
   - q: "Does out-of-network spending count toward my out-of-pocket maximum?"
     a: "It may count toward a separate, higher limit or not at all. Ask your plan which one applies."
+answer_first: true
+reviewed: 2026-12-30
 ---
 If your plan has out-of-network benefits, you can pay the therapist yourself, send your insurer a claim and get part of the money back. How much depends on your plan's deductible and on the price it considers fair, which is often lower than what the therapist charges.
 

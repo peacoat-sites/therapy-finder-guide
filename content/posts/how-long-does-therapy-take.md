@@ -21,6 +21,7 @@ faqs:
   - q: "Can I ask for a longer session?"
     a: "Yes. Ask whether it fits your treatment, what it will cost and whether your plan covers it."
 reviewed: 2026-12-30
+answer_first: true
 ---
 For common problems such as anxiety or depression, therapy often runs a few months. A [2020 review of 26 studies](https://pubmed.ncbi.nlm.nih.gov/30661486/) found that the best results in everyday clinics came with somewhere between 4 and 26 sessions. The low end was for guided self-help.
 

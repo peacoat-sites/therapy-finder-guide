@@ -23,6 +23,7 @@ faqs:
   - q: "Can a therapist be made to testify?"
     a: "Sometimes. Privilege often lets a therapist refuse, but a judge may order it in some cases. Ask a lawyer if you have a court case."
 reviewed: 2026-12-30
+answer_first: true
 ---
 What you say in therapy is private, with a few exceptions. The main ones are a serious and imminent threat to you or someone else, abuse of a child or vulnerable adult, and certain court cases. State law sets many of the details, so ask your therapist how it works where you live.
 

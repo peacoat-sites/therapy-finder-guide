@@ -20,6 +20,8 @@ faqs:
     a: "Yes, for your spouse and your dependents, if the therapy treats a condition."
   - q: "Do I need a diagnosis?"
     a: "The therapy has to treat a condition, so your administrator may ask for paperwork that shows one. Ask what they accept before you pay."
+answer_first: true
+reviewed: 2026-12-30
 ---
 Yes, you can pay for therapy with an FSA or HSA, as long as the therapy treats a mental health condition. That covers copays, deductibles and the full fee if you don't use insurance.
 

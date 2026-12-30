@@ -21,6 +21,7 @@ faqs:
   - q: "Do I have to tell my therapist why I'm leaving?"
     a: "No. A short message is enough. Sharing a reason can help you both, but it's your choice."
 reviewed: 2026-12-30
+answer_first: true
 ---
 You can switch therapists at any time, and you don't need a dramatic reason. If you've given it a fair try and you're not getting better, the National Institute of Mental Health suggests [talking to your therapist first](https://www.nimh.nih.gov/health/topics/psychotherapies), then looking at other professionals or approaches.
 

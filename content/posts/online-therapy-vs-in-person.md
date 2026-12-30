@@ -20,6 +20,8 @@ faqs:
     a: "Your therapist should have your address and an emergency contact so they can send help. Agree on this at the first session. Between sessions, call or text 988."
   - q: "Is phone therapy as good as video?"
     a: "It has been studied less, but trials that included phone sessions found results similar to in-person care. It's a good backup if your internet is weak."
+answer_first: true
+reviewed: 2026-12-30
 ---
 For most common problems, live video therapy works about as well as sitting in the same room. So the choice usually comes down to practical things: whether you have a private place to talk, whether your internet holds up, and which good therapist you can actually get in to see.
 

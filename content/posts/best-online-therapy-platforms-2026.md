@@ -19,6 +19,8 @@ faqs:
     a: "BetterHelp and Talkspace both say they take HSA and FSA cards. Therapy has to treat a condition to qualify, so check with your account's administrator first."
   - q: "Does Open Path take insurance?"
     a: "No. It's for people without insurance, or whose insurance doesn't cover enough therapy. You pay the therapist directly."
+answer_first: true
+reviewed: 2026-12-30
 ---
 The best platform is usually the one your insurance covers, so check that first. If you're paying yourself, Open Path's $40 to $70 sessions are hard to beat. BetterHelp and Talkspace offer more ways to talk.
 

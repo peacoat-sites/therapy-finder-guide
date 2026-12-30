@@ -2,6 +2,16 @@
 {{- $cat := "" -}}{{- $catURL := "" -}}{{- with .Params.categories -}}{{- $cat = partial "topic-label.html" (index . 0) -}}{{- end -}}{{- with .GetTerms "categories" -}}{{- $catURL = (index . 0).RelPermalink -}}{{- end -}}
 {{- $authorSlug := "" -}}{{- with .Params.author -}}{{- $authorSlug = $.Params.author_slug | default (urlize .) -}}{{- end -}}
 {{- $hasToc := and .TableOfContents (gt (len .TableOfContents) 150) -}}
+{{- $content := string (partial "clean-content.html" .) -}}
+{{- $answer := "" -}}
+{{- $parts := split $content "<h2" -}}
+{{- if ge (len $parts) 3 -}}
+  {{- $lead := index $parts 0 -}}
+  {{- range first 1 (findRE `(?s)^\s*(?:<p>.*?</p>\s*)+` $lead 1) -}}{{- $answer = . -}}{{- end -}}
+  {{- if gt (len (plainify $answer)) 700 -}}{{- range first 1 (findRE `(?s)^\s*<p>.*?</p>` $lead 1) -}}{{- $answer = . -}}{{- end -}}{{- end -}}
+  {{- if findRE `<(?:img|iframe|script)` $answer 1 -}}{{- $answer = "" -}}{{- end -}}
+  {{- if $answer -}}{{- $content = strings.TrimPrefix $answer $content -}}{{- end -}}
+{{- end -}}
 <header class="dw-art{{ with .Params.image }} has-img{{ end }}">
   <div class="dw-art-in">
     <div class="dw-art-tb">
@@ -13,6 +23,7 @@
     <div class="dw-art-main">
       <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Home</a>{{ with $catURL }}<span aria-hidden="true">/</span><a href="{{ . }}">{{ $cat }}</a>{{ end }}</nav>
       <h1 class="dw-h1">{{ .Title }}</h1>
+      {{ with $answer }}<div class="dw-answer">{{ if $.Params.answer_first }}<h2>The short answer</h2>{{ end }}{{ . | safeHTML }}</div>{{ end }}
       <div class="dw-share" aria-label="Share this article">
         <a href="https://twitter.com/intent/tweet?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Share on X</a>
         <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Facebook</a>
@@ -29,9 +40,8 @@
   {{ if $hasToc }}<aside class="dw-doc-toc">{{ partial "toc.html" . }}</aside>{{ end }}
   <article class="dw-doc-main">
     {{ partial "site-short.html" . }}
-    <div class="dw-prose">
-    {{- $content := partial "clean-content.html" . -}}
-    {{- $parts := split $content "<h2" -}}
+    <div class="dw-prose{{ if $answer }} has-answer{{ end }}">
+    {{- $parts = split $content "<h2" -}}
     {{- if ge (len $parts) 3 -}}
       {{- range $i, $p := $parts -}}
         {{- (cond (gt $i 0) (print "<h2" $p) (string $p)) | safeHTML -}}
@@ -41,7 +51,7 @@
         {{- if eq $i 4 -}}{{- partial "ad-inarticle.html" $ -}}{{- end -}}
       {{- end -}}
     {{- else -}}
-      {{- $content -}}
+      {{- $content | safeHTML -}}
       {{ partial "related-tool.html" . }}
     {{- end -}}
     </div>
