@@ -21,6 +21,7 @@ faqs:
     a: "It may, depending on the practice's policy. Ask how long your rate lasts, when it gets reviewed and how much notice you'll get before an increase."
 lastmod: 2026-12-30T20:00:00Z
 draft: false
+reviewed: 2026-12-30
 ---
 Sliding scale therapy means a therapist or clinic charges you a lower session fee based on your financial situation, often your income. To get it, you usually need to find a provider that offers reduced fees, ask about openings and agree on a price before you start.
 

@@ -12,113 +12,116 @@ author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-confidential-is-therapy"
 affiliate_disclosure: true
+lastmod: 2026-12-30T22:00:00Z
 faqs:
-  - q: "Can my therapist tell my parents what I say in sessions?"
-    a: "If you're an adult, no. Your parents have no legal right to your therapy records or session content without your written consent. If you're a minor, it depends on your state's laws and what your parents consented to when treatment began."
-  - q: "What happens to my therapy records if my therapist retires or dies?"
-    a: "Therapists are required to have a plan for record custody in these situations. Records must be retained for a minimum period under state law (commonly seven to ten years for adults; longer for minors). Your therapist's practice or estate should notify you and tell you how to retrieve your records."
-  - q: "Can a therapist be subpoenaed to testify about my sessions?"
-    a: "They can be subpoenaed, yes. But the therapeutic privilege means they can legally refuse to testify in many civil proceedings unless you've waived the privilege or a judge overrides it. Criminal cases and custody disputes are higher-risk contexts where courts sometimes compel disclosure."
-  - q: "Does confidentiality apply if I'm in crisis and call a crisis line?"
-    a: "Crisis lines like the 988 Suicide and Crisis Lifeline operate under their own confidentiality policies, not a standard therapist-client relationship. Most follow confidentiality practices similar to therapy but can dispatch emergency services if they believe you're in immediate danger. The 988 Lifeline's privacy policy is posted on their website."
-  - q: "If my employer pays for my Employee Assistance Program (EAP) therapy, can they see what I discuss?"
-    a: "No. EAP counseling is confidential, and your employer cannot access what you discuss in sessions. The employer typically receives only aggregate, anonymous data about how many employees used the service, nothing individual. This is true even though the employer funds the benefit."
-  - q: "Will my therapist report me if I say I'm angry enough to hurt someone?"
-    a: "Not usually. Venting frustration or processing anger is different from expressing a specific, credible plan to harm an identifiable person. The duty to warn and protect applies to the latter, and therapists are trained to tell the difference."
-lastmod: 2026-12-22T16:00:00Z
+  - q: "Can my therapist tell my parents what I say?"
+    a: "If you're an adult, generally not without your permission, unless there's a serious and imminent threat. If you're a minor, it depends on your state and on who consented to your care."
+  - q: "Can my employer see what I say to an employee assistance program (EAP) counselor?"
+    a: "EAP counseling is meant to be confidential. Before you start, ask what the program reports back to your employer and get the answer in writing."
+  - q: "Are calls to 988 confidential?"
+    a: "Yes, with a safety exception. The 988 Lifeline says conversations are confidential, but it may connect you to 911 or emergency services if you're in immediate danger."
+  - q: "Can a therapist be made to testify?"
+    a: "Sometimes. Privilege often lets a therapist refuse, but a judge may order it in some cases. Ask a lawyer if you have a court case."
 ---
+What you say in therapy is private, with a few exceptions. The main ones are a serious and imminent threat to you or someone else, abuse of a child or vulnerable adult, and certain court cases. State law sets many of the details, so ask your therapist how it works where you live.
 
-**Therapy is confidential, with a few exceptions.** Therapists must break confidentiality when there is imminent danger to self or others, when current child or elder abuse is disclosed, or when a valid court order requires it. Outside those situations, your records cannot be shared with employers, family, or insurers without your written consent (with narrow exceptions). The exact rules, including those for minors and court cases, vary by state.
-
-The rest of this article explains how HIPAA and state law protect what you say, walks through each exception in detail, and covers what insurance, group therapy, and online platforms change. It also lists questions to ask your therapist before your first session.
-
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Therapy conversations are legally protected by confidentiality in all 50 U.S. states and by HIPAA at the federal level.</li><li>Therapists must break confidentiality in 3 main situations: imminent danger to self or others, child/elder abuse, and valid court orders.</li><li>Your records can't be shared with employers, family, or insurers without your written consent (with narrow exceptions).</li><li>"Privileged communication" means your therapist can refuse to testify about your sessions in most court proceedings.</li><li>You can ask your therapist about their exact confidentiality policies before disclosing anything sensitive.</li></ul></div>
-
-## What "Confidential" Actually Means in a Legal Sense
-
-Two separate legal frameworks protect what you say in therapy, and they stack on top of each other.
-
-The first is HIPAA, the Health Insurance Portability and Accountability Act. Under HIPAA's Privacy Rule, your therapy records and session notes are classified as Protected Health Information (PHI). Your therapist cannot share them with your employer, your spouse, your parents (if you're an adult), or most government agencies without your written authorization. HIPAA also gives you the right to access your own records. Therapists who operate outside of insurance, so-called "private pay" practices, may not technically be HIPAA-covered entities if they don't transmit health data electronically, but they're still bound by state licensing laws, which bring us to the second layer.
-
-State law. Every U.S. state has its own mental health confidentiality statute, and many of them are stricter than federal HIPAA minimums. State laws also establish the concept of **privileged communication**, which means that in most legal proceedings, your therapist can legally refuse to disclose what you told them in session. The privilege belongs to you, the patient, not to the therapist. You can waive it; your therapist generally can't.
-
-There's also a distinction worth knowing: **psychotherapy notes** (the therapist's personal session notes, sometimes called process notes) have extra protection under HIPAA beyond ordinary medical records. They're kept separately from your general treatment record, and even when you authorize release of your records to an insurer or another provider, those process notes typically aren't included automatically.
-
-## The Exceptions. All of Them.
-
-This is where most articles get vague. Let's be specific.
-
-**Duty to warn and protect.** If you tell your therapist you intend to harm an identifiable person, most states require the therapist to take protective action. This might mean warning the potential victim, contacting law enforcement, or seeking an involuntary hold. The legal origin of this duty is the 1976 California Supreme Court ruling *Tarasoff v. Regents of the University of California*, which many states subsequently codified into law. Venting frustration, saying "I could kill my boss," or processing anger is very different from expressing a specific, credible plan. Therapists are trained to tell the difference. They're not reporting you for every expression of anger.
-
-**Suicidality.** If your therapist believes you're in imminent danger of harming yourself, they can contact emergency services or family members even without your consent. "Imminent" is the operative word here. Processing suicidal ideation, talking about past attempts, or exploring those feelings doesn't automatically trigger this exception.
-
-**Mandatory reporting of abuse.** Therapists must report suspected child abuse in every state, regardless of whether you want them to. Most states also require them to report abuse of an elder or dependent adult. They can't negotiate with you about this or promise to stay quiet. This applies to abuse you're witnessing or perpetrating, not just what happened to you in childhood.
-
-**Court orders and legal proceedings.** A judge can, in some circumstances, order your therapist to disclose records. This happens most often in custody disputes, criminal proceedings where mental health is a central issue, and cases where you've put your mental health at issue (for example, by suing someone for emotional damages). Notably, the privilege can protect you in many civil cases if you haven't waived it. The specifics vary enormously by state.
-
-**Other therapists involved in your care.** Consultation between treating providers, like a therapist and a prescribing psychiatrist on your team, is generally permitted without your explicit consent because it falls under "treatment" purposes under HIPAA. Your therapist discussing your case with a supervisor for quality purposes is also typically allowed, though a good therapist will tell you upfront that this happens.
-
-**Minors.** This is complicated. If you're under 18, your parents generally have some legal rights to your treatment records, though many states have carved out exceptions for sensitive topics like substance use, sexual health, and reproductive care. The exact rules depend heavily on your state. Therapists often negotiate a confidentiality agreement with both the minor and their parents at the start of treatment, defining what will and won't be shared.
-
-Here's a summary of when confidentiality holds versus when it doesn't:
-
-| Situation | Confidential? | Notes |
-|---|---|---|
-| General session content (feelings, thoughts, relationships) | Yes | Full protection; no disclosure without written consent |
-| Past suicidal ideation, now resolved | Yes | Historical disclosure doesn't trigger exception |
-| Specific, credible plan to harm an identified person | No | Duty to warn/protect applies in most states |
-| Active, imminent suicide risk | No | Emergency intervention permitted |
-| Disclosure of current child or elder abuse | No | Mandatory reporting required, all states |
-| Sharing with your insurer for billing | Partial | Diagnosis and basic treatment info shared; session content typically not |
-| Sharing with another treating provider | Generally yes | Allowed under "treatment" purposes; ask your therapist what they share |
-| Court order in a custody dispute | Depends | Privilege may be overridden; varies by state and case specifics |
-| Parents requesting adult child's records | No | Adult patients control their own records |
-| Employer requesting records | No | Cannot be released without your written authorization |
+This is general information, not legal advice. If you're in a custody case, a lawsuit or a criminal case, talk to a lawyer about your therapy records.
 
 ## What are the exceptions to confidentiality in counseling?
 
-Confidentiality in counseling has three main exceptions: imminent danger to self or others, current child or elder abuse, and valid court orders. Outside those, session content stays private unless you give written consent.
+| Situation | Can it be shared? |
+|---|---|
+| Your feelings, history or relationships | No, apart from the uses for treatment and billing described below |
+| A serious and imminent threat to you or someone else | Yes, with someone who can help prevent it |
+| Suspected child abuse or neglect | Yes. State laws require reports. |
+| Abuse of an older or dependent adult | Often. Many states require reports. |
+| A judge's order | Sometimes, and only what the order covers |
+| A request from your employer | Generally not without your written permission |
 
-- **Danger to others:** A specific, credible plan to harm an identifiable person can require the therapist to warn the person, contact law enforcement, or seek an involuntary hold in most states.
-- **Danger to yourself:** If a therapist believes suicide risk is imminent, they can contact emergency services or family members without your consent.
-- **Abuse reporting:** Suspected child abuse must be reported in every state, even if you object. Most states also require reports of abuse of an elder or dependent adult.
-- **Court orders:** A judge can sometimes order records disclosed, most often in custody disputes or cases where mental health is central.
+### Danger to someone else
 
-**What is not an exception:** Venting anger, saying something like "I could kill my boss," talking about past suicidal thoughts, or discussing past attempts does not automatically break confidentiality. The word that matters is "imminent."
+The federal privacy law, HIPAA, lets a therapist share information to [prevent a serious and imminent threat](https://www.law.cornell.edu/cfr/text/45/164.512). They can tell someone able to stop it, including the person at risk.
 
-Treatment consultation with another provider, such as a prescribing psychiatrist, is generally allowed. Rules for minors and court cases vary by state, so ask your therapist about their specific policies before your first session.
+State laws go further. After a 1976 California case called *Tarasoff*, [most states](https://www.ncsl.org/health/mental-health-professionals-duty-to-warn) passed a "duty to warn" or "duty to protect" law. Some say a therapist must act. Others only allow it.
 
-## What Insurance Complicates
+Being angry isn't the same as making a threat. Saying "I could kill my boss" while you vent isn't a plan to hurt someone.
 
-Using insurance to pay for therapy means your insurer has a legal right to some information for the purpose of determining medical necessity and processing claims. This usually means your therapist will submit your diagnosis code (from the DSM-5-TR), dates of service, and sometimes a treatment plan. It does not mean your insurer gets transcripts of your sessions or your therapist's process notes.
+### Danger to yourself
 
-Insurers can conduct utilization reviews, which sometimes require your therapist to provide additional clinical justification for continued treatment. If that makes you uneasy, it's worth knowing that private-pay therapy (paying out of pocket, without insurance) gives you maximum confidentiality because there's no third-party payer in the picture. The tradeoff is obvious: cost. A session with an in-network therapist might cost you a $30-50 copay, while private-pay rates in many metro areas run $150-300 per hour. That's a real barrier, and it's worth checking whether your therapist offers a [sliding scale](/sliding-scale-therapy-how-does-it-work/) before assuming you have to choose between privacy and affordability.
+The same HIPAA rule covers a serious and imminent risk of suicide. A therapist may contact emergency services or someone who can keep you safe.
 
-## Your Consent Form Is a Contract. Read It.
+Talking about suicidal thoughts doesn't automatically lead to that. You can ask first: "If I tell you I've had thoughts of suicide, what happens next?"
 
-Before your first session, you'll be asked to sign a Privacy Practices Notice and an Informed Consent form. Many people sign these quickly. That's understandable, but those forms spell out exactly what your therapist's confidentiality policies are, including who they consult with, how records are stored, and what happens to your records after you stop treatment.
+### Abuse of a child or vulnerable adult
 
-You are allowed to ask questions before signing. You can ask, "If I tell you I've been having thoughts of suicide, what happens next?" or "Who else has access to my file in this practice?" A good therapist won't be rattled by these questions. They'll be glad you asked.
+State laws commonly name [mental health professionals](https://ovc.ojp.gov/node/28466) among the people who must report suspected child abuse. Therapists may also have to report [abuse, neglect or exploitation of older or vulnerable adults](https://my.clevelandclinic.org/health/treatments/23445-psychotherapy). They can't agree to keep it secret.
 
-If you want to prepare for that first conversation, our [first therapy session checklist](/first-therapy-session-checklist/) walks through exactly what to ask and what to expect, including questions about confidentiality that most people don't think to raise until it's already relevant.
+Rules on abuse that happened to you years ago vary by state. If you want to talk about it but don't want a report, ask how the rule works before you give details.
 
-## Group Therapy and Online Therapy: Two Specific Wrinkles
+### Court cases
 
-Group therapy confidentiality is worth addressing directly because it's often misunderstood. Your therapist is legally and ethically bound to confidentiality. The other group members are not. They're asked to keep what's shared in the room private, and most therapy groups establish clear agreements about this, but there's no legal mechanism to enforce it. If you're in a group setting, what you share can potentially leave the room. That doesn't mean group therapy isn't safe, but it means you calibrate what you disclose differently.
+Every state and Washington, D.C. has some form of [psychotherapist privilege](https://www.law.cornell.edu/supct/html/95-266.ZS.html). It can keep what you said in therapy out of court. The Supreme Court recognized it for federal courts in 1996.
 
-[Online therapy platforms](/best-online-therapy-platforms/) (like BetterHelp or Talkspace) operate under the same HIPAA requirements as in-person providers, but their business models involve more data infrastructure. Their privacy policies, the actual legal documents, are worth reading. Some platforms have faced scrutiny over data-sharing practices with third parties. This isn't a reason to avoid telehealth, which expands access to care, but it is a reason to look at the platform's current privacy policy rather than assuming it matches a traditional therapy office.
+Privilege has limits, and they differ by state. You can also give it up, sometimes by making your mental health part of a lawsuit. A lawyer's subpoena isn't the same as a judge's order, so ask your therapist to tell you if one arrives.
 
-Confidentiality in therapy is a lot stronger than most people fear, and the exceptions exist for real reasons. Understanding both the protection and its limits lets you walk into a first session with a clearer head, and with better questions to ask. If you're still figuring out what kind of support you're looking for, [NAMI's website](https://www.nami.org/) has plain-language guidance on finding care and understanding your rights as a patient.
+## What can be shared without asking you each time
+
+HIPAA lets providers use and share health information for [treatment, payment and running the practice](https://www.law.cornell.edu/cfr/text/45/164.506). That can include:
+
+- Talking with another provider who treats you
+- Sending your insurer the details it needs to pay a claim, such as a diagnosis and visit dates
+
+Paying for sessions yourself keeps claims away from an insurer, but it can cost much more. Compare [prices without insurance](/how-much-does-therapy-cost-without-insurance/) before you decide.
+
+Some private-pay therapists aren't covered by HIPAA. State privacy and licensing rules still apply, so ask which rules they follow.
+
+## Session notes get extra protection
+
+A therapist may keep separate notes that analyze what you talked about. HIPAA calls these [psychotherapy notes](https://www.law.cornell.edu/cfr/text/45/164.501). In most cases, sharing them takes [your written authorization](https://www.law.cornell.edu/cfr/text/45/164.508).
+
+They have to be kept apart from the rest of your record. They don't include your diagnosis, treatment plan, symptoms, progress or medicines, which sit in your main record.
+
+You have a right to see your main record, but [not the psychotherapy notes](https://www.law.cornell.edu/cfr/text/45/164.524). A provider has 30 days to answer a request, with one possible extension. Under a [federal rule issued in November 2026](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce), that drops to 15 calendar days. Providers must comply by July 19, 2027.
+
+## If you're under 18
+
+Parents can often see a minor's health information, but [there are exceptions](https://www.law.cornell.edu/cfr/text/45/164.502). One is when state law lets the minor consent to the care alone. Another is when the parent agrees that the provider and the minor can keep things confidential.
+
+Ask for a joint talk at the start. Agree on what parents will be told, and what stays between the teen and the therapist.
+
+## Group and online therapy
+
+**Group therapy.** The therapist has a duty to protect your privacy. Other members are asked to do the same, but they usually aren't bound by the therapist's legal duties. Share what you'd be comfortable with if it got out.
+
+**Online platforms.** Read the company's privacy policy as well as the therapist's. In 2023, BetterHelp settled Federal Trade Commission charges that it had shared users' health information for advertising. The [settlement terms](https://www.federalregister.gov/documents/2023/03/14/2023-05139/betterhelp-inc-analysis-of-proposed-consent-order-to-aid-public-comment) included a $7.8 million payment and a ban on sharing health data for ads.
+
+## Questions to ask before you share something sensitive
+
+1. When would you have to tell someone what I said?
+2. Would you tell me first?
+3. What do you send to my insurer?
+4. Who else at this practice can see my file?
+5. Do you keep separate psychotherapy notes?
+6. What would you do if you got a subpoena for my records?
+
+Ask for the privacy notice in writing. A good therapist will welcome the questions.
 
 ## Sources
 
-- [U.S. Department of Health and Human Services (HHS)](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html): HIPAA Privacy Rule, including rules specific to psychotherapy notes
-- [National Alliance on Mental Illness (NAMI)](https://www.nami.org/): General mental health rights information and resources for navigating mental health care
-- [American Psychological Association (APA)](https://www.apa.org/ethics/code): APA Ethics Code, Section 4 (Privacy and Confidentiality), which governs licensed psychologists
-- [Psychology Today therapist directory](https://www.psychologytoday.com/us/therapists): Includes filter options for therapists by specialty, insurance, and therapy type
-- [Substance Abuse and Mental Health Services Administration (SAMHSA)](https://www.samhsa.gov/): Resources on 42 CFR Part 2, the stricter confidentiality rules that apply to substance use disorder treatment specifically
-
----
+- [45 CFR 164.512, disclosures allowed without authorization](https://www.law.cornell.edu/cfr/text/45/164.512)
+- [45 CFR 164.506, treatment, payment and operations](https://www.law.cornell.edu/cfr/text/45/164.506)
+- [45 CFR 164.501, definition of psychotherapy notes](https://www.law.cornell.edu/cfr/text/45/164.501)
+- [45 CFR 164.508, when authorization is required](https://www.law.cornell.edu/cfr/text/45/164.508)
+- [45 CFR 164.524, access to your records](https://www.law.cornell.edu/cfr/text/45/164.524)
+- [45 CFR 164.502, minors and personal representatives](https://www.law.cornell.edu/cfr/text/45/164.502)
+- [Federal Register, HIPAA Privacy Rule changes, November 19, 2026](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce)
+- [Jaffee v. Redmond, U.S. Supreme Court, 1996](https://www.law.cornell.edu/supct/html/95-266.ZS.html)
+- [National Conference of State Legislatures, duty to warn laws](https://www.ncsl.org/health/mental-health-professionals-duty-to-warn)
+- [Office for Victims of Crime, mandatory reporters](https://ovc.ojp.gov/node/28466)
+- [Child Welfare Information Gateway, mandatory reporting](https://www.childwelfare.gov/resources/mandatory-reporting-child-abuse-and-neglect/)
+- [Cleveland Clinic, psychotherapy](https://my.clevelandclinic.org/health/treatments/23445-psychotherapy)
+- [Federal Trade Commission, terms of the BetterHelp order, 2023](https://www.federalregister.gov/documents/2023/03/14/2023-05139/betterhelp-inc-analysis-of-proposed-consent-order-to-aid-public-comment)
+- [988 Lifeline, privacy policy](https://988lifeline.org/privacy-policy/)
 
 *Photo: [MART  PRODUCTION](https://www.pexels.com/@mart-production) via Pexels*
 

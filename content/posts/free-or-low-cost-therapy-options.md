@@ -23,6 +23,7 @@ faqs:
     a: "Yes. These clinics must serve people of any age, including children and teens."
 lastmod: 2026-12-30T20:00:00Z
 draft: false
+reviewed: 2026-12-30
 ---
 To find free or low-cost therapy, start with any insurance or workplace benefit you already have, then try community clinics, training clinics and reduced-fee networks. You can contact several at once, and the script below can help.
 

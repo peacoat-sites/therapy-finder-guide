@@ -2,140 +2,114 @@
 title: "How to Switch Therapists: A Step-by-Step Guide"
 date: 2026-05-22T04:28:25.616035+00:00
 draft: false
-description: "Sessions feel like just going through the motions? Learn the real signs it is time to switch therapists and how to make the change without guilt."
+description: "How to tell if therapy is working, when to change therapists, what to say when you leave, and how to switch without a gap in care."
 image: "/img/heroes/8560047.jpg"
 categories: ["Getting Started"]
 tags: ["finding a therapist", "therapy types"]
 slug: "when-to-switch-therapists"
 affiliate_disclosure: true
-faqs:
- - q: "How long should I give therapy before deciding it isn't working?"
-   a: "Most clinicians suggest giving a new therapeutic relationship at least eight to twelve sessions before drawing conclusions, assuming your concerns don't involve safety or serious boundary violations. Progress in therapy is rarely linear week to week. That said, if you've raised concerns directly with your therapist and seen no response or adjustment, that timeline can reasonably shorten."
- - q: "Is it normal to feel worse after starting therapy?"
-   a: "Yes, and this surprises a lot of people. When you start talking about things you've been avoiding, it can temporarily increase distress. This is sometimes called a 'symptom spike,' and it's not automatically a sign something is wrong. The key question is whether the distress feels productive and has some movement to it, or whether it feels like stagnation and confusion with no sense of direction."
- - q: "Can I see two therapists at once?"
-   a: "Technically yes, though most therapists prefer to be the only one you're working with in individual therapy, and for good reason. Mixed messages and conflicting approaches can be confusing. If you're in a specialized program (like a DBT skills group alongside individual therapy), that's a structured exception. Outside of that, it's better to make a clean transition."
- - q: "What if my new therapist isn't covered by insurance?"
-   a: "Out-of-pocket therapy is a real barrier, and it shouldn't be minimized. Options to explore include: therapists who offer sliding scale fees (ask directly, many don't advertise this), community mental health centers, university training clinics where supervised graduate students offer reduced-rate sessions, and Employee Assistance Programs through work, which often cover a set number of free sessions per year."
- - q: "Do I need to tell my new therapist why I left my last one?"
-   a: "You don't have to, but being honest helps. Your new therapist will want to understand what you've already worked on and what hasn't resonated. Saying 'I felt like I wasn't making progress' or 'I needed someone with more specific training in trauma' gives them useful context. They're not there to judge your previous therapist. They're there to help you move forward."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-30T20:00:00Z
+lastmod: 2026-12-30T22:00:00Z
+faqs:
+  - q: "How long should I give a new therapist?"
+    a: "There's no fixed number. Agree on a review date at the start, then look at what has changed in your daily life. Leave sooner if you feel unsafe."
+  - q: "Can I see two therapists at once?"
+    a: "Sometimes, such as a skills group plus individual therapy. Tell both of them, and check that your insurance will pay for both."
+  - q: "Do I have to tell my therapist why I'm leaving?"
+    a: "No. A short message is enough. Sharing a reason can help you both, but it's your choice."
 ---
-You've been seeing your therapist for eight months. You don't dread the appointments exactly, but you don't look forward to them either. Sessions feel a little like going through the motions. You talk, they nod, they ask a clarifying question or two, you wrap up. You leave feeling... fine. Not worse. But not better, either. And somewhere underneath the politeness of it all, you're starting to wonder: is this just how therapy works, or is something off? That quiet question, the one most people push down because they feel guilty even thinking it, is exactly what we need to talk about.
+You can switch therapists at any time, and you don't need a dramatic reason. If you've given it a fair try and you're not getting better, the National Institute of Mental Health suggests [talking to your therapist first](https://www.nimh.nih.gov/health/topics/psychotherapies), then looking at other professionals or approaches.
 
-## The Difference Between a Rough Patch and a Real Problem
+Leave without that talk if you feel unsafe or a boundary has been crossed.
 
-Therapy isn't supposed to feel good all the time. This is worth stating directly upfront, because a common mistake is leaving a therapist right when the work is about to get real. Discomfort is often a sign progress is happening. Crying, feeling frustrated, sitting with something hard between sessions: all of that is normal, even productive.
+## Reasons to switch right away
 
-What's different is a persistent, weeks-long sense that you're not moving. Or a feeling that your therapist doesn't quite see you. Or moments where you leave the session feeling worse with no sense of why that's useful.
+- The therapist makes sexual comments or advances.
+- They threaten, shame or pressure you.
+- They share your information without a valid reason.
+- They ask you for money beyond their fees, or for favors.
 
-A rough patch usually has texture to it. You're uncomfortable because you touched something real. A real problem tends to feel flat, repetitive, or even a little lonely. Knowing the difference matters, because switching therapists isn't free (financially or emotionally), and doing it too quickly can actually become its own pattern, one that keeps you from doing the deeper work.
+You don't have to explain yourself or go back for a last session. You can report a licensed therapist to the state board. Our [state lookup](/find-help-by-state/) links to the boards where you live.
 
-That said, staying too long with the wrong fit is one of the most common reasons people quietly give up on therapy altogether. So let's get specific.
+## Reasons to look for someone else
+
+- You need a specialty they don't have, such as treatment for OCD, trauma or an eating disorder.
+- You keep feeling judged or misunderstood, even after you've said so.
+- They can't tell you what you're working toward.
+- You've told them you feel stuck, and nothing has changed.
+- The cost, schedule or distance no longer works.
+
+Fit is a real reason. A review of [295 studies](https://pubmed.ncbi.nlm.nih.gov/29792475/) found a moderate link between a good working relationship and better results. It can't prove that one causes the other.
 
 ## How to tell if therapy is working
 
-Progress is often quiet and shows up between sessions. [Signs of progress](https://www.apa.org/topics/psychotherapy/understanding) can include:
+Look at your life between sessions, not only how the sessions feel. Good signs include:
 
-- More space between a trigger and your reaction, or faster recovery
-- Noticing a pattern while you're still in it
-- Milder symptoms, even if they haven't gone away
-- Facing hard feelings or tasks you used to avoid
+- You recover faster after something upsets you.
+- You notice an old pattern while you're still in it.
+- Symptoms are milder or less frequent.
+- You're doing something you used to avoid.
 
-Progress can also [look different by therapy type](https://www.nimh.nih.gov/health/topics/psychotherapies):
+Try this before you decide:
 
-| Therapy type | What you might notice |
-|---|---|
-| CBT | Changes in behavior and symptom scores |
-| Psychodynamic | Better understanding of why patterns repeat |
-| EMDR | A painful memory feels more distant or neutral |
-| DBT | Using skills in real situations |
-
-To check your own progress:
-
-1. Write down the specific reasons you started therapy.
-2. Rate those concerns from 1 to 10, both then and now.
-3. List three recent moments you handled differently than before.
+1. Write down why you started therapy.
+2. Rate each problem from 1 to 10, for back then and for now.
+3. List three recent moments you handled differently.
 4. Ask your therapist what progress they've seen.
 
-Look for an overall trend across several weeks.
+Regular check-ins can help. In a [review of 24 studies](https://pubmed.ncbi.nlm.nih.gov/30335463/), two-thirds found better results when therapists tracked progress and got feedback on it.
 
-## Signs It's Time to Find Someone New
+Hard sessions alone don't mean it's failing. Talking about painful things can stir them up for a while. It's a concern if you feel worse week after week and can't see what it's for.
 
-These aren't vague "trust your gut" platitudes. These are concrete signals worth taking seriously.
+## How to bring it up
 
-**You've addressed your original concerns and feel stuck at a ceiling.** If you came in for anxiety, and anxiety is better, but now you sense there are deeper patterns you want to explore, some therapists aren't trained for that next layer. A good match at one stage of your life isn't automatically the right match for the next.
+You could say:
 
-**Your therapist's specialty doesn't match your current needs.** Specialties matter enormously. A therapist skilled in grief counseling may not be the right person to treat OCD or trauma. If your needs have shifted, or if you've received a clearer diagnosis since you started, it's entirely reasonable to seek someone with specific training in that area.
+> "I've been feeling stuck for a few weeks. Can we look at what we're working on and whether something should change?"
 
-**You feel consistently judged, dismissed, or misunderstood.** Occasional misattunement is normal and can even be worked through productively. Chronic misattunement is not. If you've raised concerns about this directly and nothing has shifted, that's important information.
+Or, if something they said bothered you:
 
-**Your therapist crosses professional boundaries.** This one isn't subtle. Sharing excessive personal details, making comments that feel inappropriate, suggesting you don't need to see anyone else in your life because you have therapy: these are red flags, not rough patches.
+> "Something from last week has stayed with me. Can we talk about it?"
 
-**You dread sessions in a way that's making you cancel or avoid.** Some avoidance is resistance, which is worth exploring with your therapist. But if you've gone from engaged to consistently canceling, and you're not sure why, that pattern deserves a direct conversation, and possibly a change.
+This can be worth the discomfort. In [11 studies with 1,314 patients](https://pubmed.ncbi.nlm.nih.gov/30335462/), repairing a strain between patient and therapist went along with better results.
 
-**Progress has completely plateaued for three months or more.** Therapy isn't linear, but it also shouldn't be static indefinitely. If you're using the same coping strategies you started with and nothing new is being introduced or explored, ask your therapist directly where they think you are. Their answer will tell you a lot.
+Notice what happens next. A useful answer might be a new plan, a different method or a referral. If they brush it off or blame you, that tells you something too.
 
-## How to Bring It Up With Your Current Therapist (Before You Decide)
+## How to switch, step by step
 
-Here's what most people don't realize: raising the issue with your therapist is often the most useful thing you can do before making any decision. This isn't about confrontation. It's about giving the relationship a real chance.
+1. **Decide what you want to be different.** That could be the method, the specialty, the style, the cost or the hours.
+2. **Check your coverage.** Ask your insurer which [in-network therapists](/does-insurance-cover-therapy/#how-to-find-an-in-network-therapist-with-openings) are taking new clients.
+3. **Contact two or three people.** Ask about their experience with your problem and their next opening. This guide has [questions and an email you can copy](/how-to-find-a-therapist/).
+4. **Try not to leave a gap.** If you can, keep your current therapist until the first new appointment is booked.
+5. **Ask for your records.** You can request a copy or sign a release so the two therapists can talk. Separate psychotherapy notes [usually aren't included](/how-confidential-is-therapy/).
+6. **Ask about medicine.** If the same office prescribes for you, find out who will handle refills.
 
-Try something like: "I want to be honest with you. I've been feeling like we might be a little stuck. I'm not sure if that's me, or something about our work together, and I'd like to talk about it."
+## What to say when you leave
 
-A good therapist will appreciate this. They won't get defensive. They might offer a different approach, suggest a reassessment of goals, or even acknowledge that a referral might make sense. All of those are useful outcomes.
+A short message is enough:
 
-What you're listening for is whether they engage with your concern or deflect it. A therapist who dismisses your feedback about your own experience in their office is giving you important information.
+> "I've decided to work with someone who specializes in [concern]. Thank you for your help. Could you tell me how to get a copy of my records?"
 
-If you raise it and nothing changes across the next few sessions, you've done your due diligence. You can move on without guilt.
+You don't owe a reason. If you're comfortable, one last session can help you sum up what worked and what didn't.
 
-## Step-by-Step: How to Actually Switch Therapists
+## Starting with the new therapist
 
-This is the part that trips people up logistically. The process doesn't have to be dramatic.
+Tell them what you worked on, what helped, and why you left. "I needed more structure" is useful to know.
 
-**Step 1: Decide on your next priorities.** Before you search, get clear on what you want differently. A different modality, like EMDR or DBT instead of general talk therapy? A specialist in a particular area? A different communication style? Write it down. It'll make the search much faster.
+Agree on a date to review how it's going. It's normal to feel awkward at first, since you're explaining yourself all over again.
 
-**Step 2: Check your insurance coverage again.** Coverage can change. Call your insurance company or log into your member portal and search specifically for in-network therapists who accept new clients. This step alone can save you hours of frustration.
+Between therapists, a workbook such as [The CBT Workbook for Mental Health](https://www.amazon.com/dp/B08KTRFDQ4?tag=contentportfo-20) can help you keep practicing. If you're in crisis while you wait, call or text [988](https://988lifeline.org/).
 
-**Step 3: Use a reliable directory.** [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by specialty, insurance, therapy type, and even whether the therapist offers video sessions. For sliding-scale or community mental health options, [SAMHSA's treatment locator](https://findtreatment.gov/) is a legitimate federal resource that most people don't know exists.
+## Sources
 
-**Step 4: Contact two or three therapists at once.** Don't wait for one to respond before reaching out to others. Most therapists offer a free 15-minute consultation call. Use it. Ask about their approach, what kinds of clients they work best with, and how they think about treatment goals.
-
-**Step 5: End things with your current therapist.** You don't owe an elaborate explanation, but a brief acknowledgment is respectful and honestly, can be useful for you too. A simple "I've decided to try working with someone whose specialty is a better match for where I am right now" is completely sufficient. You can do this in session or via a brief message, depending on what feels right.
-
-**Step 6: Give the new relationship real time.** The first two or three sessions with any new therapist often feel awkward. You're starting over, and that has a cost. Commit to at least six sessions before making another assessment.
-
-## What to Look for in a New Therapist
-
-Beyond credentials (licensed, appropriate degree, no disciplinary actions in your state's licensing board lookup), there are a few less obvious things worth checking.
-
-**Ask about their theoretical orientation.** Cognitive Behavioral Therapy, or CBT, focuses on identifying and changing thought patterns and is among the most researched approaches for anxiety and depression. Dialectical Behavior Therapy, known as DBT, was designed for emotional regulation and is particularly useful for those who've struggled with self-harm or intense interpersonal conflict. EMDR is specifically designed for trauma processing. "Eclectic" or "integrative" means the therapist draws from multiple approaches, which can be a strength, but ask them what that looks like in practice.
-
-**Ask how they measure progress.** This question separates good therapists from great ones. If they can't give you a clear answer, that's worth weighing. Some therapists use structured tools like the PHQ-9 for depression or GAD-7 for anxiety to track your progress over time, not just impressionistically.
-
-**Notice how you feel after the consultation call.** Not whether you liked them, but whether you felt heard. Those are different things.
-
-If you want to do some grounding work between sessions while you're in transition, many people find workbooks useful as a bridge. Something like [The CBT Workbook for Mental Health](https://www.amazon.com/dp/B08KTRFDQ4?tag=contentportfo-20) (note: this site may earn a small commission from qualifying purchases) can help you maintain momentum while you're getting settled with someone new. It's not a substitute for therapy, but it's a real tool.
-
-## A Note on Guilt, and Why You Should Let It Go
-
-Many people stay in a therapeutic relationship that isn't working because they don't want to hurt the therapist's feelings. To put it plainly: a therapist is a licensed professional. Clients come and go. A well-adjusted therapist understands this, and a truly good one will want a client to find the right fit, even if that's not them.
-
-Guilt can also show up as second-guessing. "What if I'm just being avoidant?" Maybe. But avoidance usually looks like quitting therapy altogether, not actively seeking a better match. The fact that you're still invested enough to look for someone new says something good about where you are.
-
-Switching therapists, when done thoughtfully, isn't giving up. It's the opposite.
-
-The decision to switch therapists is rarely dramatic. It usually just starts with a quiet feeling, like the one that brought you here. Trust that feeling enough to take one concrete step, whether that's having an honest conversation with your current therapist or looking up two new names in a directory. Either way, you're still showing up for yourself. That counts for a lot.
-
-## Sources & References
-
-- [APA, How to choose a psychologist](https://www.apa.org/topics/psychotherapy/choose-therapist), supports guidance on evaluating therapeutic fit and relationship
-- [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/national-helpline), authoritative mental health resource for treatment referrals
-- [NIMH, Psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies), supports that therapy effectiveness depends on therapeutic relationship
-- [APA, Understanding psychotherapy and how it works](https://www.apa.org/topics/psychotherapy/understanding)
+- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [Flückiger et al., 2018, the alliance in adult psychotherapy](https://pubmed.ncbi.nlm.nih.gov/29792475/)
+- [Lambert et al., 2018, tracking progress and giving feedback](https://pubmed.ncbi.nlm.nih.gov/30335463/)
+- [Eubanks et al., 2018, repairing strains between patient and therapist](https://pubmed.ncbi.nlm.nih.gov/30335462/)
+- [988 Suicide and Crisis Lifeline](https://988lifeline.org/)
 
 *Photo: [Timur Weber](https://www.pexels.com/@timur-weber) via Pexels*
 

@@ -13,6 +13,6 @@ author_specialty: "Therapy Finder Guide"
 
 Every article on Therapy Finder Guide is published under one byline: the Therapy Finder Guide Editorial Team. The site does not use individual author personas or author photos.
 
-Articles are drafted with AI writing tools from public reference sources and pass an automated accuracy check before they are published. The site owner audits published articles in batches, merging pages that overlap, removing weak ones and correcting reported errors. The byline does not represent a licensed professional.
+Articles are drafted with AI writing tools from public reference sources and pass an automated accuracy check before they are published. The site owner is reading them in batches, and each article the owner has approved shows the date at the end of the page. Overlapping pages are merged, weak ones are removed and reported errors are corrected. The byline does not represent a licensed professional.
 
 [How Therapy Finder Guide articles are written and checked](/editorial-standards/) · [Report an error](/contact/)
