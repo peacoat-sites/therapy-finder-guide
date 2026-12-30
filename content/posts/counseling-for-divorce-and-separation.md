@@ -20,6 +20,7 @@ faqs:
     a: "No. You can start at any stage, including before anyone has filed."
   - q: "Should stepchildren come to family therapy?"
     a: "Not always, and not right away. It often makes sense to start with the couple. Ask the therapist who should come and why."
+reviewed: 2026-12-30
 ---
 
 "Separation counseling" can mean four different things: help deciding, help parting with less conflict, support for you, or support for your child. Start with the question you most need answered right now, and use the table below to match it.

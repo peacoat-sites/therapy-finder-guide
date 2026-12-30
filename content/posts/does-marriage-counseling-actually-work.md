@@ -21,6 +21,7 @@ faqs:
     a: "An online program with exercises helped couples in a trial of 740 couples. For live video sessions, ask how the therapist handles arguments when you're not in the room together."
   - q: "Is Emotionally Focused Therapy the same as EFT tapping?"
     a: "No. Tapping usually means Emotional Freedom Techniques, a different method with the same initials. Check which one a provider means before you book."
+reviewed: 2026-12-30
 ---
 
 Marriage counseling helps many couples. In studies, couples who went were much more satisfied afterward on average, while couples on waiting lists stayed about the same.

@@ -21,6 +21,7 @@ faqs:
     a: "Yes. The back-and-forth part can be done by video, for example with self-tapping or an app. Ask how the therapist would handle a hard moment remotely."
   - q: "How many EMDR sessions will I need?"
     a: "A typical course is weekly sessions for about three months. Some people need fewer and some need more."
+reviewed: 2026-12-30
 ---
 
 EMDR (eye movement desensitization and reprocessing) is used mainly for post-traumatic stress disorder (PTSD). It's one of the three talk therapies the VA says work best for it.

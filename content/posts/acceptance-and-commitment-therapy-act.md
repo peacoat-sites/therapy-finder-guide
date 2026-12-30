@@ -21,6 +21,7 @@ faqs:
     a: "That isn't its main aim, though many people do feel less anxious. The aim is to do what matters to you even when anxiety shows up."
   - q: "Can I try ACT on my own?"
     a: "You can try the exercises above. If anxiety is getting in the way of work, school or relationships, see a professional as well."
+reviewed: 2026-12-30
 ---
 
 Acceptance and commitment therapy (ACT, said like the word "act") doesn't try to get rid of anxious thoughts. It teaches you to notice them, stop fighting them, and do what matters to you anyway.

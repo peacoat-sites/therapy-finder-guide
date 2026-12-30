@@ -21,6 +21,7 @@ faqs:
     a: "Most people with a personality disorder need at least a year, and it can take longer. Ask for a review date so you're not going on without checking progress."
   - q: "Do I have to talk about my childhood?"
     a: "Usually, yes, because that's where the patterns tend to start. You can ask to go slowly and to practice ways of settling yourself first."
+reviewed: 2026-12-30
 ---
 
 Schema therapy is a talk therapy for patterns that have followed you since childhood, such as always expecting to be left or never feeling good enough. It's used most for borderline personality disorder (BPD), and that's where most of the research is.
