@@ -2,144 +2,130 @@
 title: "Social Anxiety Treatment Options, With or Without Medication"
 date: 2026-05-28T09:41:50.165730+00:00
 draft: false
-description: "The best-studied social anxiety treatment is CBT with gradual exposure, usually weekly for three to four months. A doctor can advise on medication."
+description: "Compare social anxiety treatments: one-on-one CBT, groups, self-help and medication. See what works best, what sessions involve and how to start."
 image: "/img/heroes/7278794.jpg"
 categories: ["Conditions"]
 tags: ["anxiety", "medication", "therapy types"]
 slug: "therapy-for-social-anxiety"
 affiliate_disclosure: true
-faqs:
- - q: "How long does it take for therapy to help with social anxiety?"
-   a: "Most people with social anxiety begin to notice meaningful changes within the first 8 to 12 weeks of consistent CBT-based therapy, though this depends on severity, how often you meet with your therapist, and how actively you engage with homework and exposures between sessions. Significant, lasting change typically develops over several months. It's a process, not a switch."
- - q: "Can medication help social anxiety, and should I consider it?"
-   a: "Medication can be an effective part of treatment for social anxiety. SSRIs (a class of antidepressants) are commonly prescribed and have solid research support. Some people do well with therapy alone, some with medication alone, and some with both. This is a conversation to have with a psychiatrist or your primary care physician, not something to decide based on an article. Never start or stop medication without medical guidance."
- - q: "What if I can't afford a therapist right now?"
-   a: "You have more options than you might think. Sliding-scale therapists, university training clinics, and community mental health centers are a good starting point. NAMI's helpline can help you locate resources in your area. Self-directed CBT workbooks can also provide genuine structure and skills while you're working on access. They're not a substitute for professional care, but they're not nothing either."
- - q: "Is online therapy as effective as in-person for social anxiety?"
-   a: "The research on this has grown substantially in recent years, and the short answer is: generally yes, for social anxiety. Several studies have found that CBT delivered via telehealth produces comparable outcomes to in-person therapy. The one place in-person may have an edge is for certain in-vivo exposures where the therapist is physically present with you. Talk to your therapist about how they handle exposures in a telehealth format."
- - q: "What if I tried therapy before and it didn't help?"
-   a: "This is worth unpacking rather than writing off. Was the previous therapy CBT-based and focused specifically on social anxiety? Many people have had experience with general talk therapy or supportive counseling that, while valuable in some ways, doesn't directly address the cognitive and behavioral mechanisms of social anxiety. If your previous therapy didn't include structured exposure work, you may not have actually tried what the evidence says works. It's worth giving a different approach or a different therapist a real chance."
- - q: "What are the most effective remedies for social anxiety?"
-   a: "The best-studied option is cognitive behavioral therapy built for social anxiety, with gradual exposure to feared situations as the core ingredient. Acceptance and commitment therapy, group therapy and CBT-based workbooks can also help, especially for milder symptoms. Medication, most often an SSRI, is an option when therapy alone is not enough or not available, and that decision belongs with a doctor. Results vary by person and severity."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-30T19:50:00Z
+answer_first: true
+faqs:
+  - q: "Can social anxiety go away on its own?"
+    a: "For some people it eases with age, but for many it doesn't go away without treatment. If it's getting in the way of work, school or friendships, it's worth getting help."
+  - q: "Can you treat social anxiety without medication?"
+    a: "Yes. One-on-one CBT made for social anxiety is the best-supported first choice, and it doesn't involve medication. Guided self-help is another option."
+  - q: "How long does CBT for social anxiety take?"
+    a: "British guidelines describe courses of about 14 to 16 sessions over roughly four months. Yours may be shorter or longer."
 ---
-**The best-studied social anxiety treatment is cognitive behavioral therapy (CBT) built for social anxiety, with gradual exposure to feared situations as the core ingredient.** Sessions are usually weekly over three to four months. Medication, most often an SSRI such as sertraline or escitalopram, is an option when therapy alone is not enough or not available, and the decision belongs with a doctor. Group CBT, acceptance and commitment therapy (ACT) and CBT-based workbooks also help, especially for milder symptoms. Timelines and results vary by person and severity.
 
-## Social Anxiety Treatment Options at a Glance
+The best-supported treatment for social anxiety is one-on-one cognitive behavioral therapy (CBT) designed for social anxiety. It usually takes about four months of weekly sessions. If you don't want therapy or can't get it, an SSRI or SNRI antidepressant is the medication with the most consistent evidence.
 
-| Treatment | What it involves | Often a fit for |
+Guided self-help can work too, and it's a reasonable way to start while you wait.
+
+## Treatments compared
+
+A [2014 review of 101 trials](https://pubmed.ncbi.nlm.nih.gov/26361000/) compared the options in 13,164 adults.
+
+| Treatment | What you do | What the review found |
 |---|---|---|
-| CBT for social anxiety (individual) | Weekly sessions that challenge fearful predictions and build gradual exposure to feared situations | Most adults; the most studied first option |
-| Group CBT | The same methods in a small group, so practice with other people happens in the session | People who want built-in exposure or a lower cost per session |
-| Acceptance and commitment therapy (ACT) | Learning to make room for anxious thoughts while acting on what matters | People who found standard CBT too clinical or got partial results |
-| CBT workbooks and guided self-help | Working through structured CBT exercises alone or with light support | Milder symptoms, or while waiting for a therapist |
-| SSRI or SNRI medication | A daily prescription, such as sertraline, escitalopram or venlafaxine, prescribed and monitored by a doctor | Moderate to severe symptoms, or when therapy alone is not enough |
-| Beta blockers (as needed) | A prescription taken before a specific event to blunt physical symptoms such as shaking and a racing heart | Performance situations like presentations; not a treatment for general social anxiety |
+| CBT, one-on-one | Test your fears in steps with a therapist | Largest effect, and better than a stand-in treatment |
+| CBT in a group | Practice the same skills with other people | Better than waiting |
+| Guided self-help | Work through a CBT book or course with some support | Better than waiting |
+| Self-help on your own | The same, without support | Better than waiting |
+| SSRI or SNRI | Take a daily prescription | Better than a placebo pill |
 
-Medication choices, doses and combinations are a decision for a doctor or psychiatrist. Benzodiazepines are generally not a first choice for social anxiety because of dependence risk.
+One-on-one CBT and SSRIs or SNRIs were the only options shown to beat a placebo, which is a harder test than beating a waiting list.
 
-The rest of this article explains how social anxiety differs from shyness and introversion, how each therapy approach works, and how to find a therapist. It also gives a step-by-step plan for getting started, describes what sessions look like, and lists lower-cost options when access is limited.
+Acceptance and commitment therapy (ACT) is [another option](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness), according to the National Institute of Mental Health (NIMH). Here's [how ACT works](/acceptance-and-commitment-therapy-act/).
 
-## What Social Anxiety Actually Is (And What It Isn't)
+## Is it social anxiety or shyness?
 
-Before we talk about getting help, let's get clear on what we're dealing with, because a lot of people misidentify their own experience.
+Plenty of people get nervous before a speech. Social anxiety is a lasting fear of being watched, judged or embarrassed, strong enough to [affect everyday life](https://www.nhs.uk/mental-health/conditions/social-anxiety/). You might dread phone calls, eating in front of people or talking to a cashier. You might worry for days beforehand and replay it afterward.
 
 ![A person standing at the edge of a warmly lit room where a small group is chatting](/img/heroes/z2-therapy-for-social-anxiety.jpg)
 
-Social anxiety isn't shyness. Shy people may prefer smaller groups or need time to warm up, but shyness doesn't typically hijack your nervous system before a routine phone call or leave you lying awake afterward dissecting everything you said. Social anxiety isn't introversion either. Introverts find social interaction draining and prefer solitude, but they don't necessarily dread it or feel consumed by fear of judgment.
+For some people it only shows up when performing, such as giving a talk or playing music on stage.
 
-Social anxiety is a clinical condition where social situations trigger significant fear, specifically fear of being scrutinized, judged, embarrassed, or humiliated. The anxiety doesn't match the situation. You know logically that the barista doesn't care about your order. Your body and brain aren't convinced, and that gap between what you know and what you feel is exhausting to live in.
+A doctor or therapist can tell you whether it fits. Our [anxiety screening](/gad7-anxiety-screening/) can help you put symptoms into words, but it measures general anxiety and can't diagnose you.
 
-What makes it particularly tricky is that avoidance feels like relief. You skip the party and you feel better immediately. But avoidance teaches your brain that the situation really was dangerous, and your anxiety gets stronger each time. Therapy works partly because it interrupts that cycle.
+## What happens in CBT for social anxiety
 
-## The Therapy Approaches That Actually Work
+British guidelines describe [two well-tested versions](https://www.nice.org.uk/guidance/cg159/chapter/Recommendations). One is 15 one-hour sessions plus a longer one for practice. The other is up to 14 sessions of 90 minutes. Both take about four months.
 
-Not all therapy is the same. When it comes to social anxiety specifically, the research is clear about what actually works.
+You'll usually:
 
-**Cognitive Behavioral Therapy (CBT)** is the gold standard. It's the most researched treatment for social anxiety, with consistent results across decades of studies. CBT works on two levels: the cognitive side targets the distorted thought patterns driving the anxiety ("everyone noticed I stumbled over my words"), and the behavioral side uses structured exposure to gradually reduce avoidance. You don't just talk about your anxiety in CBT. You work with it directly.
+1. **Learn the cycle.** Avoiding things brings relief, so the fear never gets tested.
+2. **Name the prediction.** For example, "If I pause, everyone will think I'm stupid."
+3. **Drop the crutches.** These are habits like rehearsing every sentence or staring at your phone.
+4. **Try the situation and compare.** Did the thing you feared happen?
+5. **Practice between sessions,** then plan for setbacks.
 
-**Exposure therapy** is part of CBT but worth its own mention. For social anxiety, exposure means deliberately entering feared situations in a gradual, planned way, starting with lower-stakes scenarios and working up. This isn't about throwing yourself into your worst nightmare and hoping for the best. A skilled therapist will build an "exposure hierarchy" with you, and you'll move through it at a pace that's challenging but not overwhelming.
+The practice goes in steps. A ladder for someone who fears speaking up might look like this:
 
-**Acceptance and Commitment Therapy (ACT)** works if traditional CBT feels too clinical. ACT doesn't try to eliminate anxious thoughts; it helps you change your relationship to them. You learn to notice the thought "everyone thinks I'm awkward," hold it loosely, and move toward what matters to you anyway. Some people find this framing liberating, especially those who've already done rounds of CBT with partial results.
+| Step | Try this |
+|---|---|
+| 1 | Ask a store employee where something is |
+| 2 | Make a short phone call without a script |
+| 3 | Say one thing in a small meeting |
+| 4 | Disagree politely with a coworker |
+| 5 | Give a five-minute talk |
 
-**Group therapy** is underutilized for social anxiety, and honestly, brilliant for it. The idea of sharing your fears with a room full of strangers can feel terrifying. But for social anxiety specifically, the group setting becomes an exposure opportunity built right into the treatment. Group therapy's real-time social interaction can produce breakthroughs that individual sessions may not, since the exposure happens in the moment.
+You and the therapist choose the steps and the pace. It should feel hard but doable.
 
-If you're looking for structured self-directed support while you're waiting to start therapy or between sessions, workbooks built around CBT principles can help. *The Shyness and Social Anxiety Workbook* by Martin Antony and Richard Swinson is one of the most clinically sound options out there. *(Disclosure: this site may earn a commission from Amazon purchases.)*
+## Group, online or one-on-one?
 
-## How to Find a Therapist Who Knows What They're Doing
+**One-on-one** has the strongest results, so choose it if you can get it.
 
-This is where a lot of people get stuck, and the frustration is real. Mental health care in the US is fragmented, underfunded, and confusing to access. Let's just acknowledge that before jumping to the practical part.
+**Group** gives you people to practice with, and NIMH says it can have [unique benefits](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness) for social anxiety. It may also cost less.
 
-When you're looking for a therapist, screen for specific training in CBT or evidence-based treatments for anxiety. Anyone can list anxiety as a specialty. You want someone who can tell you which protocol they use and roughly what treatment would look like.
+**Online** holds up well. A [2023 review of 31 studies](https://pubmed.ncbi.nlm.nih.gov/37890219/) found that CBT done remotely, including internet courses, worked at least as well as meeting in person. If you do video sessions, make sure you still practice out in the world.
 
-[Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, location, telehealth availability, and specific concerns including social anxiety. It's one of the more practical starting points when you don't know where to begin.
+## Medication
 
-Questions worth asking in a consultation call:
+- **SSRIs and SNRIs** are taken daily and can take [several weeks to work](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness). Side effects can include headaches, nausea and trouble sleeping.
+- **Beta-blockers** ease a racing heart, sweating and shaking. They're mostly used for performance anxiety.
+- **Benzodiazepines** act fast, but some people come to depend on them. British guidelines say not to use them [routinely for social anxiety](https://www.nice.org.uk/guidance/cg159/chapter/Recommendations).
 
-- What's your approach to treating social anxiety specifically?
-- Do you use exposure techniques?
-- How do you typically structure sessions?
-- What does progress usually look like in the first few months?
+The same guidelines advise against St. John's wort, which can interact with other medicines. Talk to a prescriber before you start, stop or combine anything.
 
-A good therapist will answer these comfortably and specifically. Vague answers about "creating a safe space" aren't necessarily red flags, but they're not particularly reassuring either.
+## Reaching out when calling is the hard part
 
-## A Step-by-Step Plan for Getting Started
+You don't have to phone. Many therapists take email or a website form. You can copy this:
 
-Here's what actually getting into treatment looks like. This isn't theoretical.
+> Hi, I'm looking for help with social anxiety. Do you use CBT with exposure for it, and are you taking new clients? I have [insurance]. Email is easiest for me. Thank you.
 
-1. **Check your insurance.** Call the member services number on your card and ask specifically about outpatient mental health benefits, your copay for therapy sessions, whether you need a referral, and whether telehealth is covered. Write down the rep's name and the date you called. Insurance information changes, and verbal confirmation matters.
+When they answer, look for two things: they've treated social anxiety before, and they can describe how you'll practice. Someone who only offers a place to talk may be kind, but supportive therapy did worse than CBT in the 2014 review.
 
-2. **Decide: in-person or telehealth?** Both are effective for social anxiety. Telehealth removes some barriers to getting started, which matters because avoidance is part of the problem. In-person may feel more meaningful to you over time. Neither is wrong.
+Our guide to [finding a therapist](/how-to-find-a-therapist/) covers where to search. If cost is the problem, see [free and low-cost options](/free-or-low-cost-therapy-options/).
 
-3. **Search for therapists using filtered directories.** Use Psychology Today or your insurance company's provider portal. Filter by your zip code, insurance, and anxiety as a specialty. Make a short list of three to five names.
+## If you're waiting or can't afford it yet
 
-4. **Send contact messages or make calls to your short list.** Most therapists expect you to reach out to a few people at once. Don't feel guilty about this.
+Use a CBT workbook written for social anxiety and set a weekly time for it. *The Shyness and Social Anxiety Workbook* by Martin Antony and Richard Swinson is one example. Support makes a difference, so ask your doctor or a therapist whether they can check in with you a few times.
 
-5. **Ask about wait times up front.** Many therapists have significant waitlists. If someone is six months out, ask if they can refer you to a colleague or if they have a cancellation list.
+Start with the easiest step on your ladder and repeat it until it gets dull. Then move up.
 
-6. **Do a consultation call.** Most therapists offer a free 10-20 minute call. Use it. You're interviewing them as much as they're screening for fit.
+## If it isn't working
 
-7. **Start, even if it's not perfect.** The right therapist matters, but perfect doesn't exist. A solid, experienced clinician you like well enough is what you need.
+Ask whether you're practicing the feared situations or mostly talking about them. If you've done a full course of CBT and improved only partly, adding medication is a [standard next step](https://www.nice.org.uk/guidance/cg159/chapter/Recommendations). You can also [change therapists](/when-to-switch-therapists/).
 
-## What Therapy for Social Anxiety Actually Looks Like
+Gains can last. A [review of long-term results](https://pubmed.ncbi.nlm.nih.gov/31758858/) found people were still doing better a year or more after CBT, though only three studies followed them that long.
 
-People sometimes avoid starting therapy because they don't know what to expect. Uncertainty plus a social anxiety brain is a terrible combination. So here's what actually happens.
+If you're thinking about suicide, call or text 988 now.
 
-Early sessions are usually assessment-focused. Your therapist will ask about your history, when the anxiety started, which situations are most difficult, what you do to cope. This is diagnostic groundwork, not therapy yet, which can feel slow. Stick with it.
+## Sources
 
-Once you're into actual treatment, CBT sessions for social anxiety often include reviewing the week's experiences, identifying the automatic thoughts that fired ("they thought I was boring"), examining the evidence for and against those thoughts, and planning behavioral experiments or exposures. You'll likely have homework. The homework is where most of the change actually happens.
-
-Progress isn't linear. Some weeks the work clicks. Some weeks you'll feel like you've gone backward. Both are normal. The trajectory over months is what counts.
-
-A realistic treatment timeline for social anxiety with consistent CBT is roughly 12 to 20 sessions, though this varies significantly based on severity and individual factors. Asking your therapist about their expected timeline for your situation is completely reasonable.
-
-## When Therapy Is Hard to Access
-
-Access barriers are real. If you don't have insurance, if your insurance doesn't cover mental health well, or if you're in a rural area with limited local providers, "just find a therapist" can feel like hollow advice.
-
-A few options worth knowing about:
-
-[The National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has a helpline (1-800-950-NAMI) and extensive resources for finding lower-cost care. They also run free peer support programs that, while not a replacement for therapy, can reduce isolation while you're working on access.
-
-Community mental health centers often offer sliding-scale fees based on income. University training clinics provide low-cost therapy from supervised graduate students who are often specifically trained in CBT protocols. Open Path Collective is a directory of therapists who offer reduced-rate sessions.
-
-Telehealth platforms have expanded access meaningfully for many people, though quality varies. Whatever route you take, the questions about approach and experience still apply.
-
----
-
-The anxiety that makes you dread your own voice on a Zoom call, that narrows your world one avoided situation at a time, is treatable. Not managed-into-corners treatable. Meaningfully better, living-a-fuller-life treatable. The first step is usually the hardest one, not because the process is overwhelming, but because asking for help feels like the exact kind of thing social anxiety makes terrifying. You don't have to feel ready. You just have to start.
+- [Mayo-Wilson et al., 2014, treatments for social anxiety disorder in adults](https://pubmed.ncbi.nlm.nih.gov/26361000/)
+- [National Institute of Mental Health, social anxiety disorder](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness)
+- [NICE, social anxiety disorder recommendations](https://www.nice.org.uk/guidance/cg159/chapter/Recommendations)
+- [NHS, social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/)
+- [Winter et al., 2023, remote CBT for social anxiety disorder](https://pubmed.ncbi.nlm.nih.gov/37890219/)
+- [van Dis et al., 2020, long-term outcomes of CBT for anxiety-related disorders](https://pubmed.ncbi.nlm.nih.gov/31758858/)
 
 ---
 
 *This article is for general informational purposes only and does not constitute mental health, medical, or clinical advice. If you are in crisis or experiencing a mental health emergency, please contact the 988 Suicide and Crisis Lifeline (call or text 988) or go to your nearest emergency room. Always consult a licensed mental health professional for care specific to your needs.*
-
----
-
-## Sources
-
-- [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists)
-- [The National Alliance on Mental Illness (NAMI)](https://www.nami.org/)
