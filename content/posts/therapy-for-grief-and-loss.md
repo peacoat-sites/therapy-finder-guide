@@ -20,6 +20,7 @@ faqs:
     a: "Yes. Numbness and shock are common, and so are guilt and anger. If it goes on and on or stops you functioning, talk to a professional."
   - q: "Do antidepressants help with grief?"
     a: "In one large trial, adding an antidepressant to grief therapy didn't improve the grief itself. It did help with symptoms of depression, so ask your doctor if you have both."
+reviewed: 2026-12-30
 ---
 
 Most people who are grieving don't need therapy. For most, [the intense pain lessens with time](https://www.nia.nih.gov/health/grief-and-mourning/coping-grief-and-loss), though good and bad days both keep coming.

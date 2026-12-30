@@ -20,6 +20,7 @@ faqs:
     a: "No. It's for physicians and medical students. Nurses can use an employee assistance program, an outside therapist or, in a crisis, 988."
   - q: "Can I see a therapist at the hospital where I work?"
     a: "You may be able to, but your records could sit in the system your coworkers use. If privacy matters to you, look outside your health system."
+reviewed: 2026-12-30
 ---
 
 You can get therapy as a health care worker without your employer arranging it or knowing about it. The simplest private route is a therapist outside your own health system.

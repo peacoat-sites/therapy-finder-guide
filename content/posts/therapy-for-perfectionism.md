@@ -20,6 +20,7 @@ faqs:
     a: "That isn't the goal. You keep the standards that matter to you and loosen the rules that cost you time, sleep or relationships."
   - q: "Is perfectionism the same as OCD?"
     a: "No. If you check or repeat things because of upsetting thoughts, or until they feel just right, get assessed for OCD. It has its own treatment."
+reviewed: 2026-12-30
 ---
 
 Cognitive behavioral therapy (CBT) aimed at perfectionism is the best-tested treatment. In [15 trials with 912 people](https://pubmed.ncbi.nlm.nih.gov/34346282/), it made people less afraid of mistakes and eased depression, anxiety and eating disorder symptoms too.

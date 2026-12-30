@@ -21,6 +21,7 @@ faqs:
     a: "There's no set time. It depends on how long it's been going on and whether anything at work changes. Agree on a date with your therapist to check progress."
   - q: "Should I quit my job if I'm burned out?"
     a: "Not always. If you can, get some rest and support before you decide. If the job is harming you and nothing will change, leaving can be the right choice."
+reviewed: 2026-12-30
 ---
 
 Therapy can help you recover from burnout, set limits and decide what to do about the job. It can't fix the workload, so the best plan usually works on both.

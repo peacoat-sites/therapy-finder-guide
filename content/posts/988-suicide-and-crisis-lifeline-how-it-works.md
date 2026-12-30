@@ -2,7 +2,7 @@
 title: "988 Suicide and Crisis Lifeline: How It Works"
 date: 2026-06-20T15:23:08.254483+00:00
 draft: false
-description: "Learn how the 988 Suicide and Crisis Lifeline works, who answers your call, and what to expect when you reach out for immediate mental health support."
+description: "How the 988 Lifeline works: which number to press, what the counselor asks, when they'd contact 911, who can see what you say and other free hotlines."
 image: "/img/heroes/7128188.jpg"
 categories: ["Finding Help"]
 tags: ["crisis support", "depression"]
@@ -12,126 +12,116 @@ author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "988-suicide-and-crisis-lifeline-how-it-works"
 affiliate_disclosure: true
+lastmod: 2026-12-30T20:58:00Z
+answer_first: true
 faqs:
- - q: "Is 988 available 24/7?"
-   a: "Yes. The Lifeline operates around the clock, every day of the year, including holidays. Call, text, or chat at any hour."
- - q: "Can I call 988 even if I'm not suicidal?"
-   a: "Absolutely. You don't have to be in a life-threatening situation to reach out. Emotional distress, anxiety, overwhelm, substance-related crises, or just needing to talk to someone trained in mental health are all valid reasons to contact 988."
- - q: "Is my call to 988 confidential?"
-   a: "Generally yes. Counselors are trained to maintain confidentiality. The exception is when there is imminent risk of harm, at which point they may take action to ensure safety. This mirrors the same confidentiality limits that apply in any licensed clinical setting."
- - q: "What if I don't want to call, only text?"
-   a: "Texting 988 works the same way as calling in terms of the network you're reaching. Response times may be slightly longer via text, but many people strongly prefer it. Chat at 988lifeline.org is another fully text-based option."
- - q: "Does using 988 affect my insurance or medical records?"
-   a: "Calling or texting 988 does not automatically create a medical record or affect your insurance. If emergency services are dispatched and you receive in-person care, that becomes a separate clinical encounter with its own documentation, but the 988 contact itself is not reported to insurers."
- - q: "Do I need health insurance to call SAMHSA's National Helpline?"
-   a: "No, the referral service is free. If you're uninsured or underinsured, SAMHSA says you'll be referred to your state office that handles state-funded treatment programs."
-lastmod: 2026-12-30T20:00:00Z
+  - q: "Can I call 988 if I'm not suicidal?"
+    a: "Yes. People contact 988 about anxiety, money, relationships, drinking, loneliness and more. You can also call because you're worried about someone else."
+  - q: "Is 988 anonymous?"
+    a: "Not completely. You don't have to give your name, and it's confidential, but counselors take notes and some details can identify you."
+  - q: "Is 988 really free?"
+    a: "Yes, using 988 is free. In some states, your personal information may be used to submit claims to insurers. You can ask the counselor not to share it."
 ---
 
-You're probably reading this because something is wrong right now, or because someone you love is struggling and you're trying to figure out what to do. Maybe you've seen the number 988 somewhere and you're not sure if it applies to you. Maybe you're not even sure your situation is "bad enough" to call.
+Call or text 988, or [chat online](https://988lifeline.org/get-help/), at any time of day. It's free, and you'll reach a trained counselor. You don't have to be suicidal. People also contact it about money worries, relationships, drinking or drug use, and loneliness.
 
-It is. You can call.
+If someone has taken an overdose, is badly hurt or is about to act on a suicide plan, call 911 instead.
 
-This article explains how 988 works, what actually happens when someone reaches out, and why some of the fears people have about calling are mostly unfounded.
+## What happens when you call
 
----
+A recording gives you [a few choices](https://988lifeline.org/get-help/what-to-expect/), and then you'll hear hold music while you're connected. Unless you pick a specialized line, your call goes to a local center.
 
-## What 988 Actually Is
+| You need | Call | Text |
+|---|---|---|
+| Any emotional crisis | 988 | Any message to 988 |
+| Veterans, service members and their families | 988, then press 1 | 838255 |
+| Spanish | 988, then press 2 | AYUDA to 988 |
+| LGBTQ+ youth | 988, then press 3 | PRIDE to 988 |
+| Deaf or hard of hearing | [988 from a videophone](https://988lifeline.org/deaf-hard-of-hearing-hearing-loss/), or 711 then 988 by TTY | Any message to 988 |
 
-988 is the Suicide and Crisis Lifeline, a federally designated three-digit dialing code that went live in July 2022. Before that, the same network operated as a ten-digit number, and call volume was frankly low because almost nobody could remember it. The switch to 988 changed that. The network handled millions of contacts in its first full year, and that number has grown steadily since.
+Press 3 was [shut off in July 2025](https://www.samhsa.gov/about/news-announcements/statements/2025/samhsa-statement-988-press-3-option). The Lifeline's website now says it [has been restored](https://988lifeline.org/get-help/what-to-expect/).
 
-A common misconception is that 988 is a single call center. It's a network of over 200 locally operated crisis centers across the country, all connected through a national infrastructure managed by SAMHSA (the Substance Abuse and Mental Health Services Administration). When you call or text 988, you're typically routed to a center near you, staffed by trained crisis counselors. Your call stays local when possible.
+The counselor will give their name and ask if you're safe. Then they'll listen, ask what's going on and help you work out what to do next. If you text or chat, you'll see some short survey questions before you're connected.
 
-That localization matters more than it sounds. A counselor in your region is more likely to know local resources, local hospitals, local follow-up programs. They're not reading from a generic national script.
+If you don't know how to start, try one of these:
 
----
+- "I'm having thoughts of killing myself."
+- "I'm not suicidal, but I can't cope tonight."
+- "I'm worried about someone and I don't know what to say to them."
 
-## What Happens When You Call, Text, or Chat
+## Will they send the police?
 
-A lot of people don't call because they don't know what to expect. That uncertainty is a real barrier. So here's the honest walkthrough.
+Usually not. Counselors are told to use emergency services without your agreement [only as a last resort](https://988lifeline.org/professionals/best-practices/). According to the federal agency that oversees 988, [most crises are handled](https://www.samhsa.gov/mental-health/988/faqs) in the conversation, but a counselor will contact 911 if you're in physical danger.
 
-**If you call:** You'll hear a brief recorded message, then be connected to a counselor, usually within a few minutes. The counselor will introduce themselves, ask how you're doing, and let you set the pace. You don't have to explain everything immediately. You don't have to be in acute danger to call. The conversation can be about something that happened today, something you've been carrying for months, a relationship that's collapsing, a feeling you can't name. Counselors are trained to meet you where you are.
+It does happen in the most serious calls. In [a study of 491 callers](https://pubmed.ncbi.nlm.nih.gov/26242234/) judged to be at imminent risk, counselors sent help without the caller's cooperation about a quarter of the time. That study looked at the old Lifeline number, before it became 988, and only at the highest-risk calls.
 
-**If you text:** You text 988 and get a response from a counselor through an automated-then-human system. Texting tends to run a bit slower than calling because the back-and-forth takes longer, but many people find it easier to write things down than say them out loud. That's completely valid.
+If this worry is stopping you from calling, you can ask at the start: "When would you contact 911?"
 
-**If you use the chat:** Go to 988lifeline.org and you can chat online. Same network, same counselors. This is particularly useful if you're in a place where you can't speak privately, or if your voice is hard to use right now for any reason.
+## Who can see what you say
 
-There are also specialized sub-lines within 988. If you're a veteran or service member, press 1 after dialing to reach the Veterans Crisis Line, which is staffed specifically by people with military experience. Press 2 for Spanish. The separate option for LGBTQ+ youth (press 3) [ended in July 2025](https://www.samhsa.gov/about/news-announcements/statements/2025/samhsa-statement-988-press-3-option), but 988 still answers everyone. The Trevor Project also runs its own line, listed below.
+The service is confidential, but [that isn't the same as anonymous](https://988lifeline.org/confidentiality/). Here's what its own privacy page says:
 
----
+- You don't have to give your name or say where you are.
+- The counselor takes notes, and calls or chats may be recorded.
+- Centers keep contact records for at least three years.
+- In some states, your personal information is used to bill government or private insurance.
+- Information can be shared if someone is at imminent risk, if the law requires it or if you agree.
+- You can ask the counselor not to share your personal information.
 
-## The Question Everyone Is Actually Afraid to Ask
+988 also [doesn't get your exact location](https://www.samhsa.gov/mental-health/988/faqs). Calls can be sent to a center near your approximate location. If there's an immediate risk to life, a counselor may ask 911 to find you.
 
-Will calling 988 send police to my door?
+## Does it help?
 
-This is the fear that keeps more people from calling than almost anything else, and it deserves a direct, honest answer.
+Callers tend to say so. In a study of [550 people who got follow-up calls](https://pubmed.ncbi.nlm.nih.gov/28261860/) from Lifeline centers, about 80% said the follow-up had stopped them from killing themselves. That's what callers reported, and there was no comparison group.
 
-The overwhelming majority of 988 contacts, well over 95% by most reported estimates, are resolved through conversation alone. No police, no ambulance, no involuntary anything. Counselors are not dispatching emergency services by default. Their job is to talk with you.
+One call isn't treatment. If you're still struggling afterward, ask the counselor for local services, or read about [finding a therapist](/how-to-find-a-therapist/) and [free or low-cost care](/free-or-low-cost-therapy-options/).
 
-That said, if a counselor believes there is imminent risk to your life and they cannot keep you safe through the conversation, they may initiate what's called a "welfare check" or coordinate with emergency services. This is not done casually or without effort to de-escalate first. And the 988 Lifeline has been actively working with SAMHSA and local partners to reduce police involvement in mental health responses, shifting toward mobile crisis teams where communities have them available.
+## If you're calling about someone else
 
-The system is not perfect. In some communities, coordination between 988 and local crisis response is better than others. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has published clear guidance on understanding your rights during a mental health crisis, and it's worth reading if this is a specific concern.
+You can contact 988 for advice on how to help. Before or after you call, the National Institute of Mental Health suggests [five steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide):
 
-The honest bottom line: the risk of calling and getting an unwanted police response is real but small, and it exists mostly in situations of declared, immediate danger. People who call 988 to talk about suicidal thoughts they're having, or a really terrible week, or a panic attack, are not getting dispatched on.
+1. **Ask.** "Are you thinking about suicide?" Asking doesn't put the idea in someone's head.
+2. **Be there.** Listen without judging.
+3. **Help keep them safe.** Find out if they have a plan, and put distance between them and anything they could use.
+4. **Help them connect.** Contact 988 together, or call someone they trust.
+5. **Follow up.** Check in again over the next days.
 
----
-
-## Who Should Actually Use 988
-
-Suicidal crisis is the most visible use case, but it's not the only one. The Lifeline explicitly covers emotional distress, substance use crises, and mental health emergencies of all kinds. If you're having a panic attack at 2 a.m., if you just heard devastating news and you're in shock, if you're supporting someone else in crisis and you don't know what to do: those are all valid reasons to reach out.
-
-Parents call about their children. Partners call about each other. 988 counselors can help you figure out next steps for someone you're worried about, even if that person isn't on the line.
-
-If you want to build some resilience before a crisis point, don't wait until distress is a 10 out of 10 to start. Coping skills are easier to learn and use when you're at a 3 or 4, so practice them on ordinary rough days and keep the 988 number saved in your phone ahead of time. If you want something concrete to work through between appointments or before you're able to start therapy, something like the [Dialectical Behavior Therapy Skills Workbook](https://www.amazon.com/Dialectical-Behavior-Therapy-Skills-Workbook/dp/1572245131/?tag=contentportfo-20) (Amazon, affiliate link) gives you actual coping tools in your hands, not just reassurances. It won't replace professional support, but having something tangible can matter during the hard nights.
-
----
+There's more in our guide to [what to do in a mental health crisis](/what-to-do-during-a-mental-health-crisis/).
 
 ## Other free hotlines and helplines
 
-If a life is in immediate danger, [call 911 or go to an emergency room](https://www.nimh.nih.gov/health/find-help). These free lines can also help:
-
-| Service | Best for | Contact and hours |
+| Service | Best for | Contact |
 |---|---|---|
-| [Crisis Text Line](https://www.crisistextline.org/text-us/) | Mental health challenges | Text HOME to 741741, 24/7 |
-| [The Trevor Project](https://www.thetrevorproject.org/get-help/) | LGBTQ+ young people | 1-866-488-7386, 24/7 |
-| [Disaster Distress Helpline](https://www.nimh.nih.gov/health/find-help) | Disaster-related distress | Call or text 1-800-985-5990, 24 hours |
-| [National Maternal Mental Health Hotline](https://postpartum.net/get-help/psi-helpline/) | Maternal mental health | Call or text 833-852-6262, 24/7, U.S. only |
-| [SAMHSA National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline) | Treatment referrals (no counseling) | 1-800-662-4357, 24/7 |
-| [NAMI HelpLine](https://www.nami.org/support-education/nami-helpline/) | Support for you or family (not for crises) | 1-800-950-6264, weekdays 10 a.m. to 10 p.m. ET, except federal holidays |
-| [211](https://www.211.org/) | Local help, including bills and housing | Call 211; hours vary |
+| [Crisis Text Line](https://www.crisistextline.org/text-us/) | Texting with a trained volunteer, 24/7 | Text HOME to 741741 |
+| [The Trevor Project](https://www.thetrevorproject.org/get-help/) | LGBTQ+ young people, 24/7 | 1-866-488-7386, or text START to 678-678 |
+| [Disaster Distress Helpline](https://www.nimh.nih.gov/health/find-help) | Stress after a disaster, 24/7 | Call or text 1-800-985-5990 |
+| [SAMHSA's National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline) | Finding treatment for mental health or substance use, 24/7 | 1-800-662-4357 |
+| [NAMI HelpLine](https://www.nami.org/nami-helpline/) | Information and support, weekdays 10 a.m. to 10 p.m. Eastern | 1-800-950-6264, or text NAMI to 62640 |
+| [211](https://211.org/) | Local help with food, housing and bills | Call 211 |
 
-For peer support with depression or bipolar disorder, the Depression and Bipolar Support Alliance offers [groups online and in person](https://www.dbsalliance.org/support/).
+SAMHSA's helpline and NAMI aren't crisis lines. For regular contact with people going through the same thing, look at [free support groups](/free-mental-health-support-groups-online/).
 
-When a line refers you to care, ask for more than one option. Then ask each program about openings, wait times and cost.
+If you want something to practice between hard moments, [The Dialectical Behavior Therapy Skills Workbook](https://www.amazon.com/Dialectical-Behavior-Therapy-Skills-Workbook/dp/1572245131/?tag=contentportfo-20) teaches skills for getting through intense emotions. It isn't meant for an emergency.
 
-## After the Call: What Comes Next
+## Sources
 
-988 isn't a treatment program. It's a crisis response. After a call, counselors may offer referrals to local services, follow-up contacts, or guidance on how to access more sustained support. Some centers have follow-up call programs where a counselor checks back in with you the next day.
-
-If you're looking for ongoing therapy or treatment, [SAMHSA's treatment locator](https://findtreatment.gov/) is the most reliable public tool for finding services near you, including low-cost and sliding-scale options. A 988 counselor can also help with this during or after your call.
-
-Calling 988 once doesn't obligate you to anything. It doesn't open a file on you. You don't have to follow any particular pathway after you hang up. Some people call once and never need to again. Some call regularly during hard stretches. Both are okay.
-
----
-
-The number is 988. You can call it right now, or save it for later, or share it with someone who might need it. That's enough for today.
+- [988 Lifeline: Get help](https://988lifeline.org/get-help/)
+- [988 Lifeline: What to expect](https://988lifeline.org/get-help/what-to-expect/)
+- [988 Lifeline: Deaf, hard of hearing, hearing loss](https://988lifeline.org/deaf-hard-of-hearing-hearing-loss/)
+- [988 Lifeline: Confidentiality](https://988lifeline.org/confidentiality/)
+- [988 Lifeline: Best practices for crisis centers](https://988lifeline.org/professionals/best-practices/)
+- [SAMHSA: 988 frequently asked questions](https://www.samhsa.gov/mental-health/988/faqs)
+- [SAMHSA: Statement on the 988 press 3 option, June 2025](https://www.samhsa.gov/about/news-announcements/statements/2025/samhsa-statement-988-press-3-option)
+- [Gould et al., 2016: Lifeline callers at imminent risk of suicide](https://pubmed.ncbi.nlm.nih.gov/26242234/)
+- [Gould et al., 2018: Follow-up with Lifeline callers](https://pubmed.ncbi.nlm.nih.gov/28261860/)
+- [National Institute of Mental Health: 5 action steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [National Institute of Mental Health: Find help](https://www.nimh.nih.gov/health/find-help)
+- [Crisis Text Line](https://www.crisistextline.org/text-us/)
+- [The Trevor Project: Get help](https://www.thetrevorproject.org/get-help/)
+- [SAMHSA's National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline)
+- [NAMI HelpLine](https://www.nami.org/nami-helpline/)
+- [211](https://211.org/)
 
 ---
 
 *This article is for general informational purposes only and does not constitute mental health, medical, or clinical advice. If you are in crisis or experiencing a mental health emergency, please contact the 988 Suicide and Crisis Lifeline (call or text 988) or go to your nearest emergency room. Always consult a licensed mental health professional for care specific to your needs.*
-
----
-
-## Sources
-
-- [National Alliance on Mental Illness (NAMI)](https://www.nami.org/)
-- [SAMHSA's treatment locator](https://findtreatment.gov/)
-- [National Institute of Mental Health, find help](https://www.nimh.nih.gov/health/find-help)
-- [Crisis Text Line](https://www.crisistextline.org/text-us/)
-- [The Trevor Project, get help](https://www.thetrevorproject.org/get-help/)
-- [Postpartum Support International, helpline](https://postpartum.net/get-help/psi-helpline/)
-- [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline)
-- [NAMI HelpLine](https://www.nami.org/support-education/nami-helpline/)
-- [211, local services search](https://www.211.org/)
-- [Depression and Bipolar Support Alliance, support](https://www.dbsalliance.org/support/)
-- [SAMHSA, statement on the 988 press 3 option](https://www.samhsa.gov/about/news-announcements/statements/2025/samhsa-statement-988-press-3-option)

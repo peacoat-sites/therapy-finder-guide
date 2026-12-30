@@ -21,6 +21,7 @@ faqs:
     a: "Rules differ by department and state. Therapy you arrange yourself isn't the same as an evaluation your department orders. Ask your union or a lawyer about yours."
   - q: "Is there help for dispatchers?"
     a: "Yes. Dispatchers can develop trauma symptoms too, and the same treatments apply. Ask a therapist if they've worked with dispatch as well as field crews."
+reviewed: 2026-12-30
 ---
 
 Look for a licensed therapist who treats trauma with a proven method and has worked with police, fire, EMS or dispatch. If you can't find one with both, choose the proven method.

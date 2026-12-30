@@ -1,106 +1,135 @@
 ---
-title: "Your Mental Health Crisis Action Plan: 5 Steps"
+title: "What to Do in a Mental Health Crisis"
 date: 2026-06-06T15:02:00.629024+00:00
 draft: false
-description: "Learn what steps to take during a mental health crisis, including how to stay safe and who to call for help."
+description: "Who to call in a mental health crisis, what to say to someone who's suicidal, what to tell 911, what to bring to the hospital and what to do afterward."
 image: "/img/heroes/5699746.jpg"
 categories: ["Finding Help"]
 tags: ["crisis support", "stress"]
 slug: "what-to-do-during-a-mental-health-crisis"
 affiliate_disclosure: true
-faqs:
- - q: "What's the difference between a mental health crisis and just feeling really overwhelmed?"
-   a: "Overwhelm, even severe overwhelm, is usually manageable with rest, support, or basic coping strategies. A crisis crosses into territory where those strategies stop working, and where safety, basic functioning, or reality contact is compromised. If you're asking yourself whether this is a crisis, the uncertainty itself is worth taking seriously, either by calling 988 or talking to someone who can help assess."
- - q: "Is it okay to call 988 if I'm not suicidal?"
-   a: "Yes, completely. The 988 Lifeline handles a wide range of emotional crises, not just suicidality. If you're in acute distress and need someone to talk to right now, that's what it's there for."
- - q: "What if someone refuses help during a crisis?"
-   a: "This is one of the harder situations. If there's no immediate safety risk, you generally can't force an adult into treatment, and trying to can sometimes make things worse. Stay calm, stay present, keep the door open, and call 988 yourself for guidance on how to handle the specific situation. If there is immediate danger, emergency services can authorize an involuntary psychiatric hold in most U.S. states."
- - q: "How do I know when to call 911 vs. 988?"
-   a: "Call 988 when someone is in emotional crisis, overwhelmed, or expressing suicidal thoughts without immediate, active danger. Call 911 when there's an immediate threat to life, active self-harm in progress, or someone is unconscious or has ingested something harmful. The line isn't always clean, and if you're unsure, call 988 first and they'll tell you if 911 is needed."
- - q: "Can a mental health crisis happen to someone with no history of mental illness?"
-   a: "Absolutely. Grief, trauma, extreme stress, medical events, and substance interactions can all precipitate a crisis in someone who has never had a prior mental health diagnosis. History helps predict risk, but it doesn't gatekeep who can experience one."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
----
-Most crisis advice online reads like it was written for a legal department. "Seek help immediately." "Contact a mental health professional." Cool, thanks. What does that actually mean at 2 a.m. when your hands are shaking and you can't remember how to breathe?
-
-When someone is in crisis, the practical approach matters most. This is the practical version.
-
-## First: Know What You're Actually Dealing With
-
-A mental health crisis isn't just "a really bad day." It's when distress becomes so intense that normal coping stops working, and a person's safety, or their ability to function at all, is in jeopardy. That can look like suicidal or self-harm thoughts, a psychotic episode, a severe panic attack that won't stop, or a total emotional breakdown where someone can't care for themselves.
-
-Crises exist on a spectrum. Not every crisis requires a 911 call. Not every crisis resolves in an hour. The intensity, duration, and specific symptoms matter, and knowing roughly where on that spectrum you or someone you love is sitting will change what you do next.
-
-If there's immediate danger to life, call 911 or go to an emergency room. That's the line where the rest of this article becomes secondary.
-
-For everything else, read on.
-
-## The First 10 Minutes
-
-Panic narrows your thinking. That's not a character flaw; it's neuroscience. When the brain floods with stress hormones, the prefrontal cortex, the part that makes plans, partially goes offline. So the goal in the first 10 minutes isn't to solve anything. It's to stop the spiral from accelerating.
-
-One concrete thing: breathing. Specifically, making your exhale longer than your inhale. Breathe in for four counts, out for six or eight. This activates the parasympathetic nervous system and can physically slow a panic response within minutes. It's not a cure, but it buys you enough ground to think.
-
-Cold water helps too. Splashing it on your face, or holding ice, triggers what's called the dive reflex, which slows heart rate. Blunt, physical, and it actually works.
-
-If you're supporting someone else in crisis, the instinct to fix or reason them out of it is almost always wrong in the first few minutes. Presence and a calm voice matter more than words. "I'm here, I'm not going anywhere" is more useful than any explanation.
-
-## Who to Call (and When to Call Them)
-
-This is where most crisis guides fall apart, because they list resources without telling you what each one is actually for.
-
-**[988 Suicide and Crisis Lifeline](/988-suicide-and-crisis-lifeline-how-it-works/):** Call or text 988. This is the most underused resource in the U.S. It's not just for active suicide attempts. Trained counselors staff it 24/7 and can help with a wide range of acute mental distress. If you're in a spiral and don't know what to do next, this is your first call, not a last resort.
-
-**Crisis Text Line:** Text HOME to 741741. Good option if speaking out loud feels impossible, or if you're in a place where you can't talk privately. Response times vary, but trained crisis counselors are on the other end.
-
-**Mobile Crisis Teams:** Many cities now have these. They're mental health professionals who respond to crises in the community, without police involvement, which matters for a lot of people. You can find out if your county has one by calling 988 and asking, or searching "[your county] mobile crisis team."
-
-**Emergency Room:** Use this for psychiatric emergencies that can't be managed otherwise: active psychosis, a suicide attempt, inability to keep yourself safe. ERs aren't ideal mental health environments, and waiting times can be brutal, but they're equipped for medical stabilization. If you or someone you know has ingested something harmful or injured themselves, go immediately.
-
-**911:** If someone is in immediate physical danger and other options aren't viable, call 911. If you're concerned about how police might respond, you can request a mental health co-responder when you call; availability depends on your city.
-
-Knowing these distinctions ahead of time, before a crisis, is one of the more useful things you can do for yourself. Saving 988 in your phone right now is a practical step.
-
-## If You're the One in Crisis
-
-The hardest part of being in crisis is that your brain will tell you things that aren't true. It'll tell you nobody cares, that it's going to be like this forever, that you're a burden. These thoughts feel like facts. They're not. They're symptoms.
-
-One technique that has good clinical backing: grounding. The 5-4-3-2-1 method asks you to name five things you can see, four you can hear, three you can physically feel, two you can smell, one you can taste. It sounds almost offensively simple. It works because it pulls your attention into the present and interrupts ruminative loops.
-
-Keep a crisis plan somewhere you can actually find it. Some therapists help clients build these formally, but you can make a rough version yourself: who to call, what has helped before, what has made things worse, and a clear line that tells you when to go to the ER. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) has free templates and guidance for building personal crisis plans, and it's worth spending twenty minutes on their site if you have any history of mental health episodes.
-
-Also, and this runs counter to the "push through it" advice that floats around: reduce demands on yourself during a crisis. You don't have to handle emails, have hard conversations, or make major decisions. Give yourself permission to do the minimum until you're stable. That's not weakness. That's triage.
-
-If journaling helps you process, a structured option like the [Cognitive Behavioral Therapy Workbook for Anxiety and Depression](https://www.amazon.com/s?k=CBT+workbook+anxiety+depression) (Amazon, various editions; the site may earn a commission) can give you a framework when your thoughts are too scattered to free-write. Not a substitute for professional support, but a useful tool in the immediate aftermath.
-
-## After the Acute Phase
-
-Crises don't end cleanly. There's usually a day or two, sometimes a week, of feeling wrung out, fragile, and raw. People often make the mistake of treating "not actively in crisis" as "fine," and skipping the follow-up that would actually prevent the next episode.
-
-Contact a therapist if you don't already have one. Even one session with a professional who can help you debrief what happened and build better coping structures is worth it. [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, location, specialty, and therapy type, and it's one of the better starting points. If cost is a barrier, look for therapists who offer sliding scale fees; many do, and it's always worth asking directly.
-
-Tell someone you trust what happened. Not for sympathy necessarily, but so you have another person watching for signs you might be slipping again. Isolation is one of the most reliable predictors of crisis recurrence.
-
-If you were supporting someone through the crisis, check in on yourself too. It's exhausting to hold space for someone in that much pain, and caregiver burnout is real. You're allowed to need some recovery time.
-
+lastmod: 2026-12-30T20:58:00Z
+answer_first: true
+faqs:
+  - q: "Should I call 988 or 911?"
+    a: "Call 911 for a suicide attempt, an overdose, a serious injury or someone about to act on a plan. Call or text 988 for any other mental health crisis."
+  - q: "Will asking about suicide put the idea in someone's head?"
+    a: "No. Studies show that asking doesn't increase suicidal thoughts or behavior. Ask directly, then listen."
+  - q: "Can someone be taken to the hospital against their will?"
+    a: "In some circumstances, yes. Every state sets its own rules. Your local NAMI branch can explain how it works where you live."
 ---
 
-The worst moment of a crisis usually isn't the last moment. The goal right now is to get stable. Everything else, the therapy, the longer-term work, the understanding of what happened, comes after that.
+If someone may die or be seriously hurt right now, call 911. For any other mental health crisis, yours or someone else's, call or text 988. It's free and open all day and night.
 
-One step. Then the next.
+While you wait for help, stay with the person if it's safe, keep your voice calm, and move weapons, pills and other dangers out of reach. If the crisis is yours, go somewhere you're not alone.
 
-## Sources & References
+## Who to call
 
-- [SAMHSA, National Helpline](https://www.samhsa.gov/find-help/national-helpline), 24/7 free crisis support and treatment referrals
-- [988 Suicide & Crisis Lifeline](https://988lifeline.org/), Official crisis line for suicidal thoughts and emotional distress
-- [NIMH, Caring for Your Mental Health](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health), Federal guidance on recognizing and responding to mental health crises
-- [NAMI, Crisis Resources](https://www.nami.org/help), Nonprofit crisis support options and warning signs
+| What's happening | Contact |
+|---|---|
+| A suicide attempt, an overdose, serious injury, or someone about to act on a plan | 911 |
+| Thoughts of suicide, panic, despair, or worry about someone else | [988](https://988lifeline.org/get-help/), by call, text or chat |
+| A veteran or service member | 988, then press 1, or text 838255 |
+| You need someone to come in person, but nobody is in immediate danger | 988, and ask if there's a mobile crisis team near you |
+| You can get there safely and can't stay safe at home | The nearest emergency room |
 
-*Photo: [Alex Green](https://www.pexels.com/@alex-green) via Pexels*
+Mobile crisis teams visit people where they are and can often help [without a hospital stay](https://www.samhsa.gov/mental-health/988/faqs). Some areas still don't have one.
+
+If you aren't sure whether it's serious enough, call 988 anyway. Our guide to [how 988 works](/988-suicide-and-crisis-lifeline-how-it-works/) covers what they ask, and when they'd contact 911.
+
+## If the crisis is yours
+
+Try these in order. Skip any that don't fit.
+
+1. **Tell one person.** "I'm not safe on my own right now. Can you come over or stay on the phone?"
+2. **Put distance between you and anything you might use.** Ask someone to take it away, or go somewhere else.
+3. **Contact 988.** You can text if you can't talk.
+4. **Slow your breathing for a few minutes.** Breathe in gently as you count to five, then out as you count to five. The UK's health service suggests [at least five minutes](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/). It won't solve the problem, but it may take the edge off while you wait.
+5. **Put off big decisions.** Aim to get through the next hour, then the one after that.
+
+Chest pain and trouble breathing can come with a panic attack, but they can also be a medical emergency. If you've never had this before or aren't sure, call 911.
+
+## If someone else is in crisis
+
+**Ask directly.** "Are you thinking about killing yourself?" [Studies show](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide) that asking doesn't increase suicidal thoughts or behavior.
+
+**Listen more than you talk.** You don't have to fix it or argue them out of it.
+
+| Try | Avoid |
+|---|---|
+| "I'm glad you told me." | "You have so much to live for." |
+| "Do you have a plan?" | "You wouldn't really do that." |
+| "Let's call 988 together." | "I promise I won't tell anyone." |
+| "I'll stay with you until help gets here." | "Calm down." |
+
+**Make the place safer.** If they have a plan, find out what they'd use and get it out of reach.
+
+**Watch for** [warning signs](https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide), especially new ones:
+
+- Talking about wanting to die or being a burden
+- Saying goodbye, giving away important things or making a will
+- Looking for ways to die
+- Taking dangerous risks
+- Drinking or using drugs more than usual
+
+If they're threatening you, leave and call 911 from somewhere safe.
+
+## If you call 911
+
+The person who picks up won't know this is a mental health crisis unless you say so. You could say:
+
+"This is a mental health crisis. My brother is suicidal and has taken pills. He isn't violent and there are no weapons here. Can you send an officer with crisis intervention training?"
+
+Change that to fit what's true. If there is a weapon, say what it is and where.
+
+NAMI, a national mental health charity, advises asking for an officer from a [crisis intervention team](https://www.nami.org/family-members-and-caregivers/calling-911-and-talking-with-police/) if your area has one. When police arrive, tell them again that it's a mental health crisis, stay calm and step back. Your relative may be handcuffed and driven in a police car, which can be upsetting to see.
+
+In some circumstances, police can take a person to a hospital for an evaluation they haven't agreed to. The rules depend on your state.
+
+## What to bring to the hospital
+
+- A list of medicines and doses, or the bottles
+- Names and numbers of any doctor or therapist
+- An insurance card and ID
+- A phone charger
+- A short note of what happened and when
+
+Before you leave, ask three things: what should we do if it gets worse tonight, who do we call, and when is the first follow-up appointment?
+
+## In the days after
+
+**Make a safety plan.** This is a one-page list you write with a professional or someone you trust. The [standard version](https://988lifeline.org/wp-content/uploads/2017/09/Brown_StanleySafetyPlanTemplate1.pdf) has six parts:
+
+1. Signs that a crisis is building
+2. Things you can do on your own to take your mind off it
+3. People and places that distract you
+4. People you can ask for help
+5. Professionals and services to contact
+6. Ways to make your surroundings safer
+
+In [a study of 1,640 people](https://pubmed.ncbi.nlm.nih.gov/29998307/) who came to emergency rooms because of suicide risk, those who got a safety plan and follow-up calls were less likely to show suicidal behavior over the next six months: about 3%, compared with 5% of those who got usual care. People weren't assigned at random, so other differences may have played a part.
+
+**Book follow-up care soon.** The 988 Lifeline notes that suicide risk is highest in [the first week after a hospital stay](https://988lifeline.org/professionals/best-practices/). If the wait for a therapist is long, ask for an earlier appointment with your regular doctor. Here's how to [find a therapist](/how-to-find-a-therapist/) and what to do if [cost is a problem](/free-or-low-cost-therapy-options/).
+
+**Check in if it was someone else.** Send a message the next day and again that week. You can keep it simple: "Thinking of you. How's today going?"
+
+A [CBT workbook](https://www.amazon.com/s?k=CBT+workbook+anxiety+depression) can help you practice coping skills once things are calmer. It doesn't replace follow-up care.
+
+## Sources
+
+- [988 Lifeline: Get help](https://988lifeline.org/get-help/)
+- [988 Lifeline: Best practices for crisis centers](https://988lifeline.org/professionals/best-practices/)
+- [SAMHSA: 988 frequently asked questions](https://www.samhsa.gov/mental-health/988/faqs)
+- [National Institute of Mental Health: 5 action steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [National Institute of Mental Health: Warning signs of suicide](https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide)
+- [NHS: Breathing exercises for stress](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/)
+- [NAMI: Calling 911 and talking with police](https://www.nami.org/family-members-and-caregivers/calling-911-and-talking-with-police/)
+- [Stanley and Brown: Safety plan template](https://988lifeline.org/wp-content/uploads/2017/09/Brown_StanleySafetyPlanTemplate1.pdf)
+- [Stanley et al., 2018: Safety planning with follow-up in emergency departments](https://pubmed.ncbi.nlm.nih.gov/29998307/)
 
 ---
 
