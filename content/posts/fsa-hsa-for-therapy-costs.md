@@ -2,99 +2,98 @@
 title: "Use Your FSA or HSA to Pay for Therapy"
 date: 2026-05-22T04:06:44.784802+00:00
 draft: false
-description: "Save on therapy costs using your FSA or HSA. Learn how these tax-advantaged accounts cover mental health sessions and how to maximize your benefits today."
+description: "You can use an FSA or HSA for therapy that treats a mental health condition. See the 2027 limits, what counts and how to get paid back."
 image: "/img/heroes/5699507.jpg"
 categories: ["Cost & Access"]
 tags: ["cost", "insurance"]
 slug: "fsa-hsa-for-therapy-costs"
 affiliate_disclosure: true
-faqs:
- - q: "Can I use my FSA or HSA for couples therapy?"
-   a: "It depends on how it's billed. If a licensed therapist is treating one or both partners for a diagnosed mental health condition like anxiety or depression, and bills it as such, it may qualify. General relationship coaching with an unlicensed provider typically doesn't. Ask your therapist how they code the sessions before assuming."
- - q: "What happens to unspent FSA money at the end of the year?"
-   a: "This varies by employer plan. Some plans offer a rollover of up to $640 (2024 IRS limit), others offer a grace period of up to two and a half months into the new year, and some offer neither. Check your specific plan documents during open enrollment, not after December 1."
- - q: "Can I use an HSA for therapy if I've already met my deductible?"
-   a: "Yes. Once you've met your HDHP deductible, your insurance typically starts covering costs, but you can still use your HSA for any remaining out-of-pocket costs like copays or coinsurance. There's no rule requiring you to exhaust insurance first."
- - q: "My therapist doesn't accept insurance. Can I still use my FSA or HSA?"
-   a: "Yes, and this is actually one of the best use cases for these accounts. Pay your therapist directly, request a superbill, and submit it to your FSA or HSA administrator for reimbursement. The reimbursement process is straightforward once you have the right documentation."
- - q: "Can I contribute to an FSA and an HSA at the same time?"
-   a: "Generally, no. If you have a standard Health FSA, contributing to an HSA at the same time is not allowed by IRS rules. There is one exception: a 'limited-purpose FSA' that only covers dental and vision can coexist with an HSA. If you're unsure what kind of FSA your employer offers, HR or your benefits portal will have the answer."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-30T20:00:00Z
+lastmod: 2026-12-30T19:30:00Z
+faqs:
+  - q: "Can I use my FSA or HSA for couples therapy?"
+    a: "Usually not. The IRS says marriage counseling doesn't count. Therapy that treats one partner's diagnosed condition might, so ask your account's administrator first."
+  - q: "Can I use my account for my child's or spouse's therapy?"
+    a: "Yes, for your spouse and your dependents, if the therapy treats a condition."
+  - q: "Do I need a diagnosis?"
+    a: "The therapy has to treat a condition, so your administrator may ask for paperwork that shows one. Ask what they accept before you pay."
 ---
-If you've finally decided to start therapy and then looked at the cost, you know that specific sinking feeling. Maybe your insurance has a high deductible you haven't met yet, or your plan barely covers mental health visits, or you're paying entirely out of pocket. Here's the part nobody mentions: you may already have a tax-advantaged account sitting in your benefits portal that can make therapy significantly more affordable. FSAs and HSAs don't get nearly enough attention in conversations about mental health access, and that's a real shame.
+Yes, you can pay for therapy with an FSA or HSA, as long as the therapy treats a mental health condition. That covers copays, deductibles and the full fee if you don't use insurance.
 
-## What FSAs and HSAs Actually Are (And Why the Difference Matters)
+The money goes in before tax. If you're in the 22% federal bracket, $1,000 of therapy paid this way saves you about $220 in income tax.
 
-| Account Type | Contribution Limit (2024) | Rollover | Requires HDHP | Employer-Tied |
-| --- | --- | --- | --- | --- |
-| FSA | $3,200 | Limited (plan-dependent) | No | Yes |
-| HSA | $4,150 individual / $8,300 family | Indefinite | Yes | No |
+## What counts and what doesn't
 
-You might be wondering if these are the same thing with different names. They're not.
+The [IRS rule](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health) is short: therapy counts if it's treatment for a disease, such as a diagnosed mental illness. Marriage counseling doesn't.
 
-A **Flexible Spending Account (FSA)** is offered through your employer. You elect a contribution amount during open enrollment, that money comes out of your paycheck pre-tax, and you generally have to use it within the plan year or lose it. Some plans offer a small rollover allowance or a grace period, but the "use it or lose it" nature is real. The 2024 contribution limit is $3,200.
+| Usually counts | Usually doesn't count |
+|---|---|
+| Therapy for a diagnosed condition, such as depression, anxiety or PTSD | Marriage or relationship counseling |
+| [Psychiatrist and psychologist visits](https://www.irs.gov/publications/p502) for medical care | Life coaching |
+| Video or phone sessions for the same kind of treatment | Apps and classes for general wellness |
+| Copays, coinsurance and deductibles for those visits | The part your insurance pays back |
 
-A **Health Savings Account (HSA)** requires enrollment in a High Deductible Health Plan (HDHP). The 2024 limits are $4,150 for individuals and $8,300 for families. Here's the part most people don't realize: HSA money rolls over indefinitely, can be invested, and technically follows you even if you change jobs. Your HSA isn't your employer's money. It's yours.
+If you're not sure, ask your account's administrator before you pay. Couples sessions are the common problem. If the sessions treat one partner's diagnosed condition, ask what paperwork would show that.
 
-Both accounts use pre-tax dollars. If you're in a 22% federal tax bracket, every $100 you spend on therapy through one of these accounts effectively costs you around $78 in real spending power. That's not a marketing gimmick. That's just how the math works.
+## FSA or HSA: the 2027 rules
 
-## Does Therapy Qualify? (Yes, With Some Specifics)
+| | FSA | HSA |
+|---|---|---|
+| Who can have one | People whose employer offers it | People in an HSA-eligible health plan |
+| Most you can put in for 2027 | [$3,500](https://www.healthcare.gov/have-job-based-coverage/flexible-spending-accounts/) | [$4,500 for one person, $9,000 for a family](https://www.healthcare.gov/high-deductible-health-plan/) |
+| When you can spend it | The full year's amount from the first day | Only what's in the account |
+| What's left at year end | You may lose it | It stays yours |
+| If you leave the job | Ask before your last day | You keep the account |
 
-The IRS treats mental health care the same as physical health care when it comes to FSA and HSA eligibility. Sessions with a licensed [therapist, psychologist, or psychiatrist](/therapist-credentials-explained/) are qualified medical expenses. Inpatient mental health treatment qualifies. Substance use disorder treatment qualifies.
+People 55 and older can put [an extra $1,000](https://www.irs.gov/publications/p969) in an HSA.
 
-Where it gets more nuanced is in the category of "general wellbeing." The IRS distinguishes between treatment for a diagnosed mental health condition and general wellness services. Therapy sessions you're attending to address depression, anxiety, PTSD, OCD, or another diagnosable condition? Covered. Coaching sessions with someone who isn't a licensed mental health professional? Generally not covered, even if those sessions feel therapeutic. Marriage counseling falls into a gray zone and is often not covered unless the provider is a licensed mental health clinician treating a specific condition.
+You generally can't put money in an HSA while a regular FSA covers you. A limited-purpose FSA, often for dental and vision, is an exception.
 
-If you're unsure, your FSA or HSA plan administrator can confirm eligibility before you pay. When in doubt, ask.
+**A recent change:** since January 2026, [Bronze and Catastrophic plans](https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill) from the Marketplace work with an HSA. If you buy your own insurance, check again even if you weren't eligible before.
 
-## How to Actually Pay for Therapy With Your FSA or HSA
+## How to pay
 
-This is where people get stuck, and the process is actually simpler than it seems.
+**With the account's card.** Ask if the therapist takes FSA or HSA cards. Many offices that take credit cards do.
 
-**Step 1: Confirm your therapist's practice type.**
-Ask whether they accept FSA/HSA payment directly, or if you'll need to pay out of pocket and submit for reimbursement. Many private-practice therapists accept FSA/HSA debit cards just like a credit card.
+**With your own money, then get paid back.** Ask for an itemized receipt showing the therapist, the date, the service and the amount. Upload it to your account. An FSA will also want you to [state that no other plan paid](https://www.irs.gov/publications/p969).
 
-**Step 2: Get an itemized receipt or a superbill.**
-If you're paying out of pocket and submitting for reimbursement, you'll need documentation. A superbill is a detailed receipt that includes the provider's NPI number, your diagnosis code, and the service code. Any licensed therapist can generate one. Ask for it specifically.
+If you're also [filing an out-of-network claim](/out-of-network-therapy-reimbursement/), wait for the insurer's answer. Then use the account for your share only.
 
-**Step 3: Submit your claim if needed.**
-Log into your plan's portal and submit the superbill or receipt. Most plans process reimbursements within a few business days.
+Keep every receipt with your tax records. If you spend HSA money on something that doesn't count, you'll owe income tax on it, and possibly [another 20%](https://www.irs.gov/publications/p969).
 
-**Step 4: Keep records.**
-The IRS can ask you to substantiate FSA/HSA expenses. Hold onto your superbills and receipts for at least three years.
+## How much to set aside
 
-**Step 5: For FSAs, watch your deadline.**
-Check your plan's run-out period. Some plans give you until March 15 of the following year or a 90-day claims submission window after December 31. Miss that window and unspent money is gone.
+Count the sessions you expect and multiply by what you pay for each one. Twenty sessions at a $30 copay is $600. Twenty at $150 is $3,000.
 
-## Teletherapy, Apps, and the Edges of Eligibility
+With an FSA, guess low. Your employer may let you [carry over up to $700](https://www.healthcare.gov/have-job-based-coverage/flexible-spending-accounts/) or give you up to two and a half extra months to spend it. It can't offer both, and it doesn't have to offer either. Find out which rule you have, and the last day to send in claims.
 
-Teletherapy with a licensed therapist qualifies just as in-person sessions do. This expanded significantly after 2020, and the guidance has largely stayed favorable for virtual mental health services.
+Because an FSA is available in full on the first day, it can help if you're starting therapy in January and haven't met your deductible.
 
-Mental health apps are trickier. Apps like Headspace and Calm are generally not FSA/HSA eligible on their own because they're considered general wellness products. Some prescription digital therapeutics, meaning apps specifically prescribed by a clinician to treat a diagnosed condition, may qualify, but these are still relatively rare. Check the FSA Store (fsastore.com) or your plan's eligible expense list rather than guessing.
+With an HSA, set it up early. Sessions you had [before the account existed](https://www.irs.gov/publications/p969) don't count.
 
-If you're looking for supplemental support between sessions, a structured CBT workbook or a mindfulness journal can be useful, even if you're buying it out of pocket. [*Mind Over Mood* by Greenberger and Padesky](https://www.amazon.com/Mind-Over-Mood-Second-Depression/dp/1462520421?tag=contentportfo-20) is a widely used CBT workbook that therapists often assign as a between-session resource. Ask your therapist whether it fits your goals, and whether they want you to work through specific chapters. *(Note: this site may earn a small commission from qualifying purchases.)*
+## If you don't have either account
 
-## What to Do If You Don't Have an FSA or HSA
+You can sign up for an FSA during your employer's open enrollment. Some life changes, such as marriage or a new baby, may let you join sooner, so ask human resources.
 
-Not everyone has access to these accounts. The [National Alliance on Mental Illness (NAMI)](https://www.nami.org/) maintains a helpline and online resources that can help you identify low-cost or sliding-scale providers in your area. [SAMHSA's treatment locator](https://findtreatment.gov/) is another direct tool for finding community mental health centers where fees are often adjusted based on income.
+You may also be able to deduct therapy on your tax return, but only if you itemize, and only medical costs [above 7.5% of your income](https://www.irs.gov/publications/p502).
 
-Community mental health centers, university training clinics, and open path collective are all worth exploring. The goal is access, not perfect conditions, and a good therapist at a sliding-scale rate can be just as effective as one at full fee.
+To lower the bill itself, look at [sliding scale fees](/sliding-scale-therapy-how-does-it-work/) and [free or low-cost therapy](/free-or-low-cost-therapy-options/).
 
----
+A workbook such as [*Mind Over Mood* by Greenberger and Padesky](https://www.amazon.com/Mind-Over-Mood-Second-Depression/dp/1462520421?tag=contentportfo-20) can be a cheap add-on between sessions. Ask your therapist if it fits your plan.
 
-Taking care of your mental health is hard enough without the financial piece feeling like a maze. Using the accounts you may already have access to can take real cost off the table. If you're at the stage of exploring options, that's already a meaningful step. Talk to a licensed mental health professional when you're ready.
+## Sources
+
+- [IRS, medical expenses related to nutrition, wellness and general health](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health)
+- [IRS, Publication 969, HSAs and FSAs](https://www.irs.gov/publications/p969)
+- [IRS, Publication 502, medical and dental expenses](https://www.irs.gov/publications/p502)
+- [IRS, 2027 FSA limits, Revenue Procedure 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)
+- [IRS, new HSA rules for Bronze and Catastrophic plans and telehealth](https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill)
+- [HealthCare.gov, using a flexible spending account](https://www.healthcare.gov/have-job-based-coverage/flexible-spending-accounts/)
+- [HealthCare.gov, health savings accounts and eligible plans](https://www.healthcare.gov/high-deductible-health-plan/)
 
 ---
 
 *This article is for general informational purposes only and does not constitute mental health, medical, or clinical advice. If you are in crisis or experiencing a mental health emergency, please contact the 988 Suicide and Crisis Lifeline (call or text 988) or go to your nearest emergency room. Always consult a licensed mental health professional for care specific to your needs.*
-
----
-
-## Sources & References
-
-- [IRS, Publication 969 HSAs and FSAs](https://www.irs.gov/publications/p969), Confirms HSA/FSA contribution limits, eligibility rules, and rollover policies
-- [IRS, Publication 502 Medical Expenses](https://www.irs.gov/publications/p502), Lists qualified medical expenses including mental health treatment
-- [Healthcare.gov, HSA-eligible Plans](https://www.healthcare.gov/glossary/health-savings-account-hsa/), Explains HDHP requirement and HSA portability

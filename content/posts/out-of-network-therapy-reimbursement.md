@@ -1,130 +1,113 @@
 ---
-title: "Get Reimbursed for Out-Of-Network Therapy"
+title: "How to Get Reimbursed for Out-of-Network Therapy"
 date: 2026-05-28T05:38:29.936626+00:00
 draft: false
-description: "Out-of-network therapy reimbursement: pay upfront, submit a superbill, and get back 50-80% of your plan's allowable amount. See the steps and a cost example."
+description: "How out-of-network therapy claims work: what to ask your insurer, how to send a superbill, and an example of what you would get back."
 image: "/img/heroes/7163953.jpg"
 categories: ["Cost & Access"]
 tags: ["insurance", "cost"]
 slug: "out-of-network-therapy-reimbursement"
 affiliate_disclosure: true
-faqs:
- - q: "Can my therapist bill my insurance directly if they're out-of-network?"
-   a: "Sometimes, yes. This is called 'single-case agreements,' where an insurer grants an out-of-network provider temporary in-network status for a specific patient, usually when there's no in-network provider with the required specialty nearby. They're not common and require initiative from both you and your therapist, but they're worth asking your insurer about if your situation warrants it."
- - q: "What if my claim is denied?"
-   a: "Request the denial reason in writing. Common reasons include missing information, wrong CPT code, or a service classified as not medically necessary. Each of these is appealable. Write a formal appeal letter, include the superbill, any clinical notes your therapist is willing to provide, and cite the specific plan language that supports your claim. First-level appeals succeed more often than people expect."
- - q: "Does out-of-network coverage apply to telehealth therapy?"
-   a: "Generally yes, though this varies by plan and state. Telehealth parity laws in many states require insurers to cover telehealth at the same rate as in-person visits. Call your insurer to confirm, and make sure your therapist uses the correct telehealth-specific modifier on the superbill (usually modifier 95 or GT)."
- - q: "What's the difference between an out-of-network deductible and my regular deductible?"
-   a: "Most plans have two separate deductibles: in-network and out-of-network. The out-of-network deductible is almost always higher. You have to meet it before reimbursement starts. Some plans apply out-of-network spending toward your out-of-pocket maximum; others don't. This is one of the most confusing parts of the process, so get it clarified on that first call."
- - q: "Should I use an out-of-network therapist if I can barely afford the copay for an in-network one?"
-   a: "Probably not, unless you're very confident about the reimbursement math and have cash flow to bridge the gap between paying sessions and receiving reimbursement checks. In-network care at a manageable cost beats out-of-network care that creates financial stress. That said, sliding scale rates from out-of-network therapists sometimes end up cheaper than in-network copays. Compare actual numbers before deciding."
- - q: "How long does out-of-network therapy reimbursement take?"
-   a: "Claim processing usually takes two to six weeks after you submit a superbill and claim form. If a claim is denied, the denial letter explains why, and you can appeal."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-30T19:30:00Z
+faqs:
+  - q: "What is a superbill?"
+    a: "An itemized receipt made for insurance. It lists the therapist, your sessions, the billing and diagnosis codes and the fee, so you can file a claim yourself."
+  - q: "Do out-of-network benefits cover video sessions?"
+    a: "Often, but it depends on the plan. Ask your insurer, and ask your therapist to mark the sessions as telehealth on the superbill."
+  - q: "Does out-of-network spending count toward my out-of-pocket maximum?"
+    a: "It may count toward a separate, higher limit or not at all. Ask your plan which one applies."
 ---
-You found the right therapist. She specializes in exactly what you're dealing with, her reviews are solid, and she has an opening next week. Then you check her insurance status: out-of-network. Most people close the tab.
+If your plan has out-of-network benefits, you can pay the therapist yourself, send your insurer a claim and get part of the money back. How much depends on your plan's deductible and on the price it considers fair, which is often lower than what the therapist charges.
 
-That's a mistake.
+One phone call will tell you if it's worth doing. Make it before your first session.
 
-Out-of-network therapy reimbursement is real, it's dramatically underused, and for most people it cuts the actual cost by half or more. You'll still pay upfront. But you're getting money back.
+## Does your plan allow it?
 
-## What "Out-of-Network" Actually Means (and What It Doesn't)
+The [plan type](https://www.healthcare.gov/choose-a-plan/plan-types/) on your insurance card is the first clue.
 
-| Plan Type | Out-of-Network Mental Health Coverage | Typical Reimbursement | Prior Authorization Required |
-| --- | --- | --- | --- |
-| PPO | Yes | 50-80% of allowable amount | Varies by plan |
-| POS | Sometimes | 50-80% of allowable amount | Varies by plan |
-| HMO | No (except emergencies) | Not applicable | Not applicable |
+| Plan type | Out-of-network therapy |
+|---|---|
+| PPO | Usually covered, at a higher cost to you |
+| POS | Usually covered, at a higher cost to you. You may need a referral |
+| HMO | Usually not covered, except in an emergency |
+| EPO | Not covered, except in an emergency |
 
-Insurance companies have contracts with certain providers. Those are in-network. Everyone else is out-of-network. When you see an out-of-network therapist, you pay the full fee at the session, then submit a claim to your insurer for partial reimbursement.
+If your plan says no but you can't find anyone in network with an opening, ask for a "network gap exception" or "single case agreement." That's a request to treat one outside therapist as in network for you. The plan can refuse, but keep a list of the offices you called, since it helps your case.
 
-The key word is *partial*. You won't recover 100%. But depending on your plan, you might get back 50% to 80% of what's called the "allowable amount," which is whatever rate your insurer considers reasonable for that service in your area.
+## What to ask your insurer
 
-This isn't a loophole. It's a standard benefit on most PPO and some POS plans. HMO plans almost never cover out-of-network care except emergencies. If you have an HMO, check your documents before you get excited.
+Call the member services number on your card. Write down the date, the person's name and a reference number.
 
-Therapists who specialize in trauma, eating disorders, OCD, and EMDR are disproportionately out-of-network. And usually by choice. In-network reimbursement rates are often too low to make accepting insurance financially viable. Add in the administrative work of dealing with insurance companies, and the best clinicians frequently just opt out of panels entirely. That's infuriating if you're trying to find someone. But it's also why the out-of-network benefit exists in the first place.
+1. Do I have out-of-network benefits for outpatient therapy?
+2. What's my out-of-network deductible, and how much have I met?
+3. After that, what percentage do you pay?
+4. What's your allowed amount for codes 90834 and 90837 in my ZIP code?
+5. Do I need approval first, or is there a visit limit?
+6. How do I send a claim, and what's the deadline?
 
-## How does out-of-network therapy reimbursement work?
+Those are two [billing codes for individual therapy](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=57480). The second is for a longer session. Ask your therapist which one they use.
 
-You pay your therapist the full fee at each session, then submit a claim with a superbill to your insurer, which reimburses part of the cost. Depending on your plan, that is typically 50% to 80% of the "allowable amount," not of what your therapist actually charges.
+If they won't tell you the allowed amount, ask for it in writing or ask how they set it. Without it, you can't work out what you'll get back.
 
-The process in short:
+## What you'd get back: an example
 
-1. **Confirm your benefits.** Call the number on your insurance card and ask about your out-of-network deductible, reimbursement percentage, and the allowable amount for CPT code 90837.
-2. **Pay the session fee upfront.** Early sessions usually count toward your out-of-network deductible.
-3. **Get a superbill.** This itemized receipt lists the provider's NPI, your ICD-10 diagnosis code, the CPT code, the date, and the fee.
-4. **Submit the claim.** Send the superbill and your insurer's claim form. Processing usually takes two to six weeks.
+The [allowed amount](https://www.healthcare.gov/glossary/allowed-amount/) is the most your plan will count for a service. If the therapist charges more, the difference is yours to pay.
 
-PPO plans generally cover out-of-network mental health care, POS plans sometimes do, and HMO plans almost never do except in emergencies.
+Say the therapist charges $200, the plan allows $130, your deductible is $500 and the plan pays 60% after that. You might expect to get 60% of $200. Here's what would happen if only the allowed amount counts toward your deductible:
 
-For example, with a $200 session, a $130 allowable amount, and 60% reimbursement after the deductible, the plan pays $78 and your cost drops to $122 per session. Any gap between your therapist's fee and the allowable amount stays with you.
+| Session | You pay | Plan sends back | Why |
+|---|---|---|---|
+| 1 to 3 | $200 each | $0 | $390 goes toward your deductible |
+| 4 | $200 | $12 | The last $110 of the deductible is met; 60% of the other $20 is paid |
+| 5 and later | $200 each | $78 each | 60% of $130 |
 
-## The First Call You Need to Make
+Over 12 sessions you'd pay $2,400 and get back $636. That works out to $147 a session. The numbers are made up, so put your own plan's figures in.
 
-Before your first appointment, call the member services number on the back of your insurance card. Ask these questions. Write down the answers, the rep's name, and the call reference number.
+Before you decide, compare that with [a sliding scale fee](/sliding-scale-therapy-how-does-it-work/) or an in-network copay. Either one may cost less. Deductibles usually start over each plan year, too.
 
-1. **Does my plan include [out-of-network mental health benefits](/does-insurance-cover-therapy/)?**
-2. **What is my out-of-network deductible, and how much have I met this year?**
-3. **After the deductible, what percentage does the plan reimburse?**
-4. **What is the allowable amount for CPT code 90837?** (That's the code for a standard 53-minute therapy session.)
-5. **Is there an annual or lifetime maximum on out-of-network mental health benefits?**
-6. **Do I need prior authorization before starting treatment?**
-7. **How do I submit a claim, and what documentation do I need?**
+## How to file a claim
 
-CPT codes matter because they're how insurance defines different types of service. 90837 is the standard code for individual therapy. 90834 covers 38 to 52 minutes. 90847 is family therapy. Knowing which code your therapist bills lets you verify your exact reimbursement rate before you commit to anything.
+**Ask for a superbill.** This is an itemized receipt made for insurance. It usually lists:
 
-## How the Math Actually Works
+- The therapist's name, license, address and provider number (NPI)
+- Your name and date of birth
+- Each session's date, billing code and fee
+- A diagnosis code
 
-Your therapist charges $200 per session. Your plan's allowable amount for 90837 is $130. Your out-of-network deductible is $500, and you haven't met any of it yet. After the deductible, the plan reimburses at 60%.
+The diagnosis goes to your insurer. If that worries you, talk about it with the therapist first, and read up on [who can see your records](/how-confidential-is-therapy/).
 
-For the first few sessions, everything goes toward your deductible. Once you've paid $500 out-of-pocket, the insurer kicks in. After that, for each $200 session, you pay $200, the insurer reimburses you 60% of $130 (that's $78), and your actual cost per session drops to $122.
+**Send it in.** Use the insurer's website or its claim form. Filing once a month keeps the paperwork small. Save a copy of everything, along with proof that you paid.
 
-That's not free. But it's meaningfully different from $200.
+**Watch the clock.** Job-based plans generally have [30 days to decide](https://www.law.cornell.edu/cfr/text/29/2560.503-1) on a claim for care you've already had, and can take 15 more in some cases. If you hear nothing, call.
 
-The gap between what your therapist charges and what the insurer considers "allowable" is called the balance, and you're stuck with it regardless. If your therapist charges $250 and the allowable is $130, the insurer calculates reimbursement off $130, not $250. That balance? You pay it. This is the part that surprises almost everyone.
+Some therapists will file for you. There are also companies that file claims for a fee. Check what they charge and what they do with your health information.
 
-## Superbills: The Document That Makes This Possible
+## If the claim is denied
 
-Your therapist won't file your insurance directly. You do. And to do that, you need a superbill.
+Read the reason first. A wrong code or a missing diagnosis can often be fixed by asking the therapist for a corrected superbill and sending it again.
 
-A superbill is an itemized receipt that includes: the provider's name, credentials, and NPI number (the unique provider identifier); the practice address; your diagnosis code (ICD-10); the CPT code for each session; the date of service; and the fee charged. Ask for one monthly or after each session, depending on how often you want to file.
+If the insurer still says no, you can appeal. You have [180 days from the denial](https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/), and the plan has 60 days to answer for sessions you've already had. After that, you can ask for an outside review. See [how to appeal a denied claim](/does-insurance-cover-therapy/#how-to-appeal-a-denied-claim).
 
-Most out-of-network therapists are familiar with superbills and will provide them without pushback. If yours doesn't know what one is, that's worth noticing.
+## Other ways to cut the cost
 
-Submit the superbill to your insurer along with a claim form (you can download it from your insurer's website or patient portal). Keep copies of everything. Processing usually takes two to six weeks. If a claim gets denied, the denial letter will say why, and you have the right to appeal. A surprising number of denials are just administrative errors that get fixed on appeal.
+- Pay your share from an [FSA or HSA](/fsa-hsa-for-therapy-costs/). You can't use it for the part insurance pays back.
+- Ask the therapist for a lower fee, or for sessions every other week.
+- Look at [free and low-cost therapy](/free-or-low-cost-therapy-options/) if paying up front isn't possible.
 
-## Using a Reimbursement Service or FSA/HSA
+If you're in crisis, don't wait for an insurance answer. Call or text 988, or call 911 if a life is in danger.
 
-If the filing process sounds exhausting, you have options.
+## Sources
 
-Services like Reimbursify and Nirvana automate out-of-network claim submission for a fee or a percentage of your reimbursement. Worth considering if you're seeing multiple providers or if you know yourself well enough to admit you won't do the paperwork. An unclaimed $78 reimbursement is worth nothing.
-
-Separately: if you have a Flexible Spending Account or Health Savings Account, use pre-tax dollars to pay your therapy sessions upfront. That alone gets you a discount equal to your marginal tax rate, typically 22% to 32% for middle-income earners, before any insurance reimbursement even arrives. Combining FSA/HSA payments with reimbursement can make out-of-network therapy financially reasonable even on a modest income.
-
-## Finding the Right Therapist to Start With
-
-If you're still searching, [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by insurance, specialty, and sliding scale availability. Many out-of-network therapists offer reduced fees for uninsured clients or those paying entirely out-of-pocket. Worth asking directly.
-
-Many people think asking about fees is awkward or rude. It isn't. Private practice therapists handle this conversation regularly, and a clear question up front saves both sides confusion later. A straightforward "I'm going to be filing out-of-network claims, can you provide monthly superbills?" is completely normal. Ask about the session fee, the cancellation policy, and whether they offer a reduced rate before you book.
-
-If you're in crisis and cost is the barrier, don't wait on paperwork. The [988 Suicide and Crisis Lifeline](https://988lifeline.org/) is free, confidential, and available 24/7 by call or text.
-
----
-
-The insurance system wasn't designed to make this easy. But "not easy" and "not worth it" aren't the same thing. Make the call, get the superbill, submit the claim. A therapist who's a strong clinical fit is worth the paperwork.
+- [HealthCare.gov, plan types](https://www.healthcare.gov/choose-a-plan/plan-types/)
+- [HealthCare.gov, allowed amount](https://www.healthcare.gov/glossary/allowed-amount/)
+- [HealthCare.gov, internal appeals](https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/)
+- [Department of Labor claims rule, 29 CFR 2560.503-1](https://www.law.cornell.edu/cfr/text/29/2560.503-1)
+- [CMS, billing codes for psychotherapy](https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=57480)
 
 ---
 
 *This article is for general informational purposes only and does not constitute mental health, medical, or clinical advice. If you are in crisis or experiencing a mental health emergency, please contact the 988 Suicide and Crisis Lifeline (call or text 988) or go to your nearest emergency room. Always consult a licensed mental health professional for care specific to your needs.*
-
----
-
-## Sources
-
-- [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists)
-- [988 Suicide and Crisis Lifeline](https://988lifeline.org/)

@@ -1,7 +1,7 @@
 ---
 title: "Signs You Might Need Therapy and When to Get Help"
 date: 2026-07-10T16:00:13.968140+00:00
-lastmod: 2026-12-30T22:00:00Z
+lastmod: 2026-12-30T19:30:00Z
 draft: false
 description: "Severe or distressing symptoms for 2 weeks or more are a reason to get help. See the signs, including the easy ones to miss, and what to do next."
 image: "/img/heroes/23496577.jpg"
@@ -20,6 +20,7 @@ faqs:
     a: "Either can work. A primary care provider can check for physical causes and refer you. If you already know you want to talk to someone, you can contact a therapist directly."
   - q: "What if I try it and it doesn't help?"
     a: "Tell the therapist. They may change the approach, or you can try someone else. One poor fit doesn't mean therapy can't help you."
+reviewed: 2026-12-30
 ---
 You don't need a diagnosis or a crisis to see a therapist. The National Institute of Mental Health says to [seek professional help](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health) if severe or distressing symptoms have lasted 2 weeks or more. You can also go sooner, or for a problem that has no medical name.
 

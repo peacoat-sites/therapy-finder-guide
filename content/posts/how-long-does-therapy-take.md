@@ -12,7 +12,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-30T22:00:00Z
+lastmod: 2026-12-30T19:30:00Z
 faqs:
   - q: "Is 6 sessions of therapy enough?"
     a: "It can be for a narrow problem or guided self-help. Many people need more. Ask what your therapist expects you to get from six sessions, and what would come next."
@@ -20,6 +20,7 @@ faqs:
     a: "Sometimes. One trial in depression found faster early gains with two sessions a week, but no difference in symptoms by 24 months. Check the cost and what your insurance will cover."
   - q: "Can I ask for a longer session?"
     a: "Yes. Ask whether it fits your treatment, what it will cost and whether your plan covers it."
+reviewed: 2026-12-30
 ---
 For common problems such as anxiety or depression, therapy often runs a few months. A [2020 review of 26 studies](https://pubmed.ncbi.nlm.nih.gov/30661486/) found that the best results in everyday clinics came with somewhere between 4 and 26 sessions. The low end was for guided self-help.
 

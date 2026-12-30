@@ -12,7 +12,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-30T22:00:00Z
+lastmod: 2026-12-30T19:30:00Z
 faqs:
   - q: "How long should I give a new therapist?"
     a: "There's no fixed number. Agree on a review date at the start, then look at what has changed in your daily life. Leave sooner if you feel unsafe."
@@ -20,6 +20,7 @@ faqs:
     a: "Sometimes, such as a skills group plus individual therapy. Tell both of them, and check that your insurance will pay for both."
   - q: "Do I have to tell my therapist why I'm leaving?"
     a: "No. A short message is enough. Sharing a reason can help you both, but it's your choice."
+reviewed: 2026-12-30
 ---
 You can switch therapists at any time, and you don't need a dramatic reason. If you've given it a fair try and you're not getting better, the National Institute of Mental Health suggests [talking to your therapist first](https://www.nimh.nih.gov/health/topics/psychotherapies), then looking at other professionals or approaches.
 

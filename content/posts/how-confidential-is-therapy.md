@@ -12,7 +12,7 @@ author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-confidential-is-therapy"
 affiliate_disclosure: true
-lastmod: 2026-12-30T22:00:00Z
+lastmod: 2026-12-30T19:30:00Z
 faqs:
   - q: "Can my therapist tell my parents what I say?"
     a: "If you're an adult, generally not without your permission, unless there's a serious and imminent threat. If you're a minor, it depends on your state and on who consented to your care."
@@ -22,6 +22,7 @@ faqs:
     a: "Yes, with a safety exception. The 988 Lifeline says conversations are confidential, but it may connect you to 911 or emergency services if you're in immediate danger."
   - q: "Can a therapist be made to testify?"
     a: "Sometimes. Privilege often lets a therapist refuse, but a judge may order it in some cases. Ask a lawyer if you have a court case."
+reviewed: 2026-12-30
 ---
 What you say in therapy is private, with a few exceptions. The main ones are a serious and imminent threat to you or someone else, abuse of a child or vulnerable adult, and certain court cases. State law sets many of the details, so ask your therapist how it works where you live.
 

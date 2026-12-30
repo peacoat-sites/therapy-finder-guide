@@ -12,7 +12,7 @@ author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-30T22:00:00Z
+lastmod: 2026-12-30T19:30:00Z
 faqs:
   - q: "How long does a first therapy session last?"
     a: "It varies by office, and some therapists set aside extra time for the first visit. Ask when you book, and ask whether it costs more than a regular session."
@@ -20,6 +20,7 @@ faqs:
     a: "No. The therapist may ask for some background, but you choose what to share and when. You can say you'd like to start with what's happening now."
   - q: "Can I bring someone with me?"
     a: "Ask the office first. Some therapists will let a partner, parent or friend join for part of the visit, and may still want time with you alone."
+reviewed: 2026-12-30
 ---
 Your first therapy session is mostly questions. The therapist asks what brought you in, about your history and what you'd like to change. You get to ask questions too, and you decide whether this is someone you can talk to.
 

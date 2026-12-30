@@ -1,150 +1,100 @@
 ---
 title: "Online Therapy vs In Person: How to Choose"
 date: 2026-05-22T04:57:50.458519+00:00
-description: "Studies found similar symptom results for video and in-person therapy. See the limits of that research and how to choose what fits your life."
+description: "Video therapy works about as well as in-person therapy for most common problems. See when each one makes sense and what to check before you book."
 image: "/img/heroes/5905961.jpg"
 categories: ["Therapy Types"]
 tags: ["online therapy", "finding a therapist"]
 slug: "online-therapy-vs-in-person"
 affiliate_disclosure: true
-faqs:
-  - q: "Does Medicare cover therapy by telehealth?"
-    a: "Medicare lists telehealth among the settings for outpatient mental health care under Part B. After the Part B deductible, you generally pay 20% of the Medicare-approved amount for visits to diagnose or treat your condition, so ask the provider what applies to your visit."
-  - q: "Can an online therapist prescribe medication?"
-    a: "It depends on the provider's profession and license, not just on whether you meet by video. Ask whether the therapist can prescribe, and if not, who handles medication questions."
-  - q: "What if I'm not getting better with video therapy?"
-    a: "Tell your therapist if you've been in therapy for what feels like a reasonable time and aren't improving. You can also look at other approaches or another mental health professional, including one you can see in person."
-  - q: "Where can I get help finding treatment?"
-    a: "SAMHSA's National Helpline at 1-800-662-4357 offers free, confidential treatment referrals 24 hours a day. Your health plan may also have a list of participating mental health professionals."
-  - q: "What if I have a crisis during a telehealth session?"
-    a: "Talk about a safety plan before it happens. Your therapist should ask for your address and an emergency contact during intake so they can act if needed. Outside of sessions, call or text 988 for the Suicide & Crisis Lifeline, or go to the nearest emergency room in an emergency."
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-30T20:00:00Z
+lastmod: 2026-12-30T19:30:00Z
 draft: false
+faqs:
+  - q: "Can an online therapist prescribe medication?"
+    a: "It depends on their license, not on whether you meet by video. Most therapists can't prescribe. Ask who would handle medication if you need it."
+  - q: "What if I have a crisis during a video session?"
+    a: "Your therapist should have your address and an emergency contact so they can send help. Agree on this at the first session. Between sessions, call or text 988."
+  - q: "Is phone therapy as good as video?"
+    a: "It has been studied less, but trials that included phone sessions found results similar to in-person care. It's a good backup if your internet is weak."
 ---
-For many people, therapy by live video is a reasonable alternative to meeting in an office, since studies show similar results for symptoms. Your choice can largely turn on privacy, internet access, comfort and which qualified therapist you can actually see, though the research has limits worth knowing.
+For most common problems, live video therapy works about as well as sitting in the same room. So the choice usually comes down to practical things: whether you have a private place to talk, whether your internet holds up, and which good therapist you can actually get in to see.
 
-If you're in crisis, [call or text 988](https://www.nimh.nih.gov/health/topics/psychotherapies) for the Suicide & Crisis Lifeline. Call 911 for an immediate medical emergency.
+If you're in crisis, call or text 988. Call 911 if a life is in danger.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Live video therapy and in-person therapy produced similar symptom results in pooled studies.</li><li>The evidence on the client-therapist working relationship over video is less certain.</li><li>These findings don't tell you whether text-based therapy or self-guided apps work as well.</li><li>Before booking, ask about privacy, state licensing, cost and what happens if the call drops.</li></ul></div>
+## What the research says
 
-## What studies show about video therapy
+**Video compared with an office.** A [2021 review](https://pubmed.ncbi.nlm.nih.gov/33826190/) pooled dozens of studies and found almost no difference in results. The gains were clearest for cognitive behavioral therapy (CBT), and for anxiety, depression and PTSD.
 
-A [2021 meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33826190/), which pools results from many studies, looked at live psychotherapy by video. People improved substantially from the start to the end of treatment. Video therapy also did better than being on a waiting list, and its results differed very little from in-person therapy.
+**Less common problems.** A [2022 review of 12 trials](https://pubmed.ncbi.nlm.nih.gov/35275081/) looked at phone and video therapy for addiction, eating disorders, children's mental health and long-term illness. It found no significant difference in symptoms, satisfaction or how well people got along with their therapist. The trials were small, with 931 people in total. None covered schizophrenia or bipolar disorder.
 
-The comparisons between video and other groups included 47 studies with 3,564 participants. A separate set of 56 studies tracked change in people getting video therapy.
+**Connection with the therapist.** This is less settled. An [earlier review](https://pubmed.ncbi.nlm.nih.gov/30014606/) couldn't rule out a somewhat weaker bond over video, even though people in all 12 of its studies reported a good one.
 
-There are some cautions. The size of the before-and-after improvement shrank when the authors adjusted for possible publication bias, which happens when positive results are more likely to get published. Before-and-after change also can't show that therapy caused all of the improvement.
+**Texting.** There's much less research here. In [one trial of 215 adults with depression](https://pubmed.ncbi.nlm.nih.gov/39026468/), messaging a therapist worked about as well as weekly video. The trial was run on Talkspace, and two of the authors worked for the company, so it would help to see it repeated elsewhere.
 
-Improvement was most pronounced for cognitive behavioral therapy (CBT) and when treatment targeted anxiety, depression or post-traumatic stress disorder. That doesn't tell you every therapy or condition works equally well by video.
+None of this applies to apps that have no therapist. Those are a [different kind of tool](/best-therapy-apps-for-daily-mental-health-support/).
 
-## The working relationship is less settled
+## Side by side
 
-Therapists and researchers use the term "working alliance" for the working relationship between you and your therapist. In adult psychotherapy, a stronger alliance is [linked with better results](https://pubmed.ncbi.nlm.nih.gov/29792475/). This is an association, so it doesn't by itself prove the alliance causes the improvement.
-
-A [2018 review of 12 studies](https://pubmed.ncbi.nlm.nih.gov/30014606/) compared video with face-to-face therapy on two things:
-
-- **Symptoms:** Video met the researchers' standard for being "noninferior," meaning not worse than in-person care by more than a preset margin.
-- **Working alliance:** Video did not meet that standard. The estimate leaned toward in-person therapy, but the difference wasn't statistically significant.
-
-In plain terms, the alliance result is uncertain. It doesn't show that people can't connect over video, and the studies all reported a good working alliance for video therapy. It also doesn't show that the connection is just as strong. This was a small group of studies.
-
-## These findings are about live video
-
-The comparisons above involve talking with a therapist in real time on a screen. They don't tell you how well therapy by text message or chat works. They also don't cover phone-only sessions.
-
-Some [web programs and apps work without a therapist](https://www.nimh.nih.gov/health/topics/psychotherapies). Don't assume video research applies to them. If a service is advertised as "online therapy," check whether you'll get scheduled live sessions, who leads them and what that person's license is.
-
-## How the two options compare
-
-| Question | Live video | In person |
+| | Live video | In person |
 |---|---|---|
-| Symptom results in studies | Similar to in person | The usual comparison point |
-| Working alliance | Less certain | Estimate slightly favored it |
-| Travel | None | You need to get there |
-| Privacy | You arrange your own private spot | The office provides the room |
-| Technology | Device and steady connection needed | Little or none needed |
-| What to check | State licensing, platform, backup plan | Location, hours, access |
+| Getting there | No travel | Travel and waiting room time |
+| Privacy | You have to find a private spot | The office provides one |
+| Technology | Needs a device and steady internet | None |
+| Choice of therapist | Anyone allowed to treat you in your state | People within reach of home or work |
+| Emergencies | The therapist needs your address and a contact | You're in the same room |
 
-The guide to how telehealth sessions work explains more about the video format.
+## When video makes sense
 
-## When to lean toward in person
+- The right therapist is too far away, or the local ones are full.
+- Travel is hard because of a disability, illness, child care or shift work.
+- You feel more at ease talking from home.
+- You already know the therapist and want to keep going after a move or schedule change.
 
-The studies above don't identify a clear list of people who should avoid video. These are practical reasons to prefer an office:
+## When an office is the better choice
 
-- You can't find a place where you can speak without being overheard.
-- Your internet connection or device often fails.
-- You find it hard to focus or open up on a screen.
-- You want help for a child, and the therapist thinks being in the room would work better. The findings above shouldn't be assumed to apply to children.
-- You've tried video and don't feel you're making progress.
+- Someone at home might overhear you, or home isn't safe.
+- Your connection drops often.
+- You get distracted on a screen, or find it hard to open up.
+- The therapist recommends it for you or your child.
+- You've given video a fair try and it isn't helping.
 
-If you're considering therapy for a child, ask about the therapist's [experience with that age group and condition](https://www.nimh.nih.gov/health/topics/psychotherapies), and how parents or caregivers will be involved.
+You don't have to pick one forever. Many therapists offer both, and you can ask to switch.
 
-If safety is a concern, ask any therapist how they handle crises between and during sessions. For new changes in mood or concentration, consider seeing a health care provider too, since an exam can [help rule out a physical cause](https://www.nimh.nih.gov/health/topics/psychotherapies).
+## Check these before you book
 
-## Set up privacy and technology first
+**Can the therapist treat you where you'll be?** Therapists are licensed by states. Ask, "Can you see me while I'm in this state?" Ask again before you travel, move or leave for college. Some states have special rules. Florida, for example, lets some [out-of-state providers register](https://floridasmentalhealthprofessions.gov/licensing/) to treat people there by video. Our [state pages](/find-help-by-state/) link to the rules and license lookups for yours.
 
-Ask the therapist these questions before your first video visit:
+**Will insurance pay the same?** Don't assume it will. [Coverage for telehealth varies](https://www.nimh.nih.gov/health/publications/what-is-telemental-health), so ask your plan about both kinds of visit. Medicare Part B lists [telehealth as one of the settings](https://www.medicare.gov/coverage/mental-health-care-outpatient) where you can get outpatient mental health care.
 
-- Which video service do you use, and how is my information protected?
-- Are sessions recorded?
-- What are the limits to confidentiality?
-- What should we do if the call drops?
-- What happens if there's an emergency during a session?
+**What's the platform?** Ask which video service they use, how it protects your information and whether sessions are recorded.
 
-Then check your own setup. Pick a room with a door if you can, use headphones and turn off notifications. Think twice about using a work device or work network, and check who can see your calendar, email and billing messages. You can read more about the [limits of confidentiality in therapy](/how-confidential-is-therapy/).
+**What's the backup plan?** Agree on what happens if the call drops, and what the therapist will do in an emergency.
 
-## What to expect from telehealth sessions
+## Setting up a private session
 
-Video is the most common format. Phone sessions can help if your internet is weak or you prefer talking without a camera. Some platforms also offer messaging back and forth over several days. Clinicians debate this option because it loses real-time connection.
+Use headphones, close the door and silence notifications. Avoid a work computer or work network if you can.
 
-The first session or two is usually intake. Your therapist asks about your background, talks through your goals and explains how they work. They should also ask for your address and an emergency contact so they can get help to you if needed. Later sessions may include practice to do between visits.
+If home isn't private, some people talk from a parked car or book a time when the house is empty. Tell the therapist at the start. They may have other ideas, such as a phone call or a code word for "someone just walked in."
 
-If home isn't private, try:
+## If you still can't decide
 
-- Booking a time when the house is quiet
-- Talking from a parked car
-- Telling the therapist up front, so they can suggest another setup
+Pick the therapist first and the format second. Someone with experience in your problem and an opening next week is worth more than the perfect setup. Our guide on [how to find a therapist](/how-to-find-a-therapist/) covers what to ask.
 
-Remote sessions can be especially helpful if travel is hard because of disability, illness, distance, child care or shift work. To look for providers, you can use [FindTreatment.gov](https://findtreatment.gov/), a free government treatment locator.
-
-## Ask about state licensing
-
-Don't assume an online therapist can see you from anywhere. Ask: "Are you licensed to treat me in the state where I'll be during our sessions?"
-
-Ask again before traveling, moving or leaving for college. If the answer is unclear, contact the licensing board for that therapist's profession in the state where you'll be.
-
-## Check cost for both formats
-
-Don't assume video will cost less. Ask your health plan whether it covers video and office visits the same way, and whether the therapist is in network. See [whether insurance covers therapy](/does-insurance-cover-therapy/) for the questions to ask.
-
-Medicare Part B covers [outpatient mental health care](https://www.medicare.gov/coverage/mental-health-care-outpatient), including through telehealth. Your cost can depend on the provider, setting and other insurance.
-
-If you're uninsured or won't be using insurance, providers usually must give you a [good faith estimate](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance) when you schedule at least 3 business days ahead or ask for one. You may be able to dispute a bill that's at least $400 above that provider's estimate. You must start within 120 days of getting the first bill.
-
-## How to decide
-
-- **Choose video** if it gets you to a suitable therapist sooner or more easily, and you have privacy and a reliable connection.
-- **Choose in person** if home isn't private, technology gets in the way or you simply prefer sharing a room.
-- **Consider a mix** if a therapist offers both and you want flexibility.
-- **Keep looking** if the therapist can't explain their license, approach or privacy practices.
-
-The therapist matters as well as the format. Ask about their credentials, their approach, the evidence for it and how you'll measure progress. These steps for [how to find a therapist](/how-to-find-a-therapist/) can help you build a short list.
-
-Once you start, agree on a goal and a time to review it. Notice whether you feel able to speak honestly and whether the problems that brought you in are changing. These [signs that therapy is working](/when-to-switch-therapists/) give you something concrete to discuss. If the screen seems to be getting in the way, tell your therapist and ask about meeting in person.
+Then set a date to review it, perhaps after four or five sessions. If the screen is getting in the way, say so and ask about meeting in person. If something else is wrong, see [how to tell if therapy is working](/when-to-switch-therapists/#how-to-tell-if-therapy-is-working).
 
 ## Sources
 
-- [National Institute of Mental Health, psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies)
 - [Fernandez et al., 2021, live psychotherapy by video versus in person](https://pubmed.ncbi.nlm.nih.gov/33826190/)
-- [Flückiger et al., 2018, the alliance in adult psychotherapy](https://pubmed.ncbi.nlm.nih.gov/29792475/)
-- [Norwood et al., 2018, videoconferencing psychotherapy and working alliance](https://pubmed.ncbi.nlm.nih.gov/30014606/)
+- [Greenwood et al., 2022, telehealth versus face-to-face psychotherapy](https://pubmed.ncbi.nlm.nih.gov/35275081/)
+- [Norwood et al., 2018, working alliance in video therapy](https://pubmed.ncbi.nlm.nih.gov/30014606/)
+- [Areán et al., 2024, message-based versus video therapy for depression](https://pubmed.ncbi.nlm.nih.gov/39026468/)
+- [National Institute of Mental Health, getting mental health support virtually](https://www.nimh.nih.gov/health/publications/what-is-telemental-health)
 - [Medicare.gov, outpatient mental health care](https://www.medicare.gov/coverage/mental-health-care-outpatient)
-- [CMS, medical bill rights when not using insurance](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance)
-- [SAMHSA, FindTreatment.gov treatment locator](https://findtreatment.gov/)
+- [Florida mental health professions board, licensing and telehealth registration](https://floridasmentalhealthprofessions.gov/licensing/)
 
 ---
 
