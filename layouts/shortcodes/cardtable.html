@@ -1,0 +1,5 @@
+{{- $id := printf "ct%d" .Ordinal -}}
+<div class="cardtable" id="{{ $id }}">
+{{ .Inner | markdownify }}
+</div>
+<style>@media(max-width:640px){#{{ $id }} table,#{{ $id }} tbody,#{{ $id }} tr,#{{ $id }} td{display:block;width:auto;min-width:0}#{{ $id }} thead{display:none}#{{ $id }} tr{padding:14px 0;border-bottom:1px solid var(--dw-line)}#{{ $id }} td{border:0;padding:3px 0}#{{ $id }} td:first-child{font-size:1.1em;padding-bottom:4px}{{ range $i, $l := .Params }}#{{ $id }} td:nth-child({{ add $i 2 }})::before{content:"{{ $l | safeCSS }}: ";color:var(--dw-grey)}{{ end }}}</style>

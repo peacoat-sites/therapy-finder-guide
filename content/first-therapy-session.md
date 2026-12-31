@@ -1,38 +1,51 @@
 ---
-title: "What to Expect at Your First Therapy Session: A Checklist"
-description: "Prepare for your first therapy appointment with our interactive checklist. Know what to bring, what questions to ask, and what to expect from the intake session."
+title: "First Therapy Session Checklist: What to Bring and Ask"
+description: "Tick off what to do before your first therapy session, what to ask the therapist and what to note afterward. Print it or use it on your phone."
 date: 2026-06-10
+lastmod: 2026-12-31T06:30:00Z
 slug: "first-therapy-session-checklist"
 categories: ["Finding Help"]
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 image: "/img/heroes/7176057.jpg"
+faqs:
+  - q: "How many of these questions should I ask?"
+    a: "Pick two or three that matter most to you. The therapist will have plenty of questions too, and you can ask the rest next time."
+  - q: "What if I forget to bring something?"
+    a: "Go anyway. Your insurance details and medicine list can usually be sent later."
+  - q: "Is my checklist saved or shared?"
+    a: "Your ticks are saved in this browser on this device. They aren't sent to us. If other people use the device, press Reset when you're done."
 ---
 
-Starting therapy for the first time is a meaningful step, and it is natural to feel a mix of hope and nervousness. Many people wonder what will actually happen during that first appointment. Understanding the structure of an initial session can ease anxiety and help you walk in feeling prepared rather than blindsided.
-
-## What Happens During a First Therapy Session?
-
-The first meeting with a therapist is usually called an **intake session** or **initial assessment**. Unlike ongoing sessions where you work through a specific issue together, this appointment is mainly about gathering information. Your therapist wants to understand who you are, what brings you in, and what you hope to get out of therapy.
-
-Expect your therapist to ask questions about your personal history, current symptoms, relationships, and any previous experience with mental health treatment. You do not need to have polished answers or know exactly what is wrong. Therapists are trained to help you articulate what you're experiencing, even when it feels hard to put into words.
-
-It is also normal to feel some emotional discomfort. Talking about vulnerable topics with a stranger can feel awkward at first. Most people find the discomfort eases within the first few sessions as trust builds.
-
-## The Intake Assessment Process
-
-Therapists are trained to conduct biopsychosocial assessments, meaning they look at biological factors (like sleep, medications, and physical health), psychological patterns, and social context. They may use structured questions or simply have a flowing conversation. Some practices send intake paperwork in advance, covering your medical history and presenting concerns.
-
-Your therapist is not judging you. They have heard stories more difficult than yours, and their job is to help, not to evaluate your worth as a person. Be as honest as you can, even if it feels uncomfortable.
+Work through the first part before you go. Take the questions with you, and use the last part that evening while it's fresh.
 
 {{< first-session >}}
 
-## Giving Therapy a Fair Chance
+## Two sentences are enough
 
-One session is rarely enough to know whether therapy or a specific therapist is the right fit. Research consistently shows that the **therapeutic alliance**, the quality of the relationship between client and therapist, is one of the strongest predictors of outcome, and that alliance takes time to develop.
+You don't need a full history ready. Try filling in these blanks:
 
-A good sign is that your therapist listens without interrupting, reflects back what you say accurately, and makes you feel heard even if they challenge your perspective gently. If something feels off, if you feel judged, dismissed, or unheard, those feelings are worth noting.
+- "I'm here because ______."
+- "It started around ______, and it gets in the way of ______."
+- "I'd like to be able to ______."
 
-**It is completely acceptable to switch therapists.** You can tell your current therapist directly, or simply stop scheduling. A good therapist will not take it personally and may even help you find someone whose approach is a better match. What matters is that you keep going. If you are in crisis or experiencing thoughts of self-harm, please call or text **988** immediately.
+If you can't fill them in, say that. "I feel off and I don't know why" is a fine place to start.
 
-Give yourself permission to shop for the right fit the way you would for any important professional relationship. The investment of finding a therapist you trust is worth it.
+## What if the answers worry you?
+
+- **They can't say what approach they'd use.** Ask how they've helped someone with a similar problem.
+- **They're vague about fees.** Ask for it in writing. If you aren't using insurance, you can ask for a [good faith estimate](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/what-good-faith-estimate) of what it will cost.
+- **They have no plan for emergencies.** Ask who you should call at night or on a weekend, and write the number down.
+- **You felt judged or rushed.** You can say so, or [try someone else](/when-to-switch-therapists/). You don't owe a second visit.
+
+For what the visit itself is like, read [what to expect at your first session](/what-to-expect-first-therapy-session/). If you haven't booked yet, here's [how to find a therapist](/how-to-find-a-therapist/).
+
+## Sources
+
+- [National Institute of Mental Health: Psychotherapies, including questions to ask a therapist](https://www.nimh.nih.gov/health/topics/psychotherapies)
+- [CMS: Good faith estimates](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/what-good-faith-estimate)
+- [988 Suicide and Crisis Lifeline](https://988lifeline.org/)
+
+---
+
+*This page is general information, not medical advice.*

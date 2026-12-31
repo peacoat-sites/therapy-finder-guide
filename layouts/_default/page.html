@@ -38,6 +38,7 @@
     {{- end }}
   </section>
   {{- end }}
+  {{ with .Params.reviewed }}<div class="dw-page-after"><p class="dw-note">This page was drafted with AI writing tools and checked by an automated accuracy pass. The site's owner read and approved it on {{ dateFormat "January 2, 2006" . }}. That is not a clinical review. <a href="/editorial-standards/">How we write and check articles</a>.</p></div>{{ end }}
   {{ if not $legal }}<div class="dw-page-after">{{ partial "next-steps.html" . }}{{ partial "article-feedback.html" . }}</div>{{ end }}
 </div>
 {{ end }}

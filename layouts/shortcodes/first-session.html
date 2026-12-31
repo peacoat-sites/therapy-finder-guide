@@ -5,7 +5,7 @@
 .fsc-progress{font-size:.85rem;font-weight:600;color:var(--accent,#059669);white-space:nowrap}
 .fsc-body{padding:20px}
 .fsc-section{margin-bottom:24px}
-.fsc-section-title{font-weight:700;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent,#059669);margin-bottom:10px;padding-bottom:6px;border-bottom:2px solid var(--border,rgba(0,0,0,.1))}
+.fsc-section-title{font-weight:700;font-size:.95rem;color:var(--accent,#059669);margin-bottom:10px;padding-bottom:6px;border-bottom:2px solid var(--border,rgba(0,0,0,.1))}
 .fsc-item{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--border,rgba(0,0,0,.07))}
 .fsc-item:last-child{border-bottom:none}
 .fsc-item input[type=checkbox]{width:18px;height:18px;margin-top:2px;flex-shrink:0;accent-color:var(--accent,#059669);cursor:pointer}
@@ -29,56 +29,56 @@
 </style>
 <div class="fsc-wrap" id="fsc-root">
   <div class="fsc-header">
-    <span>Preparing for Your First Therapy Session</span>
-    <span class="fsc-progress" id="fsc-prog">0 of 11 items checked</span>
+    <span>Your first session</span>
+    <span class="fsc-progress" id="fsc-prog">0 of 17 done</span>
   </div>
   <div class="fsc-body">
 
     <div class="fsc-section">
-      <div class="fsc-section-title">Before Your Appointment</div>
+      <div class="fsc-section-title">Before you go</div>
       <div class="fsc-item" id="fsc-i0"><input type="checkbox" id="c0"><label for="c0">Confirm the date, time, and location (or video link)</label></div>
-      <div class="fsc-item" id="fsc-i1"><input type="checkbox" id="c1"><label for="c1">Note the therapist's cancellation policy</label></div>
-      <div class="fsc-item" id="fsc-i2"><input type="checkbox" id="c2"><label for="c2">Confirm accepted insurance or payment methods</label></div>
-      <div class="fsc-item" id="fsc-i3"><input type="checkbox" id="c3"><label for="c3">Complete any intake forms sent in advance</label></div>
-      <div class="fsc-item" id="fsc-i4"><input type="checkbox" id="c4"><label for="c4">Write down your main reason for seeking therapy</label></div>
-      <div class="fsc-item" id="fsc-i5"><input type="checkbox" id="c5"><label for="c5">Note current medications (mental health or otherwise)</label></div>
-      <div class="fsc-item" id="fsc-i6"><input type="checkbox" id="c6"><label for="c6">Bring your insurance card if using insurance</label></div>
+      <div class="fsc-item" id="fsc-i1"><input type="checkbox" id="c1"><label for="c1">Check the cancellation rule and how long the visit lasts</label></div>
+      <div class="fsc-item" id="fsc-i2"><input type="checkbox" id="c2"><label for="c2">Confirm they take your insurance, or what you'll pay</label></div>
+      <div class="fsc-item" id="fsc-i3"><input type="checkbox" id="c3"><label for="c3">Fill in any forms they sent you</label></div>
+      <div class="fsc-item" id="fsc-i4"><input type="checkbox" id="c4"><label for="c4">Write down why you're going, in two sentences</label></div>
+      <div class="fsc-item" id="fsc-i5"><input type="checkbox" id="c5"><label for="c5">List your medicines and doses</label></div>
+      <div class="fsc-item" id="fsc-i6"><input type="checkbox" id="c6"><label for="c6">Put your ID and insurance card in your bag</label></div>
     </div>
 
     <div class="fsc-section">
-      <div class="fsc-section-title">What to Expect</div>
+      <div class="fsc-section-title">What happens</div>
       <div class="fsc-info">
-        <p>The first session is usually an <strong>assessment</strong>. Your therapist will ask questions to understand your background, what brings you in, and your goals. You will not be expected to have everything figured out.</p>
-        <p>It is completely normal to feel nervous. Therapists are trained to create a safe, non-judgmental space, and you set the pace of what you share.</p>
-        <p>Remember: you can ask the therapist questions too. This is a two-way fit. If it doesn't feel right after <strong>2–3 sessions</strong>, it is okay to look for a different therapist.</p>
+        <p>The therapist will ask about your background, what brings you in and what you want to change. You choose what to share.</p>
+        <p>They may ask about thoughts of suicide. It's a routine question. If the answer is yes, say so.</p>
+        <p>You can ask questions too, and you can look for someone else if it isn't a good fit.</p>
       </div>
     </div>
 
     <div class="fsc-section">
-      <div class="fsc-section-title">Questions You Might Ask Your Therapist</div>
-      <div class="fsc-item" id="fsc-i7"><input type="checkbox" id="c7"><label for="c7">What is your therapeutic approach?</label></div>
-      <div class="fsc-item" id="fsc-i8"><input type="checkbox" id="c8"><label for="c8">Have you worked with my type of concern before?</label></div>
-      <div class="fsc-item" id="fsc-i9"><input type="checkbox" id="c9"><label for="c9">What does a typical session look like?</label></div>
-      <div class="fsc-item" id="fsc-i10"><input type="checkbox" id="c10"><label for="c10">How do you handle between-session crises?</label></div>
-      <div class="fsc-item" id="fsc-i11"><input type="checkbox" id="c11"><label for="c11">What are your fees, and do you offer sliding scale?</label></div>
-      <div class="fsc-item" id="fsc-i12"><input type="checkbox" id="c12"><label for="c12">How will we know when therapy is working?</label></div>
+      <div class="fsc-section-title">Questions to ask</div>
+      <div class="fsc-item" id="fsc-i7"><input type="checkbox" id="c7"><label for="c7">What approach would you use, and why?</label></div>
+      <div class="fsc-item" id="fsc-i8"><input type="checkbox" id="c8"><label for="c8">What's your experience with problems like mine?</label></div>
+      <div class="fsc-item" id="fsc-i9"><input type="checkbox" id="c9"><label for="c9">What would we do in a normal session?</label></div>
+      <div class="fsc-item" id="fsc-i10"><input type="checkbox" id="c10"><label for="c10">Who do I call if things get bad between sessions?</label></div>
+      <div class="fsc-item" id="fsc-i11"><input type="checkbox" id="c11"><label for="c11">What will each visit cost me, and do you have lower fees?</label></div>
+      <div class="fsc-item" id="fsc-i12"><input type="checkbox" id="c12"><label for="c12">How will we know it's working?</label></div>
     </div>
 
     <div class="fsc-section">
-      <div class="fsc-section-title">After Your Session</div>
-      <div class="fsc-item" id="fsc-i13"><input type="checkbox" id="c13"><label for="c13">Note how you felt during and after the session</label></div>
-      <div class="fsc-item" id="fsc-i14"><input type="checkbox" id="c14"><label for="c14">Did the therapist listen and understand you?</label></div>
-      <div class="fsc-item" id="fsc-i15"><input type="checkbox" id="c15"><label for="c15">Did you feel comfortable enough to be honest?</label></div>
-      <div class="fsc-item" id="fsc-i16"><input type="checkbox" id="c16"><label for="c16">Schedule your next appointment</label></div>
+      <div class="fsc-section-title">That evening</div>
+      <div class="fsc-item" id="fsc-i13"><input type="checkbox" id="c13"><label for="c13">Write down how you felt during and after</label></div>
+      <div class="fsc-item" id="fsc-i14"><input type="checkbox" id="c14"><label for="c14">I felt listened to</label></div>
+      <div class="fsc-item" id="fsc-i15"><input type="checkbox" id="c15"><label for="c15">I could see myself being honest with this person</label></div>
+      <div class="fsc-item" id="fsc-i16"><input type="checkbox" id="c16"><label for="c16">Book the next visit, or decide to try someone else</label></div>
     </div>
 
     <div class="fsc-btns">
-      <button class="fsc-btn fsc-btn-print" onclick="window.print()">Print Checklist</button>
+      <button class="fsc-btn fsc-btn-print" onclick="window.print()">Print the checklist</button>
       <button class="fsc-btn fsc-btn-reset" id="fsc-reset-btn">Reset</button>
     </div>
 
     <div class="fsc-disclaimer">
-      <strong>Crisis resources:</strong> Starting therapy is a courageous step. If you are in crisis or having thoughts of self-harm, please call or text <strong>988</strong> (Suicide and Crisis Lifeline) immediately, or go to your nearest emergency room.
+      <strong>Crisis resources:</strong> If you are thinking about suicide or hurting yourself, call or text <strong>988</strong> now. Call 911 if you are in immediate danger.
     </div>
   </div>
 </div>
@@ -95,7 +95,7 @@
 
   function updateProgress(state){
     var checked = Object.values(state).filter(Boolean).length;
-    document.getElementById('fsc-prog').textContent = checked + ' of ' + TOTAL + ' items checked';
+    document.getElementById('fsc-prog').textContent = checked + ' of ' + TOTAL + ' done';
   }
 
   var state = load();
