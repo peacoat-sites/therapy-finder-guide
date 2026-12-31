@@ -6,6 +6,7 @@ description: "Plain-English meanings for the words you meet when you look for a 
 author: "Therapy Finder Guide Editorial Team"
 author_slug: "editorial-team"
 lastmod: 2026-12-31T06:30:00Z
+reviewed: 2026-12-31
 ---
 
 These are the words you'll run into on therapist profiles, insurance pages and intake forms. They're grouped by when you're likely to need them, and most link to a fuller guide.

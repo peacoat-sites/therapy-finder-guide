@@ -14,6 +14,7 @@ faqs:
     a: "Yes, and many do. If you need one that has been tested for your condition, such as exposure and response prevention for OCD, ask whether you'd get the full treatment or parts of it."
   - q: "Do I need to choose a type before I call?"
     a: "No. Say what you want help with and ask what the therapist would use for it, and why."
+reviewed: 2026-12-31
 ---
 
 You don't need to know the names before you call a therapist. But if you're looking at profiles full of initials, this table tells you what each one means in practice.

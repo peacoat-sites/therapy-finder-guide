@@ -15,6 +15,7 @@ faqs:
     a: "Go anyway. Your insurance details and medicine list can usually be sent later."
   - q: "Is my checklist saved or shared?"
     a: "Your ticks are saved in this browser on this device. They aren't sent to us. If other people use the device, press Reset when you're done."
+reviewed: 2026-12-31
 ---
 
 Work through the first part before you go. Take the questions with you, and use the last part that evening while it's fresh.

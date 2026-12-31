@@ -18,6 +18,7 @@ faqs:
     a: "Only through the Counseling Compact or with a license in your state. As of December 2026 the compact was live in 11 states: Arizona, Arkansas, Georgia, Indiana, Louisiana, Minnesota, Missouri, Ohio, Oklahoma, Tennessee and Wyoming."
   - q: "When does New York join PSYPACT?"
     a: "The governor signed the law in November 2026, but no start date had been announced when we checked on December 31. Until it starts, a psychologist generally needs a New York license to see you there."
+reviewed: 2026-12-31
 ---
 
 Two things depend on your state: what a session tends to cost, and whether a therapist from somewhere else can see you by video. The table shows both.
