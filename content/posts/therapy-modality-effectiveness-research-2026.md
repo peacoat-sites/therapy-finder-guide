@@ -21,6 +21,7 @@ faqs:
     a: "It's one of the two best supported, along with trauma-focused CBT. One analysis of 346 people found no significant difference between EMDR and other therapies."
   - q: "What if the therapy I need isn't available near me?"
     a: "Try video sessions with someone licensed in your state. For depression, another main type of therapy is a reasonable choice."
+reviewed: 2026-12-30
 ---
 
 It depends on the problem. For depression, most main types of therapy work about equally well, so choose one you like and can get. For OCD, PTSD and borderline personality disorder, ask for a therapy that's been tested for that condition.

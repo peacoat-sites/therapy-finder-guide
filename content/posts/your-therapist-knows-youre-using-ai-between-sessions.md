@@ -20,6 +20,7 @@ faqs:
     a: "It's a common thing to bring up, and it helps them to know. Tell them what you ask it and what it said, so they can check whether it fits your treatment."
   - q: "Can a chatbot tell me if I have ADHD?"
     a: "No. In one study, chatbots grew more certain when the user sounded more convinced, even without new evidence. Ask a professional for an assessment."
+reviewed: 2026-12-30
 ---
 
 You can use a chatbot like ChatGPT for small jobs between sessions, such as planning what to bring up. Don't use it for a diagnosis, a medication decision or a crisis, and tell your therapist you're using it.

@@ -20,6 +20,7 @@ faqs:
     a: "No. Anyone can download them. Some, like PTSD Coach, were designed with veterans in mind."
   - q: "Can an app replace therapy?"
     a: "No. Use one for practice between sessions or while you wait. If symptoms are getting worse or disrupting your life, look for a therapist."
+reviewed: 2026-12-30
 ---
 
 Start with a free app from the Department of Veterans Affairs (VA). You don't have to be a veteran to download one, and VA says its apps don't send it any data that could identify you.

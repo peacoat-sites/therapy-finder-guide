@@ -22,6 +22,7 @@ faqs:
     a: "No. Registries, certificates and ID cards sold online don't prove you have a disability or need the animal. A letter from someone who treats you carries more weight."
   - q: "Can I fly with an emotional support animal?"
     a: "Only under the airline's pet policy. Federal air travel rules don't count emotional support animals as service animals."
+reviewed: 2026-12-30
 ---
 
 Yes. A licensed therapist can write a letter supporting your request to keep an emotional support animal (ESA) at home. They don't have to, and many will want to know you first.

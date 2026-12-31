@@ -21,6 +21,7 @@ faqs:
     a: "It can, but it doesn't have to. Many people go for a few months, and short-term versions have a set end date. One trial used 16 sessions."
   - q: "Can I switch from one to the other?"
     a: "Yes. Tell your therapist what's missing first. They may be able to adjust, or refer you to someone who works the other way."
+reviewed: 2026-12-30
 ---
 
 Cognitive behavioral therapy (CBT) teaches you skills to change what's keeping a problem going now. Psychodynamic therapy looks at where your patterns come from, often in past relationships, so you can understand and change them.
