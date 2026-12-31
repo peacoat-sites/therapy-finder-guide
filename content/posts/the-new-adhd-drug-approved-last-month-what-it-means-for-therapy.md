@@ -20,6 +20,7 @@ faqs:
     a: "No trial has compared them directly. Studies paid for by its maker suggest it's less effective than Vyvanse and possibly Concerta, with fewer side effects."
   - q: "Can I take Simtriyo with an antidepressant?"
     a: "Never with an MAOI, or within 14 days of stopping one. Others that raise serotonin can also cause a serious reaction together, so tell your prescriber everything you take."
+reviewed: 2026-12-30
 ---
 
 Simtriyo (centanafadine) is a new once-daily stimulant for ADHD, for adults and for children 6 and older. It gives you another option if other medicines haven't suited you, but it doesn't replace therapy.

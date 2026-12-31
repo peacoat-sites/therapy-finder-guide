@@ -20,6 +20,7 @@ faqs:
     a: "No. People taking part in a treatment or rehab program are exempt. Ask your state what proof it needs."
   - q: "Can I qualify with income if I work fewer than 80 hours?"
     a: "Yes. Earning at least $580 in a month counts, based on the 2026 figure. Seasonal workers have a different calculation."
+reviewed: 2026-12-30
 ---
 
 New Medicaid work rules start January 1, 2027, for many adults. Most of the affected states have chosen not to drop anyone over them until at least July, so you probably have time to get ready.

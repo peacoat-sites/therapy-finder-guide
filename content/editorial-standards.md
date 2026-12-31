@@ -18,7 +18,7 @@ Before an article is published, a second automated pass reviews it and removes o
 
 Articles are not reviewed by a licensed mental health professional before publication. Use them as background for a conversation with one, not as a substitute.
 
-The site owner is reading the articles in batches. An article the owner has read and approved shows the date at the end of the page. The owner's reading is an editorial check, not a clinical one. Pages that overlap are merged, weak ones are removed and errors are corrected.
+The site's owner has read and approved every article in our [guides list](/posts/), and each one shows the approval date at the end of the page. The owner's reading is an editorial check, not a clinical one. The calculators, quizzes, glossary, checklists and comparison pages are separate from the articles and do not carry that date. Pages that overlap are merged, weak ones are removed and errors are corrected.
 
 ## Who writes here
 

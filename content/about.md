@@ -2,7 +2,7 @@
 title: "About Therapy Finder Guide"
 hide_title: true
 date: 2026-05-18
-lastmod: 2026-12-25
+lastmod: 2026-12-30
 draft: false
 description: "What Therapy Finder Guide covers, who writes it and how articles are produced."
 layout: "about-page"
@@ -18,7 +18,11 @@ Every article is published under one byline, the Therapy Finder Guide Editorial 
 
 ## How we work
 
-Articles are drafted with AI writing tools from public sources and pass an automated accuracy check before they are published. The full process, the sources we rely on and the limits of what this site can tell you are in our [editorial standards](/editorial-standards/).
+Articles are drafted with AI writing tools from public sources and pass an automated accuracy check before they are published.
+
+The site's owner has read and approved every article in our [guides list](/posts/). Each one shows the approval date at the end of the page. This is an editorial check, not a clinical review. The calculators, quizzes, glossary, checklists and comparison pages are separate from the articles and do not carry that date.
+
+The full process, the sources we rely on and the limits of what this site can tell you are in our [editorial standards](/editorial-standards/).
 
 ## Important limits
 

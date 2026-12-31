@@ -20,6 +20,7 @@ faqs:
     a: "No. The application is for treatment-resistant depression, meaning depression that hasn't improved with other medicines."
   - q: "Is VA offering psilocybin or MDMA?"
     a: "Only in research trials for now. Ask your VA mental health team whether you might qualify for one."
+reviewed: 2026-12-30
 ---
 
 Not yet, on both counts. As of December 30, 2026, no psilocybin treatment is approved by the Food and Drug Administration (FDA), so don't count on insurance to pay for one.
