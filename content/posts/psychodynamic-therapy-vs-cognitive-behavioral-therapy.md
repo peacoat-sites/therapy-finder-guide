@@ -1,8 +1,8 @@
 ---
-title: "Which Therapy Works Best: CBT or Psychodynamic?"
+title: "Psychodynamic Therapy vs. CBT: Which to Try First"
 date: 2026-07-03T15:35:04.917620+00:00
 draft: false
-description: "CBT targets current thoughts and behaviors in about 12 to 20 sessions; psychodynamic therapy explores deeper patterns over longer. See how to choose."
+description: "CBT teaches skills for the present; psychodynamic therapy explores where patterns come from. Compare sessions, research and cost, and which to try first."
 image: "/img/heroes/7176318.jpg"
 categories: ["Therapy Types"]
 tags: ["therapy types", "cbt"]
@@ -12,133 +12,111 @@ author_title: "Editorial team"
 author_bio: "Therapy Finder Guide Editorial Team is the single byline for every article on Therapy Finder Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "psychodynamic-therapy-vs-cognitive-behavioral-therapy"
 affiliate_disclosure: true
-lastmod: 2026-12-23T00:00:00Z
+answer_first: true
+lastmod: 2026-12-30T23:55:00Z
+faqs:
+  - q: "Is CBT better than psychodynamic therapy?"
+    a: "Not for depression, where they do about equally well. For social anxiety, a large trial found CBT somewhat ahead. CBT has also been studied far more."
+  - q: "Does psychodynamic therapy take years?"
+    a: "It can, but it doesn't have to. Many people go for a few months, and short-term versions have a set end date. One trial used 16 sessions."
+  - q: "Can I switch from one to the other?"
+    a: "Yes. Tell your therapist what's missing first. They may be able to adjust, or refer you to someone who works the other way."
 ---
 
-Most people pick therapy based on vibes or whatever they found on Google, then get surprised when it doesn't feel like what they expected. The real difference between psychodynamic and CBT isn't about one being "better", it's about how they actually work, what you're signing up for, and whether that matches what you actually need right now.
+Cognitive behavioral therapy (CBT) teaches you skills to change what's keeping a problem going now. Psychodynamic therapy looks at where your patterns come from, often in past relationships, so you can understand and change them.
 
-Picture someone who spends six months in CBT for anxiety and feels like they are just checking boxes on homework assignments. They might switch to psychodynamic therapy and have a very different experience, one where the question shifts from "how do I change this thought?" to "why do I have this anxiety at all?" That gap is worth understanding before you pick, because the two approaches are doing different work in the room. If a structured approach leaves you feeling like you are going through the motions, tell your therapist early and ask whether the fit is right.
+For depression, they work about equally well. For a specific fear, panic or social anxiety, CBT is usually the better first try.
 
-## Psychodynamic therapy vs CBT: the main differences
+## The main differences
 
-CBT focuses on changing current thoughts and behaviors with structured, time-limited work, while psychodynamic therapy explores earlier patterns, often outside conscious awareness, to explain why distress exists at all. Neither is clearly better; the right fit depends on the problem, timeline and budget.
+| | CBT | Psychodynamic therapy |
+|---|---|---|
+| Focus | Thoughts, habits and avoidance in the present | Feelings and patterns, often rooted in the past |
+| The therapist | Sets goals with you, teaches and assigns practice | Listens, asks and points out patterns, including in how you two get along |
+| Between sessions | [Practice, sometimes with a worksheet or diary](https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/) | Usually no set homework |
+| Length | Often [5 to 15 sessions](https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/) in the UK's health service; it can be longer | Once or twice a week, for [a few months to several years](https://my.clevelandclinic.org/health/treatments/psychodynamic-therapy) |
+| How you know it's working | Symptoms ease, and you do things you'd been avoiding | You react differently, and relationships feel easier |
 
-**CBT**
-- Targets the link between thoughts, feelings and behaviors
-- Usually 12 to 20 sessions on average, though it can run longer
-- Directive therapist, with homework such as thought records, behavioral experiments and exposure exercises
-- Strong evidence for panic disorder, generalized anxiety disorder, social anxiety, depression and specific phobias
+Psychodynamic therapy grew out of Freud's psychoanalysis, but you'll normally sit in a chair and have a conversation. Short versions with a set end date exist too.
 
-**Psychodynamic therapy**
-- Explores patterns from earlier life and the therapy relationship itself
-- Typically one or two sessions a week for six months to a few years, with shorter 12 to 20 session versions also available
-- Non-directive therapist, with exploratory conversation instead of assignments
-- Research often looks at longer-term outcomes such as sense of meaning, relational capacity and self-understanding
+## What a session sounds like
 
-**Which to lean toward**
-- A specific symptom to tackle quickly (panic attacks, a phobia, social anxiety in set situations): CBT tends to get results faster.
-- Diffuse, tangled or long-standing struggles tied to identity or relationship patterns: psychodynamic work may be worth the longer timeline.
+Say you put off projects because they won't be perfect.
 
-Cost matters too. CBT is generally more widely available and more consistently covered by insurance, while psychodynamic therapy may be capped at a set number of sessions. Therapist fit also predicts outcomes as much as the technique does.
+**In CBT**, you might write down the thought "If it isn't perfect, I've failed," and test it. Your task for the week is to hand in something that's good enough and see what happens.
 
-## What's really going on in CBT
+**In psychodynamic therapy**, you might talk about when mistakes first felt dangerous. Your therapist may notice that you apologize to them for being "a bad client," and the two of you look at where that comes from.
 
-Cognitive behavioral therapy, or CBT, is straightforward to understand because it's designed to be. The basic idea: your thoughts, feelings, and behaviors are all connected. Change one, and you shift the others. You've got anxious thoughts, those trigger anxious feelings, those feelings make you avoid situations, and avoidance reinforces the anxiety. CBT targets the thought, that's the pressure point.
+## What the research shows
 
-Here's what that looks like in practice. Say someone's got [social anxiety](/therapy-for-social-anxiety/). A CBT therapist might help them identify the thought ("everyone will judge me"), examine whether that's actually true (reality testing), develop a different thought ("some people might connect with me, and some won't care"), and then practice the behavior (actually going to the coffee shop) to prove the new thought is more useful. The homework matters. CBT sessions often include specific assignments: thought records, behavioral experiments, exposure exercises.
+**Depression.** In a [Dutch trial](https://pubmed.ncbi.nlm.nih.gov/24030613/), 341 adults got 16 sessions of either CBT or short-term psychodynamic therapy. The results weren't significantly different. Only about 23% had fully recovered by the end, a sign that many people need more than 16 sessions or something else as well.
 
-The timeframe is usually shorter. We're talking 12 to 20 sessions on average, though it can extend longer. There's measurement built in. You might track anxiety scores week to week or count panic attacks. That specificity is partly why CBT shows up so often in research, you can measure whether it worked.
+A [review of 409 trials](https://pubmed.ncbi.nlm.nih.gov/36640411/) found CBT only slightly ahead of other therapies for depression, and the gap mostly vanished when the researchers tested it further.
 
-One thing to know is how much CBT relies on the assumption that your thoughts are distorted or unhelpful. That's powerful for some problems (panic disorder, specific phobias, some depression patterns), but it can feel reductive if your distress isn't really about a thought error. If you're grieving someone or you've survived something truly dangerous, telling yourself "think differently" can feel tone-deaf. A useful question for a prospective CBT therapist is how they work when the pain is a reasonable response to real events rather than a faulty thought.
+**Social anxiety.** Both beat a waiting list in a [trial of 495 people](https://pubmed.ncbi.nlm.nih.gov/23680854/), with CBT somewhat ahead:
 
-## Psychodynamic therapy operates completely differently
+| | CBT | Psychodynamic | Waiting list |
+|---|---|---|---|
+| Clearly improved | 60% | 52% | 15% |
+| No longer had significant symptoms | 36% | 26% | 9% |
 
-Psychodynamic therapy is descended from psychoanalysis, but it's not lying on a couch for five years. Modern psychodynamic therapy is typically one or two sessions a week for anywhere from six months to a few years, depending on what you're working through.
+**Panic disorder.** A [trial at two clinics](https://pubmed.ncbi.nlm.nih.gov/27464313/) found that both helped. CBT gave more consistent results: psychodynamic therapy did as well at one clinic, but not at the other.
 
-The core principle is different: your current struggles make sense because of patterns that formed earlier, often outside your conscious awareness. A psychodynamic therapist isn't trying to fix your thoughts. They're trying to help you understand why you think and feel the way you do, where those patterns came from, and what they're doing for you (even the painful ones).
+**Overall.** A [review of 23 trials](https://pubmed.ncbi.nlm.nih.gov/28541091/) found psychodynamic therapy about as effective as other proven treatments. A [2023 review](https://pubmed.ncbi.nlm.nih.gov/37159376/) agreed for depression, anxiety, personality disorders and physical symptoms linked to distress.
 
-So with that same social anxiety, a psychodynamic therapist might ask: when did you first feel unsafe around people? What did your family teach you about judgment? Are you protecting yourself from something? What would happen if you weren't anxious? The work is slower and more exploratory. You're not doing homework sheets; you're talking, noticing patterns, making connections.
+CBT has been studied far more, so there's more certainty about it.
 
-The therapist isn't directive. They won't say, "Here's what you should think." They'll ask questions and sometimes point out patterns they notice. The relationship itself is part of the work, how you show up in the room tells them something about how you show up in the world.
+## Which one to try first
 
-These two approaches tend to produce different reports. CBT clients often describe gaining specific tools; psychodynamic clients often describe insight into their patterns.
+| Your situation | Lean toward |
+|---|---|
+| Panic, a phobia or social anxiety | CBT |
+| Obsessive-compulsive disorder (OCD) | CBT with [exposure and response prevention](/therapy-for-ocd/) |
+| Trauma or PTSD | A [trauma-focused therapy](/what-is-emdr-therapy-used-for/), not general talk therapy |
+| Depression | Either. Go with what appeals to you and what's available |
+| The same relationship trouble keeps repeating | Psychodynamic |
+| You want structure and a clear end date | CBT |
+| CBT helped, but something still feels unresolved | Psychodynamic |
+| You have limited time or money | CBT, or a short-term psychodynamic therapy |
 
-## The actual research: what works, for whom
+You can also change your mind. Some therapists combine the two, and plenty of people do one and then the other.
 
-| Aspect | CBT | Psychodynamic Therapy |
-| --- | --- | --- |
-| **Typical Duration** | 12-20 sessions average | 6 months to several years |
-| **Session Frequency** | Varies | 1-2 sessions per week |
-| **Primary Focus** | Thoughts, feelings, behaviors connection | Unconscious patterns and historical origins |
-| **Homework/Assignments** | Yes, structured (thought records, exposure exercises) | No, exploratory conversation |
-| **Therapist Role** | Directive, teaches tools | Non-directive, asks questions and identifies patterns |
-| **Measurement** | Built-in (anxiety scores, symptom tracking) | Longer-term outcomes (meaning, self-understanding, relational capacity) |
-| **Research Strength** | Anxiety disorders, depression, specific phobias | Complex issues, personality patterns, chronic conditions with identity components |
+## What to ask a therapist
 
-The research is mixed, and anyone claiming one approach is clearly better is selling something.
+- Which of these do you mainly practice, and where did you train in it?
+- Why would you suggest it for my problem?
+- How many sessions do you expect, and when will we check progress?
+- What will I need to do between sessions?
+- What would we change if it isn't helping?
 
-Both work. That's the starting point. For specific anxiety disorders and depression, CBT shows strong evidence, including for panic disorder, generalized anxiety disorder, and social anxiety. Psychodynamic therapy shows up in research too, but often in studies on longer-term outcomes and quality of life, not just symptom reduction.
+Many therapists list both on their profiles. Asking what a typical session looks like will tell you more than the label.
 
-The catch: CBT's strength in research partly reflects that CBT is easier to study. You can measure anxiety before and after. You can manualize the treatment so it's consistent. Psychodynamic therapy's slower, more individualized process doesn't fit neatly into that framework.
+## Cost
 
-For personality patterns, relationship patterns, and what therapists call "complex issues", trauma with multiple layers, chronic depression tangled with identity questions, longstanding relationship patterns, psychodynamic approaches have their own evidence base. The research on longer-term psychodynamic therapy, particularly from Scandinavian and European studies, shows strong outcomes on things CBT doesn't measure as well: sense of meaning, relational capacity, understanding of self.
+Length drives the cost. At $150 a session, for example, 15 weekly sessions come to $2,250, and a year of weekly sessions is about $7,800. Ask your insurer about limits on the number of sessions, and whether you'd need approval to continue.
 
-What actually matters: if you've got acute situational anxiety or you want focused work on a specific behavior, CBT gets results faster. If you're trying to understand yourself more deeply or your struggles feel tangled and historical, psychodynamic work might be worth the longer timeline.
+If you're paying yourself, ask about a [sliding scale](/sliding-scale-therapy-how-does-it-work/). Psychodynamic training institutes and university clinics may offer lower fees with supervised trainees.
 
-## How they'd handle the same situation differently
+## Give it a fair try, then check
 
-Imagine someone with perfectionism who's exhausted and avoiding starting projects. 
+Therapy can be uncomfortable at first in either approach. After about six to eight sessions, ask yourself:
 
-**CBT approach**: Identify the thought ("If it's not perfect, it's a failure"), examine its accuracy, develop alternative thoughts ("Done is better than perfect" or "Mistakes are data"), then practice submitting imperfect work. Track the anxiety that comes up; notice it doesn't lead to disaster. Typically 12 to 16 sessions. Homework every week.
+- Do I feel understood?
+- Do I know what we're working on?
+- Is anything different outside the sessions, even slightly?
 
-**Psychodynamic approach**: Explore where perfectionism came from. Was love conditional on achievement? Does failure feel catastrophic because of something earlier? What's the payoff of perfectionism, does it protect you from criticism, from intimacy, from taking real risks? Work through what you're actually afraid of underneath the need to be perfect. Understand the pattern, not just change the behavior. Typically longer, maybe six months to a year.
-
-Both can work. But they're offering different things. One gives you tools to think differently now. One helps you understand why you think this way at all.
-
-## Cost and logistics matter, even if we don't like admitting it
-
-Therapy access is a real constraint, and pretending it doesn't matter is naive.
-
-CBT is more common and often more affordable because sessions are standardized and therapists can see more clients with a structured protocol. As of July 2026, insurance is more likely to cover CBT because it fits the medical model, specific diagnosis, measurable outcomes, time-limited. That's not a coincidence.
-
-Psychodynamic therapy is sometimes more expensive because it's longer, and it's not always as well-covered. Some insurance plans cap it at 20 sessions, which doesn't align well with the typical timeline. Finding a psychodynamic therapist is also harder; there are proportionally more CBT-trained providers.
-
-Your insurance coverage, your budget, and whether you can commit to a longer process are not secondary factors. They're part of the actual decision. If cost is tight, CBT might be more accessible. If you have the resources and timeline, psychodynamic work might suit you better but require more planning.
-
-Using [SAMHSA's treatment locator](https://findtreatment.gov/) can help you find options regardless of orientation, and [Psychology Today's therapist directory](https://www.psychologytoday.com/us/therapists) lets you filter by approach and insurance.
-
-## When the research doesn't tell you what you actually need to know
-
-Here's what gets lost in the "which therapy is best" debate: the therapist matters more than the modality.
-
-Studies on therapy effectiveness show consistently that the quality of the therapeutic relationship, whether you feel understood, whether there's trust, whether the therapist is tracking what you're saying, predicts outcomes as much as the specific technique. A mediocre psychodynamic therapist won't help you as much as a skilled CBT therapist you don't fully trust, and the reverse holds too. So when you compare options, weigh the fit as heavily as the label on the approach.
-
-That means your first session is actually important. You're not just learning about their approach; you're checking whether they seem like someone who gets it. If they don't, keep looking.
-
-## A few questions people actually ask
-
-**Can I do CBT and psychodynamic therapy at the same time?**
-Some people do, though it's not standard. If you're seeing two therapists, they should know about each other so they're not working at cross purposes. More commonly, people start with one and switch or add the other later.
-
-**How do I know which one to try first?**
-If you have a specific symptom you want to target fast (panic attacks, social anxiety in a specific situation, a discrete phobia), CBT gets results quicker. If your distress feels more diffuse or connected to patterns in your life, starting with psychodynamic work can prevent years of symptom management without understanding. Some therapists practice both; asking "what's your orientation?" in an intake helps.
-
-**Does psychodynamic therapy take years for everyone?**
-Not necessarily. Short-term psychodynamic therapy (12 to 20 sessions) exists and shows benefits, though the longer-term version goes deeper. Your therapist can usually estimate a rough timeline after you've met.
-
-**Will my insurance cover it?**
-It depends on your plan and your provider. CBT is covered more consistently. Psychodynamic therapy may require prior authorization and might be limited to a certain number of sessions. Call your insurance first if cost is a concern.
-
-**What if I start one and realize I need the other?**
-That's normal. People sometimes try CBT, feel like something's missing, then add or switch to psychodynamic work. Or the reverse. Therapy isn't a permanent commitment; you can change directions.
-
-The real take-home: you don't have to choose between them as abstract concepts. You're choosing a therapist, a timeline, and an approach that matches what you're trying to work through right now. Sometimes that's CBT's focused problem-solving. Sometimes it's psychodynamic therapy's deeper exploration. And sometimes it's finding out what actually helps once you start talking to someone who listens.
+If the answer is no to all three, bring it up. If nothing changes, it may be [time to switch](/when-to-switch-therapists/).
 
 ## Sources
 
-- [Leichsenring & Rabung (2011), Psychodynamic Psychotherapy Research: Effectiveness of Long-Term Psychodynamic Psychotherapy: First Meta-Analytic Evidence and Its Discussion](https://doi.org/10.1007/978-1-60761-792-1_3): Discussion of meta-analytic evidence on long-term psychodynamic therapy
-- [Psychology Today Therapist Directory](https://www.psychologytoday.com/us/therapists): searchable directory for finding therapists, psychologists and counselors
-- [FindTreatment.gov](https://findtreatment.gov/): SAMHSA locator for mental health and substance use treatment providers
+- [NHS: Cognitive behavioral therapy](https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/)
+- [Cleveland Clinic: Psychodynamic therapy](https://my.clevelandclinic.org/health/treatments/psychodynamic-therapy)
+- [Driessen et al., 2013: CBT and psychodynamic therapy for major depression](https://pubmed.ncbi.nlm.nih.gov/24030613/)
+- [Cuijpers et al., 2023: CBT for depression, 409 trials](https://pubmed.ncbi.nlm.nih.gov/36640411/)
+- [Leichsenring et al., 2013: Psychodynamic therapy and CBT for social anxiety](https://pubmed.ncbi.nlm.nih.gov/23680854/)
+- [Milrod et al., 2016: Psychotherapies for panic disorder](https://pubmed.ncbi.nlm.nih.gov/27464313/)
+- [Steinert et al., 2017: Is psychodynamic therapy as effective as other treatments?](https://pubmed.ncbi.nlm.nih.gov/28541091/)
+- [Leichsenring et al., 2023: Umbrella review of psychodynamic therapy](https://pubmed.ncbi.nlm.nih.gov/37159376/)
 
 ---
 

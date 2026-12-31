@@ -20,6 +20,7 @@ faqs:
     a: "Try telehealth with someone licensed in your state, or a local therapist who answers your questions well and is willing to learn."
   - q: "Can I ask a therapist about their own background?"
     a: "Yes. They can choose how much to share. What matters most is how they respond, and what experience they have with clients like you."
+reviewed: 2026-12-30
 ---
 
 Culturally competent therapy takes your background into account, including race, faith, language, immigration and family expectations. It doesn't require a therapist who shares it. What counts is whether they ask, listen and change how they work.

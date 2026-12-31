@@ -21,6 +21,7 @@ faqs:
     a: "It depends on the treatment and your child's age. In parent-child interaction therapy you're there throughout. In play therapy, your child usually sees the therapist alone."
   - q: "How long does child therapy take?"
     a: "It varies. Parent-child interaction therapy averages about 14 weekly sessions. Ask the provider for an estimate and a date to check progress."
+reviewed: 2026-12-30
 ---
 
 Get your child assessed if a change in mood or behavior [lasts for weeks](https://www.nimh.nih.gov/health/publications/children-and-mental-health), upsets them or your family, or gets in the way at school, at home or with friends. Your child's doctor is a good first call.

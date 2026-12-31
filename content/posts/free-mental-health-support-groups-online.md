@@ -21,6 +21,7 @@ faqs:
     a: "Members are asked to keep things private, but nobody can guarantee it. Use a first name only if you can, and don't share details that identify you."
   - q: "Can a support group replace therapy?"
     a: "No, it isn't treatment. It can be a good addition. If symptoms are disrupting your sleep, work or relationships, look for a therapist too."
+reviewed: 2026-12-30
 ---
 
 Start with NAMI Connection if you have any mental health condition, or DBSA if it's depression or bipolar disorder. Both are free and run by people who've been through it themselves.
