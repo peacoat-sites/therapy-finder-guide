@@ -2,7 +2,7 @@
 title: "How to Switch Therapists: A Step-by-Step Guide"
 date: 2026-05-22T04:28:25.616035+00:00
 draft: false
-description: "How to tell if therapy is working, when to change therapists, what to say when you leave, and how to switch without a gap in care."
+description: "How to know if therapy is working, when to change therapists, what to say when you leave, and how to switch without a gap in care."
 image: "/img/heroes/8560047.jpg"
 categories: ["Getting Started"]
 tags: ["finding a therapist", "therapy types"]
@@ -46,7 +46,7 @@ You don't have to explain yourself or go back for a last session. You can report
 
 Fit is a real reason. A review of [295 studies](https://pubmed.ncbi.nlm.nih.gov/29792475/) found a moderate link between a good working relationship and better results. It can't prove that one causes the other.
 
-## How to tell if therapy is working
+## How to know if therapy is working {#how-to-tell-if-therapy-is-working}
 
 Look at your life between sessions, not only how the sessions feel. Good signs include:
 
