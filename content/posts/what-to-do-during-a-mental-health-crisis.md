@@ -21,6 +21,7 @@ faqs:
     a: "No. Studies show that asking doesn't increase suicidal thoughts or behavior. Ask directly, then listen."
   - q: "Can someone be taken to the hospital against their will?"
     a: "In some circumstances, yes. Every state sets its own rules. Your local NAMI branch can explain how it works where you live."
+reviewed: 2026-12-30
 ---
 
 If someone may die or be seriously hurt right now, call 911. For any other mental health crisis, yours or someone else's, call or text 988. It's free and open all day and night.

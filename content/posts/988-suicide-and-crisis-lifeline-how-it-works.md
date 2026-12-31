@@ -21,6 +21,7 @@ faqs:
     a: "Not completely. You don't have to give your name, and it's confidential, but counselors take notes and some details can identify you."
   - q: "Is 988 really free?"
     a: "Yes, using 988 is free. In some states, your personal information may be used to submit claims to insurers. You can ask the counselor not to share it."
+reviewed: 2026-12-30
 ---
 
 Call or text 988, or [chat online](https://988lifeline.org/get-help/), at any time of day. It's free, and you'll reach a trained counselor. You don't have to be suicidal. People also contact it about money worries, relationships, drinking or drug use, and loneliness.
