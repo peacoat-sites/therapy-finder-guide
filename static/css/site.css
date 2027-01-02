@@ -143,7 +143,7 @@ small{font-size:inherit}
 .dw-prose h2{position:relative;font:750 27px/1.2 var(--dw-sans);letter-spacing:-.01em;margin:2.2em 0 .6em;padding-top:14px;border-top:1px solid var(--dw-line);text-wrap:balance}
 .dw-prose h3{position:relative;font:700 20px/1.3 var(--dw-sans);margin:1.8em 0 .45em}
 .dw-prose h4{font:700 17px/1.35 var(--dw-sans);margin:1.5em 0 .4em}
-.dw-prose a{color:var(--dw-ink);text-decoration:underline;text-decoration-color:var(--dw-red);text-underline-offset:3px;text-decoration-thickness:1.5px}
+.dw-prose a{color:var(--dw-ink);text-decoration:underline;text-decoration-color:var(--dw-red);text-underline-offset:3px;text-decoration-thickness:1.5px}.dw-prose a.dw-btn:not(.dw-btn-2){color:var(--dw-paper);text-decoration:none}
 .dw-prose a:hover{color:var(--dw-red)}
 .dw-prose strong,.dw-prose b{font-weight:600}
 .dw-prose ul,.dw-prose ol{margin:0 0 1.2em;padding-left:1.3em}
