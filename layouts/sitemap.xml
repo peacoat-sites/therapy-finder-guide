@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range .Data.Pages }}
   {{- $hub := and (eq .Kind "term") (eq .Data.Plural "categories") (index (site.Data.hubs | default dict) (path.Base .RelPermalink)) }}
-  {{- if or $hub (not (or (eq .Kind "taxonomy") (eq .Kind "term") (and (eq .Kind "section") (not .IsHome)) .Params.googlebot_noindex (eq .RelPermalink "/search/"))) }}
+  {{- if or $hub (not (or (eq .Kind "taxonomy") (eq .Kind "term") (and (eq .Kind "section") (not .IsHome)) .Params.googlebot_noindex .Params.quiz_page (eq .RelPermalink "/search/"))) }}
   {{- if .Permalink }}
   <url>
     <loc>{{ .Permalink }}</loc>

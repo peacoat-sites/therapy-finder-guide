@@ -2,6 +2,7 @@
 title: "Editorial Standards"
 hide_title: true
 date: 2026-01-01
+lastmod: 2026-12-31
 draft: false
 description: "How Therapy Finder Guide articles are produced and checked, who writes them, the sources we rely on and the limits of this site."
 ---

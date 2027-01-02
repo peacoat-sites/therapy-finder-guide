@@ -2,6 +2,7 @@
 title: "Terms of Service"
 hide_title: true
 date: 2026-01-01
+lastmod: 2026-12-25
 draft: false
 description: "Terms of Service for Therapy Finder Guide"
 ---

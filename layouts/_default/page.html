@@ -33,7 +33,7 @@
     {{- range $i, $f := . }}
     <details name="faq"{{ if eq $i 0 }} open{{ end }}>
       <summary>{{ $f.q }}</summary>
-      <p>{{ $f.a }}</p>
+      <p>{{ $f.a | markdownify }}</p>
     </details>
     {{- end }}
   </section>
